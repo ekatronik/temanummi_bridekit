@@ -1,0 +1,196 @@
+/*
+ * DAFTAR BONUS — Bride Kit · Teman Ummi
+ * ------------------------------------------------------------------
+ * Cara mengisi:
+ *   1. Tempel link ke `url` (link Canva "Use template", Google Drive, YouTube, dsb).
+ *      Bonus yang `url`-nya masih kosong tampil "Segera tersedia".
+ *   2. Hapus bonus yang tidak dipakai, atau salin satu blok { ... } untuk menambah.
+ *   3. Jalankan `python3 build.py`.
+ *
+ * Kolom:
+ *   id          kode unik, huruf kecil tanpa spasi (jangan diubah setelah rilis)
+ *   category    salah satu judul di `categories` di bawah
+ *   type        canva | video | foto | pdf | link | kupon  (menentukan ikon & teks tombol)
+ *   title       judul bonus
+ *   desc        penjelasan singkat (1–2 kalimat)
+ *   url         link bonus
+ *   chapter     (opsional) bab terkait, mis. "bab-9" → bonus juga muncul di akhir bab itu
+ *   placeholder (opsional) teks di naskah yang diganti tombol link, mis. "tautan template undangan"
+ *               untuk menggantikan **\[tautan template undangan\]** di Bab 9
+ *   cover       (opsional) link gambar sampul (jpg/png). Kosongkan untuk ikon bawaan.
+ *   button      (opsional) teks tombol, mis. "Unduh PDF"
+ *   code        (opsional, untuk type "kupon") kode kupon; tampil dengan tombol "Salin kode"
+ *   note        (opsional) keterangan kecil, mis. masa berlaku kupon
+ */
+window.BOOK_BONUS = {
+  intro:
+    "Hadiah kecil dari Ummi untuk menemani persiapanmu. Klik tombolnya untuk membuka atau mengunduh, lalu centang “Sudah kuambil” supaya kamu ingat mana yang sudah tersimpan.",
+  categories: ["Template Canva", "Foto & Video", "Lembar Siap Cetak", "Bonus Lainnya"],
+  items: [
+    /* ---------- Template Canva ---------- */
+    {
+      id: "undangan",
+      category: "Template Canva",
+      type: "canva",
+      title: "Template Undangan Cetak & Digital",
+      desc: "Desain undangan yang bisa kamu sunting sendiri di Canva, untuk versi cetak maupun digital.",
+      url: "",
+      chapter: "bab-9",
+      placeholder: "tautan template undangan",
+    },
+    {
+      id: "daftar-tamu",
+      category: "Template Canva",
+      type: "canva",
+      title: "Template Daftar Tamu",
+      desc: "Daftar tamu induk lengkap dengan kolom pihak pengundang, bentuk undangan, dan konfirmasi kehadiran.",
+      url: "",
+      chapter: "bab-9",
+      placeholder: "tautan template daftar tamu",
+    },
+    {
+      id: "terima-kasih",
+      category: "Template Canva",
+      type: "canva",
+      title: "Template Kartu Ucapan Terima Kasih",
+      desc: "Kartu terima kasih untuk tamu, keluarga, dan panitia yang sudah membantu di hari H.",
+      url: "",
+      chapter: "bab-10",
+    },
+
+    /* ---------- Foto & Video ---------- */
+    {
+      id: "template-video",
+      category: "Foto & Video",
+      type: "video",
+      title: "Template Video",
+      desc: "Template video untuk undangan digital, pengumuman, atau kenang-kenangan pernikahan.",
+      url: "",
+      chapter: "bab-9",
+    },
+    {
+      id: "pose-foto",
+      category: "Foto & Video",
+      type: "foto",
+      title: "Kumpulan Ide Pose Foto",
+      desc: "Inspirasi pose foto yang tetap santun, untuk sesi foto terpisah, foto detail, dan foto setelah akad.",
+      url: "",
+      chapter: "bab-9",
+    },
+
+    /* ---------- Lembar Siap Cetak (disebut sebagai "Lampiran" di naskah) ---------- */
+    {
+      id: "checklist-12-bulan",
+      category: "Lembar Siap Cetak",
+      type: "pdf",
+      title: "Checklist 12 Bulan Menuju Akad",
+      desc: "Peta persiapan dari setahun sebelum akad sampai H-1.",
+      url: "",
+      chapter: "bab-10",
+    },
+    {
+      id: "lembar-anggaran",
+      category: "Lembar Siap Cetak",
+      type: "pdf",
+      title: "Lembar Anggaran Pernikahan",
+      desc: "Disusun mengikuti amplop-amplop di Bab 6, dengan kolom perkiraan, realisasi, dan catatan.",
+      url: "",
+      chapter: "bab-6",
+    },
+    {
+      id: "daftar-seserahan",
+      category: "Lembar Siap Cetak",
+      type: "pdf",
+      title: "Daftar Seserahan",
+      desc: "Daftar isi seserahan yang bisa diisi bersama calon suami.",
+      url: "",
+      chapter: "bab-6",
+    },
+    {
+      id: "checklist-kua",
+      category: "Lembar Siap Cetak",
+      type: "pdf",
+      title: "Checklist Dokumen KUA",
+      desc: "Daftar dokumen dan tahapan pendaftaran nikah sesuai PMA 30/2024.",
+      url: "",
+      chapter: "bab-7",
+    },
+    {
+      id: "pertanyaan-vendor",
+      category: "Lembar Siap Cetak",
+      type: "pdf",
+      title: "Lembar Pertanyaan untuk Vendor",
+      desc: "Pertanyaan sebelum membayar DP dan poin yang wajib ada di kontrak.",
+      url: "",
+      chapter: "bab-8",
+    },
+    {
+      id: "rundown",
+      category: "Lembar Siap Cetak",
+      type: "pdf",
+      title: "Template Rundown Hari H",
+      desc: "Rundown akad dan resepsi, lengkap dengan kolom waktu, penanggung jawab, dan catatan.",
+      url: "",
+      chapter: "bab-10",
+    },
+    {
+      id: "pertanyaan-sebelum-akad",
+      category: "Lembar Siap Cetak",
+      type: "pdf",
+      title: "Daftar Pertanyaan Sebelum Akad",
+      desc: "Versi siap cetak dari lima persimpangan di Bab 3, untuk diisi berdua.",
+      url: "",
+      chapter: "bab-3",
+    },
+    {
+      id: "riwayat-kesehatan",
+      category: "Lembar Siap Cetak",
+      type: "pdf",
+      title: "Riwayat Kesehatan & Pertanyaan untuk Dokter",
+      desc: "Catat riwayat penyakit, obat rutin, dan pertanyaan yang ingin kamu ajukan saat konsultasi pranikah.",
+      url: "",
+      chapter: "bab-4",
+    },
+    {
+      id: "pohon-kesehatan",
+      category: "Lembar Siap Cetak",
+      type: "pdf",
+      title: "Pohon Kesehatan Keluarga",
+      desc: "Lembar untuk mencatat penyakit yang pernah ada di keluarga besarmu dan keluarga calon suami.",
+      url: "",
+      chapter: "bab-4",
+    },
+    {
+      id: "doa-istikharah",
+      category: "Lembar Siap Cetak",
+      type: "pdf",
+      title: "Doa-Doa Pilihan (Teks Arab Lengkap)",
+      desc: "Doa istikharah, doa untuk pengantin, dan doa-doa lain yang disebut di dalam buku.",
+      url: "",
+      chapter: "bab-2",
+    },
+
+    /* ---------- Bonus Lainnya ---------- */
+    {
+      id: "kupon-mom-to-be-kit",
+      category: "Bonus Lainnya",
+      type: "kupon",
+      title: "Kupon Spesial Mom To Be Kit",
+      desc: "Musim berikutnya dari perjalananmu: rumah tangga di tahun pertama, program hamil, sampai menyambut buah hati. Kupon khusus untuk pembaca Bride Kit.",
+      code: "", // isi kode kupon, mis. "BRIDEKIT20"
+      note: "", // mis. "Diskon 20%, berlaku sampai 31 Desember 2027"
+      url: "", // link halaman Mom To Be Kit
+      button: "Lihat Mom To Be Kit",
+      chapter: "bab-11",
+    },
+    // Contoh menambah bonus:
+    // {
+    //   id: "playlist-walimah",
+    //   category: "Bonus Lainnya",
+    //   type: "link",
+    //   title: "Playlist Nasyid Walimah",
+    //   desc: "Daftar nasyid untuk mengiringi resepsi.",
+    //   url: "https://...",
+    // },
+  ],
+};

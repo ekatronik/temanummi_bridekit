@@ -1,0 +1,178 @@
+/*
+ * Konfigurasi buku.
+ * - chapters: urutan bab di sidebar. Bab tanpa `file` tampil sebagai "Segera hadir".
+ * - checklists: judul subbagian (###) yang daftar pertamanya dijadikan checklist interaktif.
+ *   Tulis `heading` persis sama dengan judul di file markdown.
+ *   `kind: "self"` = cek diri (centang yang kamu rasakan); tidak dihitung sebagai progres.
+ *   `hint` = petunjuk singkat di atas checklist (opsional).
+ *   `nth: 2` = pakai daftar ke-2 setelah judul (kalau daftar pertama hanya informasi).
+ *   `heading` juga boleh berupa paragraf yang seluruhnya tebal (mis. "**Lampu kuning, ...:**").
+ *   `alert` = pesan yang muncul bila ada item yang dicentang; `tone: "danger"` = warna peringatan.
+ * Daftar di bawah judul "Lembar Refleksi" (##) otomatis menjadi kolom isian.
+ */
+window.BOOK_CONFIG = {
+  title: "Bride Kit",
+  subtitle: "Teman Ummi",
+  tagline: "Teman belajar menuju akad, satu bab demi satu bab.",
+  storageKey: "teman-ummi-bridekit-v1",
+  // Tampilkan catatan "perlu ditinjau ... sebelum terbit" (kotak kuning). Ubah ke false sebelum dirilis.
+  showEditorNotes: true,
+  // Pembagian bagian buku: tampil sebagai label di sidebar & di atas judul bab.
+  parts: [
+    { title: "Menyiapkan Hati", chapters: ["bab-1", "bab-2"] },
+    { title: "Saling Mengenal Lebih Dalam", chapters: ["bab-3", "bab-4", "bab-5"] },
+    { title: "Urusan Teknis Pernikahan", chapters: ["bab-6", "bab-7", "bab-8", "bab-9"] },
+    { title: "Hari H", chapters: ["bab-10"] },
+    { title: "Setelah Akad", chapters: ["bab-11"] },
+  ],
+  chapters: [
+    {
+      id: "pembuka",
+      file: "pembuka.md",
+      num: 0,
+      label: "Pembuka",          // dipakai menggantikan "Bab N"
+      navTitle: "Surat, cara membaca & peta",
+      deck: "Surat dari Ummi, cara memakai ebook ini, dan peta perjalanan menuju akad.",
+      checklists: [],
+    },
+    {
+      id: "bab-1",
+      file: "bab-1.md",
+      checklists: [
+        { heading: "Niat yang sering \"menumpang\"", kind: "self", hint: "Cek diri: centang yang terasa akrab di hatimu." },
+        "Apa yang bisa kamu lakukan",
+        { heading: "Tanda-tanda kamu mulai kewalahan", kind: "self", hint: "Cek diri: centang yang sedang kamu alami." },
+        "Lima kebiasaan kecil yang menolong",
+        "Saat bertengkar dengan calon suami atau keluarga",
+        "Ekspektasi tentang pesta",
+      ],
+    },
+    {
+      id: "bab-2",
+      file: "bab-2.md",
+      checklists: [
+        { heading: "Lima bahan wajib itu", hint: "Centang yang sudah kamu pastikan untuk akadmu." },
+        "Ta'aruf: membaca sebelum membeli",
+        "Masa menunggu: jalan tol yang licin",
+      ],
+    },
+    {
+      id: "bab-3",
+      file: "bab-3.md",
+      checklists: [
+        { heading: "1. Visi: rumah tangga seperti apa yang ingin dibangun?", hint: "Centang yang sudah kalian bicarakan berdua." },
+        { heading: "2. Keuangan: uangnya mengalir ke mana?", hint: "Centang yang sudah kalian bicarakan berdua." },
+        { heading: "3. Anak: kapan, berapa, dan bagaimana?", hint: "Centang yang sudah kalian bicarakan berdua." },
+        { heading: "4. Tempat tinggal: di mana kita akan pulang?", hint: "Centang yang sudah kalian bicarakan berdua." },
+        { heading: "5. Karier dan peran istri", hint: "Centang yang sudah kalian bicarakan berdua." },
+        "Tips supaya obrolan ini tidak terasa seperti wawancara kerja",
+        { heading: "Gaya berkomunikasi saat ada masalah", hint: "Centang yang sudah kalian bicarakan berdua." },
+        "Sebelum memulai",
+        { heading: "Lampu kuning, bicarakan dengan serius:", kind: "self", hint: "Cek diri: centang yang kamu lihat pada dirinya." },
+        {
+          heading: "Lampu merah, berhenti dan cari bantuan:",
+          kind: "self",
+          tone: "danger",
+          hint: "Cek diri: centang yang kamu lihat atau alami. Isian ini hanya tersimpan di perangkatmu.",
+          alert: "Dik, kamu tidak sendirian. Ceritakan kepada orang yang kamu percaya, jangan memutuskan sendirian di bawah tekanan, dan cari bantuan profesional. Jika kamu mengalami kekerasan atau merasa tidak aman, hubungi SAPA 129 (KemenPPPA) atau lembaga layanan perempuan di daerahmu.",
+        },
+      ],
+    },
+    {
+      id: "bab-4",
+      file: "bab-4.md",
+      checklists: [
+        { heading: "Pemeriksaan yang umumnya dilakukan", hint: "Centang pemeriksaan yang sudah kalian jalani." },
+        { heading: "Siapa yang sebaiknya berkonsultasi khusus", hint: "Cek diri: centang yang berlaku untukmu atau calon suami. Isian ini hanya tersimpan di perangkatmu.", kind: "self" },
+        { heading: "Siapkan sebelum berangkat", hint: "Centang yang sudah kamu siapkan sebelum ke dokter." },
+        { heading: "Hal-hal yang sering dibawa diam-diam", hint: "Cek diri: centang yang terasa akrab. Isian ini hanya tersimpan di perangkatmu.", kind: "self" },
+        { heading: "Kapan perlu menemui profesional", hint: "Cek diri: centang yang sedang kamu alami.", kind: "self", tone: "danger", alert: "Kamu tidak sendirian, Dik. Pertimbangkan menemui psikolog atau psikiater; kamu bisa mulai dari puskesmas atau dokter umum. Kalau muncul pikiran untuk menyakiti diri sendiri, segera ceritakan kepada orang yang kamu percaya dan cari pertolongan tenaga kesehatan secepatnya." },
+        { heading: "Apa yang perlu disampaikan", hint: "Cek diri: centang kondisi yang perlu kamu sampaikan kepada calon suami.", kind: "self" },
+        { heading: "Bagaimana menyampaikannya", hint: "Centang yang sudah kamu siapkan." },
+      ],
+    },
+    {
+      id: "bab-5",
+      file: "bab-5.md",
+      checklists: [
+        "Sebelum berkunjung",
+        "Saat berkunjung",
+        "Tips menyatukan dua sungai",
+        "Wilayah-wilayah yang perlu dipagari",
+        { heading: "Bicarakan peran ini sebelum akad", hint: "Centang yang sudah kamu obrolkan dengan calon suami." },
+        "Cara membantu suami menjadi jembatan yang baik",
+      ],
+    },
+    {
+      id: "bab-6",
+      file: "bab-6.md",
+      checklists: [
+        { heading: "Isi kulkas yang perlu dibuka", hint: "Centang yang sudah jelas di antara kalian berdua." },
+        { heading: "Seserahan: bingkisan, bukan etalase" },
+        { heading: "Uang panai dan biaya adat lainnya", nth: 2 },
+      ],
+    },
+    {
+      id: "bab-7",
+      file: "bab-7.md",
+      checklists: [
+        { heading: "Dokumen yang perlu disiapkan", hint: "Centang dokumen yang sudah siap." },
+        { heading: "Alur dari awal sampai buku nikah", hint: "Centang tahapan yang sudah selesai." },
+        { heading: "Hal-hal teknis yang perlu dipastikan", hint: "Untuk akad di luar KUA: centang yang sudah kamu tanyakan ke petugas KUA." },
+      ],
+    },
+    {
+      id: "bab-8",
+      file: "bab-8.md",
+      checklists: [
+        { heading: "Patokan waktu memesan", hint: "Centang tahap yang sudah beres." },
+        { heading: "Pertimbangan syar'i", hint: "Centang yang sudah kamu sampaikan kepada vendor." },
+        { heading: "Tentang rekam jejak", hint: "Centang pertanyaan yang sudah dijawab vendor secara tertulis." },
+        { heading: "Tentang layanan", hint: "Centang pertanyaan yang sudah dijawab vendor secara tertulis." },
+        { heading: "Tentang uang", hint: "Centang pertanyaan yang sudah dijawab vendor secara tertulis." },
+        { heading: "Isi kontrak yang wajib ada", hint: "Centang yang sudah tercantum di kontrak vendormu." },
+        { heading: "Cara membayar yang lebih aman" },
+        { heading: "Tanda-tanda yang perlu diwaspadai", hint: "Cek vendor: centang tanda yang kamu temukan pada vendor pilihanmu.", kind: "self", tone: "danger", alert: "Tahan dulu pembayaranmu, Dik. Lakukan pengecekan di bawah ini, bandingkan dengan dua atau tiga vendor lain, dan jangan mau didesak untuk segera membayar." },
+        { heading: "Cara memeriksa sebelum memilih" },
+      ],
+    },
+    {
+      id: "bab-9",
+      file: "bab-9.md",
+      checklists: [
+        { heading: "Isi yang perlu ada", hint: "Centang yang sudah tercantum di undanganmu." },
+        { heading: "Jaga keamanan undangan digital" },
+        { heading: "Satu daftar induk untuk semua", hint: "Centang kolom yang sudah ada di daftar tamu induk kalian." },
+      ],
+    },
+    {
+      id: "bab-10",
+      file: "bab-10.md",
+      checklists: [
+        { heading: "H-30: memastikan semua di jalurnya" },
+        { heading: "H-14: mengunci angka" },
+        { heading: "H-7: membagi tugas" },
+        { heading: "H-3: cek ulang dan rawat diri" },
+        { heading: "H-1: istirahat" },
+        { heading: "Tips menyusun rundown", hint: "Centang yang sudah masuk ke rundown kalian." },
+        { heading: "Peran-peran yang biasanya dibutuhkan", hint: "Centang peran yang sudah ada orangnya." },
+        { heading: "Untuk busana dan penampilan", hint: "Centang yang sudah masuk pouch." },
+        { heading: "Untuk kesehatan dan kenyamanan", hint: "Centang yang sudah masuk pouch." },
+        { heading: "Untuk ibadah", hint: "Centang yang sudah masuk pouch." },
+        { heading: "Untuk dokumen dan lain-lain", hint: "Centang yang sudah masuk pouch." },
+      ],
+    },
+    {
+      id: "bab-11",
+      file: "bab-11.md",
+      checklists: [
+        { heading: "Membagi tugas rumah" },
+        { heading: "Anggaran bulan pertama", hint: "Centang amplop yang sudah ada di anggaran kalian." },
+        { heading: "Kapan perlu ke dokter", hint: "Cek diri: centang keluhan yang kamu alami. Isian ini hanya tersimpan di perangkatmu.", kind: "self", tone: "danger", alert: "Segera temui dokter atau bidan, Dik. Keluhan seperti ini umumnya bisa ditangani, jadi jangan malu memeriksakan diri." },
+        { heading: "Jaga konflik tetap di dalam rumah" },
+        { heading: "Kunjungan pertama setelah menikah" },
+        { heading: "Adab di grup keluarga" },
+      ],
+    },
+  ],
+};
