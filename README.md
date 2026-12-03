@@ -53,6 +53,13 @@ Catatan: jangan mengganti `id` bab atau judul `###` yang sudah dipakai checklist
 - Di tabel, sel yang isinya persis "Bab N" menjadi tombol menuju bab itu (bila babnya sudah terbit).
 - Link markdown `[teks](https://…)` menjadi tautan.
 
+## Versi & disclaimer
+
+- Nomor versi dan tanggal pembaruan diatur di `src/config.js` (`version`, `updated`); tampil di footer, sidebar, dan popup disclaimer.
+  Naikkan nomornya setiap kali menerbitkan perubahan (mis. 0.1 → 0.2).
+- Teks disclaimer ada di `src/index.html` (`#disclaimer-dialog`). Popup muncul sekali di kunjungan pertama,
+  lalu bisa dibuka lagi lewat tautan "Disclaimer" di footer atau di bawah sidebar.
+
 ## Ikon info (ⓘ), sumber, dan catatan penulis
 
 - Tulis `{{i: keterangan}}` tepat setelah kalimat di naskah untuk memunculkan ikon info. Pembaca mengklik ikon

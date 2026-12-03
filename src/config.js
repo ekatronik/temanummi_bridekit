@@ -24,6 +24,9 @@ window.BOOK_CONFIG = {
   subtitle: "Teman Ummi",
   tagline: "Teman perjalanan dari tahun pertama berdua sampai hari lahir si kecil.",
   storageKey: "teman-ummi-momtobekit-v1",
+  // Nomor versi & tanggal pembaruan: tampil di footer, sidebar, dan popup disclaimer.
+  version: "0.1",
+  updated: "3 Desember 2026",
   // Sapaan pembaca di naskah. Bila pembaca mengisi nama, "Bun" tampil sebagai "Bun {nama}".
   honorific: "Bun",
   // Tampilkan catatan editor (kotak kuning & bagian "Catatan untuk penulis"). Ubah ke false sebelum dirilis.

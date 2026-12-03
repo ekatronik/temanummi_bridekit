@@ -743,7 +743,8 @@
     }
     let ch = readable.find((c) => c.id === chId);
     if (!ch) ch = readable.find((c) => c.id === store.data.last) || readable[0];
-    if (current !== ch) {
+    const changed = current !== ch;
+    if (changed) {
       current = ch;
       document.body.dataset.theme = ch.theme || "";
       renderChapter(ch);
@@ -765,8 +766,11 @@
     } else if (secId) {
       const el = document.getElementById(secId);
       if (el) {
-        const instant = wasOpen || !route.done; // buka langsung dari tautan: lompat tanpa animasi
+        // buka langsung dari tautan / pindah bab: lompat tanpa animasi, lalu koreksi sekali lagi
+        // (bagian di atasnya baru dirender saat dilewati, jadi posisinya bisa bergeser)
+        const instant = wasOpen || !route.done || changed;
         requestAnimationFrame(() => el.scrollIntoView({ behavior: instant ? "auto" : "smooth", block: "start" }));
+        if (instant) setTimeout(() => el.scrollIntoView({ block: "start" }), 250);
         if (!route.done && document.fonts) document.fonts.ready.then(() => el.scrollIntoView({ block: "start" }));
       }
     }
@@ -1139,6 +1143,27 @@
     else d.removeAttribute("open");
   }
   document.querySelectorAll("[data-close]").forEach((b) => b.addEventListener("click", () => closeDialog(b.closest("dialog"))));
+
+  /* versi & disclaimer: muncul sekali di kunjungan pertama, lalu bisa dibuka lagi dari footer / sidebar */
+  const VERSION = CFG.version ? `Versi ${CFG.version}` : "";
+  document.querySelectorAll("[data-version]").forEach((el) => (el.textContent = VERSION));
+  document.querySelectorAll("[data-updated]").forEach((el) => (el.textContent = CFG.updated || ""));
+  const dcDlg = $("#disclaimer-dialog");
+  const DC_KEY = `${CFG.storageKey}-disclaimer`;
+  const dcSeen = () => { try { return localStorage.getItem(DC_KEY) === "1"; } catch (e) { return false; } };
+  const dcAck = () => { try { localStorage.setItem(DC_KEY, "1"); } catch (e) { /* mode privat: abaikan */ } };
+  document.addEventListener("click", (e) => {
+    if (e.target.closest("[data-open-disclaimer]")) { closeSidebar(); openDialog(dcDlg); }
+    const go = e.target.closest("[data-close-disclaimer]");
+    if (go) {
+      // tutup dulu (dialog mengembalikan fokus ke tombol pembuka), baru pindah halaman
+      e.preventDefault(); dcAck(); closeDialog(dcDlg);
+      setTimeout(() => { location.hash = go.getAttribute("href").slice(1); }, 0);
+    }
+  });
+  $("#dc-ok").addEventListener("click", () => { dcAck(); closeDialog(dcDlg); });
+  dcDlg.addEventListener("close", dcAck);
+  setTimeout(() => { if (!dcSeen() && !document.querySelector("dialog[open]")) openDialog(dcDlg); }, 600);
 
   /* isi pilihan bab di dialog cetak */
   $("#pr-scope").innerHTML =

@@ -57,6 +57,7 @@
       <button class="btn ghost" id="data-btn">Data Saya</button>
     </div>
     <p class="save-state" id="save-state">Tersimpan di browser ✓</p>
+    <button type="button" class="side-disclaimer" data-open-disclaimer>ⓘ Disclaimer · <span data-version></span></button>
   </aside>
   <div id="scrim"></div>
 
@@ -71,9 +72,34 @@
       <span id="read-progress" aria-hidden="true"></span>
     </div>
     <div id="content"></div>
-    <footer class="foot">Mom To Be Kit — Teman Ummi · Jawaban dan centangmu hanya tersimpan di browser perangkat ini.</footer>
+    <footer class="foot">
+      <span>Mom To Be Kit — Teman Ummi · <span data-version></span> · <button type="button" class="linkish" data-open-disclaimer>Disclaimer</button></span>
+      <span>Jawaban dan centangmu hanya tersimpan di browser perangkat ini.</span>
+    </footer>
   </main>
 </div>
+
+<dialog id="disclaimer-dialog" aria-labelledby="dc-title">
+  <span class="dc-kicker">Disclaimer</span>
+  <h3 id="dc-title" tabindex="-1" autofocus>Sebelum mulai membaca, Bun</h3>
+  <p><b>Ummi bukan dokter, bidan, psikolog, atau ustadzah.</b> Ummi adalah seorang ibu yang ingin menemanimu, dan isi ebook ini berasal dari dua hal:</p>
+  <ul class="dc-list">
+    <li><span aria-hidden="true">📚</span><span><b>Referensi yang bisa dipercaya</b>, seperti Buku KIA, Kementerian Kesehatan, BPJS Kesehatan, layanan kesehatan resmi negara lain, dan kajian para ulama. Daftar lengkapnya ada di <a href="#lampiran/lampiran-f-daftar-sumber-dan-rujukan" data-close-disclaimer>Lampiran F</a>.</span></li>
+    <li><span aria-hidden="true">🤍</span><span><b>Pengalaman pribadi Ummi</b> menjalani pernikahan, kehamilan, dan persalinan.</span></li>
+  </ul>
+  <p>Karena itu, mohon pegang beberapa hal ini:</p>
+  <ul class="dc-list small">
+    <li><span aria-hidden="true">✓</span><span><b>Ebook ini teman belajar, bukan pengganti pemeriksaan.</b> Keputusan tentang kesehatanmu dan si kecil tetap diambil bersama bidan atau dokter yang memeriksamu.</span></li>
+    <li><span aria-hidden="true">✓</span><span><b>Setiap kehamilan berbeda.</b> Kalau arahan bidan atau doktermu berbeda dengan isi ebook ini, ikuti arahan mereka.</span></li>
+    <li><span aria-hidden="true">✓</span><span><b>Dalam urusan fikih, ulama bisa berbeda pendapat.</b> Kalau ragu, tanyakan kepada ustadz atau ustadzah yang kamu percaya.</span></li>
+    <li><span aria-hidden="true">✓</span><span><b>Informasi bisa berubah</b>, misalnya aturan BPJS atau isi Buku KIA edisi baru. Ikon <span class="info-tip demo" aria-hidden="true">i</span> di beberapa bagian menandai hal yang sebaiknya kamu cek ulang.</span></li>
+  </ul>
+  <p class="dc-alert"><b>Dalam keadaan darurat, jangan membuka ebook dulu.</b> Segera ke IGD terdekat atau hubungi 119.</p>
+  <p class="dc-meta">Penulis dan Teman Ummi tidak bertanggung jawab atas keputusan kesehatan yang diambil tanpa berkonsultasi dengan tenaga kesehatan. · <span data-version></span>, diperbarui <span data-updated></span>.</p>
+  <div class="dlg-actions">
+    <button class="btn" id="dc-ok">Saya mengerti</button>
+  </div>
+</dialog>
 
 <dialog id="print-dialog">
   <h3>Cetak Checklist</h3>

@@ -936,6 +936,25 @@ body[data-theme="ayah"] .refl-note, body[data-theme="ayah"] .self .cl-tag, body[
 @keyframes tipIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { #tip-pop { animation: none; } }
 @media print { .info-tip, #tip-pop { display: none !important; } }
+
+/* ---------- versi & disclaimer ---------- */
+.foot { display: grid; gap: 2px; }
+.foot .linkish { font-size: inherit; font-weight: 600; color: var(--rose-deep); }
+.side-disclaimer { display: block; margin: 6px auto 0; border: 0; background: none; color: var(--muted); font: 500 12px var(--sans); cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+.side-disclaimer:hover { color: var(--rose-deep); }
+#disclaimer-dialog { max-width: 560px; }
+#disclaimer-dialog p { line-height: 1.6; }
+.dc-kicker { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; background: var(--rose-soft); color: var(--rose-deep); padding: 3px 10px; border-radius: 99px; }
+#disclaimer-dialog h3 { font: 600 24px/1.25 var(--serif); margin: 10px 0 8px; }
+.dc-list { list-style: none; padding: 0; margin: 10px 0 14px; display: grid; gap: 8px; }
+.dc-list li { display: flex; gap: 10px; align-items: flex-start; background: var(--blush); border-radius: 12px; padding: 10px 12px; line-height: 1.55; }
+.dc-list li > span:first-child { flex: none; }
+.dc-list.small li { background: none; padding: 2px 0; font-size: 14.5px; }
+.dc-list.small li > span:first-child { color: var(--rose-deep); font-weight: 700; }
+.info-tip.demo { cursor: default; vertical-align: 1px; }
+.dc-alert { background: #f8ebe8; color: #7a332b; border-left: 4px solid #b4554a; border-radius: 10px; padding: 10px 12px; font-size: 14.5px; }
+.dc-meta { font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+#dc-title:focus { outline: none; }
 </style>
 </head>
 <body>
@@ -985,6 +1004,7 @@ body[data-theme="ayah"] .refl-note, body[data-theme="ayah"] .self .cl-tag, body[
       <button class="btn ghost" id="data-btn">Data Saya</button>
     </div>
     <p class="save-state" id="save-state">Tersimpan di browser ✓</p>
+    <button type="button" class="side-disclaimer" data-open-disclaimer>ⓘ Disclaimer · <span data-version></span></button>
   </aside>
   <div id="scrim"></div>
 
@@ -999,9 +1019,34 @@ body[data-theme="ayah"] .refl-note, body[data-theme="ayah"] .self .cl-tag, body[
       <span id="read-progress" aria-hidden="true"></span>
     </div>
     <div id="content"></div>
-    <footer class="foot">Mom To Be Kit — Teman Ummi · Jawaban dan centangmu hanya tersimpan di browser perangkat ini.</footer>
+    <footer class="foot">
+      <span>Mom To Be Kit — Teman Ummi · <span data-version></span> · <button type="button" class="linkish" data-open-disclaimer>Disclaimer</button></span>
+      <span>Jawaban dan centangmu hanya tersimpan di browser perangkat ini.</span>
+    </footer>
   </main>
 </div>
+
+<dialog id="disclaimer-dialog" aria-labelledby="dc-title">
+  <span class="dc-kicker">Disclaimer</span>
+  <h3 id="dc-title" tabindex="-1" autofocus>Sebelum mulai membaca, Bun</h3>
+  <p><b>Ummi bukan dokter, bidan, psikolog, atau ustadzah.</b> Ummi adalah seorang ibu yang ingin menemanimu, dan isi ebook ini berasal dari dua hal:</p>
+  <ul class="dc-list">
+    <li><span aria-hidden="true">📚</span><span><b>Referensi yang bisa dipercaya</b>, seperti Buku KIA, Kementerian Kesehatan, BPJS Kesehatan, layanan kesehatan resmi negara lain, dan kajian para ulama. Daftar lengkapnya ada di <a href="#lampiran/lampiran-f-daftar-sumber-dan-rujukan" data-close-disclaimer>Lampiran F</a>.</span></li>
+    <li><span aria-hidden="true">🤍</span><span><b>Pengalaman pribadi Ummi</b> menjalani pernikahan, kehamilan, dan persalinan.</span></li>
+  </ul>
+  <p>Karena itu, mohon pegang beberapa hal ini:</p>
+  <ul class="dc-list small">
+    <li><span aria-hidden="true">✓</span><span><b>Ebook ini teman belajar, bukan pengganti pemeriksaan.</b> Keputusan tentang kesehatanmu dan si kecil tetap diambil bersama bidan atau dokter yang memeriksamu.</span></li>
+    <li><span aria-hidden="true">✓</span><span><b>Setiap kehamilan berbeda.</b> Kalau arahan bidan atau doktermu berbeda dengan isi ebook ini, ikuti arahan mereka.</span></li>
+    <li><span aria-hidden="true">✓</span><span><b>Dalam urusan fikih, ulama bisa berbeda pendapat.</b> Kalau ragu, tanyakan kepada ustadz atau ustadzah yang kamu percaya.</span></li>
+    <li><span aria-hidden="true">✓</span><span><b>Informasi bisa berubah</b>, misalnya aturan BPJS atau isi Buku KIA edisi baru. Ikon <span class="info-tip demo" aria-hidden="true">i</span> di beberapa bagian menandai hal yang sebaiknya kamu cek ulang.</span></li>
+  </ul>
+  <p class="dc-alert"><b>Dalam keadaan darurat, jangan membuka ebook dulu.</b> Segera ke IGD terdekat atau hubungi 119.</p>
+  <p class="dc-meta">Penulis dan Teman Ummi tidak bertanggung jawab atas keputusan kesehatan yang diambil tanpa berkonsultasi dengan tenaga kesehatan. · <span data-version></span>, diperbarui <span data-updated></span>.</p>
+  <div class="dlg-actions">
+    <button class="btn" id="dc-ok">Saya mengerti</button>
+  </div>
+</dialog>
 
 <dialog id="print-dialog">
   <h3>Cetak Checklist</h3>
@@ -1607,6 +1652,9 @@ window.BOOK_CONFIG = {
   subtitle: "Teman Ummi",
   tagline: "Teman perjalanan dari tahun pertama berdua sampai hari lahir si kecil.",
   storageKey: "teman-ummi-momtobekit-v1",
+  // Nomor versi & tanggal pembaruan: tampil di footer, sidebar, dan popup disclaimer.
+  version: "0.1",
+  updated: "3 Desember 2026",
   // Sapaan pembaca di naskah. Bila pembaca mengisi nama, "Bun" tampil sebagai "Bun {nama}".
   honorific: "Bun",
   // Tampilkan catatan editor (kotak kuning & bagian "Catatan untuk penulis"). Ubah ke false sebelum dirilis.
@@ -3422,7 +3470,8 @@ window.BOOK_CONFIG = {
     }
     let ch = readable.find((c) => c.id === chId);
     if (!ch) ch = readable.find((c) => c.id === store.data.last) || readable[0];
-    if (current !== ch) {
+    const changed = current !== ch;
+    if (changed) {
       current = ch;
       document.body.dataset.theme = ch.theme || "";
       renderChapter(ch);
@@ -3444,8 +3493,11 @@ window.BOOK_CONFIG = {
     } else if (secId) {
       const el = document.getElementById(secId);
       if (el) {
-        const instant = wasOpen || !route.done; // buka langsung dari tautan: lompat tanpa animasi
+        // buka langsung dari tautan / pindah bab: lompat tanpa animasi, lalu koreksi sekali lagi
+        // (bagian di atasnya baru dirender saat dilewati, jadi posisinya bisa bergeser)
+        const instant = wasOpen || !route.done || changed;
         requestAnimationFrame(() => el.scrollIntoView({ behavior: instant ? "auto" : "smooth", block: "start" }));
+        if (instant) setTimeout(() => el.scrollIntoView({ block: "start" }), 250);
         if (!route.done && document.fonts) document.fonts.ready.then(() => el.scrollIntoView({ block: "start" }));
       }
     }
@@ -3818,6 +3870,27 @@ window.BOOK_CONFIG = {
     else d.removeAttribute("open");
   }
   document.querySelectorAll("[data-close]").forEach((b) => b.addEventListener("click", () => closeDialog(b.closest("dialog"))));
+
+  /* versi & disclaimer: muncul sekali di kunjungan pertama, lalu bisa dibuka lagi dari footer / sidebar */
+  const VERSION = CFG.version ? `Versi ${CFG.version}` : "";
+  document.querySelectorAll("[data-version]").forEach((el) => (el.textContent = VERSION));
+  document.querySelectorAll("[data-updated]").forEach((el) => (el.textContent = CFG.updated || ""));
+  const dcDlg = $("#disclaimer-dialog");
+  const DC_KEY = `${CFG.storageKey}-disclaimer`;
+  const dcSeen = () => { try { return localStorage.getItem(DC_KEY) === "1"; } catch (e) { return false; } };
+  const dcAck = () => { try { localStorage.setItem(DC_KEY, "1"); } catch (e) { /* mode privat: abaikan */ } };
+  document.addEventListener("click", (e) => {
+    if (e.target.closest("[data-open-disclaimer]")) { closeSidebar(); openDialog(dcDlg); }
+    const go = e.target.closest("[data-close-disclaimer]");
+    if (go) {
+      // tutup dulu (dialog mengembalikan fokus ke tombol pembuka), baru pindah halaman
+      e.preventDefault(); dcAck(); closeDialog(dcDlg);
+      setTimeout(() => { location.hash = go.getAttribute("href").slice(1); }, 0);
+    }
+  });
+  $("#dc-ok").addEventListener("click", () => { dcAck(); closeDialog(dcDlg); });
+  dcDlg.addEventListener("close", dcAck);
+  setTimeout(() => { if (!dcSeen() && !document.querySelector("dialog[open]")) openDialog(dcDlg); }, 600);
 
   /* isi pilihan bab di dialog cetak */
   $("#pr-scope").innerHTML =
