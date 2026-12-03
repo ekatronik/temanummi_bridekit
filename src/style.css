@@ -870,3 +870,18 @@ body.nav-open #mark-fab { display: none; }
    "auto" pada contain-intrinsic-size membuat browser mengingat tinggi aslinya setelah pernah tampil. */
 .prose > section.sec:not(:first-child) { content-visibility: auto; contain-intrinsic-size: auto 1600px; }
 @media print { .prose > section.sec { content-visibility: visible; } }
+
+/* ---------- versi & disclaimer ---------- */
+.foot p { margin: 2px 0; }
+.linkish-muted { background: none; border: 0; padding: 4px 2px; font: inherit; color: inherit; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.linkish-muted:hover { color: var(--rose-deep); }
+.side-meta { text-align: center; font-size: 12px; color: var(--muted); margin: 4px 0 0; }
+#disclaimer-dialog { width: min(620px, calc(100vw - 32px)); }
+.dc-title { font: 600 24px/1.25 var(--serif) !important; margin: 0 0 12px !important; }
+#disclaimer-body h3:not(.dc-title) { font: 600 17px/1.35 var(--serif); color: var(--rose-deep); margin: 18px 0 6px; }
+#disclaimer-body p, #disclaimer-body li { font-size: 15px; line-height: 1.65; }
+#disclaimer-body ul { padding-left: 20px; margin: 0 0 12px; }
+#disclaimer-body li { margin-bottom: 6px; }
+#disclaimer-body .signature { margin-top: 18px; }
+.dc-link { margin: -6px 0 18px !important; }
+.dc-link .linkish { color: var(--rose-deep); font-size: 14.5px; text-decoration-thickness: 1px; text-underline-offset: 3px; }

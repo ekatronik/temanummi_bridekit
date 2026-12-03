@@ -127,3 +127,12 @@ jadi naskah tetap diolah di browser. Yang dioptimalkan adalah perhitungan tata l
 - Subbab di luar layar memakai `content-visibility: auto` (dihitung saat digulir mendekat).
 - Posisi baca untuk tombol "Tandai" dipantau dengan `IntersectionObserver`, bukan `getBoundingClientRect` berulang.
 - Kolom refleksi diukur sekaligus dalam satu frame; posisi sidebar dibaca setelah halaman tergambar.
+
+## Versi & disclaimer
+
+- **Versi**: `version` di `src/config.js` (mis. `"0.1"`). Tampil di footer, bawah sidebar, dan hasil cetak checklist.
+- **Disclaimer**: isi di `content/disclaimer.md` (format sama seperti naskah bab). Dibuka sebagai pop-up dari
+  footer, bawah sidebar, dan tautan kecil di tempat yang relevan (`disclaimerLinks` di `src/config.js`:
+  Pembuka "Siapa Ummi?" dan catatan awal Bab 4). Nama panggilan pembaca ikut tampil ("Dik Aisyah").
+- Catatan editor (`*(... perlu ditinjau / perlu dicek / sebelum terbit ...)*`) disembunyikan dari pembaca dan
+  dari hasil pencarian bila `showEditorNotes: false`.

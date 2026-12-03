@@ -17,6 +17,13 @@ window.BOOK_CONFIG = {
   storageKey: "teman-ummi-bridekit-v1",
   // Tampilkan catatan "perlu ditinjau ... sebelum terbit" (kotak kuning). Ubah ke false sebelum dirilis.
   showEditorNotes: true,
+  // Nomor versi yang tampil di footer, sidebar, dan hasil cetak. Naikkan setiap rilis (mis. 0.2, 1.0).
+  version: "0.1",
+  // Disclaimer (isi: content/disclaimer.md). Tautan kecil disisipkan setelah paragraf yang diawali teks berikut.
+  disclaimerLinks: [
+    { chapter: "pembuka", after: "Untuk hal-hal yang menyangkut agama, hukum, dan kesehatan" },
+    { chapter: "bab-4", after: "Catatan: bab ini berisi informasi umum" },
+  ],
   // Pembagian bagian buku: tampil sebagai label di sidebar & di atas judul bab.
   parts: [
     { title: "Menyiapkan Hati", chapters: ["bab-1", "bab-2"] },

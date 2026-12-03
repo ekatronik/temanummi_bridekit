@@ -63,7 +63,7 @@ def main() -> None:
     DIST.mkdir(exist_ok=True)
     out = DIST / "index.html"
     out.write_text(html, encoding="utf-8")
-    print(f"OK → {out} ({out.stat().st_size // 1024} KB, {len(sources)} bab)")
+    print(f"OK → {out} ({out.stat().st_size // 1024} KB, {len(sources)} file naskah)")
 
 
 if __name__ == "__main__":

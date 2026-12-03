@@ -57,6 +57,7 @@
       <button class="btn ghost" id="data-btn">Data Saya</button>
     </div>
     <p class="save-state" id="save-state">Tersimpan di browser ✓</p>
+    <p class="side-meta"><button class="linkish-muted" data-open-disclaimer>ⓘ Disclaimer</button> · <span data-version></span></p>
   </aside>
   <div id="scrim"></div>
 
@@ -71,7 +72,10 @@
       <span id="read-progress" aria-hidden="true"></span>
     </div>
     <div id="content"></div>
-    <footer class="foot">Bride Kit — Teman Ummi · Jawaban dan centangmu hanya tersimpan di browser perangkat ini.</footer>
+    <footer class="foot">
+      <p><span data-brand></span> · <span data-version></span> · <button class="linkish-muted" data-open-disclaimer>Disclaimer</button></p>
+      <p>Jawaban dan centangmu hanya tersimpan di browser perangkat ini.</p>
+    </footer>
   </main>
 </div>
 
@@ -176,6 +180,11 @@
     <button class="btn ghost" data-close type="button">Batal</button>
     <button class="btn" id="pf-save" type="button">Simpan</button>
   </div>
+</dialog>
+
+<dialog id="disclaimer-dialog" aria-label="Tentang isi ebook ini">
+  <div id="disclaimer-body"></div>
+  <div class="dlg-actions"><button class="btn" data-close>Saya mengerti</button></div>
 </dialog>
 
 <dialog id="marks-dialog" aria-label="Penanda saya">

@@ -100,7 +100,7 @@
         }
 
         // kartu doa: transliterasi miring + terjemahan dalam tanda kutip
-        if (b.type === "p" && /^\*[^*].+\*$/.test(b.text) && !/ditinjau|Rujukan/i.test(b.text) &&
+        if (b.type === "p" && /^\*[^*].+\*$/.test(b.text) && !/ditinjau|perlu dicek|sebelum terbit|Rujukan/i.test(b.text) &&
             blocks[i + 1] && blocks[i + 1].type === "p" && /^["“]/.test(blocks[i + 1].text)) {
           out += `<figure class="doa"><span class="doa-orn" aria-hidden="true">✦</span>
             <blockquote class="doa-latin">${inline(b.text.slice(1, -1))}</blockquote>

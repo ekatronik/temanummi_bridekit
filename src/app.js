@@ -351,7 +351,7 @@
       case "h":
         return `<h${b.level} id="${slug(b.text)}">${inline(b.text)}</h${b.level}>`;
       case "p":
-        if (/^\*[^*].*\*$/.test(b.text) && /ditinjau|^\*\(?Rujukan/i.test(b.text)) return renderNote(b.text);
+        if (/^\*[^*].*\*$/.test(b.text) && /ditinjau|perlu dicek|sebelum terbit|^\*\(?Rujukan/i.test(b.text)) return renderNote(b.text);
         if (/^\*\*.+\*\*$/.test(b.text)) return `<p class="group-title">${inline(b.text)}</p>`;
         return `<p>${inline(b.text)}</p>`;
       case "quote":
@@ -834,7 +834,7 @@
       })
       .join("");
     $("#print-area").innerHTML = `<header class="p-head"><div><b>${esc(CFG.title)}</b> — ${esc(CFG.subtitle)}</div>
-      <div>Checklist${withAns ? " & Refleksi" : ""} · dicetak ${today}</div>
+      <div>Checklist${withAns ? " & Refleksi" : ""} · dicetak ${today}${CFG.version ? ` · Versi ${esc(CFG.version)}` : ""}</div>
       <div class="p-name">Nama: ________________________________</div></header>${html}`;
   }
 
@@ -1183,6 +1183,48 @@
   });
 
   /* =====================================================================
+     VERSI & DISCLAIMER
+     ===================================================================== */
+  document.querySelectorAll("[data-version]").forEach((x) => (x.textContent = CFG.version ? `Versi ${CFG.version}` : ""));
+  document.querySelectorAll("[data-brand]").forEach((x) => (x.textContent = `${CFG.title} — ${CFG.subtitle}`));
+  const dDlg = $("#disclaimer-dialog");
+  function renderDisclaimer() {
+    const src = SOURCES["disclaimer.md"];
+    if (!src) return "<p>Disclaimer belum tersedia.</p>";
+    const { title, blocks } = parseBlocks(src);
+    let out = `<h3 class="dc-title">${esc(title || "Disclaimer")}</h3>`;
+    for (let i = 0; i < blocks.length; i++) {
+      const b = blocks[i];
+      if (b.type === "p" && /^Peluk hangat,?$/i.test(b.text.trim())) {
+        const lines = blocks.slice(i + 1, i + 3).filter((x) => x.type === "p").map((x) => plain(x.text));
+        out += `<div class="signature"><span class="sig-greet">${esc(b.text)}</span>${lines[0] ? `<span class="sig-name">${esc(lines[0])}</span>` : ""}${lines[1] ? `<span class="sig-role">${esc(lines[1])}</span>` : ""}</div>`;
+        i += lines.length;
+        continue;
+      }
+      out += renderBlock(b);
+    }
+    return out;
+  }
+  function openDisclaimer() {
+    closeSidebar();
+    $("#disclaimer-body").innerHTML = renderDisclaimer();
+    personalize($("#disclaimer-body"));
+    openDialog(dDlg);
+    dDlg.scrollTop = 0;
+  }
+  document.addEventListener("click", (e) => { if (e.target.closest("[data-open-disclaimer]")) openDisclaimer(); });
+  // tautan kecil "Tentang isi ebook ini" di tempat yang relevan dalam naskah
+  function disclaimerLinks() {
+    for (const d of CFG.disclaimerLinks || []) {
+      if (!current || current.id !== d.chapter) continue;
+      const key = norm(d.after);
+      const p = [...document.querySelectorAll("#content .prose p")].find((x) => norm(x.textContent).startsWith(key));
+      if (p && !p.nextElementSibling?.classList.contains("dc-link"))
+        p.insertAdjacentHTML("afterend", `<p class="dc-link"><button class="linkish" data-open-disclaimer>ⓘ Baca selengkapnya: Tentang isi ebook ini</button></p>`);
+    }
+  }
+
+  /* =====================================================================
      PENCARIAN & PENANDA
      ===================================================================== */
   const norm = (s) => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/['’`ʼ‘]/g, "").toLowerCase();
@@ -1215,7 +1257,10 @@
         if (!s.intro) add("judul", s.title);
         for (const b of s.blocks) {
           if (b.type === "h") add("judul", b.text);
-          else if (b.type === "p") { if (!/embedded content/i.test(b.text)) add("teks", b.text); }
+          else if (b.type === "p") {
+            const editorNote = /^\*[^*].*\*$/.test(b.text) && /ditinjau|perlu dicek|sebelum terbit/i.test(b.text);
+            if (!/embedded content/i.test(b.text) && !(editorNote && !CFG.showEditorNotes)) add("teks", b.text);
+          }
           else if (b.type === "quote") add("teks", b.text);
           else if (b.type === "ul" || b.type === "ol") b.items.forEach((x) => add(b.checklist ? "checklist" : b.questions ? "refleksi" : "daftar", x));
           else if (b.type === "table") b.rows.slice(1).forEach((r) => add("tabel", r.join(" · ")));
@@ -1419,6 +1464,7 @@
       el.classList.toggle("marked", !!marks()[el.dataset.bid]);
       markables.push(el);
     });
+    disclaimerLinks();
     personalize($("#content"));
     helloCard();
     watchMarkables();
