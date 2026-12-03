@@ -32,17 +32,23 @@
       .replace(/[̀-ͯ]/g, "")
       .replace(/[^a-z0-9]+/g, "-")
       .replace(/^-|-$/g, "");
+  // {{i: keterangan}} di naskah → ikon info yang memunculkan keterangan saat diklik
+  const TIP_RE = /\s*\{\{i:\s*([\s\S]+?)\}\}/g;
+  const tipBtn = (t) =>
+    `<button type="button" class="info-tip" aria-label="Info tambahan" aria-expanded="false" data-tip="${t.trim()}">i</button>`;
   const inline = (s) =>
-    inlineBase(s).replace(/\[([^\]]+)\]/g, (m, k) => {
-      const b = bonusByPlaceholder.get(k.trim().toLowerCase());
-      return b ? bonusLink(b) : m;
-    });
+    inlineBase(s.replace(TIP_RE, (m, t) => `\u0001${t.replace(/\[/g, "\u0002")}\u0003`))
+      .replace(/\[([^\]]+)\]/g, (m, k) => {
+        const b = bonusByPlaceholder.get(k.trim().toLowerCase());
+        return b ? bonusLink(b) : m;
+      })
+      .replace(/\u0001([\s\S]*?)\u0003/g, (m, t) => "\u00a0" + tipBtn(t.replace(/\u0002/g, "[")));
   const inlineBase = (s) =>
     esc(s.replace(/\\([\[\]])/g, "$1"))
       .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, t, u) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`)
       .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
       .replace(/(^|[^*])\*(?!\s)(.+?)\*(?!\*)/g, "$1<em>$2</em>");
-  const plain = (s) => s.replace(/\[([^\]]+)\]\(https?:[^)]*\)/g, "$1").replace(/\*\*(.+?)\*\*/g, "$1").replace(/\*(.+?)\*/g, "$1");
+  const plain = (s) => s.replace(TIP_RE, "").replace(/\[([^\]]+)\]\(https?:[^)]*\)/g, "$1").replace(/\*\*(.+?)\*\*/g, "$1").replace(/\*(.+?)\*/g, "$1");
   const HON = CFG.honorific || "Bun"; // sapaan pembaca di naskah, mis. "Bun"
   const HON_RE = new RegExp(`\\b${HON}\\b`);
 
@@ -482,6 +488,46 @@
     const inp = $("#" + id);
     if (inp) inp.focus({ preventScroll: true });
   });
+
+  /* ikon info (ⓘ): klik untuk memunculkan keterangan, klik di luar atau Esc untuk menutup */
+  let tipOpen = null;
+  function closeTip() {
+    const pop = document.getElementById("tip-pop");
+    if (pop) pop.remove();
+    if (tipOpen) tipOpen.setAttribute("aria-expanded", "false");
+    tipOpen = null;
+  }
+  function openTip(btn) {
+    closeTip();
+    const pop = document.createElement("div");
+    pop.id = "tip-pop";
+    pop.setAttribute("role", "tooltip");
+    pop.innerHTML = `<span class="tip-head">Perlu diketahui</span><span class="tip-body"></span>`;
+    pop.querySelector(".tip-body").textContent = btn.getAttribute("data-tip");
+    document.body.appendChild(pop);
+    const r = btn.getBoundingClientRect();
+    const w = pop.offsetWidth, h = pop.offsetHeight, vw = document.documentElement.clientWidth;
+    const left = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), vw - w - 8);
+    const above = r.top > h + 16;
+    pop.style.left = `${left + window.scrollX}px`;
+    pop.style.top = `${(above ? r.top - h - 10 : r.bottom + 10) + window.scrollY}px`;
+    pop.style.setProperty("--arrow", `${r.left + r.width / 2 - left}px`);
+    pop.classList.add(above ? "above" : "below");
+    btn.setAttribute("aria-expanded", "true");
+    tipOpen = btn;
+  }
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest(".info-tip");
+    if (btn) {
+      e.preventDefault(); e.stopPropagation();
+      if (tipOpen === btn) closeTip(); else openTip(btn);
+      return;
+    }
+    if (!e.target.closest("#tip-pop")) closeTip();
+  }, true);
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && tipOpen) { const b = tipOpen; closeTip(); b.focus(); } });
+  window.addEventListener("resize", closeTip);
+  window.addEventListener("hashchange", closeTip);
 
   /* catatan editor ("perlu ditinjau ...") & rujukan */
   function renderNote(text) {

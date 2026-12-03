@@ -198,7 +198,7 @@ Salah satu hal yang membuat persalinan terasa menakutkan adalah tidak tahu apa y
 6. **Kelahiran.** Saat pembukaan lengkap, bidan atau dokter akan memandumu mengejan. Kalau rencana berubah, misalnya perlu caesar, mereka akan menjelaskannya kepadamu dan pendamping.
 7. **Detik-detik pertama si kecil.** Bayi dikeringkan, lalu diletakkan di dadamu untuk kontak kulit ke kulit dan menyusu pertama kali (subbab 10.5). Tali pusat dipotong, dan ari-ari dilahirkan.
 8. **Dua jam pengawasan.** Bidan memantau perdarahan, kontraksi rahim, dan tekanan darahmu. Kalau ada robekan, dijahit di tahap ini.
-9. **Perawatan bayi baru lahir.** Si kecil akan mendapat perawatan dasar yang dianjurkan, seperti menjaga tubuhnya tetap hangat, perawatan tali pusat, salep mata, suntikan vitamin K, dan imunisasi hepatitis B pertama. Tenaga kesehatan akan menjelaskan dan meminta persetujuanmu.
+9. **Perawatan bayi baru lahir.** Si kecil akan mendapat perawatan dasar yang dianjurkan, seperti menjaga tubuhnya tetap hangat, perawatan tali pusat, salep mata, suntikan vitamin K, dan imunisasi hepatitis B pertama. {{i: Urutan dan waktu perawatan bayi baru lahir bisa berbeda di tiap fasilitas kesehatan, mengikuti standar terbaru. Tenaga kesehatan akan menjelaskannya.}} Tenaga kesehatan akan menjelaskan dan meminta persetujuanmu.
 10. **Suami mengazankan si kecil**, sesuai tuntunan yang dibahas di ebook mini "Untuk Ayah".
 11. **Rawat gabung.** Kalau kondisi ibu dan bayi baik, kalian dirawat dalam satu ruangan supaya kamu bisa menyusui kapan saja si kecil mau.
 12. **Pemeriksaan sebelum pulang.** Ibu dan bayi diperiksa sebelum dipulangkan. Ini termasuk kunjungan nifas dan kunjungan bayi baru lahir yang pertama. Tanyakan juga tentang skrining bayi baru lahir yang dianjurkan di tempatmu.
@@ -219,7 +219,7 @@ Kunjungan pertama biasanya dilakukan sebelum kamu pulang. Kunjungan ini penting 
 
 ### Tentang masa nifas dan hubungan suami istri
 
-Seperti dibahas di subbab 2.3, hubungan suami istri dilarang selama nifas, yaitu selama darah nifas masih keluar. Banyak ulama menyebut masa nifas umumnya paling lama 40 hari. Setelah darah berhenti dan kamu sudah mandi wajib, tanyakan juga kepada bidan atau dokter saat kunjungan nifas apakah tubuhmu sudah cukup pulih. Ini juga saat yang tepat membicarakan KB (subbab 10.5).
+Seperti dibahas di subbab 2.3, hubungan suami istri dilarang selama nifas, yaitu selama darah nifas masih keluar. Banyak ulama menyebut masa nifas umumnya paling lama 40 hari. {{i: Ulama punya rincian yang berbeda tentang batas nifas. Dalam mazhab Syafi'i, nifas umumnya 40 hari dan paling lama 60 hari. Tanyakan kepada ustadzah bila darahmu keluar lebih lama atau kamu ragu.}} Setelah darah berhenti dan kamu sudah mandi wajib, tanyakan juga kepada bidan atau dokter saat kunjungan nifas apakah tubuhmu sudah cukup pulih. Ini juga saat yang tepat membicarakan KB (subbab 10.5).
 
 ## 10.5 Pelukan Pertama dan Jeda yang Direncanakan: Inisiasi Menyusu Dini dan KB Setelah Melahirkan
 
@@ -256,7 +256,7 @@ Kalau kamu menyusui, pilihan KB-nya perlu mempertimbangkan ASI. Beberapa pilihan
 | --- | --- |
 | Spiral (IUD) yang dipasang setelah ari-ari lahir | Dipasang dalam beberapa menit setelah ari-ari lahir, baik pada persalinan normal maupun caesar. Tidak memengaruhi ASI |
 | Implan | Dipasang di lengan atas, bisa untuk jangka panjang |
-| Suntik KB 3 bulan atau pil khusus menyusui | Mengandung hormon yang umumnya aman untuk ibu menyusui. Tanyakan waktu mulai yang tepat |
+| Suntik KB 3 bulan atau pil khusus menyusui | Mengandung hormon yang umumnya aman untuk ibu menyusui. Tanyakan waktu mulai yang tepat {{i: Waktu mulai yang aman berbeda untuk tiap metode dan bergantung pada kondisimu. Pedoman WHO tentang KB setelah melahirkan juga diperbarui berkala.}} |
 | Kondom | Bisa dipakai kapan saja |
 | Metode menyusui (MAL) | Mengandalkan menyusui secara eksklusif. Hanya efektif dengan syarat tertentu, yaitu bayi berusia di bawah 6 bulan, disusui eksklusif siang dan malam, dan kamu belum haid lagi |
 
@@ -314,25 +314,3 @@ Jawab dengan jujur. Pertanyaan bertanda (berdua) paling baik dijawab bersama sua
 8. Apa yang perlu aku siapkan supaya IMD bisa berjalan?
 9. (berdua) Metode KB apa yang ingin kita pilih setelah melahirkan, dan kapan kita akan membicarakannya dengan bidan?
 10. Siapa yang akan menemaniku di minggu-minggu pertama masa nifas?
-
----
-
-## Catatan untuk penulis (hapus sebelum terbit)
-
-- **Perlu ditinjau bidan/dokter:** seluruh bab, terutama penjelasan empat kala persalinan, perbandingan normal dan caesar (lama rawat sengaja tanpa angka), pilihan pereda nyeri, daftar perawatan bayi baru lahir (salep mata, vitamin K, hepatitis B pertama; perlu dicek urutan dan waktunya sesuai standar terbaru), skrining bayi baru lahir (sengaja umum), isi tas rumah sakit, tabel KB pasca persalinan (terutama waktu mulai suntik 3 bulan dan minipil saat menyusui; acuan WHO MEC terbaru), syarat MAL, dan kotak tanda bahaya persalinan dan nifas.
-- **Perlu ditinjau ustadz/ustadzah:** paragraf aurat dan tenaga kesehatan laki-laki (subbab 10.2), anjuran menguburkan ari-ari, masa nifas "umumnya paling lama 40 hari" (sama seperti subbab 2.3), QS. Al-Baqarah 233, dan kalimat fikih KB (merujuk subbab 1.2).
-- **Dicek 3 Desember 2026:** IMD minimal satu jam kontak kulit ke kulit dan ASI eksklusif 6 bulan (Kemenkes, Mei 2024); manfaat IMD bagi kontraksi rahim (BKPK Kemenkes); jadwal KF1–KF4 (Kemenkes 2021); KB pasca persalinan sampai 42 hari (BKKBN); IUD pascaplasenta dipasang dalam 10 menit setelah plasenta lahir, pada persalinan normal maupun caesar (Keslan Kemenkes).
-- **Bayi baru lahir:** kotak tanda bahaya hanya menyebut tanda bahaya bayi "dibahas di Newborn Kit". Pertimbangkan menambahkan daftar ringkas tanda bahaya bayi baru lahir di Bab 11 atau Lampiran, untuk pembaca yang tidak membeli Newborn Kit.
-- **Kit:** checklist tas rumah sakit siap cetak (sama dengan subbab 10.3). **Planner:** template rencana persalinan, catatan keputusan KB, jadwal kunjungan nifas dan kunjungan bayi.
-- **Ebook Untuk Ayah:** bagian 5 (ruang bersalin) memakai daftar tugas pendamping di subbab 10.2, azan, dan peran mengurus administrasi.
-- **Rujukan silang:** subbab 1.2, 2.3, 4.5, 7.4, 7.5, 9.3; Bab 9; Bab 11 (azan, tahnik, aqiqah, dokumen bayi); Newborn Kit.
-
-Sumber yang dibuka:
-
-- [Jaga kualitas nutrisi, rekomendasi pemberian ASI dan IMD (Kemenkes)](https://kemkes.go.id/id/jaga-kualitas-nutrisi-ini-rekomendasi-terbaik-pemberian-asi)
-- [Pelaksanaan IMD, manfaat bagi kontraksi rahim (BKPK Kemenkes)](https://repository.badankebijakan.kemkes.go.id/id/eprint/5702/1/8f1983ee-35ab-4e01-8d4e-862f32aa1aaa%20hal%20247-256.pdf)
-- [Jadwal kunjungan nifas KF1–KF4 (Poltekkes Semarang, merujuk Kemenkes 2021)](https://ejournal.poltekkes-smg.ac.id/ojs/index.php/micajo/article/download/11750/pdf)
-- [Mengenal layanan KB pasca persalinan (HaiBunda, BKKBN Jatim)](https://www.haibunda.com/kehamilan/20241107180116-49-352338/mengenal-layanan-kbpp-yang-bisa-dilakukan-langsung-usai-melahirkan)
-- [KB IUD post plasenta (Keslan Kemenkes)](https://keslan.kemkes.go.id/view_artikel/2919/keluarga-berencana-intra-uterine-device-post-plasenta)
-- [Kategori kelayakan medis KB pascapersalinan pada ibu menyusui (legawa.com, merujuk WHO)](https://legawa.com/obrolan-kesehatan/kb-setelah-melahirkan/)
-- [Buku KIA versi Kemenkes–JICA, masalah pada persalinan](https://libportal.jica.go.jp/library/Archive/Indonesia/242i.pdf)

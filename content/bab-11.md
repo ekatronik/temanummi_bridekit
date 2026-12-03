@@ -83,7 +83,7 @@ Coba sesekali berjongkok di tengah rumah, Bun, sampai mata kamu setinggi lutut o
 
 ### Tempat tidur yang aman: yang paling penting
 
-Dari semua persiapan kamar, inilah yang paling penting. Panduan tidur aman dari NHS (layanan kesehatan Inggris) dan lembaga The Lullaby Trust menyarankan hal-hal ini untuk **setiap kali** bayi tidur, siang maupun malam:
+Dari semua persiapan kamar, inilah yang paling penting. Panduan tidur aman dari NHS (layanan kesehatan Inggris) dan lembaga The Lullaby Trust {{i: Panduan ini berasal dari Inggris. Dokter anakmu bisa memberi saran tambahan yang sesuai dengan kondisi keluarga kalian, terutama soal tidur sekasur.}} menyarankan hal-hal ini untuk **setiap kali** bayi tidur, siang maupun malam:
 
 - **Telentang.** Letakkan bayi tidur telentang, bukan tengkurap atau miring.
 - **Kasur rata dan padat.** Tidak empuk, tidak miring, dan tidak diganjal.
@@ -191,9 +191,9 @@ Kamu bisa mengurusnya di kantor Dinas Dukcapil, lewat aplikasi atau layanan onli
 
 **3. KK baru dan NIK si kecil.** Setelah akta terbit, si kecil dicatat dalam Kartu Keluarga, dan dari situ NIK-nya diterbitkan. Biasanya akta dan KK baru diterbitkan bersamaan.
 
-**Kabar baik dari Kemenkes.** Sejak Agustus 2026, ada layanan yang menghubungkan data kelahiran di fasilitas kesehatan dengan sistem Dukcapil, sehingga orang tua bisa mendapat akta kelahiran, KK, dan Kartu Identitas Anak (KIA) sekaligus tanpa mengurusnya satu per satu. Layanan ini belum tersedia di semua fasilitas kesehatan dan sedang diperluas bertahap. Tanyakan ke tempat kamu akan bersalin apakah layanan ini sudah ada di sana.
+**Kabar baik dari Kemenkes.** {{i: Layanan ini diluncurkan bertahap sejak Agustus 2026 dan belum tersedia di semua fasilitas kesehatan. Tanyakan ke tempat bersalinmu.}} Sejak Agustus 2026, ada layanan yang menghubungkan data kelahiran di fasilitas kesehatan dengan sistem Dukcapil, sehingga orang tua bisa mendapat akta kelahiran, KK, dan Kartu Identitas Anak (KIA) sekaligus tanpa mengurusnya satu per satu. Layanan ini belum tersedia di semua fasilitas kesehatan dan sedang diperluas bertahap. Tanyakan ke tempat kamu akan bersalin apakah layanan ini sudah ada di sana.
 
-**4. BPJS Kesehatan.** Bayi perlu didaftarkan sebagai peserta BPJS Kesehatan paling lambat 28 hari setelah lahir. Kalau kamu peserta BPJS mandiri, kamu juga bisa mendaftarkan bayi sejak masih dalam kandungan. Aturan ini bisa berubah, jadi konfirmasikan ke kantor BPJS atau aplikasi Mobile JKN.
+**4. BPJS Kesehatan.** Bayi perlu didaftarkan sebagai peserta BPJS Kesehatan paling lambat 28 hari setelah lahir. {{i: Aturan BPJS Kesehatan bisa berubah. Cek ketentuan terbaru di aplikasi Mobile JKN atau Care Center BPJS 165.}} Kalau kamu peserta BPJS mandiri, kamu juga bisa mendaftarkan bayi sejak masih dalam kandungan. Aturan ini bisa berubah, jadi konfirmasikan ke kantor BPJS atau aplikasi Mobile JKN.
 
 **5. Kartu Identitas Anak (KIA).** Bisa diurus setelah akta terbit, kalau tidak terbit sekaligus.
 
@@ -222,7 +222,7 @@ Sebelum menutup bab ini, ada satu hal yang Ummi ingin kalian kenali sejak sekara
 > - **Kejang**, atau ada riwayat kejang.
 > - **Lemas dan tidak aktif**, hanya bergerak kalau dirangsang, atau sulit dibangunkan.
 > - **Napas cepat**, yaitu 60 kali per menit atau lebih, napas terlihat sesak, merintih, atau **dinding dada tertarik ke dalam** saat bernapas.
-> - **Demam**, yaitu suhu 37,5°C atau lebih, atau sebaliknya **tubuh terasa dingin** dengan suhu di bawah 36,5°C.
+> - **Demam**, yaitu suhu 37,5°C atau lebih, atau sebaliknya **tubuh terasa dingin** dengan suhu di bawah 36,5°C. {{i: Batas suhu ini umum dipakai di Indonesia. Sebagian panduan memakai angka yang sedikit berbeda, jadi cocokkan dengan halaman tanda bahaya bayi di Buku KIA milikmu.}}
 > - **Kulit kuning**, terutama kalau muncul di hari pertama, terus bertambah kuning, atau sampai ke telapak tangan dan kaki.
 > - **Tali pusat** kemerahan sampai ke kulit perut, bernanah, atau berbau busuk.
 > - **Diare**, mata cekung, atau buang air kecil jauh lebih sedikit dari biasanya.
@@ -250,24 +250,3 @@ Semoga Allah memudahkan persalinanmu, menjadikan si kecil anak yang saleh atau s
 4. Bagaimana rencana aqiqah kalian: kapan, berapa biayanya, dan siapa yang akan mengurus?
 5. Siapa yang akan mengurus akta kelahiran, KK, dan BPJS si kecil? Apakah semua dokumen yang dibutuhkan sudah ada di satu map?
 6. Sudahkah kalian berdua membaca kotak tanda bahaya bayi baru lahir? Fasilitas kesehatan mana yang akan kalian tuju kalau tanda itu muncul?
-
----
-
-## Catatan untuk Penulis (hapus sebelum terbit)
-
-**Perlu direview bidan atau dokter anak:**
-
-- Kotak tanda bahaya bayi baru lahir. Batas suhu yang dipakai (demam 37,5°C atau lebih, dingin di bawah 36,5°C) mengikuti batas yang umum dipakai di Indonesia, sementara sebagian panduan WHO memakai batas berbeda. Cocokkan dengan halaman tanda bahaya bayi di Buku KIA edisi terbaru.
-- Panduan tidur aman di subbab 11.2 bersumber dari NHS dan The Lullaby Trust (Inggris). Pertimbangkan apakah ada panduan IDAI yang bisa dijadikan rujukan tambahan, terutama soal tidur sekasur.
-- Saran tahnik setelah IMD di subbab 11.4.
-
-**Perlu direview ustadz atau ustadzah:**
-
-- Seluruh bagian aqiqah di subbab 11.4: hukum menurut mazhab Syafi'i, waktu aqiqah, aqiqah satu kambing dulu untuk anak laki-laki, sedekah seberat rambut, azan di telinga bayi, dan pembagian daging yang sudah dimasak.
-- Tuntunan nama di subbab 11.3, termasuk riwayat penggantian nama menjadi Jamilah.
-
-**Perlu dicek ulang sebelum terbit:**
-
-- Pendaftaran BPJS bayi paling lambat 28 hari, dan pendaftaran sejak dalam kandungan, karena aturan BPJS bisa berubah.
-- Perkembangan layanan integrasi SATUSEHAT–SIAK (akta, KK, dan KIA sekaligus). Saat bab ini ditulis, layanan ini baru tersedia di sebagian fasilitas kesehatan.
-- Daftar perlengkapan di subbab 11.1 perlu dicocokkan dengan checklist siap cetak di dalam kit supaya isinya sama.

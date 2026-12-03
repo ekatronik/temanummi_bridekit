@@ -7,6 +7,7 @@ Bagian ini adalah "laci perkakas" buku ini, Bun. Tidak perlu dibaca dari awal sa
 - **Lampiran C** — Checklist Tanda Bahaya Lengkap
 - **Lampiran D** — Kumpulan Doa
 - **Lampiran E** — Ketika Kehamilan Tidak Berjalan Sesuai Harapan
+- **Lampiran F** — Daftar Sumber dan Rujukan
 
 ## Lampiran A: Kamus Istilah Kehamilan
 
@@ -220,7 +221,7 @@ Doa-doa yang disebut di dalam buku ini dikumpulkan di sini. Berdoa boleh dengan 
 >
 > *Allaahumma laa sahla illaa maa ja'altahu sahlaa, wa anta taj'alul hazna idzaa syi'ta sahlaa.*
 >
-> "Ya Allah, tidak ada yang mudah kecuali yang Engkau jadikan mudah, dan Engkau menjadikan yang sulit, jika Engkau kehendaki, menjadi mudah." (HR. Ibnu Hibban)
+> "Ya Allah, tidak ada yang mudah kecuali yang Engkau jadikan mudah, dan Engkau menjadikan yang sulit, jika Engkau kehendaki, menjadi mudah." (HR. Ibnu Hibban) {{i: Ulama hadis menilai derajat riwayat ini secara berbeda. Doa ini tetap boleh dibaca sebagai doa memohon kemudahan.}}
 
 ## Lampiran E: Ketika Kehamilan Tidak Berjalan Sesuai Harapan
 
@@ -252,29 +253,120 @@ Sabar tidak berarti tidak boleh menangis. Rasulullah ﷺ pun menangis ketika put
 
 Semoga Allah mengganti kesedihanmu dengan ketenangan, menyembuhkan tubuh dan hatimu, dan memberikan yang terbaik untukmu dan suami.
 
----
+## Lampiran F: Daftar Sumber dan Rujukan
 
-## Catatan untuk Penulis (hapus sebelum terbit)
+Ini daftar bacaan yang Ummi buka saat menulis buku ini, dikelompokkan per bab. Sebagian besar dari Kemenkes, BPJS Kesehatan, dan layanan kesehatan resmi negara lain, ditambah artikel media dan kajian fikih. Informasi kesehatan dan aturan bisa diperbarui, jadi selalu utamakan Buku KIA milikmu dan arahan bidan atau doktermu.
 
-**Perlu dicocokkan dengan bab-bab sebelumnya:**
+Tanggal pengecekan sumber: 3 Desember 2026. Beberapa tautan mungkin sudah berpindah alamat saat kamu membukanya.
 
-- **Lampiran D:** empat doa keturunan di sini (QS Ali 'Imran 38, Al-Anbiya 89, Ash-Shaffat 100, Al-Furqan 74) ditulis tanpa membuka ulang subbab 3.5. Pastikan sama dengan empat doa yang disebut di 3.5. Kalau berbeda, ikuti 3.5.
-- **Lampiran C:** cocokkan dengan kotak tanda bahaya di Bab 5–7, Bab 9, Bab 10, dan Bab 11, serta versi siap cetaknya di kit. Tanda bahaya nifas dan persalinan ditulis ulang dari Bab 10 dan Buku KIA. Pastikan tidak ada yang bertentangan.
-- **Lampiran A:** tambahkan istilah lain yang muncul di bab-bab, misalnya istilah dari hasil laboratorium. Rujukan bab di kamus (Bab 8, Bab 9, Bab 10, subbab 11.4) perlu dicek ulang.
-- **Lampiran E:** pastikan paragraf rujukan di Bab 5 mengarah ke "Lampiran E".
+### Rujukan utama
 
-**Perlu direview ustadz/ustadzah:**
+- Buku Kesehatan Ibu dan Anak (Buku KIA), Kementerian Kesehatan RI.
+- Pedoman Program Perencanaan Persalinan dan Pencegahan Komplikasi (P4K), Kementerian Kesehatan RI.
+- Ketentuan BPJS Kesehatan, termasuk Perpres Nomor 82 Tahun 2018.
+- UU Nomor 24 Tahun 2013 tentang Administrasi Kependudukan dan Permendagri Nomor 73 Tahun 2022.
+- NHS (layanan kesehatan Inggris) dan The Lullaby Trust, untuk panduan tidur aman bayi.
+- NU Online, untuk bahasan fikih nifas, puasa, KB, dan aqiqah.
 
-- Seluruh teks Arab, transliterasi, dan terjemahan di Lampiran D. Terjemahan ditulis dengan bahasa sendiri, bukan kutipan terjemahan Kemenag. Kalau ingin memakai terjemahan Kemenag, sebutkan sumbernya.
-- Status sanad doa kemudahan riwayat Ibnu Hibban.
-- Hukum darah setelah keguguran menurut mazhab Syafi'i (Lampiran E).
+### Bab 1: Tahun Pertama Berdua
 
-**Perlu direview dokter kandungan/bidan dan psikolog (opsional):**
+- [Iuran BPJS Kesehatan November 2026 (Bisnis.com)](https://finansial.bisnis.com/read/20261105/215/2018580/segini-iuran-terbaru-bpjs-kesehatan-november-2026-untuk-kelas-123-dan-pbi)
+- [Status KRIS per Agustus 2026 (CNBC Indonesia)](https://cnbcindonesia.com/news/20260802092453-4-755779/pemerintah-hapus-kelas-1-2-3-bpjs-kesehatan-ini-iuran-per-2-agustus)
+- [Masa tunggu 14 hari dan denda layanan (Commoner Law, merujuk Perpres 82/2018)](https://commoner-law.com/indonesia/healthcare-rights/bpjs-kesehatan-kepesertaan)
+- [Denda layanan rawat inap, keterangan Humas BPJS (Jawa Pos)](https://www.jawapos.com/nasional/2606150332/wajib-tahu-ada-hal-yang-tidak-bisa-dijamin-bpjs-kesehatan)
+- [Biaya persalinan dengan dan tanpa BPJS (HaiBunda, 2026)](https://www.haibunda.com/kehamilan/20260224142541-49-387005/cara-agar-biaya-persalinan-ditanggung-dengan-bpjs-kesehatan)
+- [Vasektomi dan kontrasepsi dalam Islam (NU Online)](https://nu.or.id/ilmu-hadits/vasektomi-dan-kontrasepsi-dalam-islam-tinjauan-hadits-dan-sikap-ulama-4UeAI)
+- [Dasar hukum KB (NU Online)](https://nu.or.id/bahtsul-masail/dasar-hukum-kb-LCxME)
+- [Fatwa MUI tentang vasektomi (HaiBunda)](https://www.haibunda.com/kehamilan/20250505154319-49-366026/polemik-syarat-bansos-di-jawa-barat-mui-sebut-hukum-vasektomi-haram-apabila)
 
-- Lampiran C, terutama tanda bahaya persalinan dan nifas.
-- Lampiran E: bagian medis dan bagian emosional, termasuk kalimat "sebagian besar keguguran di awal kehamilan terjadi karena janin tidak berkembang sebagaimana mestinya sejak awal".
+### Bab 2: Hubungan Suami Istri dalam Tuntunan Islam
 
-**Lain-lain:**
+- [Kemenkes: Rencana Aksi Nasional Eliminasi Kanker Serviks](https://www.kemkes.go.id/id/kemenkes-bertekad-mempercepat-eliminasi-kanker-serviks)
+- [Kemenkes: Skrining DNA HPV terintegrasi (Januari 2026)](https://kemkes.go.id/id/wamenkes-tegaskan-komitmen-eliminasi-kanker-leher-rahim-2030-melalui-skrining-dna-hpv-terintegrasi)
+- [Ganti pembalut setiap 4 jam, saran dokter POGI (iNews)](https://www.inews.id/lifestyle/health/saat-menstruasi-berapa-kali-idealnya-harus-ganti-pembalut/all)
 
-- Healing119 (119 ekstensi 8) dicek 3 Des 2026. Cek ulang sebelum terbit.
-- Lampiran B dan C juga bisa dijadikan halaman planner atau checklist siap cetak.
+### Bab 3: Program Hamil Alami
+
+- [Materi edukasi asam folat (Kemenkes)](https://kms.kemkes.go.id/contents/1741681768929-asamfolat.pdf)
+- [Timing for conception (Health New Zealand)](https://info.health.nz/pregnancy-maternity/fertility/timing-for-conception)
+- [Ovulation and conception (MedlinePlus)](https://medlineplus.gov/ency/article/007015.htm)
+- [Fertility evaluation of infertile women, ASRM 2026](https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026/)
+- [Overview of Infertility (MSD Manual)](https://www.msdmanuals.com/professional/gynecology-and-obstetrics/infertility-and-recurrent-pregnancy-loss/overview-of-infertility)
+- [Policy brief skrining calon pengantin (Kemenkes BKPK)](https://simplek.bkpk.kemkes.go.id/storage/repositories/Policy%20Brief%20Skrining%20Catin%20Sibijak_DK%20AP%20IS_cetak.docx.pdf)
+- [Healing119 (Kemenkes, September 2026)](https://kemkes.go.id/id/wamenkes-dante-ajak-masyarakat-kenali-gejala-gangguan-jiwa)
+
+### Bab 4: Dua Garis! Langkah Pertama
+
+- [Regulasi ANC minimal 6 kali (Kemenkes BKPK)](https://regulasi.bkpk.kemkes.go.id/detail/f997e159-1de0-49ba-9e7c-c35d2a3bfb85/unduh)
+- [Pelayanan Antenatal Care (Kemenkes Keslan)](https://keslan.kemkes.go.id/view_artikel/1098/pelayanan-antenatal-care-)
+- [Pedoman pelayanan antenatal terpadu](https://smartlib.umri.ac.id/assets/uploads/files/3a5e1-pelayanan-antenatal-terpadu.pdf)
+- [Kemenkes: 6 kali ANC, 2 kali dokter dan USG](https://www.kemkes.go.id/eng/turunkan-angka-kematian-ibu-melalui-deteksi-dini-dengan-pemenuhan-usg-di-puskesmas)
+- [BPJS Kesehatan menjamin ANC di FKTP dan RS (Bisnis.com)](https://finansial.bisnis.com/read/20230303/215/1633816/ibu-ibu-pakai-bpjs-kesehatan-bisa-untuk-perawatan-cegah-bayi-stunting)
+- [Mendaftarkan bayi dalam kandungan (Bisnis.com)](https://finansial.bisnis.com/read/20230921/55/1697445/daftar-bpjs-kesehatan-untuk-ibu-hamil-agar-biaya-lahiran-ditanggung)
+- [Bayi wajib didaftarkan paling lambat 28 hari (iNews, Agustus 2026)](https://www.inews.id/playlists/catat-bayi-harus-didaftarkan-bpjs-kesehatan-paling-lambat-28-hari-setelah-lahir)
+- [Jampersal (detikHealth)](https://health.detik.com/berita-detikhealth/d-6338076/pakai-jampersal-ini-cara-cek-kehamilan-melahirkan-gratis-jika-tak-punya-bpjs)
+- [Cara memakai test pack (Halodoc)](https://www.halodoc.com/artikel/ini-cara-tepat-gunakan-test-pack-agar-hasil-akurat)
+
+### Bab 5: Trimester Pertama (Minggu 1–13)
+
+- [Fetal development: the first trimester (Mayo Clinic)](https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/prenatal-care/art-20045302)
+- [12 weeks pregnant (NHS)](https://www.nhs.uk/conditions/pregnancy-and-baby/12-weeks-pregnant/)
+- [0 to 8 weeks pregnant (HSE Irlandia)](https://www.hse.ie/pregnancy-birth/baby-development-pregnancy-stages/stages/0-8-weeks/)
+- [Prenatal development (Utah Department of Health)](https://informedconsent.utah.gov/?p=1039)
+- [Embryo and fetal development in the first trimester (HealthLinkBC)](https://www.healthlinkbc.ca/living-well/family-planning-pregnancy-and-childbirth/pregnancy/your-first-trimester/embryo-and)
+- [Hiperemesis Gravidarum (MSD Manual, bahasa Indonesia)](https://www.msdmanuals.com/id/home/masalah-kesehatan-wanita/komplikasi-kehamilan/hiperemesis-gravidarum)
+- [Foods to avoid in pregnancy (NHS)](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/)
+- [Foods to avoid in pregnancy, kadar kafein (NI Direct)](https://nidirect.gov.uk/node/16373)
+
+### Bab 6: Trimester Kedua (Minggu 14–27)
+
+- [Your baby's movements (NHS)](https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/)
+- [17 to 20 weeks (NHS Wales)](https://111.wales.nhs.uk/LiveWell/Pregnancy/17to20weeks/)
+- [20-week scan (NHS)](https://www.nhs.uk/conditions/pregnancy-and-baby/anomaly-scan-18-19-20-21-weeks-pregnant/)
+- [Exercise in pregnancy (NHS)](https://www.nhs.uk/pregnancy/keeping-well/exercise/)
+- [Reducing the risk of stillbirth, tidur miring (NHS)](https://www.nhs.uk/conditions/stillbirth/prevention/)
+- [Kenaikan berat badan berdasarkan IMT (Alodokter)](https://www.alodokter.com/mengetahui-imt-ibu-hamil-dan-kisaran-kenaikan-berat-badan-yang-normal)
+- [Pertambahan berat badan per minggu (OCW UI)](https://ocw.ui.ac.id/mod/resource/view.php?id=9526)
+- [Batas usia kehamilan naik pesawat, rujukan ACOG (HaiBunda)](https://www.haibunda.com/kehamilan/20240825182108-49-345676/ketahui-batas-usia-kehamilan-yang-masih-boleh-naik-pesawat-menurut-dokter)
+- [Ibu hamil naik pesawat (Hello Sehat)](https://hellosehat.com/kehamilan/kandungan/prenatal/ibu-hamil-naik-pesawat/)
+
+### Bab 7: Trimester Ketiga (Minggu 28–40)
+
+- [Pentingnya buku KIA, cara hitung gerakan janin (HaiBunda)](https://www.haibunda.com/kehamilan/20201120191349-49-174990/bunda-ini-pentingnya-pelajari-buku-kia-saat-hamil-selama-pandemi)
+- [Your baby's movements (NHS)](https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/)
+- [Breech presentations (patient.info)](https://patient.info/doctor/Breech-Presentations.htm)
+- [Persalinan (MSD Manual, bahasa Indonesia)](https://www.msdmanuals.com/id/home/masalah-kesehatan-wanita/persalinan-dan-kelahiran/persalinan)
+- [Buku KIA versi Kemenkes–JICA](https://libportal.jica.go.jp/library/Archive/Indonesia/242i.pdf)
+- [Tanda persalinan dan kapan ke rumah sakit (Halodoc)](https://www.halodoc.com/artikel/kenali-tanda-tanda-ibu-hamil-akan-melahirkan)
+- [Reducing the risk of stillbirth, laporkan gatal (NHS)](https://www.nhs.uk/conditions/pregnancy-and-baby/reduce-risk-of-stillbirth-safer-pregnant/)
+
+### Bab 8: Hati dan Ibadah Ibu Hamil
+
+- [Hukum puasa bagi ibu hamil (NU Online)](https://www.nu.or.id/ramadhan/hukum-puasa-bagi-ibu-hamil-rc3hq)
+- [Perbandingan mazhab Maliki dan Syafi'i tentang puasa ibu hamil (UIN Antasari)](https://idr.uin-antasari.ac.id/30510/8/BAB%20V-1.pdf)
+- [Pendapat ulama tentang qadha dan fidyah ibu hamil (detik)](https://www.detik.com/jogja/berita/d-7257064/bagaimana-hukum-ibu-hamil-berpuasa-ini-penjelasannya)
+- [Puasa di trimester pertama, keterangan dokter POGI (Antara)](https://aceh.antaranews.com/berita/278469/wanita-hamil-trimester-pertama-boleh-puasa-asalkan-nutrisi-terjaga)
+- [Puasa saat hamil trimester 2 (HaiBunda, 2026)](https://www.haibunda.com/kehamilan/20260223111125-49-386808/panduan-puasa-saat-hamil-trimester-2-lengkap-menurut-islam-hingga-medis)
+- [Sex in pregnancy (NHS Wales)](https://111.wales.nhs.uk/livewell/pregnancy/HealthWellbeingSex/)
+- [Sex during pregnancy (HSE Irlandia)](https://www.hse.ie/pregnancy-birth/keeping-well/health-lifestyle/sex/)
+- [Kemenkes: peran bidan dalam kesehatan jiwa ibu (Antara, Mei 2026)](https://www.antaranews.com/berita/5566945/kemenkes-tiga-langkah-perkuat-peran-bidan-dalam-kesehatan-jiwa-ibu)
+- [Skrining kesehatan jiwa minimal setahun sekali (Kemenkes)](https://www.kemkes.go.id/id/skrining-kesehatan-jiwa-minimal-setahun-sekali)
+
+### Bab 9: Tanda Bahaya Kehamilan
+
+- [Kenali tanda bahaya kehamilan di setiap trimester, imbauan Kemenkes (RRI)](https://rri.co.id/malang/kesehatan/2542170/kenali-tanda-bahaya-kehamilan-di-setiap-trimester)
+- [Buku KIA versi Kemenkes–JICA](https://libportal.jica.go.jp/library/Archive/Indonesia/242i.pdf)
+- [Pentingnya buku KIA dan tanda bahaya (HaiBunda)](https://www.haibunda.com/kehamilan/20201120191349-49-174990/bunda-ini-pentingnya-pelajari-buku-kia-saat-hamil-selama-pandemi)
+- [Pedoman P4K dengan stiker (Kemenkes, via Bappenas)](https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Pedoman%20Program%20Perencanaan%20Persalinan%20dan%20Pencegahan%20Komplikasi%20dengan%20Stiker/download.pdf)
+- [Isi stiker P4K (Undip)](https://ejournal2.undip.ac.id/index.php/info/article/download/1286/971)
+- [Tiga keterlambatan dan pemanfaatan buku KIA (UAD)](https://eprints.uad.ac.id/63534/2/T1_1900029190_BAB_I__240517113414.pdf)
+
+### Bab 10: Persiapan Persalinan
+
+- [Jaga kualitas nutrisi, rekomendasi pemberian ASI dan IMD (Kemenkes)](https://kemkes.go.id/id/jaga-kualitas-nutrisi-ini-rekomendasi-terbaik-pemberian-asi)
+- [Pelaksanaan IMD, manfaat bagi kontraksi rahim (BKPK Kemenkes)](https://repository.badankebijakan.kemkes.go.id/id/eprint/5702/1/8f1983ee-35ab-4e01-8d4e-862f32aa1aaa%20hal%20247-256.pdf)
+- [Jadwal kunjungan nifas KF1–KF4 (Poltekkes Semarang, merujuk Kemenkes 2021)](https://ejournal.poltekkes-smg.ac.id/ojs/index.php/micajo/article/download/11750/pdf)
+- [Mengenal layanan KB pasca persalinan (HaiBunda, BKKBN Jatim)](https://www.haibunda.com/kehamilan/20241107180116-49-352338/mengenal-layanan-kbpp-yang-bisa-dilakukan-langsung-usai-melahirkan)
+- [KB IUD post plasenta (Keslan Kemenkes)](https://keslan.kemkes.go.id/view_artikel/2919/keluarga-berencana-intra-uterine-device-post-plasenta)
+- [Kategori kelayakan medis KB pascapersalinan pada ibu menyusui (legawa.com, merujuk WHO)](https://legawa.com/obrolan-kesehatan/kb-setelah-melahirkan/)
+- [Buku KIA versi Kemenkes–JICA, masalah pada persalinan](https://libportal.jica.go.jp/library/Archive/Indonesia/242i.pdf)

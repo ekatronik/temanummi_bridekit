@@ -96,7 +96,7 @@ Teruskan minum tablet tambah darah sesuai anjuran. Kebutuhan zat besi naik di tr
 
 Standar minimal Kemenkes mewajibkan USG oleh dokter di trimester pertama dan ketiga. USG di trimester kedua dilakukan kalau ada indikasi medis atau atas keinginanmu sendiri.
 
-Di banyak negara, ibu hamil ditawari **USG skrining kelainan** di sekitar minggu ke-18 sampai ke-21. Menurut NHS, pemeriksaan ini melihat perkembangan fisik janin secara detail, memeriksa plasenta, dan mencari tanda beberapa kelainan, walaupun tidak semua kelainan bisa terdeteksi. Di Indonesia, pemeriksaan ini biasanya dilakukan oleh dokter kandungan di rumah sakit atau klinik.
+Di banyak negara, ibu hamil ditawari **USG skrining kelainan** di sekitar minggu ke-18 sampai ke-21. {{i: Jadwal ini mengikuti panduan NHS (Inggris). Di Indonesia, waktu dan jenis USG ditentukan oleh dokter kandunganmu.}} Menurut NHS, pemeriksaan ini melihat perkembangan fisik janin secara detail, memeriksa plasenta, dan mencari tanda beberapa kelainan, walaupun tidak semua kelainan bisa terdeteksi. Di Indonesia, pemeriksaan ini biasanya dilakukan oleh dokter kandungan di rumah sakit atau klinik.
 
 Kalau ingin menjalaninya, tanyakan kepada bidan atau dokter:
 
@@ -180,7 +180,7 @@ Kalau terbangun dalam posisi telentang, jangan panik. Cukup miringkan badan lagi
 
 ### Berapa kenaikan berat badan yang sehat?
 
-Kenaikan berat badan yang dianjurkan selama hamil bergantung pada indeks massa tubuh (IMT) sebelum hamil. Banyak bidan dan dokter di Indonesia memakai acuan dari Institute of Medicine (IOM) Amerika Serikat berikut:
+Kenaikan berat badan yang dianjurkan selama hamil bergantung pada indeks massa tubuh (IMT) sebelum hamil. Banyak bidan dan dokter di Indonesia memakai acuan dari Institute of Medicine (IOM) Amerika Serikat berikut: {{i: Sebagian tenaga kesehatan memakai batas IMT khusus orang Asia yang sedikit berbeda. Target kenaikan berat badanmu bisa disesuaikan, jadi ikuti arahan bidan atau doktermu.}}
 
 | IMT sebelum hamil | Kategori | Total kenaikan selama hamil |
 | --- | --- | --- |
@@ -316,25 +316,3 @@ Jawab dengan jujur. Pertanyaan bertanda (berdua) paling baik dijawab bersama sua
 8. Apa satu kebiasaan makan yang ingin aku perbaiki?
 9. (berdua) Apakah ada rencana bepergian atau mudik? Apa yang perlu kita siapkan?
 10. (berdua) Apa yang ingin kita mulai cicil untuk persiapan persalinan dan kedatangan si kecil?
-
----
-
-## Catatan untuk penulis (hapus sebelum terbit)
-
-- **Perlu ditinjau bidan/dokter:** seluruh bab, terutama ukuran janin (berat 150 g di minggu ke-17 dari NHS Wales; perbandingan pisang dan jagung sengaja tanpa angka), waktu gerakan pertama (NHS: mg 16–24, kehamilan pertama sering setelah mg 20; lapor bila belum terasa di mg 24), kalimat pemeriksaan gula darah di pertengahan kehamilan, USG skrining kelainan mg 18–21 (acuan NHS, bukan standar minimal Kemenkes), anjuran 150 menit olahraga per minggu (NHS), larangan berbaring telentang lama saat olahraga di paruh kedua kehamilan, tidur miring sejak mg 28 (NHS), tabel kenaikan berat badan IOM (perlu dicek apakah Buku KIA terbaru memakai batas IMT Asia), rata-rata 0,4 kg/minggu, tambahan energi "setara satu camilan sehat" (cek ke AKG Kemenkes), dan isi kotak tanda bahaya.
-- **Jadwal ANC trimester kedua:** ditulis "minimal 2 kali" mengikuti pembagian 1-2-3. Sesuaikan kalau Buku KIA terbaru memakai 2-1-3.
-- **Bepergian:** aturan maskapai sengaja ditulis umum karena berbeda tiap maskapai dan sering berubah. ACOG: waktu terbaik bepergian mg 14–28.
-- **Planner:** catatan gerakan pertama, jadwal kontrol, catatan berat badan per kontrol dan target kenaikan, jadwal olahraga mingguan, checklist perjalanan. **Bump journal:** halaman bulan ke-4 sampai ke-6.
-- **Rujukan silang:** subbab 3.2, 4.4; subbab 7.2 (menghitung gerakan); Bab 8 (puasa, shalat musafir); Bab 9; Bab 10 dan 11.
-
-Sumber yang dibuka:
-
-- [Your baby's movements (NHS)](https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/)
-- [17 to 20 weeks (NHS Wales)](https://111.wales.nhs.uk/LiveWell/Pregnancy/17to20weeks/)
-- [20-week scan (NHS)](https://www.nhs.uk/conditions/pregnancy-and-baby/anomaly-scan-18-19-20-21-weeks-pregnant/)
-- [Exercise in pregnancy (NHS)](https://www.nhs.uk/pregnancy/keeping-well/exercise/)
-- [Reducing the risk of stillbirth, tidur miring (NHS)](https://www.nhs.uk/conditions/stillbirth/prevention/)
-- [Kenaikan berat badan berdasarkan IMT (Alodokter)](https://www.alodokter.com/mengetahui-imt-ibu-hamil-dan-kisaran-kenaikan-berat-badan-yang-normal)
-- [Pertambahan berat badan per minggu (OCW UI)](https://ocw.ui.ac.id/mod/resource/view.php?id=9526)
-- [Batas usia kehamilan naik pesawat, rujukan ACOG (HaiBunda)](https://www.haibunda.com/kehamilan/20240825182108-49-345676/ketahui-batas-usia-kehamilan-yang-masih-boleh-naik-pesawat-menurut-dokter)
-- [Ibu hamil naik pesawat (Hello Sehat)](https://hellosehat.com/kehamilan/kandungan/prenatal/ibu-hamil-naik-pesawat/)

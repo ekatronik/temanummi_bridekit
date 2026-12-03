@@ -78,7 +78,7 @@ Buku KIA mengajarkan cara menghitung gerakan janin secara mandiri setelah usia k
 2. Berbaring miring atau duduk dengan tenang, lalu letakkan tangan di perut.
 3. Hitung setiap gerakan yang terasa, seperti tendangan, geliat, atau dorongan.
 4. Targetnya **minimal 10 gerakan dalam 2 jam**.
-5. Kalau dalam 2 jam pertama belum mencapai 10 gerakan, ulangi pemantauan 2 jam berikutnya, sampai paling lama 12 jam.
+5. Kalau dalam 2 jam pertama belum mencapai 10 gerakan, ulangi pemantauan 2 jam berikutnya, sampai paling lama 12 jam. {{i: Cara menghitung ini mengikuti Buku KIA. Isi Buku KIA bisa sedikit berbeda antar edisi. Cocokkan dengan Buku KIA milikmu, dan tanyakan ke bidan bila ada yang berbeda.}}
 6. **Kalau dalam 12 jam belum mencapai 10 gerakan, segera datang ke fasilitas kesehatan** untuk memastikan kondisi si kecil.
 
 Biasanya, 10 gerakan sudah tercapai jauh lebih cepat dari 2 jam. Catat waktu mulai dan waktu gerakan ke-10 di lembar gerakan janin di buku KIA atau di planner.
@@ -176,7 +176,7 @@ Kalau kamu merasakan kontraksi yang teratur, keluar lendir darah, atau keluar ai
 
 ### Persalinan anak pertama biasanya tidak secepat di film
 
-Di film, ketuban pecah lalu lima menit kemudian bayi lahir. Kenyataannya, persalinan anak pertama biasanya berjalan bertahap. Sebuah buku KIA terbitan Kemenkes bersama JICA menyebut bayi biasanya lahir sekitar 12 jam sejak perut mulai sakit teratur. Jadi kalau kontraksi baru dimulai dan masih jarang, kamu punya waktu untuk tenang, berwudhu, shalat, makan sedikit, dan memastikan tas sudah siap.
+Di film, ketuban pecah lalu lima menit kemudian bayi lahir. Kenyataannya, persalinan anak pertama biasanya berjalan bertahap. Sebuah buku KIA terbitan Kemenkes bersama JICA menyebut bayi biasanya lahir sekitar 12 jam sejak perut mulai sakit teratur. {{i: Ini angka rata-rata dari Buku KIA edisi lama. Setiap persalinan berbeda: ada yang lebih cepat, ada yang lebih lama.}} Jadi kalau kontraksi baru dimulai dan masih jarang, kamu punya waktu untuk tenang, berwudhu, shalat, makan sedikit, dan memastikan tas sudah siap.
 
 Tapi kalau ada tanda bahaya, atau kamu ragu, lebih baik datang lebih awal lalu diperiksa. Kalau ternyata belum waktunya, kamu bisa pulang lagi. Itu jauh lebih baik daripada terlambat.
 
@@ -266,24 +266,3 @@ Jawab dengan jujur. Pertanyaan bertanda (berdua) paling baik dijawab bersama sua
 8. (berdua) Apa yang aku butuhkan dari suami saat persalinan nanti?
 9. (berdua) Siapa yang akan membantu kita di minggu-minggu pertama setelah si kecil lahir?
 10. Kalau aku boleh menulis surat singkat untuk diriku sendiri di hari persalinan, apa yang ingin aku katakan?
-
----
-
-## Catatan untuk penulis (hapus sebelum terbit)
-
-- **Perlu ditinjau bidan/dokter:** seluruh bab, terutama cara menghitung gerakan janin (dikutip dari Buku KIA lewat HaiBunda: minimal 10 gerakan dalam 2 jam, diulang sampai 12 jam; mohon dicocokkan langsung dengan Buku KIA edisi terbaru), penekanan "jangan menunggu 12 jam kalau gerakan jelas berubah" (mengikuti NHS), angka sungsang (patient.info: 20% di mg 28, 3–4% saat cukup bulan), larangan urut untuk memutar bayi, patokan kontraksi (MSD Manual: setiap ±6 menit atau lebih rapat, ≥30 detik, selama 1 jam), kalimat "bayi biasanya lahir sekitar 12 jam sejak perut sakit teratur" (Buku KIA versi Kemenkes–JICA, mungkin edisi lama), tabel keluhan, gatal hebat sebagai tanda gangguan hati, berat lahir normal 2,5–4 kg, dan isi kotak tanda bahaya.
-- **Jadwal ANC trimester ketiga:** minimal 3 kali, salah satunya oleh dokter dengan USG (K5). Tidak diulang panjang di bab ini; cukup disebut di subbab 7.1.
-- **Perlu ditinjau ustadz/ustadzah:** kisah Maryam (QS. Maryam 23–26) dan doa Nabi Yunus beserta hadisnya (QS. Al-Anbiya 87; HR. Tirmidzi). Doa-doa menjelang persalinan dibahas lebih lengkap di subbab 8.5.
-- **Planner:** lembar hitung gerakan janin, catatan posisi bayi, pencatat kontraksi, patokan berangkat ke tempat bersalin, rencana transportasi, rencana bantuan setelah melahirkan. **Kartu doa:** doa Nabi Yunus.
-- **Ebook Untuk Ayah:** bagian 5 (ruang bersalin) perlu memuat peran suami mengenali gerakan janin, mencatat kontraksi, dan memutuskan berangkat.
-- **Rujukan silang:** subbab 6.3; Bab 8 (emosi, dzikir dan doa); Bab 9; Bab 10 (subbab 10.2 rencana persalinan, alur hari H); Bab 11; Newborn Kit.
-
-Sumber yang dibuka:
-
-- [Pentingnya buku KIA, cara hitung gerakan janin (HaiBunda)](https://www.haibunda.com/kehamilan/20201120191349-49-174990/bunda-ini-pentingnya-pelajari-buku-kia-saat-hamil-selama-pandemi)
-- [Your baby's movements (NHS)](https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/)
-- [Breech presentations (patient.info)](https://patient.info/doctor/Breech-Presentations.htm)
-- [Persalinan (MSD Manual, bahasa Indonesia)](https://www.msdmanuals.com/id/home/masalah-kesehatan-wanita/persalinan-dan-kelahiran/persalinan)
-- [Buku KIA versi Kemenkes–JICA](https://libportal.jica.go.jp/library/Archive/Indonesia/242i.pdf)
-- [Tanda persalinan dan kapan ke rumah sakit (Halodoc)](https://www.halodoc.com/artikel/kenali-tanda-tanda-ibu-hamil-akan-melahirkan)
-- [Reducing the risk of stillbirth, laporkan gatal (NHS)](https://www.nhs.uk/conditions/pregnancy-and-baby/reduce-risk-of-stillbirth-safer-pregnant/)

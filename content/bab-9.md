@@ -22,7 +22,7 @@ Ajak suami dan orang yang tinggal serumah membaca bab ini juga. Dalam keadaan da
 
 Di dasbor mobil ada banyak lampu kecil. Sebagian hanya pengingat, seperti lampu bensin yang mulai menipis. Tapi ada lampu merah tertentu yang artinya "menepi sekarang", misalnya lampu suhu mesin atau lampu oli. Pengemudi yang baik tidak menunggu sampai mesin berasap untuk berhenti.
 
-Buku KIA punya daftar "lampu merah" untuk ibu hamil. Kemenkes mengimbau, kalau ibu hamil mengalami salah satu tanda bahaya ini, keluarga harus segera membawanya ke puskesmas atau rumah sakit.
+Buku KIA punya daftar "lampu merah" untuk ibu hamil. {{i: Daftar di bab ini disusun dari Buku KIA dan sumber resmi lain. Isi Buku KIA bisa sedikit berbeda antar edisi. Cocokkan dengan Buku KIA milikmu, dan tanyakan ke bidan bila ada yang berbeda.}} Kemenkes mengimbau, kalau ibu hamil mengalami salah satu tanda bahaya ini, keluarga harus segera membawanya ke puskesmas atau rumah sakit.
 
 ### Tanda bahaya selama hamil
 
@@ -78,7 +78,7 @@ Versi ringkas daftar ini tersedia sebagai checklist tanda bahaya siap cetak di d
 
 Tidak semua keluhan butuh IGD, Bun. Tapi ada keluhan yang tidak boleh menunggu balasan pesan WhatsApp dari bidan. Supaya lebih mudah memutuskan, Ummi membaginya seperti lampu lalu lintas.
 
-Pembagian ini adalah panduan umum. Kalau bidan atau doktermu memberi arahan berbeda untuk kondisimu, ikuti arahan mereka. Dan kalau kamu ragu masuk kategori mana, pilih yang lebih waspada.
+Pembagian ini adalah panduan umum. {{i: Pembagian lampu merah, kuning, dan hijau ini dibuat Ummi sebagai panduan sederhana, bukan pembagian resmi Kemenkes. Kalau ragu, anggap merah.}} Kalau bidan atau doktermu memberi arahan berbeda untuk kondisimu, ikuti arahan mereka. Dan kalau kamu ragu masuk kategori mana, pilih yang lebih waspada.
 
 ### Pembagian keluhan
 
@@ -190,24 +190,3 @@ Jawab dengan jujur. Pertanyaan bertanda (berdua) paling baik dijawab bersama sua
 8. Apakah aku sudah menerima dan mengisi stiker P4K?
 9. (berdua) Apakah nomor-nomor penting sudah tersimpan di ponsel kita berdua dan ditulis di kertas?
 10. (berdua) Kapan kita akan melakukan latihan rute ke tempat bersalin?
-
----
-
-## Catatan untuk penulis (hapus sebelum terbit)
-
-- **Perlu ditinjau bidan/dokter (paling penting di bab ini):** daftar tanda bahaya di subbab 9.1 (disusun dari sumber yang mengutip Buku KIA, termasuk versi Kemenkes–JICA; mohon dicocokkan langsung dengan Buku KIA edisi terbaru, karena daftar resmi bisa sedikit berbeda), daftar "keluhan lain" (batuk lama, jantung berdebar, sakit saat kencing, diare berulang; dari ingatan penulis tentang Buku KIA, perlu dicek), serta seluruh pembagian lampu merah, kuning, dan hijau di subbab 9.2. Pembagian ini buatan penulis sebagai panduan awam, bukan pembagian resmi.
-- **Dicek 3 Desember 2026:** imbauan Kemenkes agar keluarga segera membawa ibu ke puskesmas atau rumah sakit bila ada tanda bahaya (RRI); isi stiker P4K (nama ibu, taksiran persalinan, penolong, tempat, pendamping, transportasi, calon pendonor darah); konsep tiga keterlambatan. Layanan darurat 119 sesuai bab sebelumnya.
-- **Belum dicek:** ketersediaan "rumah tunggu kelahiran" di berbagai daerah, dan nomor Care Center BPJS (165, sudah disebut di subbab 4.5).
-- **Kit:** checklist tanda bahaya siap tempel (ringkasan subbab 9.1 dan tabel 9.2). **Planner:** rencana darurat (tabel subbab 9.3), daftar nomor penting, catatan golongan darah dan calon pendonor, catatan gladi resik rute.
-- **Lampiran:** checklist tanda bahaya versi lengkap.
-- **Ebook Untuk Ayah:** bagian 5 perlu merangkum peran suami di subbab 9.2 dan 9.3, karena suami sering yang mengambil keputusan dan mengantar.
-- **Rujukan silang:** subbab 2.5, 4.4, 4.5, 5.2, 7.2, 7.3, 7.4, 8.1; kotak tanda bahaya di Bab 5–7; Bab 10 (tanda bahaya persalinan dan nifas, tas siaga).
-
-Sumber yang dibuka:
-
-- [Kenali tanda bahaya kehamilan di setiap trimester, imbauan Kemenkes (RRI)](https://rri.co.id/malang/kesehatan/2542170/kenali-tanda-bahaya-kehamilan-di-setiap-trimester)
-- [Buku KIA versi Kemenkes–JICA](https://libportal.jica.go.jp/library/Archive/Indonesia/242i.pdf)
-- [Pentingnya buku KIA dan tanda bahaya (HaiBunda)](https://www.haibunda.com/kehamilan/20201120191349-49-174990/bunda-ini-pentingnya-pelajari-buku-kia-saat-hamil-selama-pandemi)
-- [Pedoman P4K dengan stiker (Kemenkes, via Bappenas)](https://sikompak.bappenas.go.id/pembelajaran/view/52/id/other_doc/Pedoman%20Program%20Perencanaan%20Persalinan%20dan%20Pencegahan%20Komplikasi%20dengan%20Stiker/download.pdf)
-- [Isi stiker P4K (Undip)](https://ejournal2.undip.ac.id/index.php/info/article/download/1286/971)
-- [Tiga keterlambatan dan pemanfaatan buku KIA (UAD)](https://eprints.uad.ac.id/63534/2/T1_1900029190_BAB_I__240517113414.pdf)

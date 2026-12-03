@@ -82,7 +82,7 @@ Tubuh juga begitu, Bun. Banyak organ penting janin mulai terbentuk di minggu-min
 
 ### Asam folat: mulai sekarang, jangan tunggu positif
 
-Asam folat adalah vitamin B yang membantu mencegah cacat tabung saraf pada janin, yaitu kelainan pada otak dan tulang belakang bayi. Menurut materi edukasi Kemenkes, perempuan yang merencanakan kehamilan dianjurkan mengonsumsi minimal 400 sampai 600 mikrogram per hari, mulai 1 bulan sebelum hamil sampai trimester pertama.
+Asam folat adalah vitamin B yang membantu mencegah cacat tabung saraf pada janin, yaitu kelainan pada otak dan tulang belakang bayi. Menurut materi edukasi Kemenkes, perempuan yang merencanakan kehamilan dianjurkan mengonsumsi minimal 400 sampai 600 mikrogram per hari, mulai 1 bulan sebelum hamil sampai trimester pertama. {{i: Dosisnya bisa berbeda untuk kondisi tertentu. Ikuti dosis yang dianjurkan bidan atau doktermu.}}
 
 Beberapa hal yang perlu kamu tahu:
 
@@ -187,7 +187,7 @@ Menurut MSD Manual, buku rujukan kedokteran yang banyak dipakai dokter, sekitar 
 
 ### Patokan lama menunggu
 
-American Society for Reproductive Medicine (ASRM) dan American College of Obstetricians and Gynecologists (ACOG) memakai usia istri sebagai patokan. Hitungannya dimulai sejak kalian rutin berhubungan tanpa kontrasepsi.
+American Society for Reproductive Medicine (ASRM) dan American College of Obstetricians and Gynecologists (ACOG) memakai usia istri sebagai patokan. {{i: Patokan ini berasal dari pedoman Amerika Serikat. Dokter di Indonesia bisa memberi saran yang sedikit berbeda sesuai kondisi kalian.}} Hitungannya dimulai sejak kalian rutin berhubungan tanpa kontrasepsi.
 
 | Usia istri | Periksa ke dokter kalau belum hamil setelah |
 | --- | --- |
@@ -325,7 +325,7 @@ Kesedihan karena penantian itu wajar. Tapi kalau kamu merasakan hal-hal di bawah
 - Merasa tidak berharga atau sangat bersalah.
 - Menghindari orang lain dan sulit menjalani keseharian.
 
-Ceritakan kepada suami atau orang yang kamu percaya, lalu hubungi tenaga profesional. Kamu bisa bertanya ke puskesmas tentang layanan psikolog, atau datang ke psikolog klinis dan psikiater. Kemenkes juga menyediakan layanan dukungan kesehatan jiwa **Healing119** yang bisa dihubungi gratis di **119 ekstensi 8**, atau lewat laman healing119.id.
+Ceritakan kepada suami atau orang yang kamu percaya, lalu hubungi tenaga profesional. Kamu bisa bertanya ke puskesmas tentang layanan psikolog, atau datang ke psikolog klinis dan psikiater. Kemenkes juga menyediakan layanan dukungan kesehatan jiwa **Healing119** yang bisa dihubungi gratis di **119 ekstensi 8**, atau lewat laman healing119.id. {{i: Layanan dan nomornya bisa berubah. Kalau tidak tersambung, hubungi puskesmas atau datang ke IGD terdekat.}}
 
 Kalau suatu saat kamu merasa tidak sanggup lagi, atau muncul pikiran untuk menyakiti diri sendiri, jangan menunggu. Hubungi 119 ekstensi 8 atau minta orang terdekat menemanimu ke IGD terdekat saat itu juga.
 
@@ -355,26 +355,3 @@ Jawab dengan jujur. Pertanyaan bertanda (berdua) paling baik dijawab bersama sua
 8. Doa mana di subbab 3.5 yang paling menyentuh hatiku? Kapan aku akan membacanya setiap hari?
 9. Apa yang paling berat bagiku dalam masa penantian ini? Sudahkah aku menceritakannya kepada suami?
 10. (berdua) Apa yang bisa kita lakukan supaya ikhtiar ini tidak menghilangkan kebahagiaan kita berdua?
-
----
-
-## Catatan untuk penulis (hapus sebelum terbit)
-
-- **Perlu ditinjau bidan/dokter:** seluruh subbab 3.1–3.4, terutama tabel masa subur, dosis asam folat (Kemenkes 400–600 mcg sejak 1 bulan sebelum hamil), tabel pemeriksaan prakonsepsi (dipilih dari usulan paket skrining catin Kemenkes dan sumber umum; belum ada daftar resmi tunggal), kalimat jeda kehamilan setelah vaksin rubela (sengaja tanpa angka), dan patokan lama menunggu (ASRM/ACOG, bukan pedoman Indonesia; cek apakah POGI punya patokan sendiri).
-- **Perlu ditinjau psikolog (opsional):** subbab 3.6, terutama daftar tanda perlu bantuan dan paragraf krisis.
-- **Perlu ditinjau ustadz/ustadzah:** subbab 3.5 (teks Arab, transliterasi, terjemahan empat doa; tafsir QS. Nuh 10–12; hadis waktu mustajab) dan QS. Yusuf 86 di subbab 3.6. Kalimat tentang hukum tindakan medis kesuburan sengaja dibiarkan umum.
-- **Dicek 3 Desember 2026:** Healing119 (119 ekstensi 8) aktif 24 jam; fitur chat sempat dalam perbaikan per Oktober 2026, jadi buku hanya mencantumkan telepon dan laman. Cek ulang sebelum terbit.
-- **Planner:** kalender masa subur, catatan siklus haid, tracker vitamin dan kebiasaan, daftar pertanyaan konsultasi prakonsepsi.
-- **Lampiran dan kartu doa:** tambahkan empat doa dari subbab 3.5.
-- **Ebook Untuk Ayah:** bagian 2 perlu memuat gaya hidup suami dari subbab 3.2 dan ajakan periksa berdua dari subbab 3.4.
-- **Rujukan silang:** subbab 1.2 dan 1.4, Bab 4 Bride Kit, ebook Untuk Ayah.
-
-Sumber yang dibuka:
-
-- [Materi edukasi asam folat (Kemenkes)](https://kms.kemkes.go.id/contents/1741681768929-asamfolat.pdf)
-- [Timing for conception (Health New Zealand)](https://info.health.nz/pregnancy-maternity/fertility/timing-for-conception)
-- [Ovulation and conception (MedlinePlus)](https://medlineplus.gov/ency/article/007015.htm)
-- [Fertility evaluation of infertile women, ASRM 2026](https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026/)
-- [Overview of Infertility (MSD Manual)](https://www.msdmanuals.com/professional/gynecology-and-obstetrics/infertility-and-recurrent-pregnancy-loss/overview-of-infertility)
-- [Policy brief skrining calon pengantin (Kemenkes BKPK)](https://simplek.bkpk.kemkes.go.id/storage/repositories/Policy%20Brief%20Skrining%20Catin%20Sibijak_DK%20AP%20IS_cetak.docx.pdf)
-- [Healing119 (Kemenkes, September 2026)](https://kemkes.go.id/id/wamenkes-dante-ajak-masyarakat-kenali-gejala-gangguan-jiwa)

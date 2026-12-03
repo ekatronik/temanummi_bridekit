@@ -27,7 +27,7 @@ window.BOOK_CONFIG = {
   // Sapaan pembaca di naskah. Bila pembaca mengisi nama, "Bun" tampil sebagai "Bun {nama}".
   honorific: "Bun",
   // Tampilkan catatan editor (kotak kuning & bagian "Catatan untuk penulis"). Ubah ke false sebelum dirilis.
-  showEditorNotes: true,
+  showEditorNotes: false,
   searchSuggest: ["doa", "asam folat", "masa subur", "HPL", "buku KIA", "BPJS", "mual", "USG", "gerakan janin", "tidur miring", "kontraksi", "puasa", "tas rumah sakit", "IMD", "aqiqah", "akta kelahiran"],
   callouts: {
     tip: ["Tips", "Satu tips", "Satu prinsip yang Ummi pegang", "Satu pesan dari Ummi", "Tidak perlu sempurna", "Jangan bandingkan dirimu", "Bagaimana kalau sudah terlanjur"],

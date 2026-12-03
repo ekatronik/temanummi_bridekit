@@ -21,7 +21,7 @@ Trimester pertama sering disebut masa yang paling melelahkan sekaligus paling ti
 
 Ingat, Bun, usia kehamilan dihitung dari hari pertama haid terakhir (subbab 4.2). Jadi di minggu 1 dan 2, sebenarnya belum ada kehamilan. Tubuhmu baru bersiap untuk ovulasi. Pembuahan biasanya terjadi sekitar minggu ke-2, lalu calon janin menempel di dinding rahim beberapa hari kemudian.
 
-Untuk membayangkan ukurannya, kita pakai perbandingan dengan benda dan buah sehari-hari. Ukurannya kira-kira, karena setiap janin tumbuh dengan kecepatannya sendiri.
+Untuk membayangkan ukurannya, kita pakai perbandingan dengan benda dan buah sehari-hari. Ukurannya kira-kira, karena setiap janin tumbuh dengan kecepatannya sendiri. {{i: Angka ukuran janin di bab ini dirangkum dari beberapa sumber (NHS, HSE Irlandia, Mayo Clinic). Tiap sumber sedikit berbeda, jadi anggap sebagai gambaran.}}
 
 ### Bulan pertama (minggu 1–4)
 
@@ -131,7 +131,7 @@ Ada ibu hamil yang hampir tidak merasakan apa-apa, ada yang harus berbaring berm
 
 Begitu kabar kehamilan tersebar, daftar larangan biasanya ikut berdatangan. Jangan makan nanas. Jangan makan durian. Jangan duduk di depan pintu. Sebagian ada dasarnya, sebagian lagi hanya mitos. Bab 8 akan memeriksa mitos-mitos itu satu per satu.
 
-Di subbab ini, Ummi hanya membahas yang memang punya alasan medis yang jelas. Daftarnya sebenarnya tidak panjang, Bun. Sebagian besar makanan sehari-hari tetap aman.
+Di subbab ini, Ummi hanya membahas yang memang punya alasan medis yang jelas. {{i: Daftar makanan di bawah ini mengacu pada panduan NHS (Inggris). Panduan di Indonesia bisa sedikit berbeda. Kalau ragu, tanyakan kepada bidan atau doktermu.}} Daftarnya sebenarnya tidak panjang, Bun. Sebagian besar makanan sehari-hari tetap aman.
 
 ### Makanan yang perlu dihindari
 
@@ -146,7 +146,7 @@ Di subbab ini, Ummi hanya membahas yang memang punya alasan medis yang jelas. Da
 
 ### Minuman
 
-- **Kafein.** NHS menyarankan tidak lebih dari 200 mg kafein sehari. Sebagai gambaran, satu mug kopi instan mengandung sekitar 100 mg, dan satu mug teh sekitar 75 mg. Jadi kamu masih boleh minum secangkir kopi atau teh, asal tidak berlebihan. Ingat, minuman bersoda dan minuman berenergi juga mengandung kafein.
+- **Kafein.** NHS menyarankan tidak lebih dari 200 mg kafein sehari. {{i: WHO memakai batas yang lebih longgar, yaitu 300 mg per hari. Ummi memakai batas yang lebih hati-hati.}} Sebagai gambaran, satu mug kopi instan mengandung sekitar 100 mg, dan satu mug teh sekitar 75 mg. Jadi kamu masih boleh minum secangkir kopi atau teh, asal tidak berlebihan. Ingat, minuman bersoda dan minuman berenergi juga mengandung kafein.
 - **Alkohol.** Haram dalam Islam, dan juga berbahaya bagi janin. Hati-hati dengan makanan atau minuman yang diam-diam mengandung alkohol, seperti sebagian kue dan saus.
 - **Jamu dan ramuan herbal.** Jamu sudah lama menjadi bagian dari tradisi kita. Tapi kandungannya beragam dan tidak semua aman untuk ibu hamil. Sebelum minum jamu apa pun, termasuk yang "khusus ibu hamil", tanyakan dulu ke bidan atau dokter.
 
@@ -252,25 +252,3 @@ Jawab dengan jujur. Pertanyaan bertanda (berdua) paling baik dijawab bersama sua
 8. Pertanyaan apa yang ingin aku tanyakan saat USG?
 9. (berdua) Apakah kita sudah tahu harus ke mana kalau ada tanda bahaya di malam hari?
 10. Kalau aku boleh menulis satu kalimat untuk si kecil hari ini, apa yang ingin aku katakan?
-
----
-
-## Catatan untuk penulis (hapus sebelum terbit)
-
-- **Perlu ditinjau bidan/dokter:** seluruh bab, terutama ukuran janin per minggu (diambil dari NHS, HSE Irlandia, Mayo Clinic, dan Utah Department of Health; tiap sumber sedikit berbeda), waktu mual (MSD Manual: mulai sekitar mg 5, terberat mg 9, hilang mg 16–18), tanda hiperemesis, tabel makanan yang dihindari (acuan NHS, belum ada padanan resmi Kemenkes yang ditemukan), batas kafein 200 mg (NHS; WHO memakai batas 300 mg), kalimat tentang sauna dan pijat perut, dan isi kotak tanda bahaya.
-- **Jadwal ANC trimester pertama:** ditulis "minimal 1 kali oleh dokter dengan USG" mengikuti pembagian 1-2-3 di Bab 4. Sesuaikan kalau Buku KIA terbaru memakai 2-1-3.
-- **Perlu ditinjau ustadz/ustadzah:** paragraf "Tentang ruh" di subbab 5.1 (hadis Ibnu Mas'ud, HR. Bukhari dan Muslim, dan perbedaan pendapat ulama tentang waktunya).
-- **Sesuai keputusan rencana:** tidak memakai gambar janin realistis; perbandingan memakai buah dan benda. Keguguran hanya dirujuk satu paragraf ke Lampiran.
-- **Kit:** bump journal per bulan (bonus), checklist tanda bahaya siap tempel, planner (jadwal kontrol, pertanyaan USG, catatan keluhan).
-- **Rujukan silang:** subbab 1.1, 3.2, 4.2, 4.4; Bab 8 (emosi, doa, mitos), Bab 9; Lampiran halaman keguguran.
-
-Sumber yang dibuka:
-
-- [Fetal development: the first trimester (Mayo Clinic)](https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/prenatal-care/art-20045302)
-- [12 weeks pregnant (NHS)](https://www.nhs.uk/conditions/pregnancy-and-baby/12-weeks-pregnant/)
-- [0 to 8 weeks pregnant (HSE Irlandia)](https://www.hse.ie/pregnancy-birth/baby-development-pregnancy-stages/stages/0-8-weeks/)
-- [Prenatal development (Utah Department of Health)](https://informedconsent.utah.gov/?p=1039)
-- [Embryo and fetal development in the first trimester (HealthLinkBC)](https://www.healthlinkbc.ca/living-well/family-planning-pregnancy-and-childbirth/pregnancy/your-first-trimester/embryo-and)
-- [Hiperemesis Gravidarum (MSD Manual, bahasa Indonesia)](https://www.msdmanuals.com/id/home/masalah-kesehatan-wanita/komplikasi-kehamilan/hiperemesis-gravidarum)
-- [Foods to avoid in pregnancy (NHS)](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/)
-- [Foods to avoid in pregnancy, kadar kafein (NI Direct)](https://nidirect.gov.uk/node/16373)

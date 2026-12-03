@@ -45,7 +45,7 @@ Perasaan-perasaan ini tidak membuatmu menjadi ibu yang buruk, dan bukan tanda ku
 
 ### Kapan perlu bantuan
 
-Masalah kesehatan jiwa saat hamil lebih umum dari yang banyak orang kira. Kemenkes mencatat prevalensinya sekitar 12,6 persen pada ibu hamil di Indonesia. Artinya, kalau kamu merasakannya, kamu jauh dari sendirian.
+Masalah kesehatan jiwa saat hamil lebih umum dari yang banyak orang kira. Kemenkes mencatat prevalensinya sekitar 12,6 persen pada ibu hamil di Indonesia. {{i: Angka ini dari Kemenkes (2026). Penelitian lain bisa menunjukkan angka yang sedikit berbeda.}} Artinya, kalau kamu merasakannya, kamu jauh dari sendirian.
 
 Segera ceritakan kepada bidan atau dokter kalau, selama lebih dari dua minggu, kamu:
 
@@ -292,7 +292,7 @@ Nasihat untuk ibu hamil juga begitu, Bun. Hampir semua nasihat itu datang dari r
 
 | Yang sering didengar | Faktanya |
 | --- | --- |
-| "Jangan makan nanas, nanti keguguran." | Belum ada bukti nanas yang dimakan dalam porsi wajar menyebabkan keguguran. Nikmati secukupnya, tidak perlu berlebihan |
+| "Jangan makan nanas, nanti keguguran." | Belum ada bukti nanas yang dimakan dalam porsi wajar menyebabkan keguguran. {{i: Penelitian tentang makanan seperti ini masih terbatas. Kalau kamu punya riwayat keguguran atau ragu, tanyakan dulu kepada bidan atau doktermu.}} Nikmati secukupnya, tidak perlu berlebihan |
 | "Jangan makan durian, panas untuk kandungan." | Belum ada bukti durian membahayakan kehamilan. Tapi durian tinggi gula dan kalori, jadi makan secukupnya, apalagi kalau berat badanmu naik cepat atau gula darahmu tinggi |
 | "Minum es bikin bayi besar." | Yang membuat berat badan bayi berlebihan adalah kelebihan gula dan kalori, bukan suhu minumannya. Air putih dingin tidak masalah. Yang perlu dibatasi adalah minuman manisnya |
 | "Daging kambing bikin darah tinggi." | Daging kambing yang dimasak matang boleh dimakan. Cukup jangan berlebihan karena lemaknya, dan perhatikan cara memasaknya |
@@ -351,27 +351,3 @@ Jawab dengan jujur. Pertanyaan bertanda (berdua) paling baik dijawab bersama sua
 8. Amalan atau tradisi apa di keluargaku yang ingin aku tanyakan dalilnya?
 9. Mitos apa yang paling sering aku dengar, dan bagaimana aku akan menanggapinya?
 10. (berdua) Apa satu kebiasaan ibadah yang ingin kita jalankan bersama selama sisa kehamilan ini?
-
----
-
-## Catatan untuk penulis (hapus sebelum terbit)
-
-- **Perlu ditinjau ustadz/ustadzah (sesuai rencana: subbab 8.2–8.5):** keringanan shalat (HR. Bukhari dari Imran bin Husain; hadis pahala orang sakit dan musafir), hukum rembesan dan beser, perbedaan pendapat tentang darah saat hamil (Syafi'i: bisa haid bila memenuhi syarat; sebagian ulama lain: bukan haid), dalil puasa (QS. Al-Baqarah 184; hadis Anas bin Malik Al-Ka'bi), tabel qadha dan fidyah mazhab Syafi'i, pendapat Maliki serta Ibnu Abbas dan Ibnu Umar, ukuran fidyah (1 mud ± 0,75 kg; perlu dicek karena sumber berbeda-beda), muntah tidak sengaja tidak membatalkan puasa, pernyataan bahwa belum ditemukan doa khusus kehamilan yang sahih, teks Arab QS. Al-Ahqaf 15 dan QS. Ibrahim 40, doa kemudahan (HR. Ibnu Hibban), bahasan surah Yusuf dan Maryam, serta paragraf tujuh bulanan.
-- **Perlu ditinjau bidan/dokter:** subbab 8.1 (prevalensi 12,6% dari Kemenkes, Mei 2026; jadwal skrining jiwa di K1, K5, dan KF3), bagian medis puasa, daftar kondisi tidak boleh berhubungan (NHS dan sumber lain), dan seluruh tabel mitos, terutama nanas, durian, dan es.
-- **Perlu ditinjau psikolog (opsional, sesuai rencana):** subbab 8.1, terutama daftar tanda dan paragraf krisis.
-- **Kotak tanda bahaya:** tidak dibuat karena bab ini bukan bab trimester; tanda bahaya puasa dan setelah berhubungan sudah ditulis di subbab masing-masing.
-- **Lampiran dan kartu doa:** tambahkan QS. Al-Ahqaf 15, QS. Ibrahim 40, dan doa kemudahan.
-- **Ebook Untuk Ayah:** bagian 3 dan 6 bisa merujuk subbab 8.1 (mengenali perubahan emosi istri) dan 8.4.
-- **Rujukan silang:** Bab 2, subbab 1.4, 3.5, 3.6, 5.3, 6.3, 6.4, 6.5, 7.1, 7.5; Bab 9; Bab 10 (nifas).
-
-Sumber yang dibuka:
-
-- [Hukum puasa bagi ibu hamil (NU Online)](https://www.nu.or.id/ramadhan/hukum-puasa-bagi-ibu-hamil-rc3hq)
-- [Perbandingan mazhab Maliki dan Syafi'i tentang puasa ibu hamil (UIN Antasari)](https://idr.uin-antasari.ac.id/30510/8/BAB%20V-1.pdf)
-- [Pendapat ulama tentang qadha dan fidyah ibu hamil (detik)](https://www.detik.com/jogja/berita/d-7257064/bagaimana-hukum-ibu-hamil-berpuasa-ini-penjelasannya)
-- [Puasa di trimester pertama, keterangan dokter POGI (Antara)](https://aceh.antaranews.com/berita/278469/wanita-hamil-trimester-pertama-boleh-puasa-asalkan-nutrisi-terjaga)
-- [Puasa saat hamil trimester 2 (HaiBunda, 2026)](https://www.haibunda.com/kehamilan/20260223111125-49-386808/panduan-puasa-saat-hamil-trimester-2-lengkap-menurut-islam-hingga-medis)
-- [Sex in pregnancy (NHS Wales)](https://111.wales.nhs.uk/livewell/pregnancy/HealthWellbeingSex/)
-- [Sex during pregnancy (HSE Irlandia)](https://www.hse.ie/pregnancy-birth/keeping-well/health-lifestyle/sex/)
-- [Kemenkes: peran bidan dalam kesehatan jiwa ibu (Antara, Mei 2026)](https://www.antaranews.com/berita/5566945/kemenkes-tiga-langkah-perkuat-peran-bidan-dalam-kesehatan-jiwa-ibu)
-- [Skrining kesehatan jiwa minimal setahun sekali (Kemenkes)](https://www.kemkes.go.id/id/skrining-kesehatan-jiwa-minimal-setahun-sekali)

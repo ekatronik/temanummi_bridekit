@@ -113,7 +113,7 @@ Yang membantu:
 - **Jadi tameng.** Bila keluarga atau tetangga memberi komentar yang menyakitkan tentang berat badan, bentuk perut, atau jenis kelamin bayi, kamu yang menengahi dengan sopan.
 - **Bantu tanpa diminta.** Mencuci piring, menjemur pakaian, mengangkat galon. Rasulullah ﷺ sendiri biasa membantu pekerjaan rumah keluarganya, sebagaimana diceritakan Aisyah (HR Bukhari).
 
-Ada kalanya sedih tidak lagi wajar. Sekitar 1 dari 8 ibu hamil di Indonesia mengalami masalah kesehatan jiwa. Perhatikan bila istrimu:
+Ada kalanya sedih tidak lagi wajar. Sekitar 1 dari 8 ibu hamil di Indonesia mengalami masalah kesehatan jiwa. {{i: Angka ini dari Kemenkes (2026). Penelitian lain bisa menunjukkan angka yang sedikit berbeda.}} Perhatikan bila istrimu:
 
 - sedih, cemas, atau kosong hampir setiap hari lebih dari dua minggu,
 - kehilangan minat pada hal yang biasanya ia sukai,
@@ -218,7 +218,7 @@ Cara ikut terlibat: setelah makan malam, ajak istrimu berbaring miring ke kiri, 
 | Tanda | Artinya | Yang kamu lakukan |
 | --- | --- | --- |
 | Kontraksi tidak teratur, hilang bila istirahat atau berganti posisi | Kemungkinan kontraksi latihan | Temani, catat, ikuti arahan bidan |
-| Kontraksi teratur, makin sering, makin lama, makin kuat (misalnya sekitar tiap 6 menit, masing-masing 30 detik atau lebih, selama 1 jam) | Kemungkinan persalinan dimulai | Hubungi bidan atau dokter, siapkan berangkat |
+| Kontraksi teratur, makin sering, makin lama, makin kuat (misalnya sekitar tiap 6 menit, masing-masing 30 detik atau lebih, selama 1 jam) {{i: Patokan berangkat bisa berbeda untuk setiap ibu, terutama kalau rumah jauh dari fasilitas kesehatan. Ikuti arahan bidan atau dokter kalian.}} | Kemungkinan persalinan dimulai | Hubungi bidan atau dokter, siapkan berangkat |
 | Keluar lendir bercampur darah | Leher rahim mulai membuka | Hubungi bidan atau dokter |
 | Keluar air ketuban (merembes atau mengalir) | Ketuban pecah | Berangkat sekarang, apa pun kontraksinya |
 | Perdarahan banyak, gerakan janin berkurang, atau tanda bahaya di Bagian 3 | Gawat darurat | Langsung ke IGD |
@@ -361,7 +361,7 @@ Kamu tidak harus menjadi ayah yang sempurna. Cukup menjadi ayah yang hadir: pula
 
 ### 6.2 Hubungan Suami Istri Setelah Si Kecil Hadir
 
-**Menurut fikih.** Selama istri masih mengeluarkan darah nifas, hubungan suami istri tidak diperbolehkan. Menurut mazhab Syafi'i, nifas paling lama 60 hari, dan kebanyakan berhenti sekitar 40 hari. Bila darah sudah berhenti sebelum itu dan istri sudah mandi wajib, hubungan boleh kembali secara fikih. Bila ragu tentang darah yang keluar, tanyakan kepada ustadzah.
+**Menurut fikih.** Selama istri masih mengeluarkan darah nifas, hubungan suami istri tidak diperbolehkan. Menurut mazhab Syafi'i, nifas paling lama 60 hari, dan kebanyakan berhenti sekitar 40 hari. {{i: Ulama punya rincian yang berbeda tentang batas nifas. Tanyakan kepada ustadzah bila ragu.}} Bila darah sudah berhenti sebelum itu dan istri sudah mandi wajib, hubungan boleh kembali secara fikih. Bila ragu tentang darah yang keluar, tanyakan kepada ustadzah.
 
 **Menurut kesehatan.** Halal secara fikih belum tentu siap secara tubuh. Luka di jalan lahir atau bekas operasi caesar butuh waktu pulih. Biasanya tenaga kesehatan menyarankan menunggu sampai pemeriksaan nifas terakhir (sekitar 6 minggu) dan sampai istri merasa siap. Bicarakan juga KB sebelumnya, karena kesuburan bisa kembali sebelum haid pertama datang.
 
@@ -420,15 +420,3 @@ Dengan sayang, **Ummi — Teman Ummi**
 9. Dokumen apa saja yang harus aku urus setelah si kecil lahir, dan kapan batas waktunya?
 10. Ayah seperti apa yang ingin diingat anakku kelak?
 11. Bagaimana kami tetap menjadi pasangan, bukan hanya orang tua, setelah si kecil hadir? **(berdua)**
-
-## Catatan untuk penulis (hapus sebelum terbit)
-
-- **Tanggal draf dan cek fakta:** 3 Desember 2026. Semua angka diambil dari fakta yang sudah dicek di ebook inti (lihat ringkasan proyek); belum ada pengecekan ulang khusus untuk ebook ini.
-- **Perlu ditinjau dokter kandungan atau bidan:** 1.1 (saran gaya hidup suami, termasuk soal suhu dan waktu pembentukan sperma ±2–3 bulan), 1.2, tabel 4.2 (batas kontraksi untuk berangkat), 4.5 (IMD dan waktu azan), 5.1 (tidur aman), kotak 5.3 (tanda bahaya nifas dan bayi; batas suhu bayi belum dicantumkan angka), 5.4 (durasi baby blues ±2 minggu, depresi pada ayah), 6.2 (anjuran menunggu ±6 minggu), 6.3 (penyebab keguguran dini).
-- **Perlu ditinjau ustadz atau ustadzah:** seluruh Bagian 6, 2.4 (puasa dan fidyah), 4.5 (azan), 5.6 (aqiqah), hadits Aisyah di 2.3 (HR Bukhari).
-- **Perlu dicek ulang:** persyaratan pendaftaran BPJS bayi; persyaratan akta per daerah; status integrasi layanan akta–KK–KIA dari faskes; aturan cuti ayah terbaru (tidak disebut angkanya, sengaja).
-- **Rujukan silang ke ebook inti:** Bab 2, 3, 5–7, 8, 9, 10, 11 (subbab 11.3, 11.4), Lampiran B, C, E. Pastikan nomor dan judul cocok setelah ebook inti final.
-- **Kotak "Hadiah Kecil untuk Suamimu" di Penutup ebook inti:** cocokkan dengan enam bagian ini (persiapan calon ayah, mendampingi istri hamil, tanda bahaya dan darurat, tanda persalinan dan tugas pendamping, menyambut si kecil, menjadi ayah dalam tuntunan Islam dan hubungan suami istri setelah si kecil hadir).
-- **Analogi baru (jangan diulang di produk lain):** penonton di tribun vs pelatih di pinggir lapangan · penjaga gawang · kru di pinggir lintasan balap · jadwal ronda untuk jaga malam · kunci rumah baru · Abi belajar sambil jalan, tangannya tidak lepas.
-- **Halaman planner yang bisa diturunkan:** checklist Tugas Ayah per bagian, stiker P4K siap isi, jadwal jaga malam, jadwal KF dan kunjungan bayi, checklist dokumen bayi.
-- **Sumber:** Buku KIA Kemenkes; Pedoman P4K Kemenkes; BPJS Kesehatan; Dukcapil (UU 24/2013, Permendagri 73/2022); NHS dan The Lullaby Trust (tidur aman); NU Online (fikih nifas, puasa, aqiqah); QS Al-Baqarah 233, QS Luqman 12–19, QS At-Tahrim 6; HR Bukhari, Muslim, Tirmidzi.

@@ -167,7 +167,7 @@ Pemeriksaan kehamilan disebut ANC (antenatal care). Kemenkes menetapkan ANC mini
 | Kedua | 2 kali | Bisa oleh bidan atau dokter |
 | Ketiga | 3 kali | Salah satunya diperiksa dokter dengan USG untuk merencanakan persalinan |
 
-Ini jumlah **minimal**, Bun. Bidan atau dokter bisa memintamu datang lebih sering, terutama menjelang persalinan atau kalau ada kondisi tertentu. Jadwal yang ditulis di buku KIA-mu adalah patokan yang paling tepat untukmu. Kamu mungkin juga menemukan sumber lain yang membagi jadwalnya sedikit berbeda. Tidak apa-apa, ikuti saja jadwal dari pemeriksamu.
+Ini jumlah **minimal**, Bun. Bidan atau dokter bisa memintamu datang lebih sering, terutama menjelang persalinan atau kalau ada kondisi tertentu. Jadwal yang ditulis di buku KIA-mu adalah patokan yang paling tepat untukmu. Kamu mungkin juga menemukan sumber lain yang membagi jadwalnya sedikit berbeda. Tidak apa-apa, ikuti saja jadwal dari pemeriksamu. {{i: Sebagian sumber membagi enam kunjungan menjadi 2-1-3 (dua kali di trimester pertama), sebagian lain 1-2-3 seperti tabel di atas. Jadwal di Buku KIA terbarumu dan arahan pemeriksamu adalah patokan yang paling tepat.}}
 
 ### Apa saja yang diperiksa di kunjungan pertama?
 
@@ -299,7 +299,7 @@ Tidak ada aturan baku tentang kapan harus mengabarkan, Bun. Ini keputusan kalian
 
 Allah memerintahkan kita menyebut-nyebut nikmat-Nya (QS. Ad-Duha ayat 11). Berbagi kabar bahagia dengan niat bersyukur adalah hal yang baik.
 
-Di sisi lain, ada hadis yang menganjurkan merahasiakan urusan yang sedang diusahakan, karena setiap pemilik nikmat bisa saja menjadi sasaran iri (HR. Thabrani). Banyak orang tua dulu juga memilih menunggu sampai kehamilan lebih kuat sebelum mengabarkan secara luas.
+Di sisi lain, ada hadis yang menganjurkan merahasiakan urusan yang sedang diusahakan, karena setiap pemilik nikmat bisa saja menjadi sasaran iri (HR. Thabrani). {{i: Ulama hadis berbeda pendapat tentang derajat hadis ini. Menjaga kabar sampai waktu yang tepat tetap boleh dilakukan sebagai bentuk kehati-hatian.}} Banyak orang tua dulu juga memilih menunggu sampai kehamilan lebih kuat sebelum mengabarkan secara luas.
 
 Jadi keduanya bisa dijalankan bersamaan: bersyukur kepada Allah sejak hari pertama, berbagi kepada orang terdekat lebih dulu, lalu mengabarkan lebih luas ketika kalian sudah merasa siap.
 
@@ -359,28 +359,3 @@ Jawab dengan jujur. Pertanyaan bertanda (berdua) paling baik dijawab bersama sua
 8. (berdua) Berapa perkiraan biaya yang perlu kita siapkan sendiri, dan berapa yang sudah terkumpul?
 9. (berdua) Kapan dan kepada siapa kita akan mengabarkan kehamilan ini?
 10. (berdua) Apa doa kita untuk si kecil hari ini?
-
----
-
-## Catatan untuk penulis (hapus sebelum terbit)
-
-- **Jadwal ANC:** dipakai pembagian 1-2-3 (1 kali TM1, 2 kali TM2, 3 kali TM3; USG dokter di K1 dan K5) sesuai dokumen regulasi Kemenkes yang ditemukan. Artikel lama Kemenkes (Keslan) dan sebagian media masih memakai 2-1-3. Kalimat di buku sengaja menyuruh pembaca mengikuti jadwal di buku KIA-nya. Minta bidan/dokter peninjau memastikan versi yang berlaku di Buku KIA terbaru sebelum Bab 5–7 ditulis.
-- **Batas trimester:** ebook memakai 1–13 / 14–27 / 28–40; regulasi ANC memakai 0–12 / >12–24 / >24 minggu. Samakan setelah dicek ke Buku KIA.
-- **Perlu ditinjau bidan/dokter:** seluruh subbab 4.1–4.4, terutama daftar pemeriksaan kunjungan pertama, batas LILA 23,5 cm, kalimat denyut jantung belum terlihat, dan tanda segera ke IGD.
-- **Perlu ditinjau ustadz/ustadzah:** subbab 4.6, yaitu QS. Ad-Duha 11 dan hadis merahasiakan urusan (HR. Thabrani; derajatnya diperselisihkan, sebagian ulama hadis menilainya sahih). Kalau peninjau menilai hadis ini terlalu lemah, ganti dengan anjuran umum menjaga diri dari 'ain.
-- **Dicek 3 Desember 2026:** BPJS menjamin ANC, persalinan normal, caesar dengan indikasi medis, dan bayi baru lahir dengan indikasi medis; bayi bisa didaftarkan sejak dalam kandungan; bayi baru lahir wajib didaftarkan paling lambat 28 hari (keterangan Dirut BPJS, Agustus 2026); Jampersal untuk yang tidak mampu. Cek ulang nomor Care Center BPJS (165) dan nama UU KIA 2024 beserta ketentuan cutinya sebelum terbit.
-- **Planner:** halaman HPHT/HPL/usia kehamilan, pertanyaan kunjungan pertama, tabel rencana biaya persalinan, catatan asuransi, catatan hak cuti. **Bonus:** kalkulator HPL (Google Sheets). **Template Canva:** pengumuman kehamilan dengan ruang HPL dan doa.
-- **Lampiran:** pertanyaan kontrol per trimester; kamus istilah (HPHT, HPL, UK, ANC, LILA, KEK, K1–K6, FKTP).
-- **Rujukan silang:** Surat dari Ummi (Pembuka), subbab 1.3, 3.2, Bab 5–7, Bab 9, Bab 10, subbab 11.4.
-
-Sumber yang dibuka:
-
-- [Regulasi ANC minimal 6 kali (Kemenkes BKPK)](https://regulasi.bkpk.kemkes.go.id/detail/f997e159-1de0-49ba-9e7c-c35d2a3bfb85/unduh)
-- [Pelayanan Antenatal Care (Kemenkes Keslan)](https://keslan.kemkes.go.id/view_artikel/1098/pelayanan-antenatal-care-)
-- [Pedoman pelayanan antenatal terpadu](https://smartlib.umri.ac.id/assets/uploads/files/3a5e1-pelayanan-antenatal-terpadu.pdf)
-- [Kemenkes: 6 kali ANC, 2 kali dokter dan USG](https://www.kemkes.go.id/eng/turunkan-angka-kematian-ibu-melalui-deteksi-dini-dengan-pemenuhan-usg-di-puskesmas)
-- [BPJS Kesehatan menjamin ANC di FKTP dan RS (Bisnis.com)](https://finansial.bisnis.com/read/20230303/215/1633816/ibu-ibu-pakai-bpjs-kesehatan-bisa-untuk-perawatan-cegah-bayi-stunting)
-- [Mendaftarkan bayi dalam kandungan (Bisnis.com)](https://finansial.bisnis.com/read/20230921/55/1697445/daftar-bpjs-kesehatan-untuk-ibu-hamil-agar-biaya-lahiran-ditanggung)
-- [Bayi wajib didaftarkan paling lambat 28 hari (iNews, Agustus 2026)](https://www.inews.id/playlists/catat-bayi-harus-didaftarkan-bpjs-kesehatan-paling-lambat-28-hari-setelah-lahir)
-- [Jampersal (detikHealth)](https://health.detik.com/berita-detikhealth/d-6338076/pakai-jampersal-ini-cara-cek-kehamilan-melahirkan-gratis-jika-tak-punya-bpjs)
-- [Cara memakai test pack (Halodoc)](https://www.halodoc.com/artikel/ini-cara-tepat-gunakan-test-pack-agar-hasil-akurat)

@@ -27,7 +27,7 @@ build.py               gabungkan semuanya → dist/index.html
 
 ## Status naskah
 
-Pembuka, Bab 1–11, Penutup, Lampiran, dan Minibook untuk Ayah (halaman sendiri di sidebar, tema warna Greige & Taupe) sudah masuk, dan Peta Perjalanan sudah final. Sebelum terbit: ubah `showEditorNotes` menjadi `false` di `src/config.js` dan isi `url` bonus di `content/bonus.js`.
+Pembuka, Bab 1–11, Penutup, Lampiran, dan Minibook untuk Ayah (halaman sendiri di sidebar, tema warna Greige & Taupe) sudah masuk, dan Peta Perjalanan sudah final. Sebelum terbit: isi `url` bonus di `content/bonus.js`.
 
 ## Menambah atau mengganti bab
 
@@ -53,11 +53,14 @@ Catatan: jangan mengganti `id` bab atau judul `###` yang sudah dipakai checklist
 - Di tabel, sel yang isinya persis "Bab N" menjadi tombol menuju bab itu (bila babnya sudah terbit).
 - Link markdown `[teks](https://…)` menjadi tautan.
 
-## Catatan editor
+## Ikon info (ⓘ), sumber, dan catatan penulis
 
-`## Catatan untuk penulis (hapus sebelum terbit)` tampil sebagai kotak kuning selama `showEditorNotes: true`.
-**Sebelum rilis, ubah `showEditorNotes: false` di `src/config.js`**: seluruh bagian catatan (dan garis `---` di atasnya)
-otomatis tidak tampil, tidak masuk pencarian, dan tidak perlu dihapus dari naskah.
+- Tulis `{{i: keterangan}}` tepat setelah kalimat di naskah untuk memunculkan ikon info. Pembaca mengklik ikon
+  untuk melihat keterangan (mis. "isi Buku KIA bisa berbeda antar edisi"). Ikon tidak ikut tercetak dan tidak masuk pencarian.
+- Sumber dan tautan rujukan dikumpulkan di **Lampiran F: Daftar Sumber dan Rujukan** (`content/lampiran.md`).
+- Catatan untuk penulis yang lama (daftar tinjauan, planner, rujukan silang) diarsipkan di `docs/catatan-penulis.md`
+  dan tidak ikut dibangun. Bagian `## Catatan untuk penulis` yang ditambahkan lagi di naskah hanya tampil bila
+  `showEditorNotes: true` di `src/config.js`.
 
 ## Profil, sapaan, dan hitungan kehamilan
 

@@ -83,15 +83,3 @@ Terima kasih sudah mengizinkan Ummi menemanimu sepanjang perjalanan ini, Bun. Sa
 Dengan sayang,
 
 **Ummi** *Teman Ummi*
-
----
-
-## Catatan untuk Penulis (hapus sebelum terbit)
-
-- **Isi kotak *Untuk Ayah*** ditulis dari titipan bab-bab sebelumnya (3.2, 3.4, 7.x, 8.1, 8.4, 9.2–9.3, 10.2, azan, 11.4). Sesuaikan lagi setelah ebook *Untuk Ayah* selesai ditulis, supaya daftar isinya sama.
-- **Cara memberikan ebook *Untuk Ayah*:** draf menyebut file ada "di folder yang sama". Ubah sesuai cara pengiriman produk yang sebenarnya (link unduhan, Google Drive, atau email).
-- **Daftar isi kit** di bagian "Teman Perjalanan Lainnya" perlu dicocokkan dengan isi kit final. Hapus item yang batal dibuat.
-- **Newborn Kit** disebut sebagai produk lanjutan. Kalau belum terbit saat Mom To Be Kit dijual, ubah kalimatnya menjadi "akan hadir" atau hapus.
-- **Ustadz/ustadzah:** cek teks Arab dan terjemahan QS. Al-Furqan: 74, dan kalimat "setiap lelah yang dijalani dengan ikhlas tercatat sebagai kebaikan".
-- **Healing119** (119 ekstensi 8) dicek 3 Des 2026. Cek ulang sebelum terbit.
-- Analogi Penutup: benih dan akar yang tumbuh tanpa terlihat, tunas muncul ke permukaan.

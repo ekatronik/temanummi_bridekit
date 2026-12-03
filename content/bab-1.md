@@ -101,7 +101,7 @@ Ada banyak metode kontrasepsi: kondom, pil KB, suntik, implan, spiral (IUD), ata
 Yang perlu kamu tahu sebelum memilih:
 
 - **Konsultasikan ke bidan atau dokter.** Mereka akan melihat riwayat kesehatanmu, siklus haidmu, dan rencana kalian.
-- **Tanyakan berapa lama kesuburan kembali setelah berhenti.** Pada beberapa metode, misalnya suntik KB, kesuburan bisa butuh waktu lebih lama untuk kembali normal. Ini penting kalau kalian berencana menunda hanya sebentar.
+- **Tanyakan berapa lama kesuburan kembali setelah berhenti.** Pada beberapa metode, misalnya suntik KB, kesuburan bisa butuh waktu lebih lama untuk kembali normal. {{i: Lamanya berbeda pada tiap orang dan tiap metode. Tanyakan perkiraannya kepada bidan atau dokter yang memberikan KB-mu.}} Ini penting kalau kalian berencana menunda hanya sebentar.
 - **Beberapa metode punya bahasan fikih tersendiri.** Misalnya soal siapa yang memasang spiral. Kalau ragu, tanyakan kepada ustadzah yang kamu percaya.
 - **Catat keputusan kalian di planner.** Tulis metode yang dipilih, tanggal mulai, dan kapan kalian ingin mengevaluasinya lagi.
 
@@ -118,7 +118,7 @@ Biaya punya anak juga begitu, Bun. Jangan menunggu dua garis baru mulai berhitun
 BPJS Kesehatan menanggung pemeriksaan kehamilan dan persalinan, baik normal maupun caesar yang punya indikasi medis. Layanan medisnya sama untuk semua kelas, yang berbeda adalah kamar rawat inapnya. Rincian cara memakainya saat hamil ada di subbab 4.5. Di sini, yang perlu kamu pastikan sekarang adalah kepesertaannya.
 
 - **Cek status kalian berdua.** Kalau suami bekerja, biasanya kamu bisa didaftarkan sebagai tanggungan lewat kantornya. Kalau mandiri, buka aplikasi Mobile JKN dan pastikan statusnya aktif.
-- **Jangan mendaftar mepet.** Untuk peserta mandiri ada masa tunggu 14 hari setelah iuran pertama dibayar, sesuai Perpres Nomor 82 Tahun 2018. Peserta mandiri juga wajib mendaftarkan seluruh anggota keluarga dalam satu Kartu Keluarga.
+- **Jangan mendaftar mepet.** Untuk peserta mandiri ada masa tunggu 14 hari setelah iuran pertama dibayar, sesuai Perpres Nomor 82 Tahun 2018. {{i: Aturan BPJS Kesehatan bisa berubah. Cek ketentuan terbaru di aplikasi Mobile JKN atau Care Center BPJS 165. Peralihan ke sistem kelas rawat inap standar (KRIS) juga bisa mengubah kelas dan iuran.}} Peserta mandiri juga wajib mendaftarkan seluruh anggota keluarga dalam satu Kartu Keluarga.
 - **Jangan sampai menunggak.** Kalau iuran pernah menunggak lalu diaktifkan lagi, ada denda layanan bila kamu dirawat inap dalam 45 hari setelahnya. Persalinan termasuk rawat inap. Besarnya 5 persen dari biaya rawat inap dikali jumlah bulan tertunggak, paling banyak 12 bulan dan Rp30 juta.
 - **Kalau KK baru dibuat setelah menikah**, perbarui data BPJS kalian supaya sesuai KK yang baru.
 
@@ -215,24 +215,3 @@ Jawab dengan jujur. Pertanyaan yang bertanda (berdua) paling baik dijawab bersam
 8. (berdua) Berapa yang bisa kita sisihkan setiap bulan untuk dana si kecil dan dana darurat?
 9. Siapa yang paling sering bertanya "sudah isi belum?", dan jawaban apa yang akan aku pakai mulai sekarang?
 10. (berdua) Apa satu hal tentang pasanganku di tahun pertama ini yang membuatku bersyukur?
-
----
-
-## Catatan untuk penulis (hapus sebelum terbit)
-
-- **Dicek 3 Desember 2026:** iuran BPJS mandiri, masa tunggu 14 hari, dan denda layanan 45 hari. Cek ulang sebelum terbit, karena peralihan ke KRIS bisa mengubah kelas dan iuran.
-- **Perlu ditinjau ustadz/ustadzah:** bahasan 'azl dan KB di subbab 1.2 (pendapat Imam An-Nawawi, fatwa MUI tentang kontrasepsi permanen, bahasan pemasangan spiral), serta hadis di subbab 1.1 (HR. Bukhari tentang Rasulullah membantu keluarganya, HR. Ahmad tentang menjahit baju).
-- **Perlu ditinjau bidan/dokter:** kalimat tentang kembalinya kesuburan setelah suntik KB di subbab 1.2.
-- **Planner:** bab ini merujuk tabel jadwal piket, halaman keputusan KB, anggaran bulanan, dan target tabungan.
-- **Rujukan silang:** subbab 4.5 (BPJS saat hamil), Bab 3 dan subbab 3.6, Bab 11 dan subbab 11.4.
-
-Sumber yang dibuka:
-
-- [Iuran BPJS Kesehatan November 2026 (Bisnis.com)](https://finansial.bisnis.com/read/20261105/215/2018580/segini-iuran-terbaru-bpjs-kesehatan-november-2026-untuk-kelas-123-dan-pbi)
-- [Status KRIS per Agustus 2026 (CNBC Indonesia)](https://cnbcindonesia.com/news/20260802092453-4-755779/pemerintah-hapus-kelas-1-2-3-bpjs-kesehatan-ini-iuran-per-2-agustus)
-- [Masa tunggu 14 hari dan denda layanan (Commoner Law, merujuk Perpres 82/2018)](https://commoner-law.com/indonesia/healthcare-rights/bpjs-kesehatan-kepesertaan)
-- [Denda layanan rawat inap, keterangan Humas BPJS (Jawa Pos)](https://www.jawapos.com/nasional/2606150332/wajib-tahu-ada-hal-yang-tidak-bisa-dijamin-bpjs-kesehatan)
-- [Biaya persalinan dengan dan tanpa BPJS (HaiBunda, 2026)](https://www.haibunda.com/kehamilan/20260224142541-49-387005/cara-agar-biaya-persalinan-ditanggung-dengan-bpjs-kesehatan)
-- [Vasektomi dan kontrasepsi dalam Islam (NU Online)](https://nu.or.id/ilmu-hadits/vasektomi-dan-kontrasepsi-dalam-islam-tinjauan-hadits-dan-sikap-ulama-4UeAI)
-- [Dasar hukum KB (NU Online)](https://nu.or.id/bahtsul-masail/dasar-hukum-kb-LCxME)
-- [Fatwa MUI tentang vasektomi (HaiBunda)](https://www.haibunda.com/kehamilan/20250505154319-49-366026/polemik-syarat-bansos-di-jawa-barat-mui-sebut-hukum-vasektomi-haram-apabila)

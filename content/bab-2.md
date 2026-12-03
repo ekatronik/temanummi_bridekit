@@ -117,7 +117,7 @@ Jadi saat haid, kalian tetap boleh tidur seranjang, berpelukan, dan bermesraan. 
 
 ### Saat nifas
 
-Nifas adalah darah yang keluar setelah melahirkan. Hukumnya sama seperti haid. Banyak ulama menyebut nifas umumnya paling lama 40 hari, walaupun ada pendapat lain. Dari sisi medis, tubuh juga butuh waktu untuk pulih. Biasanya bidan atau dokter akan memberi tahu kapan aman berhubungan lagi saat kontrol setelah melahirkan. Ini akan kita bahas di Bab 10.
+Nifas adalah darah yang keluar setelah melahirkan. Hukumnya sama seperti haid. Banyak ulama menyebut nifas umumnya paling lama 40 hari, walaupun ada pendapat lain. {{i: Ulama punya rincian yang berbeda tentang batas nifas. Dalam mazhab Syafi'i, nifas umumnya 40 hari dan paling lama 60 hari. Tanyakan kepada ustadzah bila darahmu keluar lebih lama atau kamu ragu.}} Dari sisi medis, tubuh juga butuh waktu untuk pulih. Biasanya bidan atau dokter akan memberi tahu kapan aman berhubungan lagi saat kontrol setelah melahirkan. Ini akan kita bahas di Bab 10.
 
 ### Melalui dubur
 
@@ -210,7 +210,7 @@ Kalau mengalami salah satu tanda di kolom kanan, periksakan ke bidan atau dokter
 
 ### Pemeriksaan yang perlu kamu tahu
 
-- **Skrining kanker leher rahim (serviks).** Kemenkes menargetkan perempuan usia 30 sampai 69 tahun menjalani skrining dengan tes DNA HPV. Kalau usiamu masih di bawah 30, tanyakan kepada bidan atau dokter kapan sebaiknya mulai, apalagi kalau ada keluhan.
+- **Skrining kanker leher rahim (serviks).** Kemenkes menargetkan perempuan usia 30 sampai 69 tahun menjalani skrining dengan tes DNA HPV. {{i: Program skrining dan vaksin HPV pemerintah bisa berubah dari tahun ke tahun. Tanyakan program yang berlaku di puskesmasmu.}} Kalau usiamu masih di bawah 30, tanyakan kepada bidan atau dokter kapan sebaiknya mulai, apalagi kalau ada keluhan.
 - **Vaksin HPV.** Program pemerintah menyasar anak usia sekolah. Untuk perempuan dewasa, menurut Kemenkes vaksinasi di usia 21 sampai 26 tahun dilakukan secara mandiri sesuai kebutuhan. Bicarakan dengan dokter, terutama sebelum hamil, karena dokter akan menentukan waktu yang tepat.
 - **Cek kesehatan sebelum hamil.** Di Bride Kit, kita sudah membahas cek kesehatan pranikah di Bab 4 Bride Kit. Pemeriksaan lanjutan sebelum hamil akan kita bahas di subbab 3.3.
 
@@ -246,20 +246,3 @@ Jawab dengan jujur. Pertanyaan bertanda (berdua) paling baik dijawab bersama sua
 8. Kebiasaan kebersihan organ intim apa yang perlu aku ubah setelah membaca subbab 2.5?
 9. Apakah ada keluhan di area intim yang selama ini aku tunda pemeriksaannya?
 10. (berdua) Apa satu hal yang ingin kita jaga bersama supaya hubungan ini tetap terasa aman dan menenangkan?
-
----
-
-## Catatan untuk penulis (hapus sebelum terbit)
-
-- **Seluruh bab perlu ditinjau ustadz/ustadzah** sesuai rencana. Yang paling perlu dicek: lafal niat mandi wajib (dimasukkan sebagai pilihan, mengikuti kebiasaan mazhab Syafi'i), pendapat tentang mengurai rambut saat mandi setelah haid dan nifas, batas nifas "umumnya paling lama 40 hari", nasihat Imam Al-Ghazali di subbab 2.4, dan penjelasan uzur menolak ajakan suami.
-- **Dalil yang dipakai:** HR. Muslim (pujian Aisyah untuk perempuan Anshar; sedekah dalam hubungan suami istri; wudhu di antara dua hubungan; larangan menyebar rahasia ranjang; wajib mandi saat dua kemaluan bertemu; Ummu Salamah dan kepangan rambut; "lakukan apa saja kecuali nikah"), HR. Bukhari dan Muslim (doa sebelum berhubungan; tidur junub setelah wudhu; tata cara mandi dari Aisyah dan Maimunah; kapas wangi setelah haid; Rasulullah membaca Al-Qur'an di pangkuan Aisyah; kafarat Ramadan; laknat malaikat), HR. Abu Dawud dan Ahmad (larangan dubur), HR. Tirmidzi (sebaik-baik kalian bagi keluarganya), QS. Al-Baqarah ayat 187, 197, 222, 223.
-- **Perlu ditinjau bidan/dokter:** subbab 2.5 (kebersihan, keputihan, tanda yang perlu diperiksa, skrining serviks, vaksin HPV) dan paragraf nyeri saat berhubungan di subbab 2.4.
-- **Dicek 3 Desember 2026:** target skrining Kemenkes untuk usia 30–69 tahun dan vaksinasi HPV mandiri untuk usia 21–26 tahun. Program bisa berubah, jadi cek ulang sebelum terbit.
-- **Lampiran:** masukkan doa sebelum berhubungan ke daftar teks doa. **Kit:** masukkan doa ini ke kartu doa.
-- **Rujukan silang:** Bab 3 (masa subur, ikhtiar tanpa kehilangan kemesraan), subbab 3.3, Bab 4 Bride Kit, Bab 8 (mitos), Bab 10 (nifas).
-
-Sumber yang dibuka:
-
-- [Kemenkes: Rencana Aksi Nasional Eliminasi Kanker Serviks](https://www.kemkes.go.id/id/kemenkes-bertekad-mempercepat-eliminasi-kanker-serviks)
-- [Kemenkes: Skrining DNA HPV terintegrasi (Januari 2026)](https://kemkes.go.id/id/wamenkes-tegaskan-komitmen-eliminasi-kanker-leher-rahim-2030-melalui-skrining-dna-hpv-terintegrasi)
-- [Ganti pembalut setiap 4 jam, saran dokter POGI (iNews)](https://www.inews.id/lifestyle/health/saat-menstruasi-berapa-kali-idealnya-harus-ganti-pembalut/all)

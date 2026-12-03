@@ -902,3 +902,26 @@ body[data-theme="ayah"] .sd-hit:hover, body[data-theme="ayah"] .sd-hit.on { back
 body[data-theme="ayah"] .jr-stage.now .jr-card, body[data-theme="ayah"] .doa { background: linear-gradient(160deg, #fff, #f3efeb); border-color: #e3d8d0; }
 body[data-theme="ayah"] .doa-arab, body[data-theme="ayah"] .prose .doa blockquote.doa-latin { color: #4f433c; }
 body[data-theme="ayah"] .refl-note, body[data-theme="ayah"] .self .cl-tag, body[data-theme="ayah"] .self .cl-count { color: #5d6e5a; }
+
+/* ---------- ikon info (ⓘ) & gelembung keterangan ---------- */
+.info-tip {
+  display: inline-grid; place-items: center; width: 18px; height: 18px; padding: 0; margin: 0 1px; vertical-align: 2px;
+  border-radius: 50%; border: 1.5px solid var(--rose); background: var(--paper, #fff); color: var(--rose-deep);
+  font: italic 700 11.5px/1 Georgia, "Times New Roman", serif; cursor: pointer; transition: background .15s, color .15s;
+}
+.info-tip:hover, .info-tip[aria-expanded="true"] { background: var(--rose); color: #fff; }
+.info-tip:focus-visible { outline: 3px solid rgba(122, 146, 131, .35); outline-offset: 2px; }
+/* area sentuh lebih besar di layar sentuh */
+@media (pointer: coarse) { .info-tip { position: relative; } .info-tip::after { content: ""; position: absolute; inset: -12px; } }
+#tip-pop {
+  position: absolute; z-index: 80; width: min(320px, calc(100vw - 16px)); padding: 12px 14px; border-radius: 14px;
+  background: var(--ink); color: #fff; font: 400 14px/1.55 var(--sans); box-shadow: 0 12px 32px rgba(40, 38, 30, .25);
+  animation: tipIn .14s ease-out;
+}
+#tip-pop .tip-head { display: block; font-size: 10.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; opacity: .7; margin-bottom: 3px; }
+#tip-pop::after { content: ""; position: absolute; left: calc(var(--arrow, 50%) - 7px); width: 14px; height: 14px; background: var(--ink); transform: rotate(45deg); }
+#tip-pop.above::after { bottom: -6px; }
+#tip-pop.below::after { top: -6px; }
+@keyframes tipIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { #tip-pop { animation: none; } }
+@media print { .info-tip, #tip-pop { display: none !important; } }
