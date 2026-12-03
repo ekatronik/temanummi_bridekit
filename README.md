@@ -1,0 +1,86 @@
+# Mom To Be Kit — Teman Ummi (e-course)
+
+Web e-course satu halaman dengan pola yang sama seperti Bride Kit: daftar bab di sidebar, tata letak majalah,
+checklist interaktif, Lembar Refleksi yang bisa diisi, progres belajar, pencarian, penanda, dan cetak checklist.
+Semua isian tersimpan di browser pengguna (localStorage), tanpa server dan tanpa login.
+
+## Pakai
+
+- Buka `dist/index.html` langsung di browser, atau unggah file itu ke hosting statis (Netlify, GitHub Pages, Vercel, cPanel).
+- File ini sudah mandiri: semua bab, CSS, dan JS ada di dalamnya.
+
+## Struktur
+
+```
+content/               naskah bab (.md), sumber isi
+content/bonus.js       daftar bonus (planner, lembar cetak, template Canva, kalkulator HPL, Untuk Ayah)
+content/tata-letak.js  ilustrasi per bab/subbab & kutipan pilihan (pull quote)
+content/peta.js        Peta Perjalanan 6 tahap (masih DRAF)
+content/images/        (opsional) gambar sendiri pengganti ilustrasi
+src/config.js          judul, sapaan, bagian buku, daftar bab, checklist, kotak tips/penting
+src/illustrations.js   ilustrasi SVG orisinal (termasuk motif kehamilan: testpack, bump, fruit, ultrasound, …)
+src/magazine.js        aturan tata letak majalah
+src/app.js             logika (parser markdown, penyimpanan, progres, profil, cetak)
+src/style.css          tampilan
+build.py               gabungkan semuanya → dist/index.html
+```
+
+## Status naskah
+
+Pembuka dan Bab 1–7 sudah masuk. Bab 8–11 tampil "Segera hadir".
+
+## Menambah bab (mis. Bab 8)
+
+1. Simpan naskahnya sebagai `content/bab-8.md` (format sama: `# Bab 8: Judul`, `*Bagian 3 — …*`, `## 8.1 …`, `### …`,
+   `## Pesan Ummi`, `## Lembar Refleksi`, lalu `## Catatan untuk penulis (hapus sebelum terbit)`).
+2. Di `src/config.js`, ganti `{ id: "bab-8", num: 8, comingSoon: true }` menjadi
+   `{ id: "bab-8", file: "bab-8.md", checklists: [ … ] }`.
+3. Tambahkan ilustrasi & kutipan di `content/tata-letak.js`.
+4. Jalankan `python3 build.py`.
+
+Catatan: jangan mengganti `id` bab atau judul `###` yang sudah dipakai checklist, karena centang pengguna disimpan berdasarkan id tersebut.
+
+## Aturan otomatis dari naskah
+
+- Daftar bernomor di bawah `## Lembar Refleksi` menjadi kolom isian.
+- Judul `###` yang tercantum di `checklists` → daftar pertamanya menjadi checklist.
+  `kind: "self"` = "Cek Diri" (tidak dihitung ke progres), `tone: "danger"` + `alert` = peringatan merah.
+- Judul `###` yang awalnya tercantum di `callouts.tip` / `callouts.warn` (`src/config.js`) → kotak **Tips Ummi** / **Penting**.
+- Kutipan `>` berisi `**teks Arab**`, `*transliterasi*`, `"terjemahan"` → **kartu doa** (teks Arab kanan-ke-kiri).
+  Tanpa baris Arab pun tetap menjadi kartu doa.
+- Bagian `## Kapan Harus Segera ke Bidan atau Dokter` dengan kutipan `>` berisi judul tebal + daftar → kotak **Tanda bahaya** merah.
+- Daftar setelah kalimat "Di bab ini…", "Isinya:", "akan kita obrolkan" → kartu "Dalam bab ini" yang tertaut ke tiap subbab.
+- Di tabel, sel yang isinya persis "Bab N" menjadi tombol menuju bab itu (bila babnya sudah terbit).
+- Link markdown `[teks](https://…)` menjadi tautan.
+
+## Catatan editor
+
+`## Catatan untuk penulis (hapus sebelum terbit)` tampil sebagai kotak kuning selama `showEditorNotes: true`.
+**Sebelum rilis, ubah `showEditorNotes: false` di `src/config.js`**: seluruh bagian catatan (dan garis `---` di atasnya)
+otomatis tidak tampil, tidak masuk pencarian, dan tidak perlu dihapus dari naskah.
+
+## Profil, sapaan, dan hitungan kehamilan
+
+- Sapaan pembaca diatur `honorific: "Bun"`. Bila nama panggilan diisi, setiap "Bun" di naskah tampil sebagai "Bun {nama}".
+- Profil berisi nama panggilan, tanggal lahir, **HPHT**, dan **HPL**.
+  - Mengisi HPHT otomatis mengisi HPL dengan rumus Naegele (subbab 4.2: tanggal + 7, bulan − 3, tahun + 1).
+  - HPL boleh diganti sendiri (mis. HPL dari USG dokter). Bila HPL ada, usia kehamilan dihitung dari HPL.
+  - Kartu profil menampilkan usia dan usia kehamilan (mis. "UK 10 mg 4 hr").
+- Bila belum hamil dan usia ≥ 35 tahun, profil menampilkan patokan waktu periksa dari subbab 3.4.
+
+## Peta Perjalanan (draf)
+
+Penanda `[embedded content: peta perjalanan …]` di Pembuka diganti komponen peta dari `content/peta.js`.
+Pembaca bisa mengisi HPHT/HPL langsung di peta; tahap yang sesuai usia kehamilan diberi tanda "Kamu di sini".
+Isi peta masih **draf**. Finalisasi setelah semua bab lengkap, lalu ubah `draft: false`.
+
+## Bonus & Template
+
+Diatur di `content/bonus.js`: tempel link di `url` (kosong = "Segera tersedia"), `chapter: "bab-4"` menampilkan bonus
+di akhir Bab 4, lalu `python3 build.py`.
+
+## Pindah perangkat (tanpa server)
+
+**Data Saya → Kirim ke perangkat lain** membuat link `…/index.html#lanjut=…` berisi centang, jawaban, penanda, profil,
+HPHT, dan HPL (dikompresi, di bagian `#` sehingga tidak terkirim ke server). Cadangan file `.json` juga tersedia.
+Data tersimpan dengan kunci `teman-ummi-momtobekit-v1`, terpisah dari Bride Kit.
