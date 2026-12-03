@@ -160,4 +160,26 @@ window.BOOK_LAYOUT = {
       "11.5": "Jalan setapak di depan masih panjang, dan kamu tidak perlu melewatinya sendirian.",
     },
   },
+  "penutup": {
+    hero: "plant", tone: "sage",
+    art: { "Menengok ke Belakang": "footprints", "Titipan dari Ummi": "envelope", "Teman Perjalanan Lainnya di Dalam Kit": "gift", "Doa untuk Keluarga Kecilmu": "moon" },
+    quotes: {
+      "0": "Ini halaman terakhir buku ini. Tapi untukmu, ini justru awal dari hari pertama sebagai ibu.",
+      "Menengok ke Belakang": "Buku ini memang dibuat untuk dibuka kembali kapan pun kamu butuh.",
+    },
+  },
+  "lampiran": {
+    hero: "book", tone: "cream",
+    art: {
+      "Lampiran A: Kamus Istilah Kehamilan": "book",
+      "Lampiran B: Pertanyaan untuk Dibawa Saat Kontrol": "clipboard",
+      "Lampiran C: Checklist Tanda Bahaya Lengkap": "heartbeat",
+      "Lampiran D: Kumpulan Doa": "lantern",
+      "Lampiran E: Ketika Kehamilan Tidak Berjalan Sesuai Harapan": "cloud",
+    },
+    quotes: {
+      "Lampiran B: Pertanyaan untuk Dibawa Saat Kontrol": "Tidak ada pertanyaan yang terlalu sepele.",
+      "Lampiran E: Ketika Kehamilan Tidak Berjalan Sesuai Harapan": "Sabar tidak berarti tidak boleh menangis.",
+    },
+  },
 };

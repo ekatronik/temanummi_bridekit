@@ -158,14 +158,6 @@ window.BOOK_BONUS = {
       url: "",
       chapter: "bab-11",
     },
-    {
-      id: "lampiran",
-      category: "Alat Bantu",
-      type: "pdf",
-      title: "Lampiran",
-      desc: "Kamus istilah dokter kandungan, daftar pertanyaan kontrol per trimester, checklist tanda bahaya, dan teks lengkap doa-doa.",
-      url: "",
-    },
 
     /* ---------- Bonus Lainnya ---------- */
     {

@@ -10,6 +10,8 @@
  *   `alert` = pesan yang muncul bila ada item yang dicentang; `tone: "danger"` = warna peringatan.
  * - callouts: awal judul ### yang isinya dijadikan kotak "Tips Ummi" (tip) atau "Penting" (warn).
  * Daftar di bawah judul "Lembar Refleksi" (##) otomatis menjadi kolom isian.
+ * Halaman tanpa nomor bab (Pembuka, Penutup, Lampiran) memakai `label`; `navLabel` = teks kecil di sidebar,
+ * `icon` = simbol di sidebar, `heroIcon` = simbol besar di pembuka halaman.
  */
 const DARURAT =
   "Jangan menunggu jadwal kontrol, Bun. Segera hubungi bidan atau dokter, atau langsung ke IGD terdekat, dan bawa buku KIA-mu.";
@@ -60,6 +62,7 @@ window.BOOK_CONFIG = {
       file: "pembuka.md",
       num: 0,
       label: "Pembuka", // dipakai menggantikan "Bab N"
+      navLabel: "Mulai di sini",
       navTitle: "Surat, cara membaca & peta",
       deck: "Surat dari Ummi, cara memakai ebook ini, dan peta perjalanan sampai hari lahir.",
       checklists: [],
@@ -186,6 +189,33 @@ window.BOOK_CONFIG = {
         { heading: "Menyiapkan rumah", hint: "Centang yang sudah beres." },
         { heading: "Tips praktis memilih", hint: "Centang yang sudah kalian lakukan saat memilih nama." },
         { heading: "Rencanakan dari sekarang:", hint: "Centang yang sudah kalian rencanakan." },
+      ],
+    },
+    {
+      id: "penutup",
+      file: "penutup.md",
+      label: "Penutup",
+      navTitle: "Halaman terakhir, hari pertama",
+      deck: "Menengok ke belakang, titipan dari Ummi, dan doa untuk keluarga kecilmu.",
+      checklists: [],
+    },
+    {
+      id: "lampiran",
+      file: "lampiran.md",
+      label: "Lampiran",
+      icon: "≡",
+      heroIcon: "A–E",
+      navTitle: "Kamus, pertanyaan kontrol, tanda bahaya, doa",
+      deck: "Laci perkakas: buka saat butuh, tidak perlu dibaca berurutan.",
+      checklists: [
+        { heading: "Trimester pertama (minggu 1–13)", hint: "Centang pertanyaan yang sudah terjawab saat kontrol." },
+        { heading: "Trimester kedua (minggu 14–27)", hint: "Centang pertanyaan yang sudah terjawab saat kontrol." },
+        { heading: "Trimester ketiga (minggu 28–40)", hint: "Centang pertanyaan yang sudah terjawab saat kontrol." },
+        { heading: "Setelah melahirkan (kunjungan nifas)", hint: "Centang pertanyaan yang sudah terjawab saat kunjungan nifas." },
+        { heading: "Selama hamil", kind: "self", tone: "danger", hint: "Cek diri: centang yang sedang kamu alami.", alert: DARURAT },
+        { heading: "Saat persalinan", kind: "self", tone: "danger", hint: "Cek diri: centang yang sedang terjadi.", alert: "Beri tahu bidan atau dokter sekarang juga, atau segera berangkat ke fasilitas kesehatan kalau masih di rumah." },
+        { heading: "Masa nifas (sampai 42 hari setelah melahirkan)", kind: "self", tone: "danger", hint: "Cek diri: centang yang sedang kamu alami.", alert: "Segera ke fasilitas kesehatan atau IGD terdekat, Bun, dan bawa buku KIA-mu. Kalau yang kamu rasakan adalah sedih atau putus asa yang berat, hubungi juga Healing119 Kemenkes di 119 ekstensi 8." },
+        { heading: "Bayi baru lahir", kind: "self", tone: "danger", hint: "Cek diri: centang yang kamu lihat pada si kecil.", alert: "Segera bawa si kecil ke fasilitas kesehatan, puskesmas, atau IGD rumah sakit. Jangan menunggu." },
       ],
     },
   ],

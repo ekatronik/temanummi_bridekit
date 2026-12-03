@@ -84,10 +84,13 @@
         }
 
         // tanda tangan surat: "Peluk hangat," + **Ummi** + *Teman Ummi*
-        if (b.type === "p" && /^Peluk hangat,?$/i.test(b.text.trim())) {
+        if (b.type === "p" && /^(Peluk hangat|Dengan sayang),?$/i.test(b.text.trim())) {
           let j = i + 1;
           const lines = [];
-          while (j < blocks.length && blocks[j].type === "p" && /^\*/.test(blocks[j].text) && lines.length < 2) lines.push(plain(blocks[j++].text));
+          while (j < blocks.length && blocks[j].type === "p" && /^\*/.test(blocks[j].text) && lines.length < 2) {
+            const one = blocks[j++].text.trim().match(/^\*\*([^*]+)\*\*\s+\*([^*]+)\*$/); // "**Ummi** *Teman Ummi*" dalam satu baris
+            if (one) lines.push(one[1], one[2]); else lines.push(plain(blocks[j - 1].text));
+          }
           out += `<div class="signature"><span class="sig-greet">${inline(b.text)}</span>${lines[0] ? `<span class="sig-name">${esc(lines[0])}</span>` : ""}${lines[1] ? `<span class="sig-role">${esc(lines[1])}</span>` : ""}</div>`;
           i = j - 1;
           continue;
@@ -116,6 +119,12 @@
               ${k0 ? `<p class="doa-arab" lang="ar" dir="rtl">${esc(plain(kids[0].text))}</p>` : ""}
               <blockquote class="doa-latin">${inline(lat.text.slice(1, -1))}</blockquote>
               <figcaption>${kids.slice(k0 + 1).map((x) => inline(x.text || "")).join(" ")}</figcaption></figure>`;
+            continue;
+          }
+          // kutipan berjudul "🎁 …" → kotak hadiah/bonus
+          if (kids[0] && kids[0].type === "p" && /^\*\*\s*🎁/u.test(kids[0].text)) {
+            out += `<aside class="callout tip gift"><span class="callout-tag">Bonus</span>
+              <h3>${inline(kids[0].text.replace(/^\*\*\s*🎁\s*/u, "").replace(/\*\*$/, ""))}</h3>${kids.slice(1).map((k) => (k.type === "p" && /^\*\*[^*]+\*\*$/.test(k.text.trim()) ? `<p class="alarm-title gift-title">${inline(plain(k.text))}</p>` : renderBlock(k))).join("")}</aside>`;
             continue;
           }
           // kutipan dengan judul tebal + daftar → kotak tanda bahaya
@@ -156,6 +165,19 @@
             i = j - 1;
             continue;
           }
+        }
+
+        // daftar isi lampiran: "**Lampiran A** — Judul"
+        if (ctx.intro && b.type === "ul" && b.items.length > 1 && b.items.every((t) => /^\*\*Lampiran [A-Z]\*\*/.test(t))) {
+          const secs = ctx.chapter.sections.filter((s) => /^Lampiran [A-Z]\b/.test(s.title));
+          out += `<nav class="toc-card"><span class="toc-label">Isi lampiran</span><ol>${b.items
+            .map((x) => {
+              const L = x.match(/^\*\*Lampiran ([A-Z])\*\*\s*[—-]\s*(.*)$/);
+              const sec = L && secs.find((s) => s.title.startsWith(`Lampiran ${L[1]}`));
+              return `<li>${sec ? `<a href="#${ctx.chapter.id}/${sec.id}">` : ""}<span class="toc-n">${L ? L[1] : "•"}</span><span>${inline(L ? L[2] : x)}</span>${sec ? "</a>" : ""}</li>`;
+            })
+            .join("")}</ol></nav>`;
+          continue;
         }
 
         // daftar "Di bab ini…" di pembuka

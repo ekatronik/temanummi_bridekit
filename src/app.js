@@ -154,7 +154,7 @@
     const { title, part, blocks } = parseBlocks(SOURCES[ch.file]);
     const tm = title.match(/^Bab\s+(\d+)\s*:\s*(.*)$/i);
     const num = tm ? parseInt(tm[1], 10) : ch.num ?? numFallback;
-    const name = tm ? tm[2] : title;
+    const name = tm ? tm[2] : ch.label ? title.replace(new RegExp(`^${ch.label}\\s*:\\s*`, "i"), "") : title;
 
     const clCfg = (ch.checklists || []).map((c) => (typeof c === "string" ? { heading: c } : c));
     const clByHeading = new Map(clCfg.map((c) => [c.heading, c]));
@@ -297,13 +297,13 @@
         const subs = active
           ? `<ul class="sub">${ch.sections
               .filter((s) => !s.intro)
-              .map((s) => `<li><a href="#${ch.id}/${s.id}" data-sec="${s.id}">${esc(s.title)}</a></li>`)
+              .map((s) => `<li><a href="#${ch.id}/${s.id}" data-sec="${s.id}">${esc(plain(s.title))}</a></li>`)
               .join("")}</ul>`
           : "";
         return `<li class="ch${active ? " active" : ""}${p.pct === 100 ? " complete" : ""}">
           <a class="ch-link" href="#${ch.id}">
-            <span class="ch-num">${p.pct === 100 ? "✓" : ch.label ? "✦" : ch.num}</span>
-            <span class="ch-text"><span class="ch-label">${ch.label ? "Mulai di sini" : chLabel(ch)}</span><span class="ch-title">${esc(ch.navTitle || ch.name)}</span>
+            <span class="ch-num">${p.pct === 100 ? "✓" : ch.label ? ch.icon || "✦" : ch.num}</span>
+            <span class="ch-text"><span class="ch-label">${ch.label ? ch.navLabel || ch.label : chLabel(ch)}</span><span class="ch-title">${esc(ch.navTitle || ch.name)}</span>
             <span class="ch-bar" aria-label="Progres ${p.pct}%"><span style="width:${p.pct}%"></span></span></span>
           </a>${subs}</li>`;
     }
@@ -328,7 +328,7 @@
     if (li) {
       li.querySelector(".ch-bar span").style.width = p.pct + "%";
       li.classList.toggle("complete", p.pct === 100);
-      li.querySelector(".ch-num").textContent = p.pct === 100 ? "✓" : ch.label ? "✦" : ch.num;
+      li.querySelector(".ch-num").textContent = p.pct === 100 ? "✓" : ch.label ? ch.icon || "✦" : ch.num;
     }
     const op = overallProgress();
     $("#overall-pct").textContent = op + "%";
@@ -437,7 +437,7 @@
           <span class="jr-dot" aria-hidden="true">${state === "past" ? "✓" : k + 1}</span>
           <div class="jr-card">
             <div class="jr-top"><span class="jr-when">${esc(s.when)}</span>${state === "now" ? `<span class="jr-here">Kamu di sini</span>` : ""}</div>
-            <h4>${esc(s.title)}</h4>
+            <h4>${esc(plain(s.title))}</h4>
             <ul>${(s.items || []).map((x) => `<li>${inline(x)}</li>`).join("")}</ul>
             ${chips ? `<div class="jr-chips"><span>Ditemani:</span>${chips}</div>` : ""}
           </div></li>`;
@@ -551,7 +551,7 @@
       <header class="ch-hero mag">
         <div class="hero-text">
         <div class="eyebrow">${partOf(ch) ? esc(partName(partOf(ch))) : ch.part ? esc(ch.part) : `${esc(CFG.title)} — ${esc(CFG.subtitle)}`}</div>
-        <div class="hero-num${ch.label ? " word" : ""}" aria-hidden="true">${ch.label ? "✦" : String(ch.num).padStart(2, "0")}</div>
+        <div class="hero-num${ch.label ? " word" : ""}" aria-hidden="true">${ch.label ? esc(ch.heroIcon || ch.icon || "✦") : String(ch.num).padStart(2, "0")}</div>
         <h1>${ch.label ? "" : `<span class="sr-only">${chLabel(ch)}: </span>`}${esc(ch.name)}</h1>
         ${ch.deck ? `<p class="hero-deck">${esc(ch.deck)}</p>` : ""}
         <div class="hero-meta">
@@ -1263,7 +1263,7 @@
           const t = plain(String(text)).replace(/\\([\[\]])/g, "$1").trim();
           if (t.length > 1) INDEX.push({ ch, sec: s.id, secTitle, kind, text: t, n: norm(t) });
         };
-        if (!s.intro) add("judul", s.title);
+        if (!s.intro) add("judul", plain(s.title));
         for (const b of s.blocks) {
           if (b.type === "h") add("judul", b.text);
           else if (b.type === "p") { if (!/embedded content/i.test(b.text)) add("teks", b.text); }

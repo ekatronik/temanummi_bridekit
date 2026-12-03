@@ -27,7 +27,7 @@ build.py               gabungkan semuanya → dist/index.html
 
 ## Status naskah
 
-Pembuka dan Bab 1–11 sudah masuk, dan Peta Perjalanan sudah final. Sebelum terbit: ubah `showEditorNotes` menjadi `false` di `src/config.js` dan isi `url` bonus di `content/bonus.js`.
+Pembuka, Bab 1–11, Penutup, dan Lampiran sudah masuk, dan Peta Perjalanan sudah final. Sebelum terbit: ubah `showEditorNotes` menjadi `false` di `src/config.js` dan isi `url` bonus di `content/bonus.js`.
 
 ## Menambah atau mengganti bab
 

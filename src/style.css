@@ -886,3 +886,6 @@ body.nav-open #mark-fab { display: none; }
 .pf-row .field { flex: 1 1 180px; }
 @media (max-width: 600px) { .doa-arab { font-size: 23px; } .sec.editor-sec { padding: 14px; } }
 .callout.alarm ul + .alarm-title { margin-top: 18px !important; }
+.callout.gift .gift-title { color: #7a5716; margin-top: 14px !important; }
+.hero-num.word { white-space: nowrap; }
+.callout.gift .callout-tag::before { content: "🎁"; }
