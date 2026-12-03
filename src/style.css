@@ -433,12 +433,12 @@ dialog h3 { font: 600 22px var(--serif); margin: 0 0 14px; }
 .sec.letter h2::before, .sec.reflection h2::before { content: none !important; }
 
 /* ---------- pull quote ---------- */
-.pq { margin: 34px 0; padding: 30px 26px 24px; text-align: center; position: relative; border-top: 2px solid var(--rose-soft); border-bottom: 2px solid var(--rose-soft); clear: both; }
+.pq { margin: 34px 0; padding: 40px 26px 24px; text-align: center; position: relative; border-top: 2px solid var(--rose-soft); border-bottom: 2px solid var(--rose-soft); clear: both; }
 .pq::before { content: "“"; position: absolute; top: -34px; left: 50%; transform: translateX(-50%); font: 600 72px/1 var(--serif); color: var(--rose); background: var(--bg); padding: 0 14px; }
 .pq p { margin: 0 !important; font: 500 clamp(21px, 2.6vw, 27px)/1.4 var(--serif); color: var(--rose-deep); letter-spacing: -.005em; }
 @media (min-width: 1100px) {
-  .pq.side { float: right; clear: right; width: 44%; margin: 8px -40px 18px 30px; padding: 22px 0 18px 22px; text-align: left; border: 0; border-left: 4px solid var(--rose); }
-  .pq.side::before { left: 14px; transform: none; top: -26px; font-size: 58px; }
+  .pq.side { float: right; clear: right; width: 44%; margin: 22px 0 18px 30px; padding: 30px 4px 18px 22px; text-align: left; border: 0; border-left: 4px solid var(--rose); }
+  .pq.side::before { left: 18px; transform: none; top: -22px; font-size: 58px; background: none; padding: 0; }
   .pq.side p { font-size: 21px; }
 }
 .prose .checklist, .prose .callout, .prose .table-wrap, .prose .feature-grid, .prose .term-grid, .prose .term-list,
