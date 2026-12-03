@@ -84,6 +84,12 @@
         }
 
         // tanda tangan surat: "Peluk hangat," + **Ummi** + *Teman Ummi*
+        // tanda tangan satu baris: "Dengan sayang, **Ummi — Teman Ummi**"
+        const sig1 = b.type === "p" && b.text.trim().match(/^(Peluk hangat|Dengan sayang),?\s+\*\*([^*]+?)\s+[—–-]\s+([^*]+)\*\*$/i);
+        if (sig1) {
+          out += `<div class="signature"><span class="sig-greet">${esc(sig1[1])},</span><span class="sig-name">${esc(sig1[2])}</span><span class="sig-role">${esc(sig1[3])}</span></div>`;
+          continue;
+        }
         if (b.type === "p" && /^(Peluk hangat|Dengan sayang),?$/i.test(b.text.trim())) {
           let j = i + 1;
           const lines = [];
@@ -124,11 +130,13 @@
           // kutipan berjudul "🎁 …" → kotak hadiah/bonus
           if (kids[0] && kids[0].type === "p" && /^\*\*\s*🎁/u.test(kids[0].text)) {
             out += `<aside class="callout tip gift"><span class="callout-tag">Bonus</span>
-              <h3>${inline(kids[0].text.replace(/^\*\*\s*🎁\s*/u, "").replace(/\*\*$/, ""))}</h3>${kids.slice(1).map((k) => (k.type === "p" && /^\*\*[^*]+\*\*$/.test(k.text.trim()) ? `<p class="alarm-title gift-title">${inline(plain(k.text))}</p>` : renderBlock(k))).join("")}</aside>`;
+              <h3>${inline(kids[0].text.replace(/^\*\*\s*🎁\s*/u, "").replace(/\*\*$/, ""))}</h3>${kids.slice(1).map((k) => (k.type === "p" && /^\*\*[^*]+\*\*$/.test(k.text.trim()) ? `<p class="alarm-title gift-title">${inline(plain(k.text))}</p>` : renderBlock(k))).join("")}${
+              (() => { const r = ((window.BOOK_BONUS || {}).items || []).find((x) => x.read); return r ? `<p><a class="btn small" href="#${r.read}">Baca ${r.title.replace(/[“”"]/g, "")} sekarang →</a></p>` : ""; })()
+            }</aside>`;
             continue;
           }
           // kutipan dengan judul tebal + daftar → kotak tanda bahaya
-          if (kids.some((x) => x.type === "ul" || x.type === "ol")) {
+          if (kids.some((x) => x.type === "ul" || x.type === "ol") || (kids[0] && kids[0].type === "p" && /^\*\*\s*kapan harus segera/i.test(kids[0].text))) {
             const head = kids[0].type === "p" && /^\*\*.+\*\*$/.test(kids[0].text) ? kids[0] : null;
             out += `<aside class="callout warn alarm"><span class="callout-tag">Tanda bahaya</span>
               ${head ? `<p class="alarm-title">${inline(plain(head.text).replace(/^\W*(Kotak Penting:\s*)?/u, ""))}</p>` : ""}${(head ? kids.slice(1) : kids).map((k, j, arr) => (k.type === "p" && /^\*\*[^*]+\*\*$/.test(k.text.trim()) && arr[j + 1] && arr[j + 1].type === "ul" ? `<p class="alarm-title">${inline(plain(k.text))}</p>` : renderBlock(k))).join("")}</aside>`;

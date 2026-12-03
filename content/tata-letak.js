@@ -182,4 +182,26 @@ window.BOOK_LAYOUT = {
       "Lampiran E: Ketika Kehamilan Tidak Berjalan Sesuai Harapan": "Sabar tidak berarti tidak boleh menangis.",
     },
   },
+  "untuk-ayah": {
+    hero: "keys", tone: "cream",
+    art: {
+      "Bagian 1: Sebelum Dua Garis — Persiapan Calon Ayah": "sneaker",
+      "Bagian 2: Sembilan Bulan di Sisinya — Mendampingi Istri Hamil": "bump",
+      "Bagian 3: Penjaga Gawang — Tanda Bahaya dan Saat Darurat": "shield",
+      "Bagian 4: Kru di Pinggir Lintasan — Tanda Persalinan dan Tugas Pendamping": "suitcase",
+      "Bagian 5: Empat Puluh Hari Pertama — Menyambut Si Kecil": "moon",
+      "Bagian 6: Menjadi Ayah dalam Tuntunan Islam": "lantern",
+      "Penutup: Kunci Rumah yang Baru": "keys",
+    },
+    quotes: {
+      "Pembuka: Surat dari Ummi untuk Para Suami": "Istrimu tidak butuh penonton. Ia butuh orang di pinggir lapangan.",
+      "Bagian 1: Sebelum Dua Garis — Persiapan Calon Ayah": "Satu kebiasaan yang benar-benar berubah lebih berarti daripada lima janji yang berhenti di minggu kedua.",
+      "Bagian 2: Sembilan Bulan di Sisinya — Mendampingi Istri Hamil": "Tapi kamu bisa membuat sembilan bulan itu terasa tidak dijalani sendirian.",
+      "Bagian 3: Penjaga Gawang — Tanda Bahaya dan Saat Darurat": "Bila ragu, berangkat.",
+      "Bagian 4: Kru di Pinggir Lintasan — Tanda Persalinan dan Tugas Pendamping": "Ia membutuhkan suami yang hadir.",
+      "Bagian 5: Empat Puluh Hari Pertama — Menyambut Si Kecil": "Rumah dengan bayi baru lahir juga butuh jadwal ronda.",
+      "Bagian 6: Menjadi Ayah dalam Tuntunan Islam": "Cukup menjadi ayah yang hadir",
+      "Penutup: Kunci Rumah yang Baru": "Yang Ummi ingat adalah tangannya yang tidak pernah lepas.",
+    },
+  },
 };

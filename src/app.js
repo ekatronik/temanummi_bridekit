@@ -8,7 +8,7 @@
   const SOURCES = window.BOOK_SOURCES || {};
   const BONUS = window.BOOK_BONUS || { items: [], categories: [] };
   const BONUS_ICONS = { canva: "🎨", video: "🎬", foto: "📸", pdf: "📄", link: "🔗", kupon: "🎟️" };
-  const isReady = (b) => !!(safeUrl(b.url) || (b.code && b.code.trim()));
+  const isReady = (b) => !!(safeUrl(b.url) || (b.code && b.code.trim()) || b.read);
   const BONUS_BTN = { canva: "Buka di Canva", video: "Lihat video", foto: "Lihat koleksi", pdf: "Unduh", link: "Buka" };
   const safeUrl = (u) => (u && !/^\s*(javascript|data|vbscript):/i.test(u) ? u.trim() : "");
   const bonusByPlaceholder = new Map(
@@ -114,6 +114,8 @@
           i++;
         }
         const inner = parseBlocks(parts.join("\n")).blocks;
+        // kutipan berisi daftar tugas (- [ ]) → dibuka jadi blok biasa supaya daftarnya bisa jadi checklist
+        if (inner.some((x) => x.task)) { inner.forEach((x) => blocks.push(x)); continue; }
         const text = inner.map((x) => (x.items ? x.items.join(" ") : x.text || "")).join(" ").trim();
         blocks.push({ type: "quote", text, children: inner });
         continue;
@@ -122,16 +124,17 @@
         const ordered = /^\d+\. /.test(t);
         const start = ordered ? parseInt(t, 10) : 1;
         const items = [];
+        let task = false;
         while (i < lines.length) {
           const l = lines[i].trim();
           const re = ordered ? /^\d+\. (.*)$/ : /^[-*] (.*)$/;
           const mm = l.match(re);
-          if (mm) { items.push(mm[1].replace(/^\[[ xX]\]\s+/, "")); i++; continue; }
+          if (mm) { if (/^\[[ xX]\]\s/.test(mm[1])) task = true; items.push(mm[1].replace(/^\[[ xX]\]\s+/, "")); i++; continue; }
           // baris lanjutan (indent) masuk item sebelumnya
           if (l && /^\s{2,}/.test(lines[i]) && items.length) { items[items.length - 1] += " " + l; i++; continue; }
           break;
         }
-        blocks.push({ type: ordered ? "ol" : "ul", start, items });
+        blocks.push({ type: ordered ? "ol" : "ul", start, items, task });
         continue;
       }
       const para = [];
@@ -154,7 +157,7 @@
     const { title, part, blocks } = parseBlocks(SOURCES[ch.file]);
     const tm = title.match(/^Bab\s+(\d+)\s*:\s*(.*)$/i);
     const num = tm ? parseInt(tm[1], 10) : ch.num ?? numFallback;
-    const name = tm ? tm[2] : ch.label ? title.replace(new RegExp(`^${ch.label}\\s*:\\s*`, "i"), "") : title;
+    const name = ch.name ? ch.name : tm ? tm[2] : ch.label ? title.replace(new RegExp(`^${ch.label}\\s*:\\s*`, "i"), "") : title;
 
     const clCfg = (ch.checklists || []).map((c) => (typeof c === "string" ? { heading: c } : c));
     const clByHeading = new Map(clCfg.map((c) => [c.heading, c]));
@@ -235,7 +238,7 @@
         }
       }
     }
-    return { ...ch, num, name, title, part, sections: cleaned, checklists, questions };
+    return { ...ch, num, name, title, part: part || ch.part, sections: cleaned, checklists, questions };
   }
 
   const chapters = CFG.chapters.map((c, idx) => buildChapter(c, idx + 1));
@@ -276,6 +279,7 @@
         const pt = partOf(ch);
         let head = "";
         if (pt && pt !== lastPart) head = `<li class="part-label" aria-hidden="true"><span>Bagian ${pt.n}</span>${esc(pt.title)}</li>`;
+        if (ch.sideHead) head = `<li class="part-label" aria-hidden="true"><span>${esc(ch.sideHead.kicker || "")}</span>${esc(ch.sideHead.title)}</li>`;
         lastPart = pt || lastPart;
         return head + chapterItem(ch);
       })
@@ -589,7 +593,7 @@
     const ch = b.chapter && readable.find((c) => c.id === b.chapter);
     const cover = safeUrl(b.cover)
       ? `<div class="bc-cover" style="background-image:url('${esc(safeUrl(b.cover)).replace(/'/g, "%27")}')"></div>`
-      : `<div class="bc-icon" aria-hidden="true">${BONUS_ICONS[b.type] || "🎁"}</div>`;
+      : `<div class="bc-icon" aria-hidden="true">${b.icon || BONUS_ICONS[b.type] || "🎁"}</div>`;
     return `<div class="bonus-card${ready ? "" : " soon"}${got ? " got" : ""}${b.type === "kupon" ? " coupon" : ""}" data-cat="${esc(b.category || "")}">
       ${cover}
       <div class="bc-body">
@@ -603,10 +607,12 @@
           : ""}
         ${b.note ? `<p class="bc-note">${esc(b.note)}</p>` : ""}
         <div class="bc-actions">
-          ${url
+          ${b.read
+            ? `<a class="btn small" href="#${esc(b.read)}">${esc(b.button || "Baca di sini")} →</a>`
+            : url
             ? `<a class="btn small" href="${esc(url)}" target="_blank" rel="noopener">${esc(b.button || BONUS_BTN[b.type] || "Buka")} ↗</a>`
             : ready ? "" : `<span class="btn small disabled" aria-disabled="true">Segera tersedia</span>`}
-          ${ready ? `<label class="got-toggle"><input type="checkbox" data-bonus="${esc(b.id)}" ${got ? "checked" : ""}> Sudah kuambil</label>` : ""}
+          ${ready && !b.read ? `<label class="got-toggle"><input type="checkbox" data-bonus="${esc(b.id)}" ${got ? "checked" : ""}> Sudah kuambil</label>` : ""}
         </div>
       </div></div>`;
   }
@@ -679,6 +685,7 @@
     if (chId === "bonus") {
       if (!current || current.id !== "bonus") {
         current = { id: "bonus", checklists: [], questions: [] };
+        document.body.dataset.theme = "";
         renderBonusPage();
         renderSidebar("bonus");
         updateFab();
@@ -692,6 +699,7 @@
     if (!ch) ch = readable.find((c) => c.id === store.data.last) || readable[0];
     if (current !== ch) {
       current = ch;
+      document.body.dataset.theme = ch.theme || "";
       renderChapter(ch);
       renderSidebar(ch.id);
       requestAnimationFrame(() => {

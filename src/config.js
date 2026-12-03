@@ -11,7 +11,8 @@
  * - callouts: awal judul ### yang isinya dijadikan kotak "Tips Ummi" (tip) atau "Penting" (warn).
  * Daftar di bawah judul "Lembar Refleksi" (##) otomatis menjadi kolom isian.
  * Halaman tanpa nomor bab (Pembuka, Penutup, Lampiran) memakai `label`; `navLabel` = teks kecil di sidebar,
- * `icon` = simbol di sidebar, `heroIcon` = simbol besar di pembuka halaman.
+ * `icon` = simbol di sidebar, `heroIcon` = simbol besar di pembuka halaman, `name` = judul pengganti,
+ * `sideHead` = label pemisah di sidebar, `theme` = tema warna khusus halaman itu.
  */
 const DARURAT =
   "Jangan menunggu jadwal kontrol, Bun. Segera hubungi bidan atau dokter, atau langsung ke IGD terdekat, dan bawa buku KIA-mu.";
@@ -216,6 +217,28 @@ window.BOOK_CONFIG = {
         { heading: "Saat persalinan", kind: "self", tone: "danger", hint: "Cek diri: centang yang sedang terjadi.", alert: "Beri tahu bidan atau dokter sekarang juga, atau segera berangkat ke fasilitas kesehatan kalau masih di rumah." },
         { heading: "Masa nifas (sampai 42 hari setelah melahirkan)", kind: "self", tone: "danger", hint: "Cek diri: centang yang sedang kamu alami.", alert: "Segera ke fasilitas kesehatan atau IGD terdekat, Bun, dan bawa buku KIA-mu. Kalau yang kamu rasakan adalah sedih atau putus asa yang berat, hubungi juga Healing119 Kemenkes di 119 ekstensi 8." },
         { heading: "Bayi baru lahir", kind: "self", tone: "danger", hint: "Cek diri: centang yang kamu lihat pada si kecil.", alert: "Segera bawa si kecil ke fasilitas kesehatan, puskesmas, atau IGD rumah sakit. Jangan menunggu." },
+      ],
+    },
+    {
+      id: "untuk-ayah",
+      file: "untuk-ayah.md",
+      label: "Untuk Ayah",
+      name: "Minibook untuk Ayah",
+      navLabel: "Untuk Ayah",
+      navTitle: "Minibook untuk Ayah",
+      icon: "✦",
+      heroIcon: "Yah",
+      part: "Bonus · Minibook untuk Ayah",
+      theme: "ayah", // palet Greige & Taupe (lihat style.css: body[data-theme="ayah"])
+      sideHead: { kicker: "Bonus", title: "Minibook untuk Ayah" },
+      deck: "Untuk suamimu: dari persiapan calon ayah, mendampingi kehamilan, hari persalinan, sampai empat puluh hari pertama.",
+      checklists: [
+        { heading: "Tugas Ayah — Bagian 1", hint: "Centang yang sudah Ayah kerjakan." },
+        { heading: "Tugas Ayah — Bagian 2", hint: "Centang yang sudah Ayah kerjakan." },
+        { heading: "Tugas Ayah — Bagian 3", hint: "Centang yang sudah Ayah kerjakan." },
+        { heading: "Tugas Ayah — Bagian 4", hint: "Centang yang sudah Ayah kerjakan." },
+        { heading: "Tugas Ayah — Bagian 5", hint: "Centang yang sudah Ayah kerjakan." },
+        { heading: "Tugas Ayah — Bagian 6", hint: "Centang yang sudah Ayah kerjakan." },
       ],
     },
   ],

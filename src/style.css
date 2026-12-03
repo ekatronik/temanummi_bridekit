@@ -889,3 +889,16 @@ body.nav-open #mark-fab { display: none; }
 .callout.gift .gift-title { color: #7a5716; margin-top: 14px !important; }
 .hero-num.word { white-space: nowrap; }
 .callout.gift .callout-tag::before { content: "🎁"; }
+
+/* ---------- Minibook "Untuk Ayah": palet C · Greige & Taupe ---------- */
+body[data-theme="ayah"] {
+  --bg: #f7f4f1; --ink: #373230; --ink-soft: #6e6661; --muted: #8e857f;
+  --rose: #9a8679; --rose-deep: #76645a; --rose-soft: #efe8e3; --blush: #f3efeb;
+  --sage: #8fa38c; --sage-soft: #e9efe7; --line: #e8e1dc;
+  --shadow: 0 1px 2px rgba(55, 50, 48, .05), 0 8px 24px rgba(55, 50, 48, .06);
+}
+body[data-theme="ayah"] .ch-hero { background: radial-gradient(120% 140% at 100% 0%, #efe8e3 0%, #fff 55%); }
+body[data-theme="ayah"] .sd-hit:hover, body[data-theme="ayah"] .sd-hit.on { background: #f5f0ec; border-color: #e3d8d0; }
+body[data-theme="ayah"] .jr-stage.now .jr-card, body[data-theme="ayah"] .doa { background: linear-gradient(160deg, #fff, #f3efeb); border-color: #e3d8d0; }
+body[data-theme="ayah"] .doa-arab, body[data-theme="ayah"] .prose .doa blockquote.doa-latin { color: #4f433c; }
+body[data-theme="ayah"] .refl-note, body[data-theme="ayah"] .self .cl-tag, body[data-theme="ayah"] .self .cl-count { color: #5d6e5a; }

@@ -164,9 +164,11 @@ window.BOOK_BONUS = {
       id: "untuk-ayah",
       category: "Bonus Lainnya",
       type: "pdf",
-      title: "Ebook Mini “Untuk Ayah”",
-      desc: "Khusus untuk suamimu: gaya hidup sebelum hamil, menemani kontrol, sampai menjadi pendamping persalinan.",
+      title: "Minibook “Untuk Ayah”",
+      desc: "Khusus untuk suamimu: persiapan calon ayah, mendampingi kehamilan, tanda bahaya, tugas pendamping persalinan, sampai empat puluh hari pertama.",
       url: "",
+      icon: "📖",
+      read: "untuk-ayah", // dibaca langsung di e-course (menu sidebar); isi `url` bila ingin juga ada versi PDF
     },
   ],
 };
