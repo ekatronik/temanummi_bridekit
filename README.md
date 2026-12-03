@@ -119,3 +119,11 @@ Bab 4 "Siap Sehat Berdua" disisipkan setelah Bab 3; bab lama 4–10 menjadi 5–
 - Data pengguna yang tersimpan dengan nomor lama (centang, jawaban, penanda, bab selesai) otomatis dipindah
   ke nomor baru saat web dibuka (`DATA_VERSION = 2` di `src/app.js`), termasuk dari link pindah perangkat & file cadangan lama.
 - Bila ada bab yang disisipkan lagi: geser file dari nomor terbesar, naikkan `DATA_VERSION`, dan tambahkan aturan di `migrateData`.
+
+## Kinerja
+
+Diukur dengan simulasi HP kelas menengah (CPU 4× lebih lambat): pengolahan naskah di browser hanya ~40 ms,
+jadi naskah tetap diolah di browser. Yang dioptimalkan adalah perhitungan tata letak:
+- Subbab di luar layar memakai `content-visibility: auto` (dihitung saat digulir mendekat).
+- Posisi baca untuk tombol "Tandai" dipantau dengan `IntersectionObserver`, bukan `getBoundingClientRect` berulang.
+- Kolom refleksi diukur sekaligus dalam satu frame; posisi sidebar dibaca setelah halaman tergambar.

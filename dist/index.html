@@ -876,6 +876,11 @@ body.nav-open #mark-fab { display: none; }
 }
 
 .jr-sub { font-size: 13.5px; color: var(--muted); margin: -10px 2px 16px; font-style: italic; }
+
+/* Kinerja: subbab yang belum terlihat tidak dihitung tata letaknya sampai digulir mendekat.
+   "auto" pada contain-intrinsic-size membuat browser mengingat tinggi aslinya setelah pernah tampil. */
+.prose > section.sec:not(:first-child) { content-visibility: auto; contain-intrinsic-size: auto 1600px; }
+@media print { .prose > section.sec { content-visibility: visible; } }
 </style>
 </head>
 <body>
@@ -3075,8 +3080,10 @@ window.BOOK_CONFIG = {
       current = ch;
       renderChapter(ch);
       renderSidebar(ch.id);
-      const side = $("#sidebar"), li = $("#chapter-nav .ch.active");
-      if (li) side.scrollTop = Math.max(0, li.offsetTop - 160);
+      requestAnimationFrame(() => {
+        const side = $("#sidebar"), li = $("#chapter-nav .ch.active");
+        if (li) side.scrollTop = Math.max(0, li.offsetTop - 160);
+      });
       store.data.last = ch.id;
       store.save();
       document.title = `${ch.label ? ch.name : `${chLabel(ch)}: ${ch.name}`} · ${CFG.title} — ${CFG.subtitle}`;
@@ -3110,7 +3117,7 @@ window.BOOK_CONFIG = {
     });
     document.querySelectorAll(".sub a").forEach((a) => a.classList.toggle("on", a.dataset.sec === active));
   }
-  function observeSections() { spy(); }
+  function observeSections() { requestAnimationFrame(spy); }
   window.addEventListener("scroll", () => {
     if (!spyQueued) { spyQueued = true; requestAnimationFrame(spy); }
   }, { passive: true });
@@ -3834,14 +3841,36 @@ window.BOOK_CONFIG = {
     });
     personalize($("#content"));
     helloCard();
+    watchMarkables();
     updateFab();
   }
+  // Paragraf yang sedang terlihat dipantau oleh IntersectionObserver (tanpa memaksa browser
+  // menghitung ulang tata letak). "Posisi baca" = paragraf terlihat pertama dalam urutan bab.
+  const visibleMarks = new Set(); // di "garis baca" (bagian atas layar)
+  const onScreenMarks = new Set(); // di mana pun pada layar (cadangan)
+  let markObserver = null, screenObserver = null;
+  function watchMarkables() {
+    [markObserver, screenObserver].forEach((o) => o && o.disconnect());
+    visibleMarks.clear();
+    onScreenMarks.clear();
+    if (!("IntersectionObserver" in window)) { markObserver = screenObserver = null; return; }
+    const top = (window.innerWidth <= 900 ? 72 : 16) + 32;
+    const track = (set) => (entries) => {
+      for (const e of entries) e.isIntersecting ? set.add(e.target) : set.delete(e.target);
+      updateFab();
+    };
+    markObserver = new IntersectionObserver(track(visibleMarks), { rootMargin: `-${top}px 0px -40% 0px` });
+    screenObserver = new IntersectionObserver(track(onScreenMarks), { rootMargin: `-${top}px 0px 0px 0px` });
+    markables.forEach((el) => { markObserver.observe(el); screenObserver.observe(el); });
+  }
   function currentMarkable() {
-    const top = (window.innerWidth <= 900 ? 72 : 16) + 8;
-    for (const el of markables) {
-      const r = el.getBoundingClientRect();
-      if (r.bottom > top + 24 && r.top < window.innerHeight * 0.6) return el;
+    if (!markObserver) {
+      // cadangan untuk browser lama
+      const top = (window.innerWidth <= 900 ? 72 : 16) + 8;
+      return markables.find((el) => { const r = el.getBoundingClientRect(); return r.bottom > top + 24 && r.top < window.innerHeight * 0.6; }) || null;
     }
+    for (const el of markables) if (visibleMarks.has(el)) return el;
+    for (const el of markables) if (onScreenMarks.has(el)) return el;
     return null;
   }
   const fab = $("#mark-fab");
@@ -3855,12 +3884,7 @@ window.BOOK_CONFIG = {
     fab.querySelector(".mf-text").textContent = on ? "Ditandai" : "Tandai";
     fab.setAttribute("aria-label", on ? "Hapus penanda di posisi ini" : "Tandai posisi ini");
   }
-  let fabQueued = false;
-  window.addEventListener("scroll", () => {
-    if (fabQueued) return;
-    fabQueued = true;
-    requestAnimationFrame(() => { fabQueued = false; updateFab(); });
-  }, { passive: true });
+  window.addEventListener("scroll", () => { if (!markObserver) updateFab(); }, { passive: true });
   function sectionOf(el) {
     const sec = el.closest("section.sec");
     const s = sec && current.sections.find((x) => x.id === sec.id);
@@ -3978,7 +4002,20 @@ window.BOOK_CONFIG = {
     route();
   });
   // auto-grow textarea yang sudah berisi
-  const growAll = () => document.querySelectorAll("textarea[data-answer]").forEach(autoGrow);
+  // Ukur semua kolom refleksi sekaligus: satu kali hitung tata letak, bukan sekali per kolom.
+  // Kolom kosong tidak perlu diukur (tinggi bawaan dari CSS sudah cukup).
+  let growQueued = false;
+  const growAll = () => {
+    if (growQueued) return;
+    growQueued = true;
+    requestAnimationFrame(() => {
+      growQueued = false;
+      const tas = [...document.querySelectorAll("textarea[data-answer]")].filter((x) => x.value);
+      tas.forEach((x) => (x.style.height = "auto"));
+      const hs = tas.map((x) => x.scrollHeight);
+      tas.forEach((x, i) => (x.style.height = hs[i] + 2 + "px"));
+    });
+  };
   new MutationObserver(growAll).observe($("#content"), { childList: true });
   growAll();
 })();
