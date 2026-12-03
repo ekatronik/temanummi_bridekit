@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f3ed">
+<title>Mom To Be Kit — Teman Ummi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Noto+Serif:ital,wght@1,400;1,500&family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!--STYLE-->
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar" aria-label="Daftar bab">
+    <button id="nav-close" aria-label="Tutup daftar bab">✕</button>
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">❀</div>
+      <div>
+        <div class="brand-title" id="brand-title"></div>
+        <div class="brand-sub" id="brand-sub"></div>
+      </div>
+    </div>
+    <p class="brand-tag" id="brand-tag"></p>
+
+    <button class="profile-chip" data-open-profile>
+      <span class="pc-avatar" id="pc-avatar" aria-hidden="true">👤</span>
+      <span class="pc-text"><span class="pc-name" id="pc-name">Isi profilmu</span><span class="pc-sub" id="pc-sub">Supaya Ummi bisa menyapamu dengan nama</span></span>
+      <span class="pc-edit" aria-hidden="true">✎</span>
+    </button>
+
+    <div class="side-tools">
+      <button class="search-trigger" data-open-search>
+        <span aria-hidden="true">🔍</span><span class="st-text">Cari di ebook…</span><kbd>/</kbd>
+      </button>
+      <button class="marks-trigger" data-open-marks aria-label="Penanda saya">
+        <span aria-hidden="true">🔖</span><span class="st-text">Penanda</span><b class="marks-count" data-marks-count>0</b>
+      </button>
+    </div>
+
+    <div class="overall">
+      <div class="overall-row"><span>Progres belajarmu</span><b id="overall-pct">0%</b></div>
+      <div class="bar"><span id="overall-bar"></span></div>
+    </div>
+
+
+    <ol id="chapter-nav"></ol>
+
+    <a id="bonus-nav" href="#bonus">
+      <span class="bn-icon" aria-hidden="true">🎁</span>
+      <span class="bn-text"><span class="bn-title">Bonus &amp; Template</span><span class="bn-sub" id="bonus-count"></span></span>
+      <span class="bn-arrow" aria-hidden="true">›</span>
+    </a>
+
+    <div class="side-actions">
+      <button class="btn" id="print-btn">🖨 Cetak Checklist</button>
+      <button class="btn ghost" id="data-btn">Data Saya</button>
+    </div>
+    <p class="save-state" id="save-state">Tersimpan di browser ✓</p>
+    <button type="button" class="side-disclaimer" data-open-disclaimer>ⓘ Disclaimer · <span data-version></span></button>
+  </aside>
+  <div id="scrim"></div>
+
+  <main>
+    <div class="topbar">
+      <button id="menu-btn" aria-label="Buka daftar bab">☰ <span>Daftar Bab</span></button>
+      <span class="top-tools">
+        <button class="icon-btn" data-open-search aria-label="Cari di ebook">🔍</button>
+        <button class="icon-btn" data-open-marks aria-label="Penanda saya">🔖<b class="marks-dot" data-marks-count hidden></b></button>
+        <a id="bonus-top" href="#bonus">🎁 Bonus</a>
+      </span>
+      <span id="read-progress" aria-hidden="true"></span>
+    </div>
+    <div id="content"></div>
+    <footer class="foot">
+      <span>Mom To Be Kit — Teman Ummi · <span data-version></span> · <button type="button" class="linkish" data-open-disclaimer>Disclaimer</button></span>
+      <span>Jawaban dan centangmu hanya tersimpan di browser perangkat ini.</span>
+    </footer>
+  </main>
+</div>
+
+<dialog id="disclaimer-dialog" aria-labelledby="dc-title">
+  <span class="dc-kicker">Disclaimer</span>
+  <h3 id="dc-title" tabindex="-1" autofocus>Sebelum mulai membaca, Bun</h3>
+  <p><b>Ummi bukan dokter, bidan, psikolog, atau ustadzah.</b> Ummi adalah seorang ibu yang ingin menemanimu, dan isi ebook ini berasal dari dua hal:</p>
+  <ul class="dc-list">
+    <li><span aria-hidden="true">📚</span><span><b>Referensi yang bisa dipercaya</b>, seperti Buku KIA, Kementerian Kesehatan, BPJS Kesehatan, layanan kesehatan resmi negara lain, dan kajian para ulama. Daftar lengkapnya ada di <a href="#lampiran/lampiran-f-daftar-sumber-dan-rujukan" data-close-disclaimer>Lampiran F</a>.</span></li>
+    <li><span aria-hidden="true">🤍</span><span><b>Pengalaman pribadi Ummi</b> menjalani pernikahan, kehamilan, dan persalinan.</span></li>
+  </ul>
+  <p>Karena itu, mohon pegang beberapa hal ini:</p>
+  <ul class="dc-list small">
+    <li><span aria-hidden="true">✓</span><span><b>Ebook ini teman belajar, bukan pengganti pemeriksaan.</b> Keputusan tentang kesehatanmu dan si kecil tetap diambil bersama bidan atau dokter yang memeriksamu.</span></li>
+    <li><span aria-hidden="true">✓</span><span><b>Setiap kehamilan berbeda.</b> Kalau arahan bidan atau doktermu berbeda dengan isi ebook ini, ikuti arahan mereka.</span></li>
+    <li><span aria-hidden="true">✓</span><span><b>Dalam urusan fikih, ulama bisa berbeda pendapat.</b> Kalau ragu, tanyakan kepada ustadz atau ustadzah yang kamu percaya.</span></li>
+    <li><span aria-hidden="true">✓</span><span><b>Informasi bisa berubah</b>, misalnya aturan BPJS atau isi Buku KIA edisi baru. Ikon <span class="info-tip demo" aria-hidden="true">i</span> di beberapa bagian menandai hal yang sebaiknya kamu cek ulang.</span></li>
+  </ul>
+  <p class="dc-alert"><b>Dalam keadaan darurat, jangan membuka ebook dulu.</b> Segera ke IGD terdekat atau hubungi 119.</p>
+  <p class="dc-meta">Penulis dan Teman Ummi tidak bertanggung jawab atas keputusan kesehatan yang diambil tanpa berkonsultasi dengan tenaga kesehatan. · <span data-version></span>, diperbarui <span data-updated></span>.</p>
+  <div class="dlg-actions">
+    <button class="btn" id="dc-ok">Saya mengerti</button>
+  </div>
+</dialog>
+
+<dialog id="print-dialog">
+  <h3>Cetak Checklist</h3>
+  <label class="field">Bab
+    <select id="pr-scope"></select>
+  </label>
+  <label class="opt"><input type="checkbox" id="pr-answers"> Sertakan jawaban Lembar Refleksi</label>
+  <label class="opt"><input type="checkbox" id="pr-self" checked> Sertakan “Cek Diri”</label>
+  <p class="muted">Tip: pilih “Simpan sebagai PDF” di jendela cetak kalau ingin menyimpan filenya.</p>
+  <div class="dlg-actions">
+    <button class="btn ghost" data-close>Batal</button>
+    <button class="btn" id="pr-go">Cetak</button>
+  </div>
+</dialog>
+
+<dialog id="data-dialog">
+  <h3>Data Saya</h3>
+  <p class="muted">Centang dan jawabanmu tersimpan <b>di browser perangkat ini</b>. Supaya bisa dilanjutkan di HP/laptop lain, kirim datanya lewat link di bawah.</p>
+  <p class="data-summary" id="data-summary"></p>
+
+  <section class="data-block">
+    <h4>📲 Lanjutkan di perangkat lain</h4>
+    <ol class="steps">
+      <li>Ketuk <b>Kirim ke perangkat lain</b>, lalu kirim link ke dirimu sendiri (mis. WhatsApp “Chat dengan diri sendiri” atau email).</li>
+      <li>Di perangkat lain, buka link itu <b>di browser utama</b> (Chrome/Safari).</li>
+      <li>Pilih <b>Gabungkan</b> atau <b>Ganti</b>. Selesai, kamu bisa lanjut mengisi.</li>
+    </ol>
+    <button class="btn" id="share-btn">Kirim ke perangkat lain</button>
+    <div id="share-out" hidden>
+      <label class="field">Link lanjutanmu
+        <textarea id="share-link" readonly rows="3"></textarea>
+      </label>
+      <button class="btn ghost small" id="copy-link">Salin link</button>
+      <p class="muted small-note" id="share-note"></p>
+    </div>
+    <p class="muted small-note">🔒 Link ini berisi jawabanmu. Kirim hanya ke dirimu sendiri, ya.</p>
+  </section>
+
+  <section class="data-block">
+    <h4>📥 Terima dari perangkat lain</h4>
+    <p class="muted">Kalau link terbuka di dalam aplikasi (mis. WhatsApp) dan bukan di browser, salin linknya lalu tempel di sini dari browser utamamu.</p>
+    <textarea id="paste-link" rows="2" placeholder="Tempel link lanjutan di sini"></textarea>
+    <button class="btn ghost" id="paste-go">Ambil data</button>
+  </section>
+
+  <details class="data-more">
+    <summary>Cadangan file &amp; lainnya</summary>
+    <div class="data-actions">
+      <button class="btn ghost" id="export-btn">⬇ Unduh file cadangan</button>
+      <label class="btn ghost file-btn">⬆ Pulihkan dari file cadangan<input type="file" id="import-file" accept="application/json,.json" hidden></label>
+      <button class="btn danger" id="reset-btn">Hapus semua data di perangkat ini</button>
+    </div>
+  </details>
+  <div class="dlg-actions"><button class="btn ghost" data-close>Tutup</button></div>
+</dialog>
+
+<dialog id="import-dialog">
+  <h3>Lanjutkan dari perangkat lain?</h3>
+  <p class="data-summary" id="import-info"></p>
+  <p class="muted" id="import-local"></p>
+  <div class="data-actions">
+    <button class="btn" id="imp-merge">Gabungkan dengan data di sini</button>
+    <button class="btn ghost" id="imp-replace">Ganti semua data di sini</button>
+    <button class="btn ghost" data-close>Batal</button>
+  </div>
+  <p class="muted small-note" id="import-help"></p>
+</dialog>
+
+<button id="mark-fab" aria-label="Tandai posisi ini" hidden>
+  <span class="mf-icon" aria-hidden="true">🔖</span><span class="mf-text">Tandai</span>
+</button>
+
+<dialog id="search-dialog" aria-label="Cari di ebook">
+  <div class="sd-head">
+    <span class="sd-icon" aria-hidden="true">🔍</span>
+    <input type="search" id="search-input" placeholder="Cari kata, mis. HPL, mual, buku KIA…" autocomplete="off" enterkeyhint="search">
+    <button class="sd-close" data-close aria-label="Tutup pencarian">✕</button>
+  </div>
+  <div class="sd-body" id="search-results" role="listbox"></div>
+</dialog>
+
+<dialog id="profile-dialog" aria-label="Profil saya">
+  <h3>Profil Saya</h3>
+  <p class="muted">Supaya Ummi bisa menyapamu dengan namamu. Semua isian hanya tersimpan di perangkat ini.</p>
+  <label class="field">Nama panggilan
+    <input type="text" id="pf-nick" maxlength="24" placeholder="mis. Eka" autocomplete="given-name" enterkeyhint="next">
+  </label>
+  <p class="pf-hint" id="pf-nick-hint"></p>
+  <label class="field">Tanggal lahir
+    <input type="date" id="pf-birth">
+  </label>
+  <p class="pf-hint" id="pf-birth-hint"></p>
+  <div class="pf-row">
+    <label class="field">HPHT <small>hari pertama haid terakhir</small>
+      <input type="date" id="pf-hpht">
+    </label>
+    <label class="field">HPL <small>hari perkiraan lahir</small>
+      <input type="date" id="pf-hpl">
+    </label>
+  </div>
+  <p class="pf-hint" id="pf-hpht-hint"></p>
+  <p class="pf-hint" id="pf-hpl-hint"></p>
+  <div class="dlg-actions pf-actions">
+    <button class="btn ghost danger-text" id="pf-clear" type="button">Kosongkan</button>
+    <span class="pf-spacer"></span>
+    <button class="btn ghost" data-close type="button">Batal</button>
+    <button class="btn" id="pf-save" type="button">Simpan</button>
+  </div>
+</dialog>
+
+<dialog id="marks-dialog" aria-label="Penanda saya">
+  <h3>🔖 Penanda Saya</h3>
+  <div id="marks-list"></div>
+  <div class="dlg-actions"><button class="btn ghost" data-close>Tutup</button></div>
+</dialog>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="print-area"></div>
+
+<!--SCRIPTS-->
+</body>
+</html>
