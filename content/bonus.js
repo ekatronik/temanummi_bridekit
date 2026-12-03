@@ -63,7 +63,7 @@ window.BOOK_BONUS = {
       title: "Checklist Tanda Bahaya (Tempel di Kulkas)",
       desc: "Versi ringkas tanda bahaya kehamilan, supaya kamu dan keluarga tahu kapan harus segera ke fasilitas kesehatan.",
       url: "",
-      chapter: "bab-5",
+      chapter: "bab-9",
     },
     {
       id: "kartu-doa",
@@ -148,6 +148,15 @@ window.BOOK_BONUS = {
       url: "",
       chapter: "bab-4",
       button: "Buka kalkulator",
+    },
+    {
+      id: "nama-bayi",
+      category: "Alat Bantu",
+      type: "pdf",
+      title: "Daftar Nama Bayi Islami & Maknanya",
+      desc: "Titik awal mencari nama si kecil, lengkap dengan makna. Cek ulang maknanya ke ustadz atau ustadzah sebelum memutuskan.",
+      url: "",
+      chapter: "bab-11",
     },
     {
       id: "lampiran",

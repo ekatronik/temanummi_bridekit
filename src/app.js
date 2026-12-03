@@ -126,7 +126,7 @@
           const l = lines[i].trim();
           const re = ordered ? /^\d+\. (.*)$/ : /^[-*] (.*)$/;
           const mm = l.match(re);
-          if (mm) { items.push(mm[1]); i++; continue; }
+          if (mm) { items.push(mm[1].replace(/^\[[ xX]\]\s+/, "")); i++; continue; }
           // baris lanjutan (indent) masuk item sebelumnya
           if (l && /^\s{2,}/.test(lines[i]) && items.length) { items[items.length - 1] += " " + l; i++; continue; }
           break;

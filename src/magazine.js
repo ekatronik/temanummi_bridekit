@@ -122,7 +122,7 @@
           if (kids.some((x) => x.type === "ul" || x.type === "ol")) {
             const head = kids[0].type === "p" && /^\*\*.+\*\*$/.test(kids[0].text) ? kids[0] : null;
             out += `<aside class="callout warn alarm"><span class="callout-tag">Tanda bahaya</span>
-              ${head ? `<p class="alarm-title">${inline(plain(head.text))}</p>` : ""}${(head ? kids.slice(1) : kids).map(renderBlock).join("")}</aside>`;
+              ${head ? `<p class="alarm-title">${inline(plain(head.text).replace(/^\W*(Kotak Penting:\s*)?/u, ""))}</p>` : ""}${(head ? kids.slice(1) : kids).map((k, j, arr) => (k.type === "p" && /^\*\*[^*]+\*\*$/.test(k.text.trim()) && arr[j + 1] && arr[j + 1].type === "ul" ? `<p class="alarm-title">${inline(plain(k.text))}</p>` : renderBlock(k))).join("")}</aside>`;
             continue;
           }
         }
@@ -159,7 +159,7 @@
         }
 
         // daftar "Di bab ini…" di pembuka
-        if (ctx.intro && (b.type === "ol" || b.type === "ul") && !b.checklist && i > 0 && blocks[i - 1].type === "p" && TOC_RE.test(blocks[i - 1].text)) {
+        if (ctx.intro && (b.type === "ol" || b.type === "ul") && !b.checklist && i > 0 && blocks[i - 1].type === "p" && (TOC_RE.test(blocks[i - 1].text) || (b.items.length > 2 && b.items.every((t) => /\(subbab \d+\.\d+\)\.?$/.test(t))))) {
           const secs = ctx.chapter.sections.filter((s) => !s.intro && /^\d+\.\d+/.test(s.title));
           const link = secs.length === b.items.length;
           out += `<nav class="toc-card"><span class="toc-label">Dalam bab ini</span><ol>${b.items

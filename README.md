@@ -27,14 +27,14 @@ build.py               gabungkan semuanya → dist/index.html
 
 ## Status naskah
 
-Pembuka dan Bab 1–7 sudah masuk. Bab 8–11 tampil "Segera hadir".
+Pembuka dan Bab 1–11 sudah masuk, dan Peta Perjalanan sudah final. Sebelum terbit: ubah `showEditorNotes` menjadi `false` di `src/config.js` dan isi `url` bonus di `content/bonus.js`.
 
-## Menambah bab (mis. Bab 8)
+## Menambah atau mengganti bab
 
-1. Simpan naskahnya sebagai `content/bab-8.md` (format sama: `# Bab 8: Judul`, `*Bagian 3 — …*`, `## 8.1 …`, `### …`,
+1. Simpan naskahnya sebagai `content/bab-N.md` (format sama: `# Bab N: Judul`, `*Bagian 3 — …*`, `## N.1 …`, `### …`,
    `## Pesan Ummi`, `## Lembar Refleksi`, lalu `## Catatan untuk penulis (hapus sebelum terbit)`).
-2. Di `src/config.js`, ganti `{ id: "bab-8", num: 8, comingSoon: true }` menjadi
-   `{ id: "bab-8", file: "bab-8.md", checklists: [ … ] }`.
+2. Di `src/config.js`, daftarkan `{ id: "bab-N", file: "bab-N.md", checklists: [ … ] }`
+   (bab yang belum siap bisa ditulis `{ id: "bab-N", num: N, comingSoon: true }`).
 3. Tambahkan ilustrasi & kutipan di `content/tata-letak.js`.
 4. Jalankan `python3 build.py`.
 

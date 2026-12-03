@@ -3,8 +3,8 @@
  */
 (function () {
   "use strict";
-  const INK = "#5b4549";
-  const R = "#eba9b3", RD = "#c46f7e", S = "#aec7b3", SD = "#7f9c86", G = "#eccf98", GD = "#c9a46a", W = "#fffaf5", B = "#f8e6e8", WATER = "#b9d3d6";
+  const INK = "#4e4a42";
+  const R = "#e4bfa8", RD = "#c29274", S = "#b7c9bb", SD = "#7a9283", G = "#e6d1a6", GD = "#c4a676", W = "#fdfbf6", B = "#efe8dc", WATER = "#bcd0cf";
   const L = `stroke="${INK}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"`;
   const LN = `${L} fill="none"`;
   const heart = (x, y, s = 1, fill = RD, stroke = true) =>
@@ -126,7 +126,7 @@
       <path d="M62 118 q-10 6 -4 20 q14 8 30 -4" fill="${R}" ${L}/><path d="M178 118 q10 6 4 20 q-14 8 -30 -4" fill="${R}" ${L}/>`,
     traffic: () => `
       <rect x="114" y="118" width="12" height="40" fill="${GD}" ${L}/>
-      <rect x="94" y="22" width="52" height="100" rx="14" fill="#7d6468" ${L}/>
+      <rect x="94" y="22" width="52" height="100" rx="14" fill="#6b665b" ${L}/>
       <circle cx="120" cy="44" r="11" fill="${RD}" ${L}/>
       <circle cx="120" cy="72" r="16" fill="${G}" opacity=".35"/><circle cx="120" cy="72" r="11" fill="${G}" ${L}/>
       <circle cx="120" cy="100" r="11" fill="${SD}" ${L}/>
@@ -221,7 +221,7 @@
       <path d="M66 116 h108 M70 132 h100 M92 98 l-6 54 M120 98 v54 M148 98 l6 54" ${LN} stroke-width="1.8"/>
       <path d="M78 98 q42 -60 84 0" ${LN}/>`,
     tire: () => `
-      <circle cx="116" cy="100" r="50" fill="#7d6468" ${L}/>
+      <circle cx="116" cy="100" r="50" fill="#6b665b" ${L}/>
       <circle cx="116" cy="100" r="28" fill="${W}" ${L}/><circle cx="116" cy="100" r="9" fill="${GD}" ${L}/>
       <path d="M116 72 v19 M116 109 v19 M88 100 h19 M125 100 h19" ${LN} stroke-width="2"/>
       <path d="M74 70 l8 6 M158 70 l-8 6 M74 130 l8 -6 M158 130 l-8 -6" stroke="${W}" stroke-width="3" stroke-linecap="round"/>
@@ -251,7 +251,7 @@
       ${heart(70, 128, 1.1, R)}${spark(190, 60, 0.6)}`,
     cap: () => `
       <path d="M86 98 v24 q34 18 68 0 v-24" fill="${RD}" ${L}/>
-      <path d="M52 84 l68 -28 l68 28 l-68 28z" fill="#7d6468" ${L}/>
+      <path d="M52 84 l68 -28 l68 28 l-68 28z" fill="#6b665b" ${L}/>
       <path d="M120 84 l40 14 v30" ${LN}/><path d="M154 128 h12 l-2 14 h-8z" fill="${G}" ${L}/>
       ${spark(64, 52, 0.8)}${spark(186, 50, 0.6, R)}
       <rect x="92" y="130" width="56" height="24" rx="4" fill="${W}" ${L} transform="rotate(-6 120 142)"/>`,
@@ -298,7 +298,7 @@
       <circle cx="184" cy="128" r="18" fill="${W}" ${L}/><path d="M197 141 l14 14" ${LN} stroke-width="5"/>
       ${txt(184, 134, "?", 18, RD)}`,
     film: () => `
-      <rect x="60" y="78" width="120" height="74" rx="6" fill="#7d6468" ${L}/>
+      <rect x="60" y="78" width="120" height="74" rx="6" fill="#6b665b" ${L}/>
       <g transform="rotate(-14 62 74)"><rect x="60" y="56" width="120" height="20" rx="3" fill="${W}" ${L}/>
       <path d="M78 56 l-10 20 M102 56 l-10 20 M126 56 l-10 20 M150 56 l-10 20 M174 56 l-10 20" stroke="${INK}" stroke-width="5"/></g>
       <rect x="60" y="78" width="120" height="16" fill="${W}" ${L}/>
@@ -368,7 +368,7 @@
       <rect x="152" y="52" width="22" height="26" rx="4" fill="${W}" ${L} transform="rotate(12 163 65)"/>
       ${heart(120, 110, 1, W, false)}`,
     phone: () => `
-      <rect x="86" y="30" width="72" height="128" rx="12" fill="#7d6468" ${L}/>
+      <rect x="86" y="30" width="72" height="128" rx="12" fill="#6b665b" ${L}/>
       <rect x="93" y="44" width="58" height="96" rx="4" fill="${W}"/>
       ${heart(122, 92, 1.6, R)}<circle cx="138" cy="54" r="4" fill="${RD}"/>
       <path d="M40 110 q-12 -20 4 -34 q18 4 16 22" fill="${G}" ${L}/><path d="M200 70 q16 -6 18 10 q-6 14 -20 8" fill="${S}" ${L}/>
@@ -400,8 +400,8 @@
       ${spark(186, 54, 0.8)}<circle cx="60" cy="56" r="14" fill="${G}" ${L}/>`,
     bug: () => `
       <circle cx="104" cy="104" r="36" fill="${RD}" ${L}/>
-      <path d="M104 68 v72" ${LN}/><path d="M80 82 a24 24 0 0 1 48 0z" fill="#7d6468" ${L}/>
-      <circle cx="90" cy="100" r="5" fill="#7d6468"/><circle cx="118" cy="98" r="5" fill="#7d6468"/><circle cx="94" cy="122" r="4" fill="#7d6468"/><circle cx="116" cy="124" r="4" fill="#7d6468"/>
+      <path d="M104 68 v72" ${LN}/><path d="M80 82 a24 24 0 0 1 48 0z" fill="#6b665b" ${L}/>
+      <circle cx="90" cy="100" r="5" fill="#6b665b"/><circle cx="118" cy="98" r="5" fill="#6b665b"/><circle cx="94" cy="122" r="4" fill="#6b665b"/><circle cx="116" cy="124" r="4" fill="#6b665b"/>
       <path d="M94 66 l-8 -12 M114 66 l8 -12 M70 98 h-14 M138 98 h14 M72 122 l-12 8 M136 122 l12 8" ${LN}/>
       <path d="M180 60 a26 26 0 1 1 -24 -10" ${LN} stroke="${SD}" stroke-width="4"/><path d="M150 42 l8 9 l-11 4" ${LN} stroke="${SD}" stroke-width="4"/>
       ${heart(176, 84, 0.7, S, false)}`,
@@ -419,7 +419,7 @@
       <path d="M40 104 h46 l12 -26 l18 52 l14 -40 l10 14 h60" ${LN} stroke="${RD}" stroke-width="3.4"/>
       ${spark(196, 46, 0.8)}${leaf(46, 150, -30)}${leaf(194, 150, 210, SD)}`,
     shield: () => `
-      <rect x="128" y="34" width="66" height="116" rx="12" fill="#7d6468" ${L}/>
+      <rect x="128" y="34" width="66" height="116" rx="12" fill="#6b665b" ${L}/>
       <rect x="135" y="48" width="52" height="86" rx="4" fill="${W}"/>
       <path d="M144 62 h34 M144 74 h26" ${LN} stroke-width="2" stroke="${R}"/>
       <path d="M86 52 l40 14 v30 q0 34 -40 52 q-40 -18 -40 -52 v-30z" fill="${S}" ${L}/>
@@ -483,9 +483,9 @@
       <path d="M136 100 q4 -6 10 -6" stroke="${W}" stroke-width="3.4" stroke-linecap="round" fill="none"/>
       ${spark(196, 56, 0.8)}`,
     ultrasound: () => `
-      <rect x="54" y="36" width="132" height="94" rx="12" fill="#5b4a50" ${L}/>
-      <path d="M84 112 a36 36 0 0 1 72 0" stroke="#8d7b80" stroke-width="2" fill="none"/>
-      <path d="M104 98 q-6 -22 14 -26 q18 -2 18 14 q0 18 -20 18 q-10 0 -12 -6z" fill="#e9dfe1"/>
+      <rect x="54" y="36" width="132" height="94" rx="12" fill="#4e4a42" ${L}/>
+      <path d="M84 112 a36 36 0 0 1 72 0" stroke="#8a8478" stroke-width="2" fill="none"/>
+      <path d="M104 98 q-6 -22 14 -26 q18 -2 18 14 q0 18 -20 18 q-10 0 -12 -6z" fill="#e6e0d4"/>
       <circle cx="122" cy="80" r="3" fill="${RD}"/>
       <rect x="110" y="130" width="20" height="14" fill="${GD}" ${L}/><path d="M92 148 h56" ${LN}/>
       ${heart(196, 52, 0.9)}${spark(44, 150, 0.7)}`,
@@ -518,10 +518,10 @@
     "M70 18 C120 6 186 18 214 56 C240 92 220 146 178 164 C132 184 70 176 38 146 C6 116 12 62 36 40 C46 30 56 22 70 18Z",
   ];
   const TONES = {
-    rose: ["#fbe3e6", "#f4c9cf"],
-    sage: ["#e5efe7", "#c9dccd"],
-    gold: ["#fbefd8", "#f0dbb2"],
-    cream: ["#fbf3ec", "#efdccf"],
+    rose: ["#f6e8de", "#ecd3c3"],
+    sage: ["#e8eee8", "#cfdcd2"],
+    gold: ["#f6eedd", "#e8d9b8"],
+    cream: ["#f6f2ea", "#e6ddcd"],
   };
 
   function compose(name, opts = {}) {

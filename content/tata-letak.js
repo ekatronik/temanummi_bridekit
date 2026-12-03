@@ -113,4 +113,51 @@ window.BOOK_LAYOUT = {
       "7.5": "Allah tidak membiarkan hamba-Nya sendirian.",
     },
   },
+  "bab-8": {
+    hero: "moon", tone: "sage",
+    art: { "8.1": "cloud", "8.2": "map", "8.3": "lantern", "8.4": "pillows", "8.5": "book", "8.6": "chat" },
+    quotes: {
+      "0": "Tapi hati juga perlu diisi, Bun, dan sering kali justru hati yang lebih dulu kehabisan daya.",
+      "8.1": "Perasaan-perasaan ini tidak membuatmu menjadi ibu yang buruk, dan bukan tanda kurang bersyukur.",
+      "8.2": "Islam memberi \"rute lain\" supaya kita tetap sampai pada Allah.",
+      "8.3": "Memakainya bukan tanda iman yang lemah.",
+      "8.4": "Yang penting, kalian saling bicara, seperti di subbab 2.4.",
+      "8.5": "Ummi hanya ingin kamu tahu mana yang dalilnya jelas, supaya kamu bisa mendahulukannya.",
+      "8.6": "Pesan yang terdengar meyakinkan belum tentu benar.",
+    },
+  },
+  "bab-9": {
+    hero: "traffic", tone: "cream",
+    art: { "9.1": "heartbeat", "9.2": "phone", "9.3": "map" },
+    quotes: {
+      "0": "Ummi berdoa kamu tidak pernah membutuhkannya.",
+      "9.1": "Jangan merasa malu kalau ternyata keluhanmu bukan apa-apa.",
+      "9.2": "Dan kalau kamu ragu masuk kategori mana, pilih yang lebih waspada.",
+      "9.3": "Semua diputuskan saat tenang, supaya tidak perlu diputuskan saat panik.",
+    },
+  },
+  "bab-10": {
+    hero: "suitcase", tone: "gold",
+    art: { "10.1": "doors", "10.2": "clipboard", "10.3": "suitcase", "10.4": "footprints", "10.5": "onesie" },
+    quotes: {
+      "0": "Persiapan yang baik bukan supaya semuanya berjalan persis seperti rencana, melainkan supaya kamu tetap tenang ketika rencana berubah.",
+      "10.1": "Yang terpenting adalah kamu dan si kecil selamat.",
+      "10.2": "Ini bukan daftar tuntutan, tapi alat untuk berkomunikasi.",
+      "10.3": "Saat hari H, kamu mungkin tidak sempat mencarinya sendiri.",
+      "10.4": "Jadi mari kita jalani hari H itu sekarang, langkah demi langkah, di atas kertas.",
+      "10.5": "Lelah persalinan seakan hilang begitu saja.",
+    },
+  },
+  "bab-11": {
+    hero: "onesie", tone: "rose",
+    art: { "11.1": "basket", "11.2": "house", "11.3": "tag", "11.4": "certificate", "11.5": "bridge" },
+    quotes: {
+      "0": "Ia butuh tempat yang aman, tubuh yang hangat, ASI, dan orang tua yang menyayanginya.",
+      "11.1": "Beli yang benar-benar dibutuhkan di bulan pertama.",
+      "11.2": "Dari semua persiapan kamar, inilah yang paling penting.",
+      "11.3": "Karena itu nama sering disebut sebagai doa: setiap kali dipanggil, maknanya ikut disebut.",
+      "11.4": "Yang pertama adalah syukur kepada Allah melalui aqiqah.",
+      "11.5": "Jalan setapak di depan masih panjang, dan kamu tidak perlu melewatinya sendirian.",
+    },
+  },
 };

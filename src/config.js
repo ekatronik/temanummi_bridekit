@@ -25,9 +25,9 @@ window.BOOK_CONFIG = {
   honorific: "Bun",
   // Tampilkan catatan editor (kotak kuning & bagian "Catatan untuk penulis"). Ubah ke false sebelum dirilis.
   showEditorNotes: true,
-  searchSuggest: ["doa", "asam folat", "masa subur", "HPL", "buku KIA", "BPJS", "mual", "USG", "gerakan janin", "tidur miring", "kontraksi"],
+  searchSuggest: ["doa", "asam folat", "masa subur", "HPL", "buku KIA", "BPJS", "mual", "USG", "gerakan janin", "tidur miring", "kontraksi", "puasa", "tas rumah sakit", "IMD", "aqiqah", "akta kelahiran"],
   callouts: {
-    tip: ["Tips", "Satu tips", "Tidak perlu sempurna", "Jangan bandingkan dirimu", "Bagaimana kalau sudah terlanjur"],
+    tip: ["Tips", "Satu tips", "Satu prinsip yang Ummi pegang", "Satu pesan dari Ummi", "Tidak perlu sempurna", "Jangan bandingkan dirimu", "Bagaimana kalau sudah terlanjur"],
     warn: [
       "Saat pertanyaan itu mulai terasa berat",
       "Kalau terasa sakit",
@@ -41,6 +41,10 @@ window.BOOK_CONFIG = {
       "Jangan menunggu kalau gerakannya jelas berubah",
       "Tekanan darah tinggi",
       "Kalau kontraksi teratur datang sebelum waktunya",
+      "Kalau muncul pikiran untuk menyakiti diri",
+      "Segera batalkan puasa kalau",
+      "Kapan harus menghubungi bidan atau dokter",
+      "Jangan menyetir sendiri",
     ],
   },
   // Pembagian bagian buku: tampil sebagai label di sidebar & di atas judul bab.
@@ -134,9 +138,55 @@ window.BOOK_CONFIG = {
         { heading: "Pikirkan juga hari-hari setelahnya", hint: "Centang yang sudah kalian obrolkan berdua." },
       ],
     },
-    { id: "bab-8", num: 8, comingSoon: true },
-    { id: "bab-9", num: 9, comingSoon: true },
-    { id: "bab-10", num: 10, comingSoon: true },
-    { id: "bab-11", num: 11, comingSoon: true },
+    {
+      id: "bab-8",
+      file: "bab-8.md",
+      checklists: [
+        { heading: "Yang membantu", hint: "Centang yang sudah kamu coba minggu ini." },
+        { heading: "Kapan perlu bantuan", kind: "self", tone: "danger", hint: "Cek diri: centang yang kamu rasakan lebih dari dua minggu. Isian ini hanya tersimpan di perangkatmu.", alert: HEALING },
+        { heading: "Kalau memutuskan berpuasa", hint: "Centang yang sudah kamu siapkan." },
+        { heading: "Segera batalkan puasa kalau...", kind: "self", tone: "danger", hint: "Cek diri: centang yang kamu alami saat berpuasa.", alert: "Batalkan puasamu sekarang, Bun, lalu minum dan istirahat. Kalau keluhannya tidak membaik setelah berbuka, segera periksakan diri ke bidan atau dokter." },
+        { heading: "Tips supaya tetap nyaman", hint: "Centang yang sudah kalian obrolkan berdua." },
+        { heading: "Kapan harus menghubungi bidan atau dokter", kind: "self", tone: "danger", hint: "Cek diri: centang yang kamu alami setelah berhubungan.", alert: "Hubungi bidan atau doktermu sekarang, Bun, supaya penyebabnya bisa segera dipastikan." },
+      ],
+    },
+    {
+      id: "bab-9",
+      file: "bab-9.md",
+      checklists: [
+        { heading: "Tanda bahaya selama hamil", kind: "self", tone: "danger", hint: "Cek diri: centang yang sedang kamu alami.", alert: DARURAT },
+        { heading: "Keluhan lain yang perlu segera diperiksakan", kind: "self", hint: "Cek diri: centang yang sedang kamu alami.", alert: "Hubungi bidan atau dokter dan buat janji periksa secepatnya, Bun. Tidak perlu menunggu jadwal kontrol berikutnya." },
+        { heading: "Yang dibawa ke IGD", hint: "Centang yang sudah kamu siapkan di satu tempat." },
+        { heading: "Kenapa perlu calon pendonor darah?", hint: "Centang yang sudah kamu lakukan." },
+        { heading: "Nomor-nomor penting", hint: "Centang nomor yang sudah tersimpan di ponselmu, ponsel suami, dan kertas di rumah." },
+      ],
+    },
+    {
+      id: "bab-10",
+      file: "bab-10.md",
+      checklists: [
+        { heading: "Memilih pendamping persalinan", hint: "Centang tugas yang sudah kalian bicarakan dengan pendamping." },
+        { heading: "Dokumen", hint: "Centang yang sudah masuk tas rumah sakit." },
+        { heading: "Untuk ibu", hint: "Centang yang sudah masuk tas." },
+        { heading: "Untuk bayi", hint: "Centang yang sudah masuk tas." },
+        { heading: "Untuk pendamping", hint: "Centang yang sudah masuk tas." },
+        { heading: "Kapan memutuskan?", hint: "Centang yang sudah kalian lakukan." },
+      ],
+    },
+    {
+      id: "bab-11",
+      file: "bab-11.md",
+      checklists: [
+        { heading: "Pakaian dan popok", hint: "Centang yang sudah tersedia." },
+        { heading: "Tidur", hint: "Centang kalau sudah tersedia." },
+        { heading: "Mandi dan perawatan", hint: "Centang yang sudah tersedia." },
+        { heading: "Bepergian", hint: "Centang yang sudah tersedia atau sudah kalian putuskan." },
+        { heading: "Tempat tidur yang aman: yang paling penting", hint: "Centang yang sudah kalian siapkan." },
+        { heading: "Menyiapkan kamar", hint: "Centang yang sudah siap." },
+        { heading: "Menyiapkan rumah", hint: "Centang yang sudah beres." },
+        { heading: "Tips praktis memilih", hint: "Centang yang sudah kalian lakukan saat memilih nama." },
+        { heading: "Rencanakan dari sekarang:", hint: "Centang yang sudah kalian rencanakan." },
+      ],
+    },
   ],
 };
