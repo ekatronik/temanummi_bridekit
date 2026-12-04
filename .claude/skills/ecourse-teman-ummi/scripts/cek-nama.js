@@ -3,7 +3,10 @@
 const path = require('path');
 const dir = path.resolve(process.argv[2] || '.');
 global.window = {};
-for (const f of ['src/illustrations.js', 'src/illus-baby.js', 'src/infographics.js', 'content/tata-letak.js']) {
+const fs = require('fs');
+// illustrations.js dulu, lalu semua src/illus-*.js (illus-baby, illus-kids, …)
+const illus = fs.existsSync(path.join(dir, 'src')) ? fs.readdirSync(path.join(dir, 'src')).filter((f) => /^illus-.*\.js$/.test(f)).sort().map((f) => 'src/' + f) : [];
+for (const f of ['src/illustrations.js', ...illus, 'src/infographics.js', 'content/tata-letak.js']) {
   try { require(path.join(dir, f)); } catch (e) { if (e.code !== 'MODULE_NOT_FOUND') { console.error(f, e.message); process.exit(1); } }
 }
 const motif = new Set(window.ILLUS ? window.ILLUS.names : []);
