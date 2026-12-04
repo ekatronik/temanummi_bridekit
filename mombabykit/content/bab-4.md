@@ -115,6 +115,22 @@ Sementara itu, tidurlah saat si kecil tidur, terima bantuan untuk pekerjaan ruma
 - [ ] Cek kasur si kecil malam ini: datar, padat, tanpa bantal, boneka, dan selimut tebal.
 - [ ] Bagikan aturan tidur aman kepada nenek, pengasuh, atau siapa pun yang ikut menjaga si kecil.
 
+## Lembar Review
+
+Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+
+**Cek pemahaman**
+
+1. Kebutuhan total tidur si kecil di usianya sekarang adalah sekitar ... jam sehari.
+2. Aturan tidur aman yang tidak boleh ditawar adalah ...
+3. Benda yang harus dikeluarkan dari kasur si kecil adalah ...
+
+**Untuk Bunda dan si kecil**
+
+4. Hal di tempat tidur si kecil yang perlu Bunda perbaiki minggu ini adalah ...
+5. Rutinitas sebelum tidur yang ingin Bunda mulai (dan jam berapa) adalah ...
+6. Cara Bunda dan Ayah bergantian berjaga di malam hari adalah ...
+
 ## Informasi lanjutan
 
 Ingin tahu lebih dalam? Bunda bisa membaca sumber resmi berikut. Sebagian berbahasa Inggris.

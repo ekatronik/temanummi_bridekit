@@ -97,6 +97,22 @@ Dan itu sudah Bunda lakukan selama tiga tahun ini.
 
 \[Catatan penulis: bagian “Hal-hal yang tetap perlu Bunda lanjutkan” dan “Konsultasikan ke dokter anak” sebaiknya ikut ditinjau bidan atau dokter anak, bersama bab kesehatan lainnya.\]
 
+## Lembar Review
+
+Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+
+**Menoleh ke belakang**
+
+1. Momen paling berkesan selama tiga tahun pertama si kecil adalah ...
+2. Hal yang paling sulit, dan cara Bunda melewatinya, adalah ...
+3. Kemampuan atau kebiasaan baru yang Bunda pelajari sebagai ibu adalah ...
+
+**Melangkah ke depan**
+
+4. Cara sederhana kami merayakan perjalanan ini adalah ...
+5. Hal yang tetap ingin Bunda lanjutkan menjelang usia 4 tahun adalah ...
+6. Doa dan harapan Bunda untuk si kecil adalah ...
+
 ## Surat penutup dari Ummi
 
 *Bunda yang Ummi sayangi,*

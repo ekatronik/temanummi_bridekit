@@ -141,6 +141,22 @@ Kalau hari ini terasa berat, cukup lakukan satu hal kecil untuk diri sendiri. Da
 - [ ] Tulis daftar “5 menit untukku” dan tempel di kulkas.
 - [ ] Diskusikan pilihan KB bersama Ayah, lalu konsultasikan dengan bidan saat kunjungan nifas.
 
+## Lembar Review
+
+Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+
+**Cek pemahaman**
+
+1. Hal yang perlu Bunda perhatikan dalam pemulihan tubuh setelah melahirkan adalah ...
+2. Perbedaan baby blues dan depresi pascamelahirkan adalah ...
+3. Tanda bahwa Bunda perlu segera mencari bantuan adalah ...
+
+**Untuk Bunda**
+
+4. Perasaan Bunda minggu ini, kalau dijujurkan, adalah ...
+5. Satu hal kecil untuk merawat diri yang akan Bunda lakukan setiap hari adalah ...
+6. Orang atau layanan yang bisa Bunda hubungi saat merasa tidak baik-baik saja adalah ...
+
 ## Informasi lanjutan
 
 Ingin tahu lebih dalam? Bunda bisa membaca sumber berikut.

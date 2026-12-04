@@ -12,6 +12,8 @@ Aturan konversi:
 - Paragraf yang seluruhnya tebal (mis. "**Cara memulai:**") → "### Cara memulai"
 - Bagian sebelum "# Bagian 1" → pembuka.md, "# Penutup" → penutup.md, "# Lampiran" → lampiran.md
 - Tabel "Peta perjalanan Bunda" diganti komponen peta interaktif (content/peta.js).
+- Pertanyaan isian dari naskah/Lembar Review.md disisipkan sebagai "## Lembar Review"
+  tepat setelah kotak "Alat untuk Bunda" (sesudah kartu checklist) di tiap bab dan Penutup.
 
 Catatan: setelah konversi, file di content/ boleh disunting langsung. Menjalankan
 skrip ini lagi akan MENIMPA file bab, pembuka, penutup, dan lampiran.
@@ -78,6 +80,39 @@ def chapter_md(num, title, part, lines, numbered=True):
     return clean("\n".join(out))
 
 
+REVIEW_SRC = ROOT / "naskah" / "Lembar Review.md"
+REVIEW_INTRO = (
+    "Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. "
+    "Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya."
+)
+
+
+def load_reviews():
+    """{"Bab 1": "isi...", "Penutup": "isi..."} dari naskah/Lembar Review.md"""
+    if not REVIEW_SRC.exists():
+        return {}
+    out, cur = {}, None
+    for line in REVIEW_SRC.read_text(encoding="utf-8").replace("\r", "").split("\n"):
+        m = re.match(r"^## (.+)$", line)
+        if m:
+            cur = m.group(1).strip()
+            out[cur] = []
+        elif cur:
+            out[cur].append(line)
+    return {k: "\n".join(v).strip() for k, v in out.items()}
+
+
+def add_review(md, body):
+    """Sisipkan "## Lembar Review" setelah bagian "## Alat untuk Bunda" (atau di akhir)."""
+    if not body:
+        return md
+    block = f"## Lembar Review\n\n{REVIEW_INTRO}\n\n{body}\n\n"
+    m = re.search(r"^## Alat untuk Bunda.*?(?=^## )", md, flags=re.M | re.S)
+    if m:
+        return md[: m.end()] + block + md[m.end():]
+    return md.rstrip() + "\n\n" + block
+
+
 JOURNEY_MARK = "[embedded content: peta perjalanan Bunda · usia si kecil]"
 
 
@@ -99,6 +134,7 @@ def main():
     blocks.append(cur)
 
     written = []
+    reviews = load_reviews()
     for name, body in blocks:
         if name == "Pembuka":
             # "## X" → bagian; "### Y" tidak ada di pembuka
@@ -130,7 +166,8 @@ def main():
             for num, title, cl in chs:
                 title = title[0].upper() + title[1:]
                 f = f"bab-{num}.md"
-                (OUT / f).write_text(chapter_md(num, title, part, cl), encoding="utf-8")
+                md = add_review(chapter_md(num, title, part, cl), reviews.get(f"Bab {num}"))
+                (OUT / f).write_text(clean(md), encoding="utf-8")
                 written.append(f)
             continue
         if name == "Penutup":
@@ -149,6 +186,7 @@ def main():
             md = chapter_md(0, f"{title}", "", main_lines, numbered=False)
             for t, ls in rest:
                 md += f"\n## {t}\n" + "\n".join(bold_to_heading(ls))
+            md = add_review(clean(md), reviews.get("Penutup"))
             (OUT / "penutup.md").write_text(clean(md), encoding="utf-8")
             written.append("penutup.md")
             continue

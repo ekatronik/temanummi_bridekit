@@ -122,6 +122,22 @@ Kalau ada keluarga yang masih ragu, Bunda tidak harus berdebat. Ajak mereka mene
 - [ ] Pasang pengingat di HP Bunda dan Ayah seminggu sebelum setiap jadwal.
 - [ ] Catat reaksi apa pun setelah imunisasi, lalu ceritakan saat kunjungan berikutnya.
 
+## Lembar Review
+
+Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+
+**Cek pemahaman**
+
+1. Alasan imunisasi penting bagi si kecil dan anak-anak di sekitarnya adalah ...
+2. Imunisasi berikutnya yang dijadwalkan untuk si kecil adalah ..., pada tanggal ...
+3. Reaksi setelah imunisasi yang wajar adalah ..., dan cara merawatnya adalah ...
+4. Reaksi yang membuat Bunda harus segera ke dokter adalah ...
+
+**Untuk Bunda dan si kecil**
+
+5. Keraguan soal imunisasi yang pernah Bunda dengar, dan jawabannya menurut bab ini, adalah ...
+6. Barang yang akan Bunda siapkan sebelum berangkat imunisasi adalah ...
+
 ## Informasi lanjutan
 
 Ingin tahu lebih dalam? Bunda bisa membaca sumber berikut.

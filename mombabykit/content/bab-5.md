@@ -127,6 +127,22 @@ Dan kalau Bunda sendiri yang butuh menangis, menangislah. Lalu mintalah bantuan.
 - [ ] Jika tangisan panjang terjadi hampir setiap hari, catat jam dan lamanya di **Template catatan tidur**, lalu bawa saat kontrol ke dokter.
 - [ ] Ceritakan isi bab ini kepada Ayah dan siapa pun yang ikut menjaga si kecil.
 
+## Lembar Review
+
+Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+
+**Cek pemahaman**
+
+1. Hal yang perlu Bunda cek satu per satu saat si kecil menangis adalah ...
+2. Cara menenangkan si kecil yang paling sering berhasil adalah ...
+3. Tangisan yang tidak biasa dan perlu dibawa ke dokter adalah tangisan yang ...
+
+**Untuk Bunda dan si kecil**
+
+4. Tanda bahwa Bunda sudah di batas lelah adalah ...
+5. Saat emosi Bunda mulai naik, langkah pertama yang akan Bunda lakukan adalah ...
+6. Orang yang bisa Bunda telepon saat itu terjadi adalah ...
+
 ## Informasi lanjutan
 
 Ingin tahu lebih dalam? Bunda bisa membaca sumber berikut. Sebagian berbahasa Inggris.

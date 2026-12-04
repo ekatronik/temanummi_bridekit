@@ -117,6 +117,22 @@ Mulailah dari yang kecil, dan lakukan terus-menerus. Satu *Bismillah* sebelum me
 - [ ] Pilih 2–3 buku cerita bergambar tentang kisah nabi atau ciptaan Allah untuk dibacakan sebelum tidur.
 - [ ] Sepakati bersama Ayah satu kebiasaan baik yang akan dimulai minggu ini, misalnya shalat Magrib bersama di rumah.
 
+## Lembar Review
+
+Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+
+**Cek pemahaman**
+
+1. Tujuan utama menanamkan nilai Islami di usia 0–3 tahun adalah ...
+2. Hal yang bisa dikenalkan sesuai usia si kecil sekarang adalah ...
+3. Adab sehari-hari yang ingin Bunda biasakan adalah ...
+
+**Untuk Bunda dan si kecil**
+
+4. Doa harian pertama yang akan Bunda bacakan bersama si kecil adalah ...
+5. Cara Bunda mengajak si kecil mengenal shalat dan Al-Qur'an dengan menyenangkan adalah ...
+6. Kebiasaan baik di rumah yang ingin si kecil contoh dari Ayah dan Bunda adalah ...
+
 ## Informasi lanjutan
 
 Ingin tahu lebih dalam? Bunda bisa membaca sumber berikut.

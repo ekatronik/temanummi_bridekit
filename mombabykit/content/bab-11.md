@@ -148,6 +148,22 @@ Kalau hari ini ia hanya makan tiga suap, tarik napas dulu. Besok masih ada kesem
 - [ ] Sepakati aturan “makan tanpa HP dan TV” bersama Ayah, kakek-nenek, dan pengasuh (lihat juga Bab 14).
 - [ ] Catat menu dan jumlah yang dimakan selama 3 hari jika Bunda berencana konsultasi ke dokter karena si kecil susah makan.
 
+## Lembar Review
+
+Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+
+**Cek pemahaman**
+
+1. Tanda si kecil siap makan makanan keluarga adalah ...
+2. Cara menyesuaikan masakan keluarga untuk si kecil adalah ...
+3. Aturan makan yang membantu saat si kecil GTM adalah ...
+
+**Untuk Bunda dan si kecil**
+
+4. Jadwal makan, camilan, dan susu si kecil dalam sehari adalah ...
+5. Kebiasaan saat makan yang ingin Bunda ubah di rumah adalah ...
+6. Kalimat pujian yang akan Bunda pakai saat si kecil mau mencoba makanan adalah ...
+
 ## Informasi lanjutan
 
 Ingin tahu lebih dalam? Bunda bisa membaca sumber berikut.

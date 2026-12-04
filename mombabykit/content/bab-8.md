@@ -132,6 +132,22 @@ Bandingkan si kecil dengan dirinya sendiri: apakah garis pertumbuhannya terus na
 - [ ] Catat jadwal posyandu di kalender, termasuk bulan vitamin A (Februari dan Agustus).
 - [ ] Foto halaman grafik pertumbuhan di Buku KIA setiap selesai posyandu, sebagai cadangan.
 
+## Lembar Review
+
+Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+
+**Cek pemahaman**
+
+1. Perbedaan tumbuh dan kembang adalah ...
+2. Saat membaca grafik di Buku KIA, yang perlu Bunda perhatikan adalah ...
+3. Langkah mencegah stunting yang paling penting menurut Bunda adalah ...
+
+**Untuk Bunda dan si kecil**
+
+4. Berat dan panjang badan si kecil terakhir kali ditimbang adalah ..., dan arah garisnya ...
+5. Kemampuan baru si kecil bulan ini adalah ...
+6. Jadwal posyandu atau kontrol berikutnya adalah ...
+
 ## Informasi lanjutan
 
 Ingin tahu lebih dalam? Bunda bisa membaca sumber resmi berikut.

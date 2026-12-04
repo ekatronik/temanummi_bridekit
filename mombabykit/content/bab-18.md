@@ -147,6 +147,22 @@ Dan Bunda, jangan pernah merasa harus melakukan semuanya sendirian. Membesarkan 
 - [ ] Jika si kecil akan diasuh orang lain, siapkan lembar aturan dan jadwal harian si kecil serta daftar nomor penting.
 - [ ] Jadwalkan “kencan di rumah” bersama Ayah bulan ini.
 
+## Lembar Review
+
+Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+
+**Cek pemahaman**
+
+1. Alasan peran Ayah begitu penting bagi si kecil dan Bunda adalah ...
+2. Langkah membagi tugas rumah tangga dengan adil adalah ...
+3. Lingkaran dukungan Bunda terdiri dari ...
+
+**Untuk Bunda, Ayah, dan keluarga**
+
+4. Tugas yang akan Ayah pegang secara utuh mulai minggu ini adalah ...
+5. Hal yang perlu disepakati dengan kakek-nenek atau pengasuh adalah ...
+6. Waktu berdua untuk Bunda dan Ayah yang ingin kami jadwalkan adalah ...
+
 ## Informasi lanjutan
 
 Ingin tahu lebih dalam? Bunda dan Ayah bisa membaca sumber berikut.

@@ -143,6 +143,22 @@ Kecelakaan bisa terjadi bahkan pada orang tua yang paling berhati-hati. Kalau su
 - [ ] Daftarkan diri Bunda dan Ayah ke kelas pertolongan pertama untuk bayi dan anak.
 - [ ] Lengkapi kotak P3K si kecil (Bab 7).
 
+## Lembar Review
+
+Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+
+**Cek pemahaman**
+
+1. Kemampuan baru si kecil sekarang, dan bahaya baru yang datang bersamanya, adalah ...
+2. Langkah menolong bayi di bawah 1 tahun yang tersedak adalah ...
+3. Langkah menolong anak di atas 1 tahun yang tersedak adalah ...
+
+**Untuk Bunda dan si kecil**
+
+4. Tiga sumber bahaya di rumah yang akan Bunda amankan minggu ini adalah ...
+5. Tempat penyimpanan obat, pembersih, dan benda tajam yang aman di rumah adalah ...
+6. Nomor darurat yang sudah Bunda tempel di tempat yang mudah terlihat adalah ...
+
 ## Informasi lanjutan
 
 Ingin tahu lebih dalam? Bunda bisa membaca sumber berikut. Sebagian berbahasa Inggris.

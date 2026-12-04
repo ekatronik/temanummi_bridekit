@@ -134,6 +134,22 @@ Layar bisa menenangkan si kecil dalam lima menit, tetapi pelukan, cerita, dan pe
 - [ ] Siapkan 3 kegiatan pengganti HP untuk saat Bunda memasak, mandi, atau bekerja.
 - [ ] Matikan fitur putar otomatis di aplikasi video, dan pasang batas waktu layar di HP.
 
+## Lembar Review
+
+Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+
+**Cek pemahaman**
+
+1. Anjuran screen time untuk usia si kecil sekarang adalah ...
+2. Dampak layar pada si kecil yang paling Bunda khawatirkan adalah ...
+3. Langkah mengurangi ketergantungan pada HP adalah ...
+
+**Untuk Bunda dan si kecil**
+
+4. Saat Bunda butuh waktu sendiri, kegiatan pengganti HP untuk si kecil adalah ...
+5. Zona dan waktu bebas layar di rumah kami adalah ...
+6. Aturan gawai untuk orang dewasa di rumah yang ingin Bunda sepakati bersama Ayah adalah ...
+
 ## Informasi lanjutan
 
 Ingin tahu lebih dalam? Bunda bisa membaca sumber berikut.

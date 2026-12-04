@@ -153,6 +153,22 @@ Kalau Bunda masih takut, minta Ayah, ibu, atau bidan menemani di beberapa kali p
 - [ ] Tandai halaman kartu warna tinja di **Buku KIA**.
 - [ ] Simpan nomor bidan, puskesmas, atau dokter anak di HP Bunda dan Ayah.
 
+## Lembar Review
+
+Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+
+**Cek pemahaman**
+
+1. Urutan memandikan si kecil yang akan Bunda ikuti adalah ...
+2. Cara merawat tali pusat agar tetap bersih dan kering adalah ...
+3. Warna tinja yang berarti si kecil harus segera dibawa ke dokter adalah ...
+4. Bayi kuning perlu segera diperiksakan bila ...
+
+**Untuk Bunda dan si kecil**
+
+5. Bagian perawatan harian yang paling membuat Bunda gugup adalah ..., dan yang akan Bunda lakukan supaya lebih percaya diri adalah ...
+6. Nomor bidan, puskesmas, atau dokter anak yang sudah Bunda simpan adalah ...
+
 ## Informasi lanjutan
 
 Ingin tahu lebih dalam? Bunda bisa membaca sumber resmi berikut.

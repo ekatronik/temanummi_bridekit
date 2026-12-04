@@ -17,6 +17,7 @@
   const DOC_RE = /^Kapan (ke dokter|dan ke mana|perlu konsultasi)/i;
   const TOOLS_RE = /^Alat untuk Bunda/i;
   const SRC_RE = /^Informasi lanjutan/i;
+  const REVIEW_RE = /^Lembar (Review|Refleksi)/i;
   const LABEL_RE = /^\*\*(Tips Ummi|Pesan Ummi|Catatan Ummi)\s*:?\*\*\s*:?\s*/i;
   const WARN_P_RE = /^\*\*(Jangan pernah|Jangan |Waspada|Segera bawa|Segera ke IGD|Bunda perlu segera|Penting)/i;
 
@@ -56,6 +57,7 @@
       [DOC_RE, "stethoscope", "Kapan ke Dokter", "cream"],
       [TOOLS_RE, "toolkit", "Checklist", "sage"],
       [SRC_RE, "bookshelf", "Bacaan lanjutan", "gold"],
+      [REVIEW_RE, "pen", "Isi sendiri", "rose"],
     ];
 
     function sectionHead(ch, s, idx) {
@@ -367,7 +369,7 @@
       const L = LAYOUT[ch.id] || {};
       const qKey = sectionKey(s);
       const qText = qKey && (L.quotes || {})[qKey];
-      const special = LETTER_RE.test(s.title) || MYTH_RE.test(s.title) || DOC_RE.test(s.title) || TOOLS_RE.test(s.title) || SRC_RE.test(s.title);
+      const special = LETTER_RE.test(s.title) || MYTH_RE.test(s.title) || DOC_RE.test(s.title) || TOOLS_RE.test(s.title) || SRC_RE.test(s.title) || REVIEW_RE.test(s.title);
       const spots = ((L.spots || {})[qKey] || []).map((x) => ({ ...x }));
       const ctx = {
         chapter: ch,

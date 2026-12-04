@@ -155,6 +155,22 @@ Menyusui adalah perjalanan, bukan ujian. Ada hari yang lancar, ada hari yang pen
 - [ ] Simpan nomor **konselor laktasi** atau bidan di HP.
 - [ ] Jika akan kembali bekerja, siapkan pompa, wadah ASIP, *cooler bag*, dan label 2–4 minggu sebelumnya.
 
+## Lembar Review
+
+Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+
+**Cek pemahaman**
+
+1. Tanda pelekatan yang baik yang Bunda ingat adalah ...
+2. Tanda lapar awal si kecil (sebelum ia menangis) adalah ...
+3. Tanda bahwa ASI Bunda sudah cukup adalah ...
+4. Batas waktu menyimpan ASIP di tempat yang akan Bunda pakai adalah ...
+
+**Untuk Bunda dan si kecil**
+
+5. Posisi menyusui yang paling nyaman untuk Bunda adalah ..., karena ...
+6. Kalau menyusui terasa sulit, orang atau layanan yang akan Bunda hubungi adalah ...
+
 ## Informasi lanjutan
 
 Ingin tahu lebih dalam? Bunda bisa membaca sumber resmi berikut. Sebagian berbahasa Inggris.

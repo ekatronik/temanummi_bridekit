@@ -146,6 +146,22 @@ Dan kalau suatu hari Bunda terlalu lelah untuk bermain, cukup peluk dan ajak ia 
 - [ ] Jadwalkan waktu membaca buku 10 menit setiap hari, misalnya sebelum tidur.
 - [ ] Bawa Buku KIA saat ke posyandu atau dokter, dan minta pemeriksaan perkembangan sesuai jadwal.
 
+## Lembar Review
+
+Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+
+**Cek pemahaman**
+
+1. Prinsip stimulasi yang paling Bunda ingat adalah ...
+2. Ide bermain yang sesuai usia si kecil sekarang adalah ...
+3. Cara sederhana merangsang kemampuan bicara si kecil adalah ...
+
+**Untuk Bunda dan si kecil**
+
+4. Rutinitas harian yang bisa Bunda jadikan waktu stimulasi adalah ...
+5. Mainan atau barang di rumah yang bisa dipakai untuk bermain adalah ...
+6. Buku atau lagu yang akan Bunda bacakan atau nyanyikan minggu ini adalah ...
+
 ## Informasi lanjutan
 
 Ingin tahu lebih dalam? Bunda bisa membaca sumber berikut.

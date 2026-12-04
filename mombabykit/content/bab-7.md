@@ -173,6 +173,22 @@ Jangan pernah merasa malu membawa si kecil ke dokter “hanya karena demam”. L
 - [ ] Siapkan kotak P3K si kecil sesuai daftar di atas.
 - [ ] Simpan nomor dokter anak, IGD terdekat, dan layanan gawat darurat 119 di HP Bunda dan Ayah.
 
+## Lembar Review
+
+Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+
+**Cek pemahaman**
+
+1. Cara mengukur suhu si kecil yang benar adalah ...
+2. Batas suhu yang membuat Bunda harus segera ke dokter sesuai usia si kecil adalah ...
+3. Langkah pertama bila si kecil kejang adalah ..., dan yang tidak boleh dilakukan adalah ...
+4. Tanda dehidrasi berat yang harus segera dibawa ke IGD adalah ...
+
+**Untuk Bunda dan si kecil**
+
+5. Isi kotak P3K yang masih perlu Bunda lengkapi adalah ...
+6. IGD atau rumah sakit terdekat yang akan Bunda tuju, dan cara ke sana, adalah ...
+
 ## Informasi lanjutan
 
 Ingin tahu lebih dalam? Bunda bisa membaca sumber resmi berikut. Sebagian berbahasa Inggris.

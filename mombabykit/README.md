@@ -13,6 +13,7 @@ interaktif, progres belajar, cetak checklist, semua tersimpan di browser (tanpa 
 
 ```
 naskah/                 naskah induk dari penulis (satu file utuh)
+naskah/Lembar Review.md pertanyaan isian di akhir tiap bab (6 per bab + Penutup)
 tools/convert.py        pecah naskah induk → content/*.md   (MENIMPA file bab!)
 tools/recolor.py        alat bantu menggeser rona warna (dipakai saat membuat palet)
 content/*.md            isi per bab (boleh disunting langsung)
@@ -60,6 +61,13 @@ Di `content/tata-letak.js`, bagian `spots` per subbab:
 
 Daftar bernomor di naskah otomatis tampil sebagai **alur langkah**; ikonnya diatur di `flows`
 (kunci = awal teks langkah pertama). Tabel usia/jam otomatis tampil sebagai linimasa.
+
+## Lembar Review (pertanyaan isian)
+
+Pertanyaan ditulis di `naskah/Lembar Review.md` (bagian `## Bab N` / `## Penutup`).
+`python3 tools/convert.py` menyisipkannya ke tiap bab sebagai `## Lembar Review`, tepat setelah kartu
+checklist "Alat untuk Bunda". Jawaban pembaca tersimpan di browser, ikut dihitung di progres,
+dan bisa dicetak (Cetak Checklist → "Sertakan jawaban Lembar Review").
 
 ## Sebelum rilis
 

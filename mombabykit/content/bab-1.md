@@ -117,6 +117,22 @@ Ukurannya sederhana: si kecil menyusu, tidur dengan aman, dan Bunda perlahan pul
 - [ ] Simpan **Buku KIA** di tempat yang mudah dijangkau, misalnya di tas bayi.
 - [ ] Kirim pesan jam berkunjung ke grup WhatsApp keluarga.
 
+## Lembar Review
+
+Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+
+**Cek pemahaman**
+
+1. Tiga hal yang cukup Bunda pastikan selama 40 hari pertama adalah ...
+2. Perlengkapan bayi yang benar-benar Bunda butuhkan (dan yang ternyata bisa ditunda) adalah ...
+3. Tanda pada si kecil di minggu pertama yang membuat Bunda harus segera ke dokter adalah ...
+
+**Untuk Bunda dan si kecil**
+
+4. Jadwal kontrol Bunda dan si kecil yang akan Bunda catat di kalender adalah ...
+5. Aturan tamu yang ingin Bunda sampaikan ke keluarga besar adalah ...
+6. Orang yang bisa Bunda mintai tolong saat butuh tidur atau istirahat adalah ...
+
 ## Informasi lanjutan
 
 Ingin tahu lebih dalam? Bunda bisa membaca sumber resmi berikut.

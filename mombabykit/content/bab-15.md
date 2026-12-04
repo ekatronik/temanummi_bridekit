@@ -152,6 +152,22 @@ Setiap kali Bunda memilih tetap tenang, memeluk setelah badai reda, dan meminta 
 - [ ] Tulis 2–3 aturan rumah yang paling penting, lalu sepakati bersama Ayah dan pengasuh.
 - [ ] Catat pemicu tantrum si kecil selama seminggu, misalnya lapar, lelah, atau saat berganti kegiatan, lalu cari cara mencegahnya.
 
+## Lembar Review
+
+Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+
+**Cek pemahaman**
+
+1. Penyebab tantrum yang paling sering pada si kecil adalah ...
+2. Langkah yang Bunda lakukan saat tantrum terjadi adalah ...
+3. Tanda si kecil siap toilet training adalah ...
+
+**Untuk Bunda dan si kecil**
+
+4. Situasi yang paling sering memicu tantrum si kecil, dan cara mencegahnya, adalah ...
+5. Kalimat pendek untuk mengakui perasaan si kecil yang akan Bunda pakai adalah ...
+6. Kalau Bunda terlanjur membentak, yang akan Bunda lakukan setelahnya adalah ...
+
 ## Informasi lanjutan
 
 Ingin tahu lebih dalam? Bunda bisa membaca sumber berikut.

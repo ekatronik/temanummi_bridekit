@@ -209,7 +209,7 @@
     const checklists = [];
     const questions = [];
     for (const s of cleaned) {
-      s.isReflection = /lembar refleksi/i.test(s.title);
+      s.isReflection = /lembar (refleksi|review)/i.test(s.title);
       let pendingCl = null;
       let skip = 0;
       for (const b of s.blocks) {
@@ -583,7 +583,7 @@
           <span>${ch.label ? ch.sections.filter((s) => !s.intro && !/pesan ummi|surat/i.test(s.title)).length : ch.sections.filter((s) => /^\d+\.\d+ /.test(s.title)).length} ${ch.label ? "bagian" : "subbab"}</span>
           ${mag.figureCount(ch) ? `<span>${mag.figureCount(ch)} ilustrasi &amp; diagram</span>` : ""}
           ${todoItems ? `<span>${todoItems} poin checklist</span>` : ""}
-          ${ch.questions.length ? `<span>${ch.questions.length} pertanyaan refleksi</span>` : ""}
+          ${ch.questions.length ? `<span>${ch.questions.length} pertanyaan review</span>` : ""}
         </div>
         <div class="hero-progress"><div class="bar"><span id="chapter-bar" style="width:${p.pct}%"></span></div><b id="chapter-pct">${p.pct}%</b></div>
         </div>
@@ -882,7 +882,7 @@
           )
           .join("");
         const ansHtml = withAns && ch.questions.length
-          ? `<div class="p-refl"><h3>Lembar Refleksi</h3>${ch.questions
+          ? `<div class="p-refl"><h3>Lembar Review</h3>${ch.questions
               .map((q) => {
                 const a = (store.data.answers[q.id] || "").trim();
                 return `<div class="p-q"><div class="p-qt"><b>${q.num}.</b> ${inline(q.text)}</div>

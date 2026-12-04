@@ -137,6 +137,22 @@ Berapa pun lamanya Bunda menyusui, beberapa bulan atau lebih dari dua tahun, set
 - [ ] Siapkan 2–3 buku cerita dan lagu untuk rutinitas tidur yang baru.
 - [ ] Siapkan kompres dingin dan bra yang nyaman untuk Bunda.
 
+## Lembar Review
+
+Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+
+**Cek pemahaman**
+
+1. Tanda Bunda dan si kecil mulai siap menyapih adalah ...
+2. Empat tahap menyapih bertahap adalah ...
+3. Cara yang sebaiknya tidak dilakukan saat menyapih adalah ...
+
+**Untuk Bunda dan si kecil**
+
+4. Sesi menyusu yang akan Bunda kurangi lebih dulu adalah ...
+5. Cara Bunda tetap dekat dengan si kecil tanpa menyusu adalah ...
+6. Perasaan Bunda tentang menyapih saat ini adalah ...
+
 ## Informasi lanjutan
 
 Ingin tahu lebih dalam? Bunda bisa membaca sumber berikut.

@@ -197,6 +197,22 @@ Jangan mengukur keberhasilan MPASI dari mangkuk yang selalu habis. Ukurannya ada
 - [ ] Siapkan peralatan dasar: kursi makan, sendok bayi, mangkuk kecil, saringan, dan wadah penyimpanan.
 - [ ] Tandai tanggal si kecil berusia 6 bulan di kalender, dan mulai belanja seminggu sebelumnya.
 
+## Lembar Review
+
+Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+
+**Cek pemahaman**
+
+1. Tanda bahwa si kecil sudah siap makan adalah ...
+2. Tekstur dan porsi MPASI yang sesuai usia si kecil sekarang adalah ...
+3. Isi piring MPASI yang lengkap terdiri dari ...
+4. Cara mengenalkan makanan baru dengan aman adalah ...
+
+**Untuk Bunda dan si kecil**
+
+5. Sumber protein hewani yang mudah dan terjangkau untuk keluarga Bunda adalah ...
+6. Menu MPASI yang ingin Bunda coba minggu ini adalah ...
+
 ## Informasi lanjutan
 
 Ingin tahu lebih dalam? Bunda bisa membaca sumber berikut.
