@@ -175,19 +175,19 @@ Jangan pernah merasa malu membawa si kecil ke dokter “hanya karena demam”. L
 
 ## Lembar Review
 
-Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+Bayangkan situasinya, lalu tuliskan apa yang akan Bunda lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah. Jawaban Bunda boleh berbeda dari isi bab ini, karena setiap keluarga punya keadaannya sendiri.
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Cara mengukur suhu si kecil yang benar adalah ...
-2. Batas suhu yang membuat Bunda harus segera ke dokter sesuai usia si kecil adalah ...
-3. Langkah pertama bila si kecil kejang adalah ..., dan yang tidak boleh dilakukan adalah ...
-4. Tanda dehidrasi berat yang harus segera dibawa ke IGD adalah ...
+1. Jam dua pagi, badan si kecil terasa panas sekali. Apa yang akan Bunda lakukan, langkah demi langkah?
+2. Si kecil diare sejak siang dan mulai tampak lemas. Apa yang akan Bunda perhatikan, dan kapan Bunda memutuskan berangkat ke IGD?
+3. Si kecil sakit saat Bunda sendirian di rumah, tanpa kendaraan. Bagaimana rencana Bunda untuk sampai ke fasilitas kesehatan?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-5. Isi kotak P3K yang masih perlu Bunda lengkapi adalah ...
-6. IGD atau rumah sakit terdekat yang akan Bunda tuju, dan cara ke sana, adalah ...
+4. Saat si kecil sakit, apa yang paling membuat Bunda panik, dan apa yang bisa membantu Bunda tetap tenang?
+5. Siapa yang bisa Bunda andalkan saat si kecil harus dibawa ke dokter mendadak?
+6. Apa yang ingin Bunda siapkan mulai sekarang supaya lebih siap menghadapi malam-malam sakit berikutnya?
 
 ## Informasi lanjutan
 

@@ -119,19 +119,19 @@ Ukurannya sederhana: si kecil menyusu, tidur dengan aman, dan Bunda perlahan pul
 
 ## Lembar Review
 
-Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+Bayangkan situasinya, lalu tuliskan apa yang akan Bunda lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah. Jawaban Bunda boleh berbeda dari isi bab ini, karena setiap keluarga punya keadaannya sendiri.
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Tiga hal yang cukup Bunda pastikan selama 40 hari pertama adalah ...
-2. Perlengkapan bayi yang benar-benar Bunda butuhkan (dan yang ternyata bisa ditunda) adalah ...
-3. Tanda pada si kecil di minggu pertama yang membuat Bunda harus segera ke dokter adalah ...
+1. Hari pertama di rumah, pintu sudah tertutup dan Bunda tinggal berdua dengan si kecil. Apa yang ingin Bunda lakukan lebih dulu, dan apa yang boleh Bunda abaikan hari itu?
+2. Sanak saudara ingin datang menjenguk ramai-ramai di minggu pertama, padahal Bunda masih sangat lelah. Bagaimana Bunda akan menyampaikannya dengan tetap santun?
+3. Di tengah malam Bunda ragu, apakah yang terjadi pada si kecil itu normal atau tidak. Siapa yang akan Bunda tanya, dan apa yang membuat Bunda yakin untuk langsung ke dokter?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Jadwal kontrol Bunda dan si kecil yang akan Bunda catat di kalender adalah ...
-5. Aturan tamu yang ingin Bunda sampaikan ke keluarga besar adalah ...
-6. Orang yang bisa Bunda mintai tolong saat butuh tidur atau istirahat adalah ...
+4. Dari tiga hal yang “cukup” di 40 hari pertama, mana yang paling sulit Bunda jaga, dan kenapa?
+5. Seperti apa 40 hari pertama yang Bunda harapkan, kalau tidak harus sempurna?
+6. Bantuan seperti apa yang paling Bunda butuhkan dari orang-orang di rumah, dan sudahkah Bunda memintanya?
 
 ## Informasi lanjutan
 

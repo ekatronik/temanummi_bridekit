@@ -145,19 +145,19 @@ Kecelakaan bisa terjadi bahkan pada orang tua yang paling berhati-hati. Kalau su
 
 ## Lembar Review
 
-Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+Bayangkan situasinya, lalu tuliskan apa yang akan Bunda lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah. Jawaban Bunda boleh berbeda dari isi bab ini, karena setiap keluarga punya keadaannya sendiri.
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Kemampuan baru si kecil sekarang, dan bahaya baru yang datang bersamanya, adalah ...
-2. Langkah menolong bayi di bawah 1 tahun yang tersedak adalah ...
-3. Langkah menolong anak di atas 1 tahun yang tersedak adalah ...
+1. Bunda ke dapur sebentar, lalu kembali dan mendapati si kecil sudah di pinggir kasur. Apa yang akan Bunda ubah di rumah setelah kejadian itu?
+2. Saat makan, si kecil tiba-tiba tersedak dan tidak bisa bersuara. Apa yang akan Bunda lakukan di detik-detik pertama?
+3. Si kecil mulai merangkak. Kalau Bunda berlutut dan melihat rumah dari ketinggian matanya, apa saja yang tampak berbahaya?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Tiga sumber bahaya di rumah yang akan Bunda amankan minggu ini adalah ...
-5. Tempat penyimpanan obat, pembersih, dan benda tajam yang aman di rumah adalah ...
-6. Nomor darurat yang sudah Bunda tempel di tempat yang mudah terlihat adalah ...
+4. Kecelakaan kecil apa yang paling Bunda takutkan terjadi pada si kecil?
+5. Bagaimana Bunda ingin menyampaikan aturan keamanan rumah kepada kakek-nenek, pengasuh, atau tamu?
+6. Kalau suatu saat kecelakaan kecil tetap terjadi, apa yang ingin Bunda katakan pada diri sendiri?
 
 ## Informasi lanjutan
 

@@ -129,19 +129,19 @@ Dan kalau Bunda sendiri yang butuh menangis, menangislah. Lalu mintalah bantuan.
 
 ## Lembar Review
 
-Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+Bayangkan situasinya, lalu tuliskan apa yang akan Bunda lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah. Jawaban Bunda boleh berbeda dari isi bab ini, karena setiap keluarga punya keadaannya sendiri.
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Hal yang perlu Bunda cek satu per satu saat si kecil menangis adalah ...
-2. Cara menenangkan si kecil yang paling sering berhasil adalah ...
-3. Tangisan yang tidak biasa dan perlu dibawa ke dokter adalah tangisan yang ...
+1. Si kecil menangis dan Bunda belum tahu sebabnya. Apa hal pertama yang akan Bunda lakukan?
+2. Sudah disusui, popok sudah diganti, sudah digendong keliling rumah, tapi tangisnya tidak juga reda. Apa yang akan Bunda lakukan berikutnya?
+3. Bunda mulai merasa marah dan kewalahan mendengar tangisannya. Apa langkah pertama Bunda, dan siapa yang akan Bunda hubungi?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Tanda bahwa Bunda sudah di batas lelah adalah ...
-5. Saat emosi Bunda mulai naik, langkah pertama yang akan Bunda lakukan adalah ...
-6. Orang yang bisa Bunda telepon saat itu terjadi adalah ...
+4. Saat si kecil menangis lama, pikiran apa yang paling sering muncul di kepala Bunda tentang diri sendiri?
+5. Apa yang biasanya membantu Bunda kembali tenang, walau hanya beberapa menit?
+6. Kalimat apa yang ingin Bunda dengar dari orang di sekitar saat Bunda sedang di batas lelah?
 
 ## Informasi lanjutan
 

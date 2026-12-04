@@ -139,19 +139,19 @@ Berapa pun lamanya Bunda menyusui, beberapa bulan atau lebih dari dua tahun, set
 
 ## Lembar Review
 
-Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+Bayangkan situasinya, lalu tuliskan apa yang akan Bunda lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah. Jawaban Bunda boleh berbeda dari isi bab ini, karena setiap keluarga punya keadaannya sendiri.
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Tanda Bunda dan si kecil mulai siap menyapih adalah ...
-2. Empat tahap menyapih bertahap adalah ...
-3. Cara yang sebaiknya tidak dilakukan saat menyapih adalah ...
+1. Malam pertama tanpa menyusu menjelang tidur, si kecil menangis mencari Bunda. Apa yang akan Bunda lakukan untuk menenangkannya?
+2. Ada yang menyarankan mengoles puting dengan brotowali supaya cepat selesai. Bagaimana Bunda menanggapinya?
+3. Di tengah proses menyapih, si kecil sakit dan ingin menyusu lagi. Apa yang akan Bunda putuskan?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Sesi menyusu yang akan Bunda kurangi lebih dulu adalah ...
-5. Cara Bunda tetap dekat dengan si kecil tanpa menyusu adalah ...
-6. Perasaan Bunda tentang menyapih saat ini adalah ...
+4. Bagaimana perasaan Bunda membayangkan masa menyusui akan berakhir?
+5. Cara baru apa yang ingin Bunda pakai untuk tetap dekat dan memeluk si kecil setelah disapih?
+6. Kenangan menyusui apa yang ingin Bunda simpan, atau ceritakan pada si kecil kelak?
 
 ## Informasi lanjutan
 

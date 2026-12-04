@@ -157,19 +157,19 @@ Menyusui adalah perjalanan, bukan ujian. Ada hari yang lancar, ada hari yang pen
 
 ## Lembar Review
 
-Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+Bayangkan situasinya, lalu tuliskan apa yang akan Bunda lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah. Jawaban Bunda boleh berbeda dari isi bab ini, karena setiap keluarga punya keadaannya sendiri.
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Tanda pelekatan yang baik yang Bunda ingat adalah ...
-2. Tanda lapar awal si kecil (sebelum ia menangis) adalah ...
-3. Tanda bahwa ASI Bunda sudah cukup adalah ...
-4. Batas waktu menyimpan ASIP di tempat yang akan Bunda pakai adalah ...
+1. Suatu malam Bunda terjaga dan mendapati si kecil gelisah, mengisap tangannya, mencari-cari. Apa yang akan Bunda lakukan, dan bagaimana Bunda memastikan si kecil tetap aman kalau Bunda sendiri sangat mengantuk?
+2. Hari ketiga, payudara terasa keras dan nyeri, lalu ada yang berkata, “ASI-mu kurang.” Apa yang akan Bunda rasakan, dan langkah apa yang akan Bunda ambil?
+3. Cuti Bunda akan berakhir dua minggu lagi. Seperti apa rencana Bunda agar si kecil tetap mendapat ASI?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-5. Posisi menyusui yang paling nyaman untuk Bunda adalah ..., karena ...
-6. Kalau menyusui terasa sulit, orang atau layanan yang akan Bunda hubungi adalah ...
+4. Apa arti menyusui bagi Bunda, dan apa yang paling Bunda takutkan tentangnya?
+5. Dukungan seperti apa yang Bunda harapkan dari Ayah dan keluarga selama masa menyusui?
+6. Kalau suatu saat menyusui tidak berjalan sesuai harapan, kalimat apa yang ingin Bunda ingat untuk diri sendiri?
 
 ## Informasi lanjutan
 

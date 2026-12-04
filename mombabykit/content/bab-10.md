@@ -199,19 +199,19 @@ Jangan mengukur keberhasilan MPASI dari mangkuk yang selalu habis. Ukurannya ada
 
 ## Lembar Review
 
-Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+Bayangkan situasinya, lalu tuliskan apa yang akan Bunda lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah. Jawaban Bunda boleh berbeda dari isi bab ini, karena setiap keluarga punya keadaannya sendiri.
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Tanda bahwa si kecil sudah siap makan adalah ...
-2. Tekstur dan porsi MPASI yang sesuai usia si kecil sekarang adalah ...
-3. Isi piring MPASI yang lengkap terdiri dari ...
-4. Cara mengenalkan makanan baru dengan aman adalah ...
+1. Sendok pertama MPASI yang Bunda buat dengan susah payah langsung dilepeh si kecil. Apa yang akan Bunda lakukan esok harinya?
+2. Mertua menyarankan memberi pisang sejak usia 3 bulan seperti dulu. Bagaimana Bunda akan menanggapinya dengan tetap menghormati beliau?
+3. Setelah mencoba bahan makanan baru, muncul bintik merah di sekitar mulut si kecil. Apa yang akan Bunda lakukan?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-5. Sumber protein hewani yang mudah dan terjangkau untuk keluarga Bunda adalah ...
-6. Menu MPASI yang ingin Bunda coba minggu ini adalah ...
+4. Apa yang paling Bunda nantikan, dan paling Bunda khawatirkan, dari masa MPASI?
+5. Masakan atau bahan makanan khas keluarga apa yang ingin Bunda kenalkan pada si kecil?
+6. Bagaimana Bunda ingin suasana makan di rumah terasa bagi si kecil?
 
 ## Informasi lanjutan
 

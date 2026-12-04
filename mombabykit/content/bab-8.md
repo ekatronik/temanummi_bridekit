@@ -134,19 +134,19 @@ Bandingkan si kecil dengan dirinya sendiri: apakah garis pertumbuhannya terus na
 
 ## Lembar Review
 
-Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+Bayangkan situasinya, lalu tuliskan apa yang akan Bunda lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah. Jawaban Bunda boleh berbeda dari isi bab ini, karena setiap keluarga punya keadaannya sendiri.
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Perbedaan tumbuh dan kembang adalah ...
-2. Saat membaca grafik di Buku KIA, yang perlu Bunda perhatikan adalah ...
-3. Langkah mencegah stunting yang paling penting menurut Bunda adalah ...
+1. Di posyandu, petugas mengatakan berat badan si kecil tidak naik bulan ini. Apa yang akan Bunda rasakan, dan apa yang akan Bunda lakukan sepulang dari sana?
+2. Anak tetangga yang lebih muda sudah bisa berjalan, sedangkan si kecil masih merangkak. Apa yang akan Bunda katakan pada diri sendiri?
+3. Bunda melihat ada kemampuan yang belum muncul pada si kecil sesuai usianya. Bagaimana Bunda akan menindaklanjutinya tanpa larut dalam cemas?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Berat dan panjang badan si kecil terakhir kali ditimbang adalah ..., dan arah garisnya ...
-5. Kemampuan baru si kecil bulan ini adalah ...
-6. Jadwal posyandu atau kontrol berikutnya adalah ...
+4. Perkembangan apa pada si kecil bulan ini yang membuat Bunda tersenyum?
+5. Seberapa sering Bunda membandingkan si kecil dengan anak lain, dan bagaimana perasaan Bunda setelahnya?
+6. Apa yang ingin Bunda lakukan agar si kecil tumbuh sehat, sesuai kemampuan keluarga Bunda?
 
 ## Informasi lanjutan
 

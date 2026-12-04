@@ -82,8 +82,9 @@ def chapter_md(num, title, part, lines, numbered=True):
 
 REVIEW_SRC = ROOT / "naskah" / "Lembar Review.md"
 REVIEW_INTRO = (
-    "Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. "
-    "Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya."
+    "Bayangkan situasinya, lalu tuliskan apa yang akan Bunda lakukan, rasakan, dan butuhkan. "
+    "Tidak ada jawaban benar atau salah. Jawaban Bunda boleh berbeda dari isi bab ini, "
+    "karena setiap keluarga punya keadaannya sendiri."
 )
 
 

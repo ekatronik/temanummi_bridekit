@@ -136,19 +136,19 @@ Layar bisa menenangkan si kecil dalam lima menit, tetapi pelukan, cerita, dan pe
 
 ## Lembar Review
 
-Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+Bayangkan situasinya, lalu tuliskan apa yang akan Bunda lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah. Jawaban Bunda boleh berbeda dari isi bab ini, karena setiap keluarga punya keadaannya sendiri.
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Anjuran screen time untuk usia si kecil sekarang adalah ...
-2. Dampak layar pada si kecil yang paling Bunda khawatirkan adalah ...
-3. Langkah mengurangi ketergantungan pada HP adalah ...
+1. Bunda harus memasak, si kecil rewel, dan HP ada di dekat Bunda. Apa yang akan Bunda lakukan?
+2. Si kecil menangis keras saat HP diambil darinya. Bagaimana Bunda akan menghadapinya hari itu, dan hari-hari berikutnya?
+3. Di rumah kakek-nenek, televisi menyala sepanjang hari. Bagaimana Bunda ingin membicarakannya dengan mereka?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Saat Bunda butuh waktu sendiri, kegiatan pengganti HP untuk si kecil adalah ...
-5. Zona dan waktu bebas layar di rumah kami adalah ...
-6. Aturan gawai untuk orang dewasa di rumah yang ingin Bunda sepakati bersama Ayah adalah ...
+4. Kalau jujur, seberapa sering Bunda sendiri memegang HP di depan si kecil, dan apa yang ingin Bunda ubah?
+5. Kegiatan apa yang ingin Bunda lakukan bersama si kecil di waktu yang selama ini terisi layar?
+6. Kesepakatan soal gawai apa yang ingin Bunda buat bersama Ayah, dan bagaimana kalian akan saling mengingatkan?
 
 ## Informasi lanjutan
 

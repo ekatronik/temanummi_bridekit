@@ -13,7 +13,7 @@ interaktif, progres belajar, cetak checklist, semua tersimpan di browser (tanpa 
 
 ```
 naskah/                 naskah induk dari penulis (satu file utuh)
-naskah/Lembar Review.md pertanyaan isian di akhir tiap bab (6 per bab + Penutup)
+naskah/Lembar Review.md pertanyaan reflektif di akhir tiap bab (6 per bab + Penutup)
 tools/convert.py        pecah naskah induk → content/*.md   (MENIMPA file bab!)
 tools/recolor.py        alat bantu menggeser rona warna (dipakai saat membuat palet)
 content/*.md            isi per bab (boleh disunting langsung)

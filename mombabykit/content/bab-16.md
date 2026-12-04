@@ -119,19 +119,19 @@ Mulailah dari yang kecil, dan lakukan terus-menerus. Satu *Bismillah* sebelum me
 
 ## Lembar Review
 
-Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+Bayangkan situasinya, lalu tuliskan apa yang akan Bunda lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah. Jawaban Bunda boleh berbeda dari isi bab ini, karena setiap keluarga punya keadaannya sendiri.
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Tujuan utama menanamkan nilai Islami di usia 0–3 tahun adalah ...
-2. Hal yang bisa dikenalkan sesuai usia si kecil sekarang adalah ...
-3. Adab sehari-hari yang ingin Bunda biasakan adalah ...
+1. Bunda sedang shalat, lalu si kecil ikut menempelkan dahinya di sajadah. Apa yang akan Bunda lakukan dan katakan setelahnya?
+2. Si kecil menolak saat diajak berdoa sebelum makan. Bagaimana Bunda akan menanggapinya tanpa memaksa?
+3. Si kecil bertanya, “Allah itu di mana?” Bagaimana Bunda ingin menjawabnya?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Doa harian pertama yang akan Bunda bacakan bersama si kecil adalah ...
-5. Cara Bunda mengajak si kecil mengenal shalat dan Al-Qur'an dengan menyenangkan adalah ...
-6. Kebiasaan baik di rumah yang ingin si kecil contoh dari Ayah dan Bunda adalah ...
+4. Kebiasaan ibadah apa di rumah yang ingin Bunda jadikan kenangan indah bagi si kecil?
+5. Nilai agama apa yang dulu Bunda pelajari dengan cara yang menyenangkan, dan ingin Bunda turunkan?
+6. Doa apa yang paling sering Bunda panjatkan untuk si kecil?
 
 ## Informasi lanjutan
 

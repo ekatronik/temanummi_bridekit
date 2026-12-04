@@ -150,19 +150,19 @@ Kalau hari ini ia hanya makan tiga suap, tarik napas dulu. Besok masih ada kesem
 
 ## Lembar Review
 
-Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+Bayangkan situasinya, lalu tuliskan apa yang akan Bunda lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah. Jawaban Bunda boleh berbeda dari isi bab ini, karena setiap keluarga punya keadaannya sendiri.
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Tanda si kecil siap makan makanan keluarga adalah ...
-2. Cara menyesuaikan masakan keluarga untuk si kecil adalah ...
-3. Aturan makan yang membantu saat si kecil GTM adalah ...
+1. Baru tiga suap, si kecil menutup mulut lalu berlari pergi. Apa yang akan Bunda lakukan saat itu juga?
+2. Keluarga menyarankan menyuapi sambil menonton HP supaya makannya banyak. Bagaimana Bunda menanggapinya?
+3. Beberapa hari ini si kecil hanya mau makan satu jenis makanan. Apa yang akan Bunda coba?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Jadwal makan, camilan, dan susu si kecil dalam sehari adalah ...
-5. Kebiasaan saat makan yang ingin Bunda ubah di rumah adalah ...
-6. Kalimat pujian yang akan Bunda pakai saat si kecil mau mencoba makanan adalah ...
+4. Bagaimana perasaan Bunda saat si kecil menolak makan, dan dari mana perasaan itu datang?
+5. Kebiasaan makan apa di keluarga Bunda sendiri yang ingin Bunda teruskan, dan mana yang ingin Bunda ubah?
+6. Kalau si kecil boleh ikut menentukan satu hal saat makan, hal apa yang akan Bunda biarkan ia pilih?
 
 ## Informasi lanjutan
 

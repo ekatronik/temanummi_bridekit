@@ -4,271 +4,275 @@ Pertanyaan isian di akhir setiap bab, tampil setelah kartu checklist "Alat untuk
 tools/convert.py menyisipkan bagian "## Bab N" di bawah ini ke content/bab-N.md
 sebagai "## Lembar Review" (dan "## Penutup" ke content/penutup.md).
 
-Format: paragraf pengantar, lalu sub-judul tebal (**...**) dan daftar bernomor.
+Nada pertanyaan: reflektif, bukan soal ujian. Ajak Bunda membayangkan situasi nyata
+yang sedang atau akan dihadapi, lalu menuliskan apa yang akan ia lakukan, rasakan,
+dan butuhkan. Jawabannya tidak harus ada di teks bab.
+
+Format: sub-judul tebal (**...**) lalu daftar bernomor.
 Nomor pertanyaan berlanjut antar-kelompok (1, 2, 3 ... bukan mulai dari 1 lagi).
 
 ## Bab 1
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Tiga hal yang cukup Bunda pastikan selama 40 hari pertama adalah ...
-2. Perlengkapan bayi yang benar-benar Bunda butuhkan (dan yang ternyata bisa ditunda) adalah ...
-3. Tanda pada si kecil di minggu pertama yang membuat Bunda harus segera ke dokter adalah ...
+1. Hari pertama di rumah, pintu sudah tertutup dan Bunda tinggal berdua dengan si kecil. Apa yang ingin Bunda lakukan lebih dulu, dan apa yang boleh Bunda abaikan hari itu?
+2. Sanak saudara ingin datang menjenguk ramai-ramai di minggu pertama, padahal Bunda masih sangat lelah. Bagaimana Bunda akan menyampaikannya dengan tetap santun?
+3. Di tengah malam Bunda ragu, apakah yang terjadi pada si kecil itu normal atau tidak. Siapa yang akan Bunda tanya, dan apa yang membuat Bunda yakin untuk langsung ke dokter?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Jadwal kontrol Bunda dan si kecil yang akan Bunda catat di kalender adalah ...
-5. Aturan tamu yang ingin Bunda sampaikan ke keluarga besar adalah ...
-6. Orang yang bisa Bunda mintai tolong saat butuh tidur atau istirahat adalah ...
+4. Dari tiga hal yang “cukup” di 40 hari pertama, mana yang paling sulit Bunda jaga, dan kenapa?
+5. Seperti apa 40 hari pertama yang Bunda harapkan, kalau tidak harus sempurna?
+6. Bantuan seperti apa yang paling Bunda butuhkan dari orang-orang di rumah, dan sudahkah Bunda memintanya?
 
 ## Bab 2
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Urutan memandikan si kecil yang akan Bunda ikuti adalah ...
-2. Cara merawat tali pusat agar tetap bersih dan kering adalah ...
-3. Warna tinja yang berarti si kecil harus segera dibawa ke dokter adalah ...
-4. Bayi kuning perlu segera diperiksakan bila ...
+1. Pertama kali memandikan si kecil sendiri, tangan Bunda gemetar dan ia mulai menangis. Apa yang akan Bunda katakan pada diri sendiri saat itu?
+2. Saat mengganti popok, Bunda melihat warna tinja yang belum pernah Bunda lihat sebelumnya. Apa yang akan Bunda lakukan dalam lima menit berikutnya?
+3. Orang tua menyarankan mengoles tali pusat dengan ramuan turun-temurun. Bagaimana Bunda menanggapinya tanpa menyakiti hati mereka?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-5. Bagian perawatan harian yang paling membuat Bunda gugup adalah ..., dan yang akan Bunda lakukan supaya lebih percaya diri adalah ...
-6. Nomor bidan, puskesmas, atau dokter anak yang sudah Bunda simpan adalah ...
+4. Perawatan harian mana yang paling membuat Bunda cemas, dan apa yang bisa membuat Bunda lebih tenang menghadapinya?
+5. Siapa yang ingin Bunda ajak berbagi tugas merawat si kecil sehari-hari, dan tugas apa yang ingin Bunda serahkan?
+6. Momen kecil saat merawat si kecil yang ingin Bunda ingat, misalnya saat mandi atau berganti baju, adalah …
 
 ## Bab 3
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Tanda pelekatan yang baik yang Bunda ingat adalah ...
-2. Tanda lapar awal si kecil (sebelum ia menangis) adalah ...
-3. Tanda bahwa ASI Bunda sudah cukup adalah ...
-4. Batas waktu menyimpan ASIP di tempat yang akan Bunda pakai adalah ...
+1. Suatu malam Bunda terjaga dan mendapati si kecil gelisah, mengisap tangannya, mencari-cari. Apa yang akan Bunda lakukan, dan bagaimana Bunda memastikan si kecil tetap aman kalau Bunda sendiri sangat mengantuk?
+2. Hari ketiga, payudara terasa keras dan nyeri, lalu ada yang berkata, “ASI-mu kurang.” Apa yang akan Bunda rasakan, dan langkah apa yang akan Bunda ambil?
+3. Cuti Bunda akan berakhir dua minggu lagi. Seperti apa rencana Bunda agar si kecil tetap mendapat ASI?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-5. Posisi menyusui yang paling nyaman untuk Bunda adalah ..., karena ...
-6. Kalau menyusui terasa sulit, orang atau layanan yang akan Bunda hubungi adalah ...
+4. Apa arti menyusui bagi Bunda, dan apa yang paling Bunda takutkan tentangnya?
+5. Dukungan seperti apa yang Bunda harapkan dari Ayah dan keluarga selama masa menyusui?
+6. Kalau suatu saat menyusui tidak berjalan sesuai harapan, kalimat apa yang ingin Bunda ingat untuk diri sendiri?
 
 ## Bab 4
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Kebutuhan total tidur si kecil di usianya sekarang adalah sekitar ... jam sehari.
-2. Aturan tidur aman yang tidak boleh ditawar adalah ...
-3. Benda yang harus dikeluarkan dari kasur si kecil adalah ...
+1. Pukul dua pagi, si kecil akhirnya tertidur di dada Bunda, dan Bunda sendiri hampir terlelap. Apa yang akan Bunda lakukan?
+2. Kerabat menghadiahkan bantal peyang, bumper boks, dan boneka lucu untuk kasur si kecil. Bagaimana Bunda menanggapinya?
+3. Teman bercerita bayinya sudah tidur nyenyak semalaman, sedangkan si kecil masih terbangun tiap dua jam. Apa yang Bunda rasakan, dan apa yang ingin Bunda katakan pada diri sendiri?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Hal di tempat tidur si kecil yang perlu Bunda perbaiki minggu ini adalah ...
-5. Rutinitas sebelum tidur yang ingin Bunda mulai (dan jam berapa) adalah ...
-6. Cara Bunda dan Ayah bergantian berjaga di malam hari adalah ...
+4. Bagaimana Bunda dan Ayah akan berbagi giliran malam supaya keduanya tetap bisa beristirahat?
+5. Rutinitas menjelang tidur seperti apa yang ingin Bunda bangun, dan apa yang membuatnya terasa hangat bagi keluarga Bunda?
+6. Kapan terakhir kali Bunda tidur cukup, dan apa yang bisa Bunda ubah minggu ini untuk mendapatkannya?
 
 ## Bab 5
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Hal yang perlu Bunda cek satu per satu saat si kecil menangis adalah ...
-2. Cara menenangkan si kecil yang paling sering berhasil adalah ...
-3. Tangisan yang tidak biasa dan perlu dibawa ke dokter adalah tangisan yang ...
+1. Si kecil menangis dan Bunda belum tahu sebabnya. Apa hal pertama yang akan Bunda lakukan?
+2. Sudah disusui, popok sudah diganti, sudah digendong keliling rumah, tapi tangisnya tidak juga reda. Apa yang akan Bunda lakukan berikutnya?
+3. Bunda mulai merasa marah dan kewalahan mendengar tangisannya. Apa langkah pertama Bunda, dan siapa yang akan Bunda hubungi?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Tanda bahwa Bunda sudah di batas lelah adalah ...
-5. Saat emosi Bunda mulai naik, langkah pertama yang akan Bunda lakukan adalah ...
-6. Orang yang bisa Bunda telepon saat itu terjadi adalah ...
+4. Saat si kecil menangis lama, pikiran apa yang paling sering muncul di kepala Bunda tentang diri sendiri?
+5. Apa yang biasanya membantu Bunda kembali tenang, walau hanya beberapa menit?
+6. Kalimat apa yang ingin Bunda dengar dari orang di sekitar saat Bunda sedang di batas lelah?
 
 ## Bab 6
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Alasan imunisasi penting bagi si kecil dan anak-anak di sekitarnya adalah ...
-2. Imunisasi berikutnya yang dijadwalkan untuk si kecil adalah ..., pada tanggal ...
-3. Reaksi setelah imunisasi yang wajar adalah ..., dan cara merawatnya adalah ...
-4. Reaksi yang membuat Bunda harus segera ke dokter adalah ...
+1. Di grup WhatsApp keluarga beredar pesan berantai bahwa imunisasi itu berbahaya. Apa yang akan Bunda lakukan dengan pesan itu?
+2. Malam setelah imunisasi, si kecil demam ringan dan rewel. Bagaimana Bunda akan merawatnya, dan kapan Bunda memutuskan perlu ke dokter?
+3. Jadwal imunisasi si kecil terlewat karena ia sakit atau Bunda berhalangan. Apa yang akan Bunda lakukan?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-5. Keraguan soal imunisasi yang pernah Bunda dengar, dan jawabannya menurut bab ini, adalah ...
-6. Barang yang akan Bunda siapkan sebelum berangkat imunisasi adalah ...
+4. Apa yang paling Bunda rasakan saat melihat si kecil menangis disuntik, dan bagaimana Bunda ingin menenangkannya?
+5. Kalau ada anggota keluarga yang ragu soal imunisasi, bagaimana Bunda ingin membicarakannya dengan mereka?
+6. Pertanyaan apa yang ingin Bunda tanyakan pada petugas kesehatan di kunjungan imunisasi berikutnya?
 
 ## Bab 7
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Cara mengukur suhu si kecil yang benar adalah ...
-2. Batas suhu yang membuat Bunda harus segera ke dokter sesuai usia si kecil adalah ...
-3. Langkah pertama bila si kecil kejang adalah ..., dan yang tidak boleh dilakukan adalah ...
-4. Tanda dehidrasi berat yang harus segera dibawa ke IGD adalah ...
+1. Jam dua pagi, badan si kecil terasa panas sekali. Apa yang akan Bunda lakukan, langkah demi langkah?
+2. Si kecil diare sejak siang dan mulai tampak lemas. Apa yang akan Bunda perhatikan, dan kapan Bunda memutuskan berangkat ke IGD?
+3. Si kecil sakit saat Bunda sendirian di rumah, tanpa kendaraan. Bagaimana rencana Bunda untuk sampai ke fasilitas kesehatan?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-5. Isi kotak P3K yang masih perlu Bunda lengkapi adalah ...
-6. IGD atau rumah sakit terdekat yang akan Bunda tuju, dan cara ke sana, adalah ...
+4. Saat si kecil sakit, apa yang paling membuat Bunda panik, dan apa yang bisa membantu Bunda tetap tenang?
+5. Siapa yang bisa Bunda andalkan saat si kecil harus dibawa ke dokter mendadak?
+6. Apa yang ingin Bunda siapkan mulai sekarang supaya lebih siap menghadapi malam-malam sakit berikutnya?
 
 ## Bab 8
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Perbedaan tumbuh dan kembang adalah ...
-2. Saat membaca grafik di Buku KIA, yang perlu Bunda perhatikan adalah ...
-3. Langkah mencegah stunting yang paling penting menurut Bunda adalah ...
+1. Di posyandu, petugas mengatakan berat badan si kecil tidak naik bulan ini. Apa yang akan Bunda rasakan, dan apa yang akan Bunda lakukan sepulang dari sana?
+2. Anak tetangga yang lebih muda sudah bisa berjalan, sedangkan si kecil masih merangkak. Apa yang akan Bunda katakan pada diri sendiri?
+3. Bunda melihat ada kemampuan yang belum muncul pada si kecil sesuai usianya. Bagaimana Bunda akan menindaklanjutinya tanpa larut dalam cemas?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Berat dan panjang badan si kecil terakhir kali ditimbang adalah ..., dan arah garisnya ...
-5. Kemampuan baru si kecil bulan ini adalah ...
-6. Jadwal posyandu atau kontrol berikutnya adalah ...
+4. Perkembangan apa pada si kecil bulan ini yang membuat Bunda tersenyum?
+5. Seberapa sering Bunda membandingkan si kecil dengan anak lain, dan bagaimana perasaan Bunda setelahnya?
+6. Apa yang ingin Bunda lakukan agar si kecil tumbuh sehat, sesuai kemampuan keluarga Bunda?
 
 ## Bab 9
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Kemampuan baru si kecil sekarang, dan bahaya baru yang datang bersamanya, adalah ...
-2. Langkah menolong bayi di bawah 1 tahun yang tersedak adalah ...
-3. Langkah menolong anak di atas 1 tahun yang tersedak adalah ...
+1. Bunda ke dapur sebentar, lalu kembali dan mendapati si kecil sudah di pinggir kasur. Apa yang akan Bunda ubah di rumah setelah kejadian itu?
+2. Saat makan, si kecil tiba-tiba tersedak dan tidak bisa bersuara. Apa yang akan Bunda lakukan di detik-detik pertama?
+3. Si kecil mulai merangkak. Kalau Bunda berlutut dan melihat rumah dari ketinggian matanya, apa saja yang tampak berbahaya?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Tiga sumber bahaya di rumah yang akan Bunda amankan minggu ini adalah ...
-5. Tempat penyimpanan obat, pembersih, dan benda tajam yang aman di rumah adalah ...
-6. Nomor darurat yang sudah Bunda tempel di tempat yang mudah terlihat adalah ...
+4. Kecelakaan kecil apa yang paling Bunda takutkan terjadi pada si kecil?
+5. Bagaimana Bunda ingin menyampaikan aturan keamanan rumah kepada kakek-nenek, pengasuh, atau tamu?
+6. Kalau suatu saat kecelakaan kecil tetap terjadi, apa yang ingin Bunda katakan pada diri sendiri?
 
 ## Bab 10
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Tanda bahwa si kecil sudah siap makan adalah ...
-2. Tekstur dan porsi MPASI yang sesuai usia si kecil sekarang adalah ...
-3. Isi piring MPASI yang lengkap terdiri dari ...
-4. Cara mengenalkan makanan baru dengan aman adalah ...
+1. Sendok pertama MPASI yang Bunda buat dengan susah payah langsung dilepeh si kecil. Apa yang akan Bunda lakukan esok harinya?
+2. Mertua menyarankan memberi pisang sejak usia 3 bulan seperti dulu. Bagaimana Bunda akan menanggapinya dengan tetap menghormati beliau?
+3. Setelah mencoba bahan makanan baru, muncul bintik merah di sekitar mulut si kecil. Apa yang akan Bunda lakukan?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-5. Sumber protein hewani yang mudah dan terjangkau untuk keluarga Bunda adalah ...
-6. Menu MPASI yang ingin Bunda coba minggu ini adalah ...
+4. Apa yang paling Bunda nantikan, dan paling Bunda khawatirkan, dari masa MPASI?
+5. Masakan atau bahan makanan khas keluarga apa yang ingin Bunda kenalkan pada si kecil?
+6. Bagaimana Bunda ingin suasana makan di rumah terasa bagi si kecil?
 
 ## Bab 11
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Tanda si kecil siap makan makanan keluarga adalah ...
-2. Cara menyesuaikan masakan keluarga untuk si kecil adalah ...
-3. Aturan makan yang membantu saat si kecil GTM adalah ...
+1. Baru tiga suap, si kecil menutup mulut lalu berlari pergi. Apa yang akan Bunda lakukan saat itu juga?
+2. Keluarga menyarankan menyuapi sambil menonton HP supaya makannya banyak. Bagaimana Bunda menanggapinya?
+3. Beberapa hari ini si kecil hanya mau makan satu jenis makanan. Apa yang akan Bunda coba?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Jadwal makan, camilan, dan susu si kecil dalam sehari adalah ...
-5. Kebiasaan saat makan yang ingin Bunda ubah di rumah adalah ...
-6. Kalimat pujian yang akan Bunda pakai saat si kecil mau mencoba makanan adalah ...
+4. Bagaimana perasaan Bunda saat si kecil menolak makan, dan dari mana perasaan itu datang?
+5. Kebiasaan makan apa di keluarga Bunda sendiri yang ingin Bunda teruskan, dan mana yang ingin Bunda ubah?
+6. Kalau si kecil boleh ikut menentukan satu hal saat makan, hal apa yang akan Bunda biarkan ia pilih?
 
 ## Bab 12
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Tanda Bunda dan si kecil mulai siap menyapih adalah ...
-2. Empat tahap menyapih bertahap adalah ...
-3. Cara yang sebaiknya tidak dilakukan saat menyapih adalah ...
+1. Malam pertama tanpa menyusu menjelang tidur, si kecil menangis mencari Bunda. Apa yang akan Bunda lakukan untuk menenangkannya?
+2. Ada yang menyarankan mengoles puting dengan brotowali supaya cepat selesai. Bagaimana Bunda menanggapinya?
+3. Di tengah proses menyapih, si kecil sakit dan ingin menyusu lagi. Apa yang akan Bunda putuskan?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Sesi menyusu yang akan Bunda kurangi lebih dulu adalah ...
-5. Cara Bunda tetap dekat dengan si kecil tanpa menyusu adalah ...
-6. Perasaan Bunda tentang menyapih saat ini adalah ...
+4. Bagaimana perasaan Bunda membayangkan masa menyusui akan berakhir?
+5. Cara baru apa yang ingin Bunda pakai untuk tetap dekat dan memeluk si kecil setelah disapih?
+6. Kenangan menyusui apa yang ingin Bunda simpan, atau ceritakan pada si kecil kelak?
 
 ## Bab 13
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Prinsip stimulasi yang paling Bunda ingat adalah ...
-2. Ide bermain yang sesuai usia si kecil sekarang adalah ...
-3. Cara sederhana merangsang kemampuan bicara si kecil adalah ...
+1. Bunda sedang memasak dan si kecil duduk memperhatikan. Bagaimana Bunda bisa menjadikan momen itu waktu bermain dan belajar?
+2. Di media sosial, anak orang lain sudah bermain kartu huruf dan mainan warna-warni yang mahal. Apa yang akan Bunda katakan pada diri sendiri?
+3. Si kecil bosan dengan mainannya. Barang apa di rumah yang bisa Bunda ubah menjadi permainan baru?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Rutinitas harian yang bisa Bunda jadikan waktu stimulasi adalah ...
-5. Mainan atau barang di rumah yang bisa dipakai untuk bermain adalah ...
-6. Buku atau lagu yang akan Bunda bacakan atau nyanyikan minggu ini adalah ...
+4. Permainan masa kecil apa yang Bunda ingat, dan ingin Bunda mainkan bersama si kecil?
+5. Kapan waktu dalam sehari Bunda paling bisa hadir sepenuhnya untuk si kecil, tanpa HP?
+6. Apa yang ingin Bunda tumbuhkan pada si kecil lewat bermain bersama?
 
 ## Bab 14
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Anjuran screen time untuk usia si kecil sekarang adalah ...
-2. Dampak layar pada si kecil yang paling Bunda khawatirkan adalah ...
-3. Langkah mengurangi ketergantungan pada HP adalah ...
+1. Bunda harus memasak, si kecil rewel, dan HP ada di dekat Bunda. Apa yang akan Bunda lakukan?
+2. Si kecil menangis keras saat HP diambil darinya. Bagaimana Bunda akan menghadapinya hari itu, dan hari-hari berikutnya?
+3. Di rumah kakek-nenek, televisi menyala sepanjang hari. Bagaimana Bunda ingin membicarakannya dengan mereka?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Saat Bunda butuh waktu sendiri, kegiatan pengganti HP untuk si kecil adalah ...
-5. Zona dan waktu bebas layar di rumah kami adalah ...
-6. Aturan gawai untuk orang dewasa di rumah yang ingin Bunda sepakati bersama Ayah adalah ...
+4. Kalau jujur, seberapa sering Bunda sendiri memegang HP di depan si kecil, dan apa yang ingin Bunda ubah?
+5. Kegiatan apa yang ingin Bunda lakukan bersama si kecil di waktu yang selama ini terisi layar?
+6. Kesepakatan soal gawai apa yang ingin Bunda buat bersama Ayah, dan bagaimana kalian akan saling mengingatkan?
 
 ## Bab 15
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Penyebab tantrum yang paling sering pada si kecil adalah ...
-2. Langkah yang Bunda lakukan saat tantrum terjadi adalah ...
-3. Tanda si kecil siap toilet training adalah ...
+1. Di supermarket, si kecil berguling di lantai sambil berteriak karena biskuitnya patah, dan semua orang melihat. Apa yang akan Bunda lakukan?
+2. Bunda sudah sangat lelah, lalu tanpa sadar membentak si kecil. Apa yang akan Bunda lakukan setelahnya?
+3. Si kecil yang sudah lancar ke toilet tiba-tiba mengompol lagi. Bagaimana Bunda akan menanggapinya?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Situasi yang paling sering memicu tantrum si kecil, dan cara mencegahnya, adalah ...
-5. Kalimat pendek untuk mengakui perasaan si kecil yang akan Bunda pakai adalah ...
-6. Kalau Bunda terlanjur membentak, yang akan Bunda lakukan setelahnya adalah ...
+4. Bagaimana orang tua Bunda dulu menghadapi Bunda saat marah, dan cara mana yang ingin Bunda teruskan atau ubah?
+5. Apa yang biasanya memicu emosi Bunda naik, dan apa tanda awalnya di tubuh Bunda?
+6. Nilai apa yang paling ingin Bunda ajarkan lewat cara Bunda mendisiplinkan si kecil?
 
 ## Bab 16
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Tujuan utama menanamkan nilai Islami di usia 0–3 tahun adalah ...
-2. Hal yang bisa dikenalkan sesuai usia si kecil sekarang adalah ...
-3. Adab sehari-hari yang ingin Bunda biasakan adalah ...
+1. Bunda sedang shalat, lalu si kecil ikut menempelkan dahinya di sajadah. Apa yang akan Bunda lakukan dan katakan setelahnya?
+2. Si kecil menolak saat diajak berdoa sebelum makan. Bagaimana Bunda akan menanggapinya tanpa memaksa?
+3. Si kecil bertanya, “Allah itu di mana?” Bagaimana Bunda ingin menjawabnya?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Doa harian pertama yang akan Bunda bacakan bersama si kecil adalah ...
-5. Cara Bunda mengajak si kecil mengenal shalat dan Al-Qur'an dengan menyenangkan adalah ...
-6. Kebiasaan baik di rumah yang ingin si kecil contoh dari Ayah dan Bunda adalah ...
+4. Kebiasaan ibadah apa di rumah yang ingin Bunda jadikan kenangan indah bagi si kecil?
+5. Nilai agama apa yang dulu Bunda pelajari dengan cara yang menyenangkan, dan ingin Bunda turunkan?
+6. Doa apa yang paling sering Bunda panjatkan untuk si kecil?
 
 ## Bab 17
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Hal yang perlu Bunda perhatikan dalam pemulihan tubuh setelah melahirkan adalah ...
-2. Perbedaan baby blues dan depresi pascamelahirkan adalah ...
-3. Tanda bahwa Bunda perlu segera mencari bantuan adalah ...
+1. Semua orang menanyakan kabar si kecil, tapi tidak ada yang bertanya kabar Bunda. Kalau ada yang bertanya hari ini, apa jawaban jujur Bunda?
+2. Sudah lebih dari dua minggu Bunda merasa sedih, kosong, atau mudah menangis. Siapa orang pertama yang akan Bunda beri tahu, dan apa yang akan Bunda katakan?
+3. Bunda mendapat waktu luang satu jam tanpa si kecil. Apa yang akan Bunda lakukan untuk diri sendiri?
 
-**Untuk Bunda**
+**Tentang Bunda**
 
-4. Perasaan Bunda minggu ini, kalau dijujurkan, adalah ...
-5. Satu hal kecil untuk merawat diri yang akan Bunda lakukan setiap hari adalah ...
-6. Orang atau layanan yang bisa Bunda hubungi saat merasa tidak baik-baik saja adalah ...
+4. Apa yang paling berubah pada tubuh dan perasaan Bunda sejak melahirkan, dan bagaimana Bunda menerimanya?
+5. Hal kecil apa yang membuat Bunda merasa kembali menjadi diri sendiri?
+6. Kalau Bunda bisa menulis satu pesan untuk diri sendiri di hari-hari tersulit, apa isinya?
 
 ## Bab 18
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Alasan peran Ayah begitu penting bagi si kecil dan Bunda adalah ...
-2. Langkah membagi tugas rumah tangga dengan adil adalah ...
-3. Lingkaran dukungan Bunda terdiri dari ...
+1. Ayah ingin membantu, tapi terus bertanya, “Ini harus diapakan?” Bagaimana Bunda akan melibatkannya tanpa ujung-ujungnya mengerjakan semuanya sendiri?
+2. Kakek-nenek punya cara mengasuh yang berbeda dengan Bunda. Bagaimana Bunda akan membicarakannya dengan hangat?
+3. Ayah harus bekerja jauh dalam waktu lama. Siapa saja yang bisa Bunda andalkan, dan bagaimana Bunda akan meminta bantuan mereka?
 
-**Untuk Bunda, Ayah, dan keluarga**
+**Tentang Bunda, Ayah, dan keluarga**
 
-4. Tugas yang akan Ayah pegang secara utuh mulai minggu ini adalah ...
-5. Hal yang perlu disepakati dengan kakek-nenek atau pengasuh adalah ...
-6. Waktu berdua untuk Bunda dan Ayah yang ingin kami jadwalkan adalah ...
+4. Tugas apa yang paling ingin Bunda serahkan sepenuhnya pada Ayah, dan kenapa?
+5. Apa yang paling Bunda rindukan dari hubungan Bunda dan Ayah sebelum si kecil lahir, dan bagaimana kalian bisa menghadirkannya kembali?
+6. Siapa saja yang ada di lingkaran dukungan Bunda saat ini, dan siapa yang ingin Bunda tambahkan?
 
 ## Penutup
 
 **Menoleh ke belakang**
 
-1. Momen paling berkesan selama tiga tahun pertama si kecil adalah ...
-2. Hal yang paling sulit, dan cara Bunda melewatinya, adalah ...
-3. Kemampuan atau kebiasaan baru yang Bunda pelajari sebagai ibu adalah ...
+1. Kalau Bunda bisa berbicara dengan diri Bunda di hari pertama si kecil pulang ke rumah, apa yang ingin Bunda katakan?
+2. Saat paling berat selama tiga tahun ini, dan apa yang menguatkan Bunda melewatinya?
+3. Hal apa tentang diri Bunda yang baru Bunda kenali setelah menjadi ibu?
 
 **Melangkah ke depan**
 
-4. Cara sederhana kami merayakan perjalanan ini adalah ...
-5. Hal yang tetap ingin Bunda lanjutkan menjelang usia 4 tahun adalah ...
-6. Doa dan harapan Bunda untuk si kecil adalah ...
+4. Bagaimana Bunda ingin merayakan perjalanan ini bersama keluarga?
+5. Bayangkan si kecil di hari pertamanya masuk sekolah nanti. Apa yang ingin Bunda bekalkan untuknya, selain isi tas?
+6. Doa dan harapan apa yang ingin Bunda tuliskan untuk si kecil, agar kelak bisa ia baca sendiri?

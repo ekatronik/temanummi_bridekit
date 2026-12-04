@@ -143,19 +143,19 @@ Kalau hari ini terasa berat, cukup lakukan satu hal kecil untuk diri sendiri. Da
 
 ## Lembar Review
 
-Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+Bayangkan situasinya, lalu tuliskan apa yang akan Bunda lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah. Jawaban Bunda boleh berbeda dari isi bab ini, karena setiap keluarga punya keadaannya sendiri.
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Hal yang perlu Bunda perhatikan dalam pemulihan tubuh setelah melahirkan adalah ...
-2. Perbedaan baby blues dan depresi pascamelahirkan adalah ...
-3. Tanda bahwa Bunda perlu segera mencari bantuan adalah ...
+1. Semua orang menanyakan kabar si kecil, tapi tidak ada yang bertanya kabar Bunda. Kalau ada yang bertanya hari ini, apa jawaban jujur Bunda?
+2. Sudah lebih dari dua minggu Bunda merasa sedih, kosong, atau mudah menangis. Siapa orang pertama yang akan Bunda beri tahu, dan apa yang akan Bunda katakan?
+3. Bunda mendapat waktu luang satu jam tanpa si kecil. Apa yang akan Bunda lakukan untuk diri sendiri?
 
-**Untuk Bunda**
+**Tentang Bunda**
 
-4. Perasaan Bunda minggu ini, kalau dijujurkan, adalah ...
-5. Satu hal kecil untuk merawat diri yang akan Bunda lakukan setiap hari adalah ...
-6. Orang atau layanan yang bisa Bunda hubungi saat merasa tidak baik-baik saja adalah ...
+4. Apa yang paling berubah pada tubuh dan perasaan Bunda sejak melahirkan, dan bagaimana Bunda menerimanya?
+5. Hal kecil apa yang membuat Bunda merasa kembali menjadi diri sendiri?
+6. Kalau Bunda bisa menulis satu pesan untuk diri sendiri di hari-hari tersulit, apa isinya?
 
 ## Informasi lanjutan
 

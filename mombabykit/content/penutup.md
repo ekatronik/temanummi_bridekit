@@ -99,19 +99,19 @@ Dan itu sudah Bunda lakukan selama tiga tahun ini.
 
 ## Lembar Review
 
-Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+Bayangkan situasinya, lalu tuliskan apa yang akan Bunda lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah. Jawaban Bunda boleh berbeda dari isi bab ini, karena setiap keluarga punya keadaannya sendiri.
 
 **Menoleh ke belakang**
 
-1. Momen paling berkesan selama tiga tahun pertama si kecil adalah ...
-2. Hal yang paling sulit, dan cara Bunda melewatinya, adalah ...
-3. Kemampuan atau kebiasaan baru yang Bunda pelajari sebagai ibu adalah ...
+1. Kalau Bunda bisa berbicara dengan diri Bunda di hari pertama si kecil pulang ke rumah, apa yang ingin Bunda katakan?
+2. Saat paling berat selama tiga tahun ini, dan apa yang menguatkan Bunda melewatinya?
+3. Hal apa tentang diri Bunda yang baru Bunda kenali setelah menjadi ibu?
 
 **Melangkah ke depan**
 
-4. Cara sederhana kami merayakan perjalanan ini adalah ...
-5. Hal yang tetap ingin Bunda lanjutkan menjelang usia 4 tahun adalah ...
-6. Doa dan harapan Bunda untuk si kecil adalah ...
+4. Bagaimana Bunda ingin merayakan perjalanan ini bersama keluarga?
+5. Bayangkan si kecil di hari pertamanya masuk sekolah nanti. Apa yang ingin Bunda bekalkan untuknya, selain isi tas?
+6. Doa dan harapan apa yang ingin Bunda tuliskan untuk si kecil, agar kelak bisa ia baca sendiri?
 
 ## Surat penutup dari Ummi
 

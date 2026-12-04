@@ -148,19 +148,19 @@ Dan kalau suatu hari Bunda terlalu lelah untuk bermain, cukup peluk dan ajak ia 
 
 ## Lembar Review
 
-Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+Bayangkan situasinya, lalu tuliskan apa yang akan Bunda lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah. Jawaban Bunda boleh berbeda dari isi bab ini, karena setiap keluarga punya keadaannya sendiri.
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Prinsip stimulasi yang paling Bunda ingat adalah ...
-2. Ide bermain yang sesuai usia si kecil sekarang adalah ...
-3. Cara sederhana merangsang kemampuan bicara si kecil adalah ...
+1. Bunda sedang memasak dan si kecil duduk memperhatikan. Bagaimana Bunda bisa menjadikan momen itu waktu bermain dan belajar?
+2. Di media sosial, anak orang lain sudah bermain kartu huruf dan mainan warna-warni yang mahal. Apa yang akan Bunda katakan pada diri sendiri?
+3. Si kecil bosan dengan mainannya. Barang apa di rumah yang bisa Bunda ubah menjadi permainan baru?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Rutinitas harian yang bisa Bunda jadikan waktu stimulasi adalah ...
-5. Mainan atau barang di rumah yang bisa dipakai untuk bermain adalah ...
-6. Buku atau lagu yang akan Bunda bacakan atau nyanyikan minggu ini adalah ...
+4. Permainan masa kecil apa yang Bunda ingat, dan ingin Bunda mainkan bersama si kecil?
+5. Kapan waktu dalam sehari Bunda paling bisa hadir sepenuhnya untuk si kecil, tanpa HP?
+6. Apa yang ingin Bunda tumbuhkan pada si kecil lewat bermain bersama?
 
 ## Informasi lanjutan
 

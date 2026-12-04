@@ -149,19 +149,19 @@ Dan Bunda, jangan pernah merasa harus melakukan semuanya sendirian. Membesarkan 
 
 ## Lembar Review
 
-Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+Bayangkan situasinya, lalu tuliskan apa yang akan Bunda lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah. Jawaban Bunda boleh berbeda dari isi bab ini, karena setiap keluarga punya keadaannya sendiri.
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Alasan peran Ayah begitu penting bagi si kecil dan Bunda adalah ...
-2. Langkah membagi tugas rumah tangga dengan adil adalah ...
-3. Lingkaran dukungan Bunda terdiri dari ...
+1. Ayah ingin membantu, tapi terus bertanya, “Ini harus diapakan?” Bagaimana Bunda akan melibatkannya tanpa ujung-ujungnya mengerjakan semuanya sendiri?
+2. Kakek-nenek punya cara mengasuh yang berbeda dengan Bunda. Bagaimana Bunda akan membicarakannya dengan hangat?
+3. Ayah harus bekerja jauh dalam waktu lama. Siapa saja yang bisa Bunda andalkan, dan bagaimana Bunda akan meminta bantuan mereka?
 
-**Untuk Bunda, Ayah, dan keluarga**
+**Tentang Bunda, Ayah, dan keluarga**
 
-4. Tugas yang akan Ayah pegang secara utuh mulai minggu ini adalah ...
-5. Hal yang perlu disepakati dengan kakek-nenek atau pengasuh adalah ...
-6. Waktu berdua untuk Bunda dan Ayah yang ingin kami jadwalkan adalah ...
+4. Tugas apa yang paling ingin Bunda serahkan sepenuhnya pada Ayah, dan kenapa?
+5. Apa yang paling Bunda rindukan dari hubungan Bunda dan Ayah sebelum si kecil lahir, dan bagaimana kalian bisa menghadirkannya kembali?
+6. Siapa saja yang ada di lingkaran dukungan Bunda saat ini, dan siapa yang ingin Bunda tambahkan?
 
 ## Informasi lanjutan
 

@@ -154,19 +154,19 @@ Setiap kali Bunda memilih tetap tenang, memeluk setelah badai reda, dan meminta 
 
 ## Lembar Review
 
-Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+Bayangkan situasinya, lalu tuliskan apa yang akan Bunda lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah. Jawaban Bunda boleh berbeda dari isi bab ini, karena setiap keluarga punya keadaannya sendiri.
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Penyebab tantrum yang paling sering pada si kecil adalah ...
-2. Langkah yang Bunda lakukan saat tantrum terjadi adalah ...
-3. Tanda si kecil siap toilet training adalah ...
+1. Di supermarket, si kecil berguling di lantai sambil berteriak karena biskuitnya patah, dan semua orang melihat. Apa yang akan Bunda lakukan?
+2. Bunda sudah sangat lelah, lalu tanpa sadar membentak si kecil. Apa yang akan Bunda lakukan setelahnya?
+3. Si kecil yang sudah lancar ke toilet tiba-tiba mengompol lagi. Bagaimana Bunda akan menanggapinya?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Situasi yang paling sering memicu tantrum si kecil, dan cara mencegahnya, adalah ...
-5. Kalimat pendek untuk mengakui perasaan si kecil yang akan Bunda pakai adalah ...
-6. Kalau Bunda terlanjur membentak, yang akan Bunda lakukan setelahnya adalah ...
+4. Bagaimana orang tua Bunda dulu menghadapi Bunda saat marah, dan cara mana yang ingin Bunda teruskan atau ubah?
+5. Apa yang biasanya memicu emosi Bunda naik, dan apa tanda awalnya di tubuh Bunda?
+6. Nilai apa yang paling ingin Bunda ajarkan lewat cara Bunda mendisiplinkan si kecil?
 
 ## Informasi lanjutan
 

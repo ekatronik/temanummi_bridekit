@@ -124,19 +124,19 @@ Kalau ada keluarga yang masih ragu, Bunda tidak harus berdebat. Ajak mereka mene
 
 ## Lembar Review
 
-Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+Bayangkan situasinya, lalu tuliskan apa yang akan Bunda lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah. Jawaban Bunda boleh berbeda dari isi bab ini, karena setiap keluarga punya keadaannya sendiri.
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Alasan imunisasi penting bagi si kecil dan anak-anak di sekitarnya adalah ...
-2. Imunisasi berikutnya yang dijadwalkan untuk si kecil adalah ..., pada tanggal ...
-3. Reaksi setelah imunisasi yang wajar adalah ..., dan cara merawatnya adalah ...
-4. Reaksi yang membuat Bunda harus segera ke dokter adalah ...
+1. Di grup WhatsApp keluarga beredar pesan berantai bahwa imunisasi itu berbahaya. Apa yang akan Bunda lakukan dengan pesan itu?
+2. Malam setelah imunisasi, si kecil demam ringan dan rewel. Bagaimana Bunda akan merawatnya, dan kapan Bunda memutuskan perlu ke dokter?
+3. Jadwal imunisasi si kecil terlewat karena ia sakit atau Bunda berhalangan. Apa yang akan Bunda lakukan?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-5. Keraguan soal imunisasi yang pernah Bunda dengar, dan jawabannya menurut bab ini, adalah ...
-6. Barang yang akan Bunda siapkan sebelum berangkat imunisasi adalah ...
+4. Apa yang paling Bunda rasakan saat melihat si kecil menangis disuntik, dan bagaimana Bunda ingin menenangkannya?
+5. Kalau ada anggota keluarga yang ragu soal imunisasi, bagaimana Bunda ingin membicarakannya dengan mereka?
+6. Pertanyaan apa yang ingin Bunda tanyakan pada petugas kesehatan di kunjungan imunisasi berikutnya?
 
 ## Informasi lanjutan
 

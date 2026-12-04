@@ -155,19 +155,19 @@ Kalau Bunda masih takut, minta Ayah, ibu, atau bidan menemani di beberapa kali p
 
 ## Lembar Review
 
-Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+Bayangkan situasinya, lalu tuliskan apa yang akan Bunda lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah. Jawaban Bunda boleh berbeda dari isi bab ini, karena setiap keluarga punya keadaannya sendiri.
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Urutan memandikan si kecil yang akan Bunda ikuti adalah ...
-2. Cara merawat tali pusat agar tetap bersih dan kering adalah ...
-3. Warna tinja yang berarti si kecil harus segera dibawa ke dokter adalah ...
-4. Bayi kuning perlu segera diperiksakan bila ...
+1. Pertama kali memandikan si kecil sendiri, tangan Bunda gemetar dan ia mulai menangis. Apa yang akan Bunda katakan pada diri sendiri saat itu?
+2. Saat mengganti popok, Bunda melihat warna tinja yang belum pernah Bunda lihat sebelumnya. Apa yang akan Bunda lakukan dalam lima menit berikutnya?
+3. Orang tua menyarankan mengoles tali pusat dengan ramuan turun-temurun. Bagaimana Bunda menanggapinya tanpa menyakiti hati mereka?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-5. Bagian perawatan harian yang paling membuat Bunda gugup adalah ..., dan yang akan Bunda lakukan supaya lebih percaya diri adalah ...
-6. Nomor bidan, puskesmas, atau dokter anak yang sudah Bunda simpan adalah ...
+4. Perawatan harian mana yang paling membuat Bunda cemas, dan apa yang bisa membuat Bunda lebih tenang menghadapinya?
+5. Siapa yang ingin Bunda ajak berbagi tugas merawat si kecil sehari-hari, dan tugas apa yang ingin Bunda serahkan?
+6. Momen kecil saat merawat si kecil yang ingin Bunda ingat, misalnya saat mandi atau berganti baju, adalah …
 
 ## Informasi lanjutan
 

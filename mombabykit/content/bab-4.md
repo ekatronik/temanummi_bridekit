@@ -117,19 +117,19 @@ Sementara itu, tidurlah saat si kecil tidur, terima bantuan untuk pekerjaan ruma
 
 ## Lembar Review
 
-Jawab dengan kata-kata Bunda sendiri untuk mengulang isi bab ini dan menerapkannya di rumah. Tidak ada jawaban benar atau salah. Kalau ada yang terlupa, buka lagi subbabnya.
+Bayangkan situasinya, lalu tuliskan apa yang akan Bunda lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah. Jawaban Bunda boleh berbeda dari isi bab ini, karena setiap keluarga punya keadaannya sendiri.
 
-**Cek pemahaman**
+**Bayangkan jika …**
 
-1. Kebutuhan total tidur si kecil di usianya sekarang adalah sekitar ... jam sehari.
-2. Aturan tidur aman yang tidak boleh ditawar adalah ...
-3. Benda yang harus dikeluarkan dari kasur si kecil adalah ...
+1. Pukul dua pagi, si kecil akhirnya tertidur di dada Bunda, dan Bunda sendiri hampir terlelap. Apa yang akan Bunda lakukan?
+2. Kerabat menghadiahkan bantal peyang, bumper boks, dan boneka lucu untuk kasur si kecil. Bagaimana Bunda menanggapinya?
+3. Teman bercerita bayinya sudah tidur nyenyak semalaman, sedangkan si kecil masih terbangun tiap dua jam. Apa yang Bunda rasakan, dan apa yang ingin Bunda katakan pada diri sendiri?
 
-**Untuk Bunda dan si kecil**
+**Tentang Bunda**
 
-4. Hal di tempat tidur si kecil yang perlu Bunda perbaiki minggu ini adalah ...
-5. Rutinitas sebelum tidur yang ingin Bunda mulai (dan jam berapa) adalah ...
-6. Cara Bunda dan Ayah bergantian berjaga di malam hari adalah ...
+4. Bagaimana Bunda dan Ayah akan berbagi giliran malam supaya keduanya tetap bisa beristirahat?
+5. Rutinitas menjelang tidur seperti apa yang ingin Bunda bangun, dan apa yang membuatnya terasa hangat bagi keluarga Bunda?
+6. Kapan terakhir kali Bunda tidur cukup, dan apa yang bisa Bunda ubah minggu ini untuk mendapatkannya?
 
 ## Informasi lanjutan
 
