@@ -4,7 +4,7 @@
 
 *“Kalau HP-nya diambil, dia langsung ngamuk. Tapi jujur, cuma waktu dia nonton aku bisa masak dengan tenang.”*
 
-Bunda, Ummi mengerti. Gawai sering menjadi “penolong” saat Bunda butuh waktu sebentar. Bunda tidak sendirian, dan Bunda bukan ibu yang buruk karena pernah memberi HP agar si kecil tenang.
+Bunda, Ummi mengerti. Gawai sering menjadi “penolong” saat Bunda butuh waktu sebentar. Bunda tidak sendirian, dan Bunda bukan ibu yang buruk karena pernah memberi HP agar ananda tenang.
 
 Kabar baiknya, Bunda tidak harus menghapus layar sama sekali. Yang perlu diatur adalah berapa lama, apa yang ditonton, kapan, dan bersama siapa. Di bab ini kita akan membahas panduan resmi waktu layar, kenapa layar perlu dibatasi, cara memilih tontonan, waktu dan tempat bebas layar, cara mengakhiri waktu layar tanpa tantrum, dan kegiatan pengganti saat Bunda sibuk.
 
@@ -22,12 +22,12 @@ Jadi, patokan yang mudah diingat: **paling lama 1 jam sehari, didampingi, dan ko
 
 ## 4.2 Kenapa layar perlu dibatasi?
 
-Layar sendiri bukan musuh. Masalahnya, waktu di depan layar **menggantikan** hal-hal yang sangat dibutuhkan si kecil.
+Layar sendiri bukan musuh. Masalahnya, waktu di depan layar **menggantikan** hal-hal yang sangat dibutuhkan ananda.
 
 - **Bermain aktif.** WHO menganjurkan anak 3–4 tahun bergerak aktif setidaknya 180 menit sehari, tersebar sepanjang hari.
 - **Mengobrol.** Kemampuan bicara tumbuh dari percakapan dua arah dengan orang di sekitarnya, bukan dari mendengarkan layar.
 - **Tidur.** Cahaya layar bisa menekan **melatonin**, hormon yang membuat kita mengantuk. Akibatnya anak lebih sulit tidur nyenyak.
-- **Mengelola emosi.** Jika setiap kali sedih atau bosan si kecil diberi HP, ia tidak sempat belajar menenangkan diri dengan cara lain.
+- **Mengelola emosi.** Jika setiap kali sedih atau bosan ananda diberi HP, ia tidak sempat belajar menenangkan diri dengan cara lain.
 
 ## 4.3 Bukan hanya berapa lama, tetapi apa dan bersama siapa
 
@@ -38,11 +38,11 @@ Layar sendiri bukan musuh. Masalahnya, waktu di depan layar **menggantikan** hal
 - Tidak penuh iklan.
 - Sudah Bunda lihat atau periksa lebih dulu.
 
-**Tonton bersama.** Duduk di samping si kecil dan ajak bicara: “Kenapa ya kelinci itu sedih?” “Kalau kamu jadi dia, kamu mau ngapain?” Dengan begitu, layar menjadi bahan obrolan, bukan pengganti obrolan.
+**Tonton bersama.** Duduk di samping ananda dan ajak bicara: “Kenapa ya kelinci itu sedih?” “Kalau kamu jadi dia, kamu mau ngapain?” Dengan begitu, layar menjadi bahan obrolan, bukan pengganti obrolan.
 
-**Hindari video yang berputar otomatis.** Pilih tontonan tertentu, lalu matikan setelah selesai, supaya si kecil tidak terbawa dari satu video ke video lain tanpa akhir.
+**Hindari video yang berputar otomatis.** Pilih tontonan tertentu, lalu matikan setelah selesai, supaya ananda tidak terbawa dari satu video ke video lain tanpa akhir.
 
-**Tips Ummi:** video call dengan kakek dan nenek termasuk waktu layar yang baik. Si kecil mengobrol dua arah dan tetap dekat dengan keluarga.
+**Tips Ummi:** video call dengan kakek dan nenek termasuk waktu layar yang baik. Ananda mengobrol dua arah dan tetap dekat dengan keluarga.
 
 ## 4.4 Waktu dan tempat bebas layar
 
@@ -51,7 +51,7 @@ Tentukan bersama aturan sederhana yang berlaku untuk seluruh keluarga:
 1. **Tidak ada layar saat makan.** Makan adalah waktu mengobrol.
 2. **Tidak ada layar di kamar tidur.** Kamar untuk tidur, membaca, dan berdoa.
 3. **Tidak ada layar satu jam sebelum tidur.** Ganti dengan membaca buku atau bercerita.
-4. **Tidak ada layar sebagai “obat” tantrum.** Bantu si kecil tenang dengan cara di Bab 1.
+4. **Tidak ada layar sebagai “obat” tantrum.** Bantu ananda tenang dengan cara di Bab 1.
 
 Tulis aturan ini di **Kesepakatan Gawai Keluarga**, tanda tangani bersama, dan tempel di tempat yang terlihat.
 
@@ -63,7 +63,7 @@ Tulis aturan ini di **Kesepakatan Gawai Keluarga**, tanda tangani bersama, dan t
 4. **Siapkan kegiatan berikutnya yang menarik.** Peralihan lebih mulus jika ada sesuatu yang ditunggu.
 5. **Tetap tenang dan konsisten.** Jika ia menangis, terima perasaannya (“Kamu kecewa, ya”) tanpa menyalakan layar lagi.
 
-**Tips Ummi:** jangan menjadikan gawai sebagai hadiah atau hukuman utama. Gawai yang menjadi “hallan tertinggi” justru akan semakin diinginkan.
+**Tips Ummi:** jangan menjadikan gawai sebagai hadiah atau hukuman utama. Gawai yang menjadi “hadiah tertinggi” justru akan semakin diinginkan.
 
 ## 4.6 Saat Bunda butuh waktu sebentar
 
@@ -74,9 +74,9 @@ Bunda juga butuh waktu untuk memasak, salat, atau beristirahat. Siapkan “kotak
 - Puzzle dan balok.
 - Buku bergambar.
 - Wadah berisi air dan gelas plastik untuk dituang-tuang (dengan pengawasan).
-- Mengajak si kecil “membantu” memasak: mencuci sayur, mengaduk adonan.
+- Mengajak ananda “membantu” memasak: mencuci sayur, mengaduk adonan.
 
-**Bunda adalah teladan.** Si kecil akan meniru cara Bunda dan Ayah memakai HP. Cobalah menyimpan HP saat bermain dan makan bersama si kecil.
+**Bunda adalah teladan.** Ananda akan meniru cara Bunda dan Ayah memakai HP. Cobalah menyimpan HP saat bermain dan makan bersama ananda.
 
 ## Mitos vs fakta seputar gawai dan anak prasekolah
 
@@ -84,16 +84,16 @@ Bunda juga butuh waktu untuk memasak, salat, atau beristirahat. Siapkan “kotak
 | --- | --- |
 | “Kalau kontennya edukatif, berapa lama pun tidak apa-apa.” | Konten edukatif memang lebih baik, tetapi tetap menggantikan waktu bermain, bergerak, dan mengobrol. Batas 1 jam tetap berlaku. |
 | “Anak yang pintar main HP berarti cerdas.” | Menggeser layar adalah keterampilan yang sangat mudah dipelajari. Kecerdasan anak tumbuh lebih banyak dari bermain dan berinteraksi. |
-| “Nonton kartun bikin anak cepat bisa bicara.” | Anak belajar bicara dari percakapan dua arah. Layar tidak bisa menanggapi ocehan si kecil. |
+| “Nonton kartun bikin anak cepat bisa bicara.” | Anak belajar bicara dari percakapan dua arah. Layar tidak bisa menanggapi ocehan ananda. |
 | “Tanpa HP, anak bakal ketinggalan zaman.” | Keterampilan digital mudah dipelajari nanti. Keterampilan dasar seperti bicara, bergerak, dan mengelola emosi justru dibangun di usia ini. |
-| “Dikasih HP supaya diam itu tidak apa-apa, sesekali saja.” | Sesekali memang manusiawi. Yang perlu dijaga adalah agar layar tidak menjadi satu-satunya cara si kecil tenang. |
+| “Dikasih HP supaya diam itu tidak apa-apa, sesekali saja.” | Sesekali memang manusiawi. Yang perlu dijaga adalah agar layar tidak menjadi satu-satunya cara ananda tenang. |
 | “Televisi menyala di belakang tidak masuk hitungan.” | Televisi yang menyala terus bisa mengurangi obrolan dan konsentrasi bermain. Matikan jika tidak sedang ditonton. |
 
 ## Kapan minta bantuan ahli?
 
 ### Bicarakan dengan dokter anak atau psikolog anak jika
 
-- Si kecil mengamuk hebat dan berkepanjangan setiap kali waktu layar dihentikan, walaupun aturan sudah konsisten berminggu-minggu.
+- Ananda mengamuk hebat dan berkepanjangan setiap kali waktu layar dihentikan, walaupun aturan sudah konsisten berminggu-minggu.
 - Ia tidak lagi tertarik bermain hal lain selain gawai.
 - Kemampuan bicaranya terasa tertinggal dibanding anak seusianya, atau ia jarang menanggapi saat diajak bicara.
 - Tidurnya terganggu terus-menerus.
@@ -104,15 +104,15 @@ Bunda juga butuh waktu untuk memasak, salat, atau beristirahat. Siapkan “kotak
 
 Bunda, tidak perlu merasa bersalah atas hari-hari ketika layar menyala lebih lama dari rencana. Besok selalu bisa dimulai lagi.
 
-Ukuran keberhasilan bab ini sederhana: si kecil tahu bahwa ada waktu untuk layar dan ada waktu untuk hal lain, dan ia mulai bisa berpindah di antara keduanya tanpa drama panjang.
+Ukuran keberhasilan bab ini sederhana: ananda tahu bahwa ada waktu untuk layar dan ada waktu untuk hal lain, dan ia mulai bisa berpindah di antara keduanya tanpa drama panjang.
 
 ## Alat untuk Bunda
 
-- [ ] Isi **Kesepakatan Gawai Keluarga** bersama si kecil dan Ayah, lalu tempel di dekat televisi.
+- [ ] Isi **Kesepakatan Gawai Keluarga** bersama ananda dan Ayah, lalu tempel di dekat televisi.
 - [ ] Baca **Minibook Ananda dan Gawai** untuk panduan lengkap memilih tontonan dan mengatur perangkat.
 - [ ] Masukkan jadwal layar ke **Planner Rutinitas Harian Ananda**, misalnya satu waktu tetap setiap sore.
 - [ ] Siapkan satu “kotak kegiatan” untuk saat Bunda sibuk.
-- [ ] Matikan fitur putar otomatis di aplikasi video yang dipakai si kecil.
+- [ ] Matikan fitur putar otomatis di aplikasi video yang dipakai ananda.
 
 ## Lembar Review
 

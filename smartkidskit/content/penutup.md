@@ -2,7 +2,7 @@
 
 Assalamu’alaikum, Bunda.
 
-Kita sudah berjalan jauh bersama. Dari si kecil yang menangis guling-guling di minimarket, sampai ananda yang mulai bertanya tentang tubuhnya yang berubah. Dari doa makan yang pertama kali ia hafal, sampai salat yang mulai ia kerjakan atas kesadarannya sendiri.
+Kita sudah berjalan jauh bersama. Dari ananda yang menangis guling-guling di minimarket, sampai ananda yang mulai bertanya tentang tubuhnya yang berubah. Dari doa makan yang pertama kali ia hafal, sampai salat yang mulai ia kerjakan atas kesadarannya sendiri.
 
 Mungkin tidak semua bab di buku ini berjalan mulus di rumah Bunda. Ada rutinitas yang berantakan, ada PR yang berakhir dengan air mata, ada malam ketika Bunda merasa sudah kehabisan sabar. Ummi ingin Bunda tahu: itu semua bagian dari perjalanan, bukan tanda kegagalan.
 

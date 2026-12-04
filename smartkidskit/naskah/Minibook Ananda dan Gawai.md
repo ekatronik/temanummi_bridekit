@@ -40,7 +40,7 @@ Minibook ini tidak membahas kecanduan berat yang disertai gangguan mental, seper
 
 Assalamu’alaikum, Bunda.
 
-Mungkin Bunda pernah mengalaminya: hanya ingin memasak dengan tenang, lalu menyerahkan HP kepada si kecil. Sepuluh menit berubah menjadi satu jam. Saat HP diminta kembali, tangisnya pecah. Lalu datang rasa bersalah: “Apa aku ibu yang buruk?”
+Mungkin Bunda pernah mengalaminya: hanya ingin memasak dengan tenang, lalu menyerahkan HP kepada ananda. Sepuluh menit berubah menjadi satu jam. Saat HP diminta kembali, tangisnya pecah. Lalu datang rasa bersalah: “Apa aku ibu yang buruk?”
 
 Bunda bukan ibu yang buruk. Bunda adalah ibu di zaman yang tidak pernah dialami ibu-ibu sebelum kita. Layar ada di mana-mana: di saku, di kelas, di rumah nenek. Wajar jika Bunda merasa kewalahan.
 
@@ -291,7 +291,7 @@ Kesepakatan juga perlu mengatur situasi khusus:
 | “Anak kecil nggak perlu diajak bikin aturan.” | Anak 4–6 tahun pun bisa diberi pilihan sederhana. Ia lebih patuh pada aturan yang ia ikut pilih. |
 | “Aturan cuma buat anak, orang tua bebas.” | Anak meniru apa yang ia lihat. Aturan yang juga berlaku untuk orang tua terasa lebih adil dan lebih ditaati. |
 | “Kalau anak nangis, kasih tambahan waktu sedikit aja.” | Jika tangisan berhasil menambah waktu, anak belajar bahwa menangis adalah cara mendapatkan yang ia mau. |
-| “Hukuman harus berat supaya kapok.” | Konsekuensi kecil yang konsisten lebih efektif daripada hukuman berat yang jarang dijalankan. |
+| “Hukuman harus berat supaya kapok.” | Konsekuenananda yang konsisten lebih efektif daripada hukuman berat yang jarang dijalankan. |
 | “Sekali dibuat, aturan nggak boleh berubah.” | Kesepakatan perlu ditinjau berkala dan disesuaikan dengan usia dan kebutuhan ananda. |
 
 ### Kapan minta bantuan ahli?

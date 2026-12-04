@@ -10,7 +10,7 @@ Naskah ebook utama *Teman Ummi: Panduan Mendampingi Ananda 4–10 Tahun*. Dituli
 
 **Teman Ummi: Panduan Mendampingi Ananda 4–10 Tahun**
 
-*Menemani si kecil tumbuh dari dunia bermain ke dunia sekolah, dengan hati yang tenang dan iman yang hangat*
+*Menemani ananda tumbuh dari dunia bermain ke dunia sekolah, dengan hati yang tenang dan iman yang hangat*
 
 Bagian dari rangkaian **Smart Kids Kit — Teman Ummi**
 
@@ -51,7 +51,7 @@ Panduan resmi bisa diperbarui sewaktu-waktu. Jika ada perbedaan antara buku ini 
 
 Assalamu’alaikum, Bunda.
 
-Rasanya baru kemarin Bunda menggendong si kecil yang belum bisa berjalan. Sekarang ia sudah berlari, bertanya “kenapa?” puluhan kali sehari, dan mungkin sudah memakai seragam sekolah.
+Rasanya baru kemarin Bunda menggendong ananda yang belum bisa berjalan. Sekarang ia sudah berlari, bertanya “kenapa?” puluhan kali sehari, dan mungkin sudah memakai seragam sekolah.
 
 Usia 4 sampai 10 tahun adalah masa yang seru sekaligus melelahkan. Ada pagi-pagi yang terburu-buru. Ada tantrum di depan orang banyak. Ada PR yang berakhir dengan tangisan, entah tangisan ananda atau tangisan Bunda.
 
@@ -63,7 +63,7 @@ Buku ini ada karena Ummi tahu rasanya mencari jawaban sendirian. Informasi di in
 
 Itulah yang ingin Ummi berikan. Bukan aturan untuk menjadi ibu yang sempurna, melainkan teman untuk menjadi ibu yang cukup baik, yang hadir, dan yang terus belajar bersama buah hatinya.
 
-Untuk Bunda yang sudah mengenal Ummi lewat Mom & Baby Kit, selamat datang kembali. Si kecil yang dulu kita temani sejak bayi kini sudah siap melangkah ke dunia yang lebih luas. Kita lanjutkan perjalanannya bersama.
+Untuk Bunda yang sudah mengenal Ummi lewat Mom & Baby Kit, selamat datang kembali. Ananda yang dulu kita temani sejak bayi kini sudah siap melangkah ke dunia yang lebih luas. Kita lanjutkan perjalanannya bersama.
 
 Semoga Allah memudahkan setiap langkah Bunda, melapangkan hati Bunda di hari-hari yang berat, dan menjadikan ananda penyejuk mata bagi keluarga.
 
@@ -120,7 +120,7 @@ Agar Bunda tidak salah berharap, ada beberapa hal yang sengaja tidak dibahas:
 
 ## Cara memakai buku ini
 
-Bunda tidak harus membaca buku ini dari awal sampai akhir dalam sekali duduk. Setiap bab bisa dibaca dalam 10–15 menit, misalnya setelah si kecil tidur.
+Bunda tidak harus membaca buku ini dari awal sampai akhir dalam sekali duduk. Setiap bab bisa dibaca dalam 10–15 menit, misalnya setelah ananda tidur.
 
 1. **Lihat Peta perjalanan** di halaman berikutnya. Temukan usia ananda sekarang.
 2. **Mulai dari bab yang paling Bunda butuhkan.** Jika ananda berusia 5 tahun dan Bunda sedang memikirkan sekolah, Bab 5 bisa dibaca lebih dulu.
@@ -183,7 +183,7 @@ Smart Kids Kit berisi lebih dari sekadar buku ini. Berikut semua yang ada di dal
 
 &#91;Catatan penulis: tabel ini harus sama persis dengan tabel Peta isi kit di dokumen Persona & Outline dan dengan Lampiran A. Jika ada alat yang ditambah, perbarui ketiganya.\]
 
-*Selamat, Bunda sudah siap memulai perjalanan. Bagian 1 dimulai dengan hal yang paling sering membuat Bunda kewalahan: perasaan si kecil yang naik turun.*
+*Selamat, Bunda sudah siap memulai perjalanan. Bagian 1 dimulai dengan hal yang paling sering membuat Bunda kewalahan: perasaan ananda yang naik turun.*
 
 # Bagian 1 — Dunia Bermain dan Belajar (4–6 tahun)
 
@@ -193,13 +193,13 @@ Smart Kids Kit berisi lebih dari sekadar buku ini. Berikut semua yang ada di dal
 
 Bunda, rasa malu dan lelah itu wajar. Hampir setiap orang tua pernah berdiri di tengah keramaian sambil memegang anak yang menjerit. Itu bukan tanda Bunda gagal mendidik.
 
-Kabar baiknya, ledakan emosi seperti ini biasanya mulai berkurang di usia prasekolah, dan Bunda bisa membantu prosesnya. Di bab ini kita akan membahas kenapa perasaan si kecil terasa begitu besar, mana tantrum yang wajar dan mana yang perlu diperhatikan, apa yang dilakukan saat tantrum terjadi, cara membantu si kecil mengenali rasa takut dan marahnya, dan cara Bunda tetap tenang.
+Kabar baiknya, ledakan emosi seperti ini biasanya mulai berkurang di usia prasekolah, dan Bunda bisa membantu prosesnya. Di bab ini kita akan membahas kenapa perasaan ananda terasa begitu besar, mana tantrum yang wajar dan mana yang perlu diperhatikan, apa yang dilakukan saat tantrum terjadi, cara membantu ananda mengenali rasa takut dan marahnya, dan cara Bunda tetap tenang.
 
-### Kenapa perasaan si kecil terasa begitu besar?
+### Kenapa perasaan ananda terasa begitu besar?
 
-Di usia 4–6 tahun, si kecil sudah merasakan banyak emosi: senang, kecewa, cemburu, malu, takut, marah. Tetapi kemampuannya untuk **mengendalikan diri** masih terus berkembang. Bagian otak yang mengatur rem emosi baru matang sepenuhnya jauh setelah masa kanak-kanak.
+Di usia 4–6 tahun, ananda sudah merasakan banyak emosi: senang, kecewa, cemburu, malu, takut, marah. Tetapi kemampuannya untuk **mengendalikan diri** masih terus berkembang. Bagian otak yang mengatur rem emosi baru matang sepenuhnya jauh setelah masa kanak-kanak.
 
-Si kecil juga belum punya banyak kata untuk perasaannya. Saat ia tidak bisa berkata “Aku kecewa karena tidak boleh beli es krim”, tubuhnya yang “berbicara”: menangis, menjerit, atau menendang.
+Ananda juga belum punya banyak kata untuk perasaannya. Saat ia tidak bisa berkata “Aku kecewa karena tidak boleh beli es krim”, tubuhnya yang “berbicara”: menangis, menjerit, atau menendang.
 
 Pemicu yang paling sering justru sederhana:
 
@@ -209,13 +209,13 @@ Pemicu yang paling sering justru sederhana:
 - **Frustrasi**, misalnya tidak bisa memasang sepatu atau mainannya direbut.
 - **Ingin sesuatu, atau ingin menghindari sesuatu**, seperti tidak mau berhenti bermain.
 
-**Tips Ummi:** sebelum keluar rumah, pastikan si kecil sudah makan dan tidak terlalu mengantuk. Camilan kecil di tas bisa mencegah banyak tantrum di tempat umum.
+**Tips Ummi:** sebelum keluar rumah, pastikan ananda sudah makan dan tidak terlalu mengantuk. Camilan kecil di tas bisa mencegah banyak tantrum di tempat umum.
 
 ### Tantrum di usia 4–6 tahun: masih wajar?
 
 **Temper tantrum** adalah ledakan emosi yang kuat, biasanya karena rasa frustrasi. Tantrum paling sering terjadi di usia 1–4 tahun, lalu berangsur berkurang. Setelah usia 5 tahun, tantrum besar umumnya sudah jarang.
 
-Jadi, jika si kecil yang berusia 4 tahun masih sesekali tantrum, itu umumnya masih wajar. Yang perlu Bunda perhatikan adalah seberapa sering, seberapa lama, dan seberapa berbahaya tantrumnya.
+Jadi, jika ananda yang berusia 4 tahun masih sesekali tantrum, itu umumnya masih wajar. Yang perlu Bunda perhatikan adalah seberapa sering, seberapa lama, dan seberapa berbahaya tantrumnya.
 
 | Yang Bunda lihat | Seperti apa | Yang perlu dilakukan |
 | --- | --- | --- |
@@ -229,20 +229,20 @@ Jadi, jika si kecil yang berusia 4 tahun masih sesekali tantrum, itu umumnya mas
 
 Dalam sebuah diskusi IDAI, dokter spesialis tumbuh kembang anak menyarankan langkah yang disingkat **RIDD**. Ummi menyesuaikannya menjadi empat langkah berikut.
 
-1. **Tetap tenang.** Tarik napas dalam-dalam. Si kecil butuh satu orang dewasa yang tidak ikut meledak. Suara pelan dan pendek lebih didengar daripada ceramah panjang.
+1. **Tetap tenang.** Tarik napas dalam-dalam. Ananda butuh satu orang dewasa yang tidak ikut meledak. Suara pelan dan pendek lebih didengar daripada ceramah panjang.
 2. **Jangan menanggapi ledakannya.** Tidak perlu berdebat, membujuk berlebihan, atau mengabulkan permintaan agar ia diam. Tetap berada di dekatnya, cukup dekat untuk menjaga, tanpa memberi “panggung”.
 3. **Alihkan perhatian.** Jika tantrum baru dimulai, tunjuk sesuatu yang menarik atau ajak melakukan hal lain. Pengalihan paling berhasil di awal, bukan di puncak tangisan.
 4. **Penuhi kebutuhan dasar dan keselamatannya.** Jika ia lapar, beri makan. Jika lelah, ajak beristirahat. Jika ia memukul atau berada di tempat berbahaya, angkat dan bawa ke tempat aman.
 
-Di tempat umum, bawa si kecil ke sudut yang lebih sepi, seperti mobil atau ruang tunggu. Ini bukan hukuman, melainkan memberi ruang agar ia bisa tenang.
+Di tempat umum, bawa ananda ke sudut yang lebih sepi, seperti mobil atau ruang tunggu. Ini bukan hukuman, melainkan memberi ruang agar ia bisa tenang.
 
-**Tips Ummi:** siapkan satu kalimat andalan yang diucapkan setiap kali, misalnya “Bunda di sini. Kita tenang dulu, ya.” Kalimat yang sama membuat si kecil merasa aman karena ia tahu apa yang akan terjadi.
+**Tips Ummi:** siapkan satu kalimat andalan yang diucapkan setiap kali, misalnya “Bunda di sini. Kita tenang dulu, ya.” Kalimat yang sama membuat ananda merasa aman karena ia tahu apa yang akan terjadi.
 
-Yang sebaiknya **tidak** dilakukan: memukul, membentak, mengancam akan meninggalkannya, atau mengejek (“Ih, cengeng!”). Cara-cara ini membuat tantrum lebih lama dan membuat si kecil belajar bahwa marah dibalas dengan marah.
+Yang sebaiknya **tidak** dilakukan: memukul, membentak, mengancam akan meninggalkannya, atau mengejek (“Ih, cengeng!”). Cara-cara ini membuat tantrum lebih lama dan membuat ananda belajar bahwa marah dibalas dengan marah.
 
 ### Setelah badai reda: belajar menamai perasaan
 
-Waktu terbaik untuk belajar bukan saat tantrum, melainkan setelah si kecil tenang. Peluk dulu jika ia mau. Lalu bantu ia menamai apa yang tadi ia rasakan.
+Waktu terbaik untuk belajar bukan saat tantrum, melainkan setelah ananda tenang. Peluk dulu jika ia mau. Lalu bantu ia menamai apa yang tadi ia rasakan.
 
 1. **Sebut perasaannya.** “Tadi kamu marah dan kecewa karena tidak boleh beli es krim, ya.”
 2. **Terima perasaannya, bukan perilakunya.** “Boleh kok marah. Tapi menendang itu tidak boleh, karena bisa menyakiti.”
@@ -255,7 +255,7 @@ Semua perasaan boleh dirasakan, baik oleh anak perempuan maupun anak laki-laki. 
 
 ### Saat ananda takut
 
-Rasa takut juga sangat umum di usia ini. Takut gelap, takut monster di bawah tempat tidur, takut suara petir, atau takut berpisah dari Bunda di hari pertama sekolah. Imajinasi si kecil sedang berkembang pesat, sehingga hal yang tidak nyata bisa terasa sangat nyata baginya.
+Rasa takut juga sangat umum di usia ini. Takut gelap, takut monster di bawah tempat tidur, takut suara petir, atau takut berpisah dari Bunda di hari pertama sekolah. Imajinasi ananda sedang berkembang pesat, sehingga hal yang tidak nyata bisa terasa sangat nyata baginya.
 
 1. **Jangan meremehkan.** Hindari “Ah, gitu aja takut.” Coba “Kamu takut gelap, ya. Bunda mengerti.”
 2. **Beri rasa aman yang nyata.** Lampu tidur, boneka kesayangan, atau pintu yang sedikit terbuka.
@@ -268,14 +268,14 @@ Banyak tantrum bisa dicegah dengan persiapan kecil.
 
 - **Rutinitas yang bisa ditebak.** Anak lebih tenang jika tahu apa yang terjadi setelah ini. Pembahasan lengkapnya ada di Bab 2.
 - **Beri aba-aba sebelum berganti kegiatan.** “Lima menit lagi kita pulang, ya.”
-- **Tawarkan pilihan terbatas.** “Mau pakai baju biru atau merah?” Si kecil merasa dihargai tanpa Bunda kehilangan kendali.
+- **Tawarkan pilihan terbatas.** “Mau pakai baju biru atau merah?” Ananda merasa dihargai tanpa Bunda kehilangan kendali.
 - **Tangkap saat ia berhasil.** “Masyaallah, tadi kamu kecewa tapi bisa bilang dengan baik. Hebat!” Pujian untuk perilaku yang baik membuat perilaku itu diulang.
 
 ### Bunda juga boleh lelah
 
-Menghadapi tantrum bisa membuat Bunda ikut tersulut. Itu manusiawi. Jika Bunda merasa hampir meledak, tidak apa-apa mundur sejenak, selama si kecil dalam keadaan aman. Minum air, duduk, ambil napas, baru kembali.
+Menghadapi tantrum bisa membuat Bunda ikut tersulut. Itu manusiawi. Jika Bunda merasa hampir meledak, tidak apa-apa mundur sejenak, selama ananda dalam keadaan aman. Minum air, duduk, ambil napas, baru kembali.
 
-Rasulullah ﷺ mengingatkan bahwa orang yang kuat bukanlah yang menang bergulat, melainkan yang mampu menguasai dirinya ketika marah (HR. Bukhari dan Muslim). Setiap kali Bunda memilih tenang, Bunda sedang memberi contoh paling kuat untuk si kecil.
+Rasulullah ﷺ mengingatkan bahwa orang yang kuat bukanlah yang menang bergulat, melainkan yang mampu menguasai dirinya ketika marah (HR. Bukhari dan Muslim). Setiap kali Bunda memilih tenang, Bunda sedang memberi contoh paling kuat untuk ananda.
 
 ### Mitos vs fakta seputar tantrum dan emosi anak
 
@@ -292,27 +292,27 @@ Rasulullah ﷺ mengingatkan bahwa orang yang kuat bukanlah yang menang bergulat,
 
 **Segera bicarakan dengan dokter anak atau psikolog anak jika:**
 
-- Tantrum masih terjadi hampir setiap hari setelah si kecil berusia 5 tahun, atau malah makin sering.
+- Tantrum masih terjadi hampir setiap hari setelah ananda berusia 5 tahun, atau malah makin sering.
 - Tantrum sering berlangsung lebih dari 15 menit dan sangat sulit ditenangkan.
-- Si kecil melukai dirinya sendiri (misalnya membenturkan kepala) atau melukai orang lain saat tantrum.
-- Si kecil menahan napas sampai bibirnya membiru atau sampai pingsan.
+- Ananda melukai dirinya sendiri (misalnya membenturkan kepala) atau melukai orang lain saat tantrum.
+- Ananda menahan napas sampai bibirnya membiru atau sampai pingsan.
 - Tantrum disertai keterlambatan bicara, sulit berinteraksi dengan orang lain, atau kemunduran kemampuan yang sudah dikuasai.
 - Rasa takut membuatnya tidak bisa tidur, tidak mau sekolah, atau tidak mau lepas dari Bunda selama berminggu-minggu.
 - Bunda sering merasa kehilangan kendali atau sangat tertekan saat menghadapi tantrumnya.
 
 ### Pesan Ummi
 
-Bunda, tidak ada orang tua yang selalu tenang. Akan ada hari ketika Bunda ikut menangis, atau suara Bunda meninggi. Tidak apa-apa. Minta maaflah kepada si kecil, peluk dia, lalu coba lagi besok.
+Bunda, tidak ada orang tua yang selalu tenang. Akan ada hari ketika Bunda ikut menangis, atau suara Bunda meninggi. Tidak apa-apa. Minta maaflah kepada ananda, peluk dia, lalu coba lagi besok.
 
 Ukuran keberhasilan bab ini sederhana: bukan anak yang tidak pernah marah, melainkan anak yang perlahan tahu namanya marah dan tahu bahwa Bunda tetap ada di sisinya.
 
 ### Alat untuk Bunda
 
-- [ ] Cetak **Jurnal Perasaan Ananda** dan isi 5 menit setiap malam bersama si kecil: hari ini ia merasa apa, dan kenapa.
+- [ ] Cetak **Jurnal Perasaan Ananda** dan isi 5 menit setiap malam bersama ananda: hari ini ia merasa apa, dan kenapa.
 - [ ] Catat setiap tantrum di **Jurnal Perasaan Ananda** selama dua pekan: jam, pemicu, dan berapa lama. Polanya akan terlihat.
 - [ ] Tempel **Checklist Kapan Minta Bantuan Ahli** di dalam lemari atau map kit.
 - [ ] Masukkan camilan kecil ke tas yang selalu dibawa keluar rumah.
-- [ ] Pilih satu kalimat andalan Bunda saat si kecil tantrum, lalu beri tahu Ayah dan pengasuh agar memakai kalimat yang sama.
+- [ ] Pilih satu kalimat andalan Bunda saat ananda tantrum, lalu beri tahu Ayah dan pengasuh agar memakai kalimat yang sama.
 
 ### Informasi lanjutan
 
@@ -324,19 +324,19 @@ Ingin tahu lebih dalam? Bunda bisa membaca sumber resmi berikut.
 - [Temper tantrums](https://medlineplus.gov/ency/article/001922.htm) — MedlinePlus, Perpustakaan Kedokteran Nasional AS. Usia tantrum dan cara mencegahnya. (bahasa Inggris)
 - [When to Worry about Toddler Temper Tantrums](https://www.hopkinsmedicine.org/health/wellness-and-prevention/babies-and-toddlers-discipline/when-to-worry-about-toddler-temper-tantrums) — Johns Hopkins Medicine. Tanda tantrum yang perlu diperhatikan. (bahasa Inggris)
 
-&#91;Catatan penulis: (1) Bab ini perlu ditinjau psikolog anak. (2) Sumber metode RIDD adalah pemberitaan diskusi IDAI ([Bloomberg Technoz, 24 April 2024](https://www.bloombergtechnoz.com/detail-news/36052/kenali-tanda-tantrum-normal-dan-abnormal-pada-anak)); sebaiknya cari materi resmi di idai.or.id sebagai rujukan utama. (3) Saran ilustrasi: si kecil dan Bunda duduk berpelukan setelah tantrum; diagram “napas balon”.\]
+&#91;Catatan penulis: (1) Bab ini perlu ditinjau psikolog anak. (2) Sumber metode RIDD adalah pemberitaan diskusi IDAI ([Bloomberg Technoz, 24 April 2024](https://www.bloombergtechnoz.com/detail-news/36052/kenali-tanda-tantrum-normal-dan-abnormal-pada-anak)); sebaiknya cari materi resmi di idai.or.id sebagai rujukan utama. (3) Saran ilustrasi: ananda dan Bunda duduk berpelukan setelah tantrum; diagram “napas balon”.\]
 
 ## Bab 2. Mandiri sedikit demi sedikit
 
 “Setiap pagi aku yang memakaikan bajunya, menyuapinya, memakaikan sepatunya. Kalau dia yang pakai sendiri, lama sekali, padahal kami sudah telat.”
 
-Bunda, keinginan untuk cepat itu sangat bisa dipahami. Pagi hari memang sering terasa seperti lomba lari. Membantu si kecil adalah bentuk sayang, bukan kesalahan.
+Bunda, keinginan untuk cepat itu sangat bisa dipahami. Pagi hari memang sering terasa seperti lomba lari. Membantu ananda adalah bentuk sayang, bukan kesalahan.
 
 Kabar baiknya, anak usia 4–6 tahun justru sedang senang-senangnya berkata “Aku bisa sendiri!” Jika semangat itu ditangkap sekarang, pagi-pagi Bunda di masa depan akan jauh lebih ringan. Di bab ini kita akan membahas kenapa kemandirian penting, cara membangun rutinitas harian, kemampuan merawat diri yang bisa mulai dilatih, tugas rumah sesuai usia, dan cara mengajarkannya tanpa drama.
 
 ### Kenapa kemandirian penting?
 
-Setiap kali si kecil berhasil memakai sepatunya sendiri, ia belajar satu hal penting: “Aku mampu.” Rasa mampu inilah yang menjadi dasar **kepercayaan diri**. Anak yang percaya diri lebih berani mencoba hal baru, termasuk saat masuk sekolah nanti.
+Setiap kali ananda berhasil memakai sepatunya sendiri, ia belajar satu hal penting: “Aku mampu.” Rasa mampu inilah yang menjadi dasar **kepercayaan diri**. Anak yang percaya diri lebih berani mencoba hal baru, termasuk saat masuk sekolah nanti.
 
 Kemandirian juga melatih kesabaran, tanggung jawab, dan kemampuan menyelesaikan masalah kecil sendiri. Semua ini dipelajari lewat hal-hal sederhana di rumah, bukan lewat nasihat panjang.
 
@@ -357,7 +357,7 @@ Contoh rutinitas sederhana untuk usia 4–6 tahun:
 
 **Tidur cukup** adalah bagian penting dari rutinitas. Anak yang kurang tidur lebih mudah rewel dan tantrum. Panduan kesehatan tidur menganjurkan sekitar 10–13 jam tidur per hari (termasuk tidur siang) untuk anak usia 3–5 tahun, dan 9–12 jam untuk anak usia 6 tahun ke atas. Pembahasan lengkap tentang tidur ada di Bab 6.
 
-**Tips Ummi:** buat rutinitas dalam bentuk gambar, misalnya foto si kecil saat gosok gigi dan memakai baju, lalu tempel di dinding. Anak yang belum bisa membaca tetap bisa mengikutinya sendiri.
+**Tips Ummi:** buat rutinitas dalam bentuk gambar, misalnya foto ananda saat gosok gigi dan memakai baju, lalu tempel di dinding. Anak yang belum bisa membaca tetap bisa mengikutinya sendiri.
 
 ### Kemampuan merawat diri yang bisa mulai dilatih
 
@@ -371,11 +371,11 @@ Setiap anak punya waktunya sendiri. Tabel berikut adalah gambaran umum, bukan uj
 | Kebersihan diri | Gosok gigi dengan dibantu, mencuci tangan dan muka | Mandi dengan sedikit bantuan, menyisir rambut |
 | Barang pribadi | Menaruh tas dan sepatu di tempatnya | Menyiapkan tas sekolah dan bekal dengan diingatkan |
 
-Gosok gigi pada usia ini sebaiknya tetap dibantu atau dicek ulang oleh Bunda, karena gerakan tangan si kecil belum cukup rapi untuk membersihkan semua sisi gigi.
+Gosok gigi pada usia ini sebaiknya tetap dibantu atau dicek ulang oleh Bunda, karena gerakan tangan ananda belum cukup rapi untuk membersihkan semua sisi gigi.
 
 ### Tugas rumah sesuai usia
 
-Tugas rumah bukan hanya membantu Bunda. Lewat tugas rumah, si kecil belajar bahwa ia adalah bagian dari tim keluarga.
+Tugas rumah bukan hanya membantu Bunda. Lewat tugas rumah, ananda belajar bahwa ia adalah bagian dari tim keluarga.
 
 **Usia 4–5 tahun**, pilih tugas yang sederhana dan aman:
 
@@ -397,7 +397,7 @@ Hindari tugas yang berbahaya, seperti memakai cairan pembersih, memegang pisau t
 
 ### Cara mengajarkan tanpa drama
 
-1. **Pilih satu kemampuan atau tugas baru dulu.** Terlalu banyak sekaligus membuat si kecil kewalahan. Setelah lancar, baru tambah yang lain.
+1. **Pilih satu kemampuan atau tugas baru dulu.** Terlalu banyak sekaligus membuat ananda kewalahan. Setelah lancar, baru tambah yang lain.
 2. **Tunjukkan, lalu lakukan bersama.** “Lihat, Bunda lipat seperti ini. Sekarang kita lipat sama-sama.”
 3. **Biarkan ia mencoba sendiri.** Tahan keinginan untuk langsung mengambil alih. Bunda cukup mendampingi.
 4. **Lakukan di waktu yang sama setiap hari.** Misalnya membereskan mainan selalu sebelum mandi sore.
@@ -406,11 +406,11 @@ Hindari tugas yang berbahaya, seperti memakai cairan pembersih, memegang pisau t
 
 **Tips Ummi:** siapkan waktu ekstra 10–15 menit di pagi hari selama masa latihan. Bangun sedikit lebih awal jauh lebih ringan daripada berdebat sambil terburu-buru.
 
-Rasulullah ﷺ bersabda bahwa amalan yang paling dicintai Allah adalah yang dikerjakan terus-menerus walaupun sedikit (HR. Bukhari dan Muslim). Begitu juga kebiasaan baik si kecil: sedikit, tetapi setiap hari.
+Rasulullah ﷺ bersabda bahwa amalan yang paling dicintai Allah adalah yang dikerjakan terus-menerus walaupun sedikit (HR. Bukhari dan Muslim). Begitu juga kebiasaan baik ananda: sedikit, tetapi setiap hari.
 
 ### Saat hasilnya berantakan atau ia menolak
 
-Baju terbalik, kancing tidak pas, mainan disusun asal-asalan. Itu semua bagian dari belajar. Jika Bunda selalu membetulkan di depannya, si kecil bisa merasa usahanya tidak berarti.
+Baju terbalik, kancing tidak pas, mainan disusun asal-asalan. Itu semua bagian dari belajar. Jika Bunda selalu membetulkan di depannya, ananda bisa merasa usahanya tidak berarti.
 
 - **Terima hasil yang “cukup baik”.** Baju yang sedikit miring tidak masalah untuk bermain di rumah.
 - **Beri bantuan sekecil mungkin.** “Coba lihat, lubang kancingnya di sebelah mana?” lebih baik daripada langsung mengancingkannya.
@@ -433,7 +433,7 @@ Baju terbalik, kancing tidak pas, mainan disusun asal-asalan. Itu semua bagian d
 
 **Bicarakan dengan dokter anak, psikolog anak, atau guru TK jika:**
 
-- Si kecil kehilangan kemampuan yang sebelumnya sudah ia kuasai, misalnya tadinya sudah bisa ke toilet sendiri, lalu kembali mengompol terus-menerus.
+- Ananda kehilangan kemampuan yang sebelumnya sudah ia kuasai, misalnya tadinya sudah bisa ke toilet sendiri, lalu kembali mengompol terus-menerus.
 - Di usia 5 tahun, ia masih sangat kesulitan melakukan sebagian besar kemampuan dasar di tabel di atas, walaupun sudah sering dilatih.
 - Ia masih sering mengompol di siang hari setelah usia 5 tahun.
 - Ia sangat sulit mengikuti perintah sederhana dua langkah, misalnya “ambil sepatu lalu bawa ke sini”.
@@ -444,15 +444,15 @@ Baju terbalik, kancing tidak pas, mainan disusun asal-asalan. Itu semua bagian d
 
 Bunda, kemandirian tidak tumbuh dalam semalam. Akan ada pagi yang tetap kacau dan baju yang tetap terbalik. Itu bukan kegagalan, itu proses.
 
-Ukuran keberhasilan bab ini sederhana: bulan ini si kecil bisa melakukan satu hal sendiri yang bulan lalu masih Bunda kerjakan. Satu hal saja, dan itu sudah luar biasa.
+Ukuran keberhasilan bab ini sederhana: bulan ini ananda bisa melakukan satu hal sendiri yang bulan lalu masih Bunda kerjakan. Satu hal saja, dan itu sudah luar biasa.
 
 ### Alat untuk Bunda
 
-- [ ] Isi **Planner Rutinitas Harian Ananda** bersama si kecil, lalu tempel di tempat yang mudah dilihat.
+- [ ] Isi **Planner Rutinitas Harian Ananda** bersama ananda, lalu tempel di tempat yang mudah dilihat.
 - [ ] Pilih satu kebiasaan baru dan pantau dengan **Reward Chart Kebiasaan Baik** selama dua pekan.
-- [ ] Tempel **Daftar Tugas Rumah Sesuai Usia** di kulkas dan pilih satu atau dua tugas untuk si kecil.
+- [ ] Tempel **Daftar Tugas Rumah Sesuai Usia** di kulkas dan pilih satu atau dua tugas untuk ananda.
 - [ ] Centang **Checklist Kemandirian Sesuai Usia** sekarang, lalu ulangi 6 bulan lagi untuk melihat kemajuannya.
-- [ ] Sepakati dengan Ayah dan pengasuh: tugas mana yang dikerjakan si kecil sendiri, supaya tidak ada yang “mengambil alih”.
+- [ ] Sepakati dengan Ayah dan pengasuh: tugas mana yang dikerjakan ananda sendiri, supaya tidak ada yang “mengambil alih”.
 
 ### Informasi lanjutan
 
@@ -462,7 +462,7 @@ Ingin tahu lebih dalam? Bunda bisa membaca sumber resmi berikut.
 - [Milestones by 5 Years](https://cdc.gov/act-early/milestones/5-years.html) — Centers for Disease Control and Prevention (CDC). Tonggak perkembangan usia 5 tahun dan kapan perlu bertanya ke dokter. (bahasa Inggris)
 - [Positive parenting tips for babies and children ages 0–5](https://www.unicef.org/asia-pacific/place-for-parents/positive-parenting-ages-0-5) — UNICEF Asia Pasifik. Membangun kebiasaan dengan cara yang lembut dan konsisten. (bahasa Inggris)
 
-&#91;Catatan penulis: (1) Angka jam tidur berbeda antar-sumber. Panduan American Academy of Sleep Medicine menyebut 10–13 jam untuk 3–5 tahun dan 9–12 jam untuk 6–12 tahun; liputan media yang mengutip IDAI menyebut 11–12 jam untuk 3–6 tahun. Mohon dicek ke materi resmi IDAI atau Kemenkes sebelum terbit, dan samakan dengan Bab 6. (2) Batas usia mengompol siang hari dan tanda mendengkur perlu dikonfirmasi dokter anak. (3) Hadis tentang Rasulullah ﷺ membantu pekerjaan rumah (HR. Bukhari, dari Aisyah r.a.) bisa dikutip lengkap setelah ditinjau ustaz/ustazah. (4) Saran ilustrasi: kartu rutinitas bergambar; si kecil memasang kancing sendiri.\]
+&#91;Catatan penulis: (1) Angka jam tidur berbeda antar-sumber. Panduan American Academy of Sleep Medicine menyebut 10–13 jam untuk 3–5 tahun dan 9–12 jam untuk 6–12 tahun; liputan media yang mengutip IDAI menyebut 11–12 jam untuk 3–6 tahun. Mohon dicek ke materi resmi IDAI atau Kemenkes sebelum terbit, dan samakan dengan Bab 6. (2) Batas usia mengompol siang hari dan tanda mendengkur perlu dikonfirmasi dokter anak. (3) Hadis tentang Rasulullah ﷺ membantu pekerjaan rumah (HR. Bukhari, dari Aisyah r.a.) bisa dikutip lengkap setelah ditinjau ustaz/ustazah. (4) Saran ilustrasi: kartu rutinitas bergambar; ananda memasang kancing sendiri.\]
 
 ## Bab 3. Menanam iman dan menjaga diri sejak dini
 
@@ -470,13 +470,13 @@ Ingin tahu lebih dalam? Bunda bisa membaca sumber resmi berikut.
 
 Bunda, dua kebingungan ini sangat wajar. Banyak orang tua merasa belum cukup ilmu untuk mengajarkan agama, dan merasa canggung membicarakan tubuh dengan anak. Perasaan itu tanda Bunda ingin melakukannya dengan benar.
 
-Kabar baiknya, usia 4–6 tahun adalah waktu yang sangat baik untuk keduanya. Si kecil sedang penuh rasa ingin tahu dan mudah menyerap kebiasaan. Di bab ini kita akan membahas cara mengenalkan Allah dengan cinta, doa harian dan salat pertama, lalu cara mengajarkan si kecil menjaga tubuhnya: nama bagian tubuh, aurat, sentuhan aman dan tidak aman, serta rahasia baik dan rahasia buruk.
+Kabar baiknya, usia 4–6 tahun adalah waktu yang sangat baik untuk keduanya. Ananda sedang penuh rasa ingin tahu dan mudah menyerap kebiasaan. Di bab ini kita akan membahas cara mengenalkan Allah dengan cinta, doa harian dan salat pertama, lalu cara mengajarkan ananda menjaga tubuhnya: nama bagian tubuh, aurat, sentuhan aman dan tidak aman, serta rahasia baik dan rahasia buruk.
 
 ### Iman ditanam dengan cinta, bukan rasa takut
 
 Rasulullah ﷺ bersabda bahwa setiap anak dilahirkan dalam keadaan **fitrah** (HR. Bukhari dan Muslim). Fitrah adalah kecenderungan bawaan untuk mengenal dan mencintai kebaikan. Tugas kita adalah merawatnya.
 
-Di usia ini, si kecil belajar lebih banyak dari apa yang ia lihat dan rasakan daripada dari penjelasan panjang. Ia akan lebih mencintai salat jika melihat Bunda salat dengan tenang, bukan dengan terburu-buru dan marah-marah.
+Di usia ini, ananda belajar lebih banyak dari apa yang ia lihat dan rasakan daripada dari penjelasan panjang. Ia akan lebih mencintai salat jika melihat Bunda salat dengan tenang, bukan dengan terburu-buru dan marah-marah.
 
 Hindari mengenalkan Allah hanya lewat ancaman, seperti “Nanti Allah marah!” atau “Nanti masuk neraka!”. Kenalkan dulu Allah yang Maha Pengasih: yang menciptakan matahari, hujan, kucing kesayangannya, dan Bunda yang menyayanginya.
 
@@ -499,7 +499,7 @@ Mulailah dari sedikit doa yang dipakai setiap hari. Satu doa baru setiap satu at
 4. **Doa naik kendaraan.** Ucapkan bersama setiap kali berangkat.
 5. **Surat-surat pendek.** Mulai dari Al-Fatihah, lalu Al-Ikhlas, Al-Falaq, dan An-Nas.
 
-Untuk salat, di usia 4–6 tahun si kecil cukup diajak ikut. Biarkan ia berdiri di samping Bunda atau Ayah, meniru gerakan, walaupun belum lengkap dan masih sering berlarian. Perintah salat secara bertahap dibahas di Bab 11.
+Untuk salat, di usia 4–6 tahun ananda cukup diajak ikut. Biarkan ia berdiri di samping Bunda atau Ayah, meniru gerakan, walaupun belum lengkap dan masih sering berlarian. Perintah salat secara bertahap dibahas di Bab 11.
 
 **Tips Ummi:** pakai **Tracker Ibadah & Hafalan** dengan stiker. Yang dicatat adalah usahanya, misalnya “hari ini ikut salat Magrib”, bukan kesempurnaan gerakannya.
 
@@ -507,33 +507,33 @@ Untuk salat, di usia 4–6 tahun si kecil cukup diajak ikut. Biarkan ia berdiri 
 
 Menjaga diri adalah bagian dari iman. Islam mengajarkan **aurat**, yaitu bagian tubuh yang harus ditutup dan dijaga. Nilai ini bisa menjadi pintu masuk yang alami untuk mengajarkan keselamatan tubuh.
 
-**Pakai nama yang benar.** Ajarkan nama bagian tubuh, termasuk alat kelamin, dengan nama yang benar, seperti “penis” dan “vagina”. Nama yang dibuat-buat bisa memberi kesan bahwa bagian itu memalukan atau rahasia. Nama yang benar juga membantu si kecil bercerita dengan jelas jika terjadi sesuatu.
+**Pakai nama yang benar.** Ajarkan nama bagian tubuh, termasuk alat kelamin, dengan nama yang benar, seperti “penis” dan “vagina”. Nama yang dibuat-buat bisa memberi kesan bahwa bagian itu memalukan atau rahasia. Nama yang benar juga membantu ananda bercerita dengan jelas jika terjadi sesuatu.
 
 **Kenalkan “bagian pribadi”.** Bagian pribadi adalah bagian tubuh yang tertutup pakaian dalam, ditambah mulut. Aturan sederhananya:
 
-- Tidak ada orang yang boleh melihat atau menyentuh bagian pribadi si kecil.
-- Si kecil juga tidak boleh diminta melihat atau menyentuh bagian pribadi orang lain.
+- Tidak ada orang yang boleh melihat atau menyentuh bagian pribadi ananda.
+- Ananda juga tidak boleh diminta melihat atau menyentuh bagian pribadi orang lain.
 - Pengecualian hanya untuk menjaga kebersihan dan kesehatan, misalnya Bunda membantu cebok atau dokter memeriksa dengan Bunda di sampingnya.
 
 **Contohkan menjaga privasi.** Ketuk pintu sebelum masuk kamar, ganti baju di tempat tertutup, dan ajarkan saudara untuk saling menghormati. Al-Qur’an bahkan mengajarkan anak-anak untuk meminta izin sebelum masuk kamar orang tua pada tiga waktu tertentu (QS. An-Nur: 58).
 
 ### Sentuhan aman dan sentuhan tidak aman
 
-| Jenis sentuhan | Contohnya | Yang diajarkan ke si kecil |
+| Jenis sentuhan | Contohnya | Yang diajarkan ke ananda |
 | --- | --- | --- |
 | Aman | Pelukan Bunda dan Ayah saat ia mau, tos dengan teman, dimandikan saat masih perlu bantuan | “Sentuhan ini membuatmu merasa aman dan nyaman.” |
 | Untuk kesehatan | Diperiksa dokter dengan Bunda di sampingnya, diobati saat luka | “Ini boleh karena ada Bunda dan tujuannya supaya kamu sehat.” |
 | Tidak aman | Menyentuh bagian pribadi tanpa alasan kesehatan, sentuhan yang menyakitkan atau menakutkan, diminta menyentuh bagian pribadi orang lain, difoto tanpa pakaian | “Bilang ‘Jangan!’, pergi, lalu cerita ke Bunda.” |
 | Membingungkan | Sentuhan yang membuatnya ragu, atau yang diminta dirahasiakan | “Kalau bingung, selalu cerita ke Bunda. Kamu tidak akan dimarahi.” |
 
-**Jangan paksa pelukan dan ciuman.** Si kecil boleh menolak dipeluk atau dicium, termasuk oleh kerabat. Salim tetap bisa diajarkan sebagai adab, tetapi pelukan dan ciuman adalah pilihannya. Dengan begitu ia belajar bahwa tubuhnya adalah miliknya.
+**Jangan paksa pelukan dan ciuman.** Ananda boleh menolak dipeluk atau dicium, termasuk oleh kerabat. Salim tetap bisa diajarkan sebagai adab, tetapi pelukan dan ciuman adalah pilihannya. Dengan begitu ia belajar bahwa tubuhnya adalah miliknya.
 
 ### Rahasia baik, rahasia buruk, dan berani berkata “tidak”
 
 Ajarkan perbedaan dua jenis rahasia:
 
 - **Rahasia baik** membuat orang senang dan nantinya akan diketahui, misalnya kado kejutan untuk Ayah.
-- **Rahasia buruk** membuat si kecil takut, bingung, atau sedih, dan ia diminta tidak pernah menceritakannya. Rahasia buruk **selalu boleh** diceritakan kepada Bunda.
+- **Rahasia buruk** membuat ananda takut, bingung, atau sedih, dan ia diminta tidak pernah menceritakannya. Rahasia buruk **selalu boleh** diceritakan kepada Bunda.
 
 Latih kalimat-kalimat pendek sambil bermain peran:
 
@@ -541,19 +541,19 @@ Latih kalimat-kalimat pendek sambil bermain peran:
 2. **“Aku mau pergi.”** Lalu benar-benar pergi ke orang dewasa yang aman.
 3. **“Aku mau cerita ke Bunda.”** Walaupun ada yang melarang.
 
-Bantu si kecil memilih **tiga orang dewasa terpercaya** yang bisa ia datangi, misalnya Bunda, Ayah, dan nenek atau guru kelasnya.
+Bantu ananda memilih **tiga orang dewasa terpercaya** yang bisa ia datangi, misalnya Bunda, Ayah, dan nenek atau guru kelasnya.
 
 **Tips Ummi:** bahas keselamatan tubuh di momen sehari-hari yang santai, seperti saat mandi atau sebelum tidur, dengan nada sama seperti mengajarkan menyeberang jalan. Tidak perlu menakut-nakuti.
 
-### Jika si kecil bercerita
+### Jika ananda bercerita
 
-Jika suatu hari si kecil menceritakan sentuhan yang tidak aman, cara Bunda merespons sangat penting.
+Jika suatu hari ananda menceritakan sentuhan yang tidak aman, cara Bunda merespons sangat penting.
 
 1. **Tetap tenang.** Tarik napas. Reaksi panik bisa membuatnya berhenti bercerita.
 2. **Dengarkan dan percayai.** “Bunda percaya sama kamu.”
 3. **Jangan menyalahkan.** “Ini bukan salahmu. Kamu tidak akan dimarahi.”
 4. **Berterima kasih.** “Terima kasih sudah berani cerita. Itu hebat sekali.”
-5. **Lindungi dan cari bantuan segera.** Jauhkan si kecil dari orang tersebut. Hubungi layanan pengaduan resmi seperti layanan SAPA 129 milik KemenPPPA, atau datangi puskesmas atau rumah sakit terdekat. Nomor lengkap ada di Lampiran D.
+5. **Lindungi dan cari bantuan segera.** Jauhkan ananda dari orang tersebut. Hubungi layanan pengaduan resmi seperti layanan SAPA 129 milik KemenPPPA, atau datangi puskesmas atau rumah sakit terdekat. Nomor lengkap ada di Lampiran D.
 
 ### Mitos vs fakta seputar iman dan keselamatan tubuh anak
 
@@ -570,7 +570,7 @@ Jika suatu hari si kecil menceritakan sentuhan yang tidak aman, cara Bunda meres
 
 **Segera hubungi dokter anak, psikolog anak, atau layanan pengaduan resmi jika:**
 
-- Si kecil bercerita ada orang yang menyentuh bagian pribadinya atau memintanya merahasiakan sesuatu yang membuatnya takut.
+- Ananda bercerita ada orang yang menyentuh bagian pribadinya atau memintanya merahasiakan sesuatu yang membuatnya takut.
 - Ada nyeri, luka, kemerahan, atau cairan yang tidak biasa di area kelamin atau dubur.
 - Tiba-tiba ia sangat takut atau menolak bertemu orang tertentu atau pergi ke tempat tertentu.
 - Ia menunjukkan pengetahuan atau perilaku seksual yang tidak sesuai usianya.
@@ -580,17 +580,17 @@ Satu tanda saja tidak selalu berarti telah terjadi kekerasan, tetapi tetap layak
 
 ### Pesan Ummi
 
-Bunda, Bunda tidak perlu menjadi ustazah atau psikolog untuk mengajarkan dua hal ini. Yang dibutuhkan si kecil adalah orang tua yang hangat, yang ia percaya, dan yang tidak marah saat ia bertanya atau bercerita.
+Bunda, Bunda tidak perlu menjadi ustazah atau psikolog untuk mengajarkan dua hal ini. Yang dibutuhkan ananda adalah orang tua yang hangat, yang ia percaya, dan yang tidak marah saat ia bertanya atau bercerita.
 
-Ukuran keberhasilan bab ini sederhana: si kecil tahu bahwa Allah menyayanginya, tahu bahwa tubuhnya adalah miliknya, dan tahu bahwa Bunda adalah tempat paling aman untuk bercerita.
+Ukuran keberhasilan bab ini sederhana: ananda tahu bahwa Allah menyayanginya, tahu bahwa tubuhnya adalah miliknya, dan tahu bahwa Bunda adalah tempat paling aman untuk bercerita.
 
 ### Alat untuk Bunda
 
 - [ ] Mulai **Tracker Ibadah & Hafalan** dengan satu doa harian dan satu surat pendek.
-- [ ] Pilih bersama si kecil tiga orang dewasa terpercaya, lalu tulis namanya di halaman kontak Lampiran D.
+- [ ] Pilih bersama ananda tiga orang dewasa terpercaya, lalu tulis namanya di halaman kontak Lampiran D.
 - [ ] Latih tiga kalimat “Jangan! Itu bagian pribadiku”, “Aku mau pergi”, dan “Aku mau cerita ke Bunda” lewat bermain peran, sepekan sekali.
 - [ ] Simpan nomor layanan pengaduan resmi dari Lampiran D di HP Bunda dan Ayah.
-- [ ] Beri tahu kakek, nenek, dan pengasuh bahwa si kecil boleh menolak pelukan dan ciuman.
+- [ ] Beri tahu kakek, nenek, dan pengasuh bahwa ananda boleh menolak pelukan dan ciuman.
 
 ### Informasi lanjutan
 
@@ -607,7 +607,7 @@ Ingin tahu lebih dalam? Bunda bisa membaca sumber resmi berikut.
 
 “Kalau HP-nya diambil, dia langsung ngamuk. Tapi jujur, cuma waktu dia nonton aku bisa masak dengan tenang.”
 
-Bunda, Ummi mengerti. Gawai sering menjadi “penolong” saat Bunda butuh waktu sebentar. Bunda tidak sendirian, dan Bunda bukan ibu yang buruk karena pernah memberi HP agar si kecil tenang.
+Bunda, Ummi mengerti. Gawai sering menjadi “penolong” saat Bunda butuh waktu sebentar. Bunda tidak sendirian, dan Bunda bukan ibu yang buruk karena pernah memberi HP agar ananda tenang.
 
 Kabar baiknya, Bunda tidak harus menghapus layar sama sekali. Yang perlu diatur adalah berapa lama, apa yang ditonton, kapan, dan bersama siapa. Di bab ini kita akan membahas panduan resmi waktu layar, kenapa layar perlu dibatasi, cara memilih tontonan, waktu dan tempat bebas layar, cara mengakhiri waktu layar tanpa tantrum, dan kegiatan pengganti saat Bunda sibuk.
 
@@ -625,12 +625,12 @@ Jadi, patokan yang mudah diingat: **paling lama 1 jam sehari, didampingi, dan ko
 
 ### Kenapa layar perlu dibatasi?
 
-Layar sendiri bukan musuh. Masalahnya, waktu di depan layar **menggantikan** hal-hal yang sangat dibutuhkan si kecil.
+Layar sendiri bukan musuh. Masalahnya, waktu di depan layar **menggantikan** hal-hal yang sangat dibutuhkan ananda.
 
 - **Bermain aktif.** WHO menganjurkan anak 3–4 tahun bergerak aktif setidaknya 180 menit sehari, tersebar sepanjang hari.
 - **Mengobrol.** Kemampuan bicara tumbuh dari percakapan dua arah dengan orang di sekitarnya, bukan dari mendengarkan layar.
 - **Tidur.** Cahaya layar bisa menekan **melatonin**, hormon yang membuat kita mengantuk. Akibatnya anak lebih sulit tidur nyenyak.
-- **Mengelola emosi.** Jika setiap kali sedih atau bosan si kecil diberi HP, ia tidak sempat belajar menenangkan diri dengan cara lain.
+- **Mengelola emosi.** Jika setiap kali sedih atau bosan ananda diberi HP, ia tidak sempat belajar menenangkan diri dengan cara lain.
 
 ### Bukan hanya berapa lama, tetapi apa dan bersama siapa
 
@@ -641,11 +641,11 @@ Layar sendiri bukan musuh. Masalahnya, waktu di depan layar **menggantikan** hal
 - Tidak penuh iklan.
 - Sudah Bunda lihat atau periksa lebih dulu.
 
-**Tonton bersama.** Duduk di samping si kecil dan ajak bicara: “Kenapa ya kelinci itu sedih?” “Kalau kamu jadi dia, kamu mau ngapain?” Dengan begitu, layar menjadi bahan obrolan, bukan pengganti obrolan.
+**Tonton bersama.** Duduk di samping ananda dan ajak bicara: “Kenapa ya kelinci itu sedih?” “Kalau kamu jadi dia, kamu mau ngapain?” Dengan begitu, layar menjadi bahan obrolan, bukan pengganti obrolan.
 
-**Hindari video yang berputar otomatis.** Pilih tontonan tertentu, lalu matikan setelah selesai, supaya si kecil tidak terbawa dari satu video ke video lain tanpa akhir.
+**Hindari video yang berputar otomatis.** Pilih tontonan tertentu, lalu matikan setelah selesai, supaya ananda tidak terbawa dari satu video ke video lain tanpa akhir.
 
-**Tips Ummi:** video call dengan kakek dan nenek termasuk waktu layar yang baik. Si kecil mengobrol dua arah dan tetap dekat dengan keluarga.
+**Tips Ummi:** video call dengan kakek dan nenek termasuk waktu layar yang baik. Ananda mengobrol dua arah dan tetap dekat dengan keluarga.
 
 ### Waktu dan tempat bebas layar
 
@@ -654,7 +654,7 @@ Tentukan bersama aturan sederhana yang berlaku untuk seluruh keluarga:
 1. **Tidak ada layar saat makan.** Makan adalah waktu mengobrol.
 2. **Tidak ada layar di kamar tidur.** Kamar untuk tidur, membaca, dan berdoa.
 3. **Tidak ada layar satu jam sebelum tidur.** Ganti dengan membaca buku atau bercerita.
-4. **Tidak ada layar sebagai “obat” tantrum.** Bantu si kecil tenang dengan cara di Bab 1.
+4. **Tidak ada layar sebagai “obat” tantrum.** Bantu ananda tenang dengan cara di Bab 1.
 
 Tulis aturan ini di **Kesepakatan Gawai Keluarga**, tanda tangani bersama, dan tempel di tempat yang terlihat.
 
@@ -666,7 +666,7 @@ Tulis aturan ini di **Kesepakatan Gawai Keluarga**, tanda tangani bersama, dan t
 4. **Siapkan kegiatan berikutnya yang menarik.** Peralihan lebih mulus jika ada sesuatu yang ditunggu.
 5. **Tetap tenang dan konsisten.** Jika ia menangis, terima perasaannya (“Kamu kecewa, ya”) tanpa menyalakan layar lagi.
 
-**Tips Ummi:** jangan menjadikan gawai sebagai hadiah atau hukuman utama. Gawai yang menjadi “hallan tertinggi” justru akan semakin diinginkan.
+**Tips Ummi:** jangan menjadikan gawai sebagai hadiah atau hukuman utama. Gawai yang menjadi “hadiah tertinggi” justru akan semakin diinginkan.
 
 ### Saat Bunda butuh waktu sebentar
 
@@ -677,9 +677,9 @@ Bunda juga butuh waktu untuk memasak, salat, atau beristirahat. Siapkan “kotak
 - Puzzle dan balok.
 - Buku bergambar.
 - Wadah berisi air dan gelas plastik untuk dituang-tuang (dengan pengawasan).
-- Mengajak si kecil “membantu” memasak: mencuci sayur, mengaduk adonan.
+- Mengajak ananda “membantu” memasak: mencuci sayur, mengaduk adonan.
 
-**Bunda adalah teladan.** Si kecil akan meniru cara Bunda dan Ayah memakai HP. Cobalah menyimpan HP saat bermain dan makan bersama si kecil.
+**Bunda adalah teladan.** Ananda akan meniru cara Bunda dan Ayah memakai HP. Cobalah menyimpan HP saat bermain dan makan bersama ananda.
 
 ### Mitos vs fakta seputar gawai dan anak prasekolah
 
@@ -687,16 +687,16 @@ Bunda juga butuh waktu untuk memasak, salat, atau beristirahat. Siapkan “kotak
 | --- | --- |
 | “Kalau kontennya edukatif, berapa lama pun tidak apa-apa.” | Konten edukatif memang lebih baik, tetapi tetap menggantikan waktu bermain, bergerak, dan mengobrol. Batas 1 jam tetap berlaku. |
 | “Anak yang pintar main HP berarti cerdas.” | Menggeser layar adalah keterampilan yang sangat mudah dipelajari. Kecerdasan anak tumbuh lebih banyak dari bermain dan berinteraksi. |
-| “Nonton kartun bikin anak cepat bisa bicara.” | Anak belajar bicara dari percakapan dua arah. Layar tidak bisa menanggapi ocehan si kecil. |
+| “Nonton kartun bikin anak cepat bisa bicara.” | Anak belajar bicara dari percakapan dua arah. Layar tidak bisa menanggapi ocehan ananda. |
 | “Tanpa HP, anak bakal ketinggalan zaman.” | Keterampilan digital mudah dipelajari nanti. Keterampilan dasar seperti bicara, bergerak, dan mengelola emosi justru dibangun di usia ini. |
-| “Dikasih HP supaya diam itu tidak apa-apa, sesekali saja.” | Sesekali memang manusiawi. Yang perlu dijaga adalah agar layar tidak menjadi satu-satunya cara si kecil tenang. |
+| “Dikasih HP supaya diam itu tidak apa-apa, sesekali saja.” | Sesekali memang manusiawi. Yang perlu dijaga adalah agar layar tidak menjadi satu-satunya cara ananda tenang. |
 | “Televisi menyala di belakang tidak masuk hitungan.” | Televisi yang menyala terus bisa mengurangi obrolan dan konsentrasi bermain. Matikan jika tidak sedang ditonton. |
 
 ### Kapan minta bantuan ahli?
 
 **Bicarakan dengan dokter anak atau psikolog anak jika:**
 
-- Si kecil mengamuk hebat dan berkepanjangan setiap kali waktu layar dihentikan, walaupun aturan sudah konsisten berminggu-minggu.
+- Ananda mengamuk hebat dan berkepanjangan setiap kali waktu layar dihentikan, walaupun aturan sudah konsisten berminggu-minggu.
 - Ia tidak lagi tertarik bermain hal lain selain gawai.
 - Kemampuan bicaranya terasa tertinggal dibanding anak seusianya, atau ia jarang menanggapi saat diajak bicara.
 - Tidurnya terganggu terus-menerus.
@@ -707,15 +707,15 @@ Bunda juga butuh waktu untuk memasak, salat, atau beristirahat. Siapkan “kotak
 
 Bunda, tidak perlu merasa bersalah atas hari-hari ketika layar menyala lebih lama dari rencana. Besok selalu bisa dimulai lagi.
 
-Ukuran keberhasilan bab ini sederhana: si kecil tahu bahwa ada waktu untuk layar dan ada waktu untuk hal lain, dan ia mulai bisa berpindah di antara keduanya tanpa drama panjang.
+Ukuran keberhasilan bab ini sederhana: ananda tahu bahwa ada waktu untuk layar dan ada waktu untuk hal lain, dan ia mulai bisa berpindah di antara keduanya tanpa drama panjang.
 
 ### Alat untuk Bunda
 
-- [ ] Isi **Kesepakatan Gawai Keluarga** bersama si kecil dan Ayah, lalu tempel di dekat televisi.
+- [ ] Isi **Kesepakatan Gawai Keluarga** bersama ananda dan Ayah, lalu tempel di dekat televisi.
 - [ ] Baca **Minibook Ananda dan Gawai** untuk panduan lengkap memilih tontonan dan mengatur perangkat.
 - [ ] Masukkan jadwal layar ke **Planner Rutinitas Harian Ananda**, misalnya satu waktu tetap setiap sore.
 - [ ] Siapkan satu “kotak kegiatan” untuk saat Bunda sibuk.
-- [ ] Matikan fitur putar otomatis di aplikasi video yang dipakai si kecil.
+- [ ] Matikan fitur putar otomatis di aplikasi video yang dipakai ananda.
 
 ### Informasi lanjutan
 
@@ -767,14 +767,14 @@ Selain itu:
 - **Jalur pendaftaran SD** adalah domisili, afirmasi, dan mutasi. Jalur domisili menggantikan jalur zonasi.
 - **Aturan teknis bisa berbeda per daerah.** Pemerintah daerah menerbitkan petunjuk teknis sendiri, termasuk jadwal dan dokumen yang diminta. Selalu cek portal SPMB kabupaten/kota Bunda.
 
-**Tips Ummi:** catat tanggal lahir si kecil, lalu hitung usianya pada 1 Juli tahun rencana masuk SD. Dari situ Bunda tahu ia masuk kategori mana, dan bisa bersiap jauh hari.
+**Tips Ummi:** catat tanggal lahir ananda, lalu hitung usianya pada 1 Juli tahun rencana masuk SD. Dari situ Bunda tahu ia masuk kategori mana, dan bisa bersiap jauh hari.
 
 ### Masuk usia 6 atau menunggu 7?
 
 Tidak ada jawaban yang sama untuk semua anak. Pertimbangkan kesiapannya, bukan hanya angka usia atau ajakan teman.
 
 1. **Lihat enam kemampuan fondasi.** Apakah sebagian besar sudah mulai terlihat?
-2. **Tanyakan pendapat guru TK.** Guru melihat si kecil di lingkungan kelas setiap hari, dan sering bisa memberi gambaran yang berbeda dari yang Bunda lihat di rumah.
+2. **Tanyakan pendapat guru TK.** Guru melihat ananda di lingkungan kelas setiap hari, dan sering bisa memberi gambaran yang berbeda dari yang Bunda lihat di rumah.
 3. **Perhatikan kemandiriannya.** Bisakah ia ke toilet sendiri, membuka bekal, dan meminta tolong kepada guru?
 4. **Perhatikan daya tahannya.** Hari sekolah di SD lebih panjang dan lebih banyak duduk dibanding TK.
 5. **Jika ragu, tidak apa-apa menunggu.** Satu tahun tambahan di TK atau bermain di rumah dengan stimulasi yang baik bukan kemunduran.
@@ -788,11 +788,11 @@ Calistung tetap penting, tetapi caranya di usia ini adalah lewat bermain dan keb
 - **Hitung bersama.** Anak tangga, kancing baju, buah di piring.
 - **Biarkan ia “menulis”.** Coretan, gambar, dan huruf-huruf awal namanya sendiri adalah awal menulis.
 
-Wahyu pertama yang turun kepada Rasulullah ﷺ adalah perintah membaca (QS. Al-‘Alaq: 1–5). Kita ingin si kecil mencintai membaca seumur hidup, jadi pengalaman pertamanya harus menyenangkan.
+Wahyu pertama yang turun kepada Rasulullah ﷺ adalah perintah membaca (QS. Al-‘Alaq: 1–5). Kita ingin ananda mencintai membaca seumur hidup, jadi pengalaman pertamanya harus menyenangkan.
 
 ### Memilih sekolah
 
-SD negeri, SD swasta, SD Islam terpadu, atau madrasah ibtidaiyah (MI), semuanya bisa menjadi pilihan baik. Yang penting sekolah itu cocok untuk si kecil dan keluarga. Jika memilih MI, perhatikan bahwa MI berada di bawah Kementerian Agama dan ketentuan penerimaannya bisa berbeda.
+SD negeri, SD swasta, SD Islam terpadu, atau madrasah ibtidaiyah (MI), semuanya bisa menjadi pilihan baik. Yang penting sekolah itu cocok untuk ananda dan keluarga. Jika memilih MI, perhatikan bahwa MI berada di bawah Kementerian Agama dan ketentuan penerimaannya bisa berbeda.
 
 **Pertanyaan yang bisa Bunda ajukan saat berkunjung:**
 
@@ -804,13 +804,13 @@ SD negeri, SD swasta, SD Islam terpadu, atau madrasah ibtidaiyah (MI), semuanya 
 - Bagaimana komunikasi antara guru dan orang tua?
 - Berapa biaya keseluruhan, termasuk biaya yang tidak tertulis di brosur?
 
-**Tips Ummi:** ajak si kecil ikut berkunjung. Perhatikan bagaimana guru menyapa anak-anak dan apakah anak-anak di sana terlihat nyaman. Suasana sering lebih jujur daripada brosur.
+**Tips Ummi:** ajak ananda ikut berkunjung. Perhatikan bagaimana guru menyapa anak-anak dan apakah anak-anak di sana terlihat nyaman. Suasana sering lebih jujur daripada brosur.
 
 ### Sebulan menjelang hari pertama
 
 1. **Geser jam tidur dan bangun secara bertahap.** Mulai 2–3 pekan sebelumnya, majukan 10–15 menit setiap beberapa hari sampai sesuai jam sekolah.
 2. **Kunjungi sekolah bersama.** Lihat kelas, toilet, dan tempat jemput, supaya hari pertama tidak terasa asing.
-3. **Siapkan perlengkapan bersama si kecil.** Biarkan ia memilih botol minum atau kotak bekalnya sendiri.
+3. **Siapkan perlengkapan bersama ananda.** Biarkan ia memilih botol minum atau kotak bekalnya sendiri.
 4. **Latih kemampuan kecil yang dibutuhkan di sekolah.** Membuka kotak bekal, memakai dan melepas sepatu, ke toilet umum, mengangkat tangan untuk bertanya.
 5. **Bacakan cerita tentang hari pertama sekolah.** Bicarakan apa yang mungkin terjadi, termasuk perasaan gugup.
 6. **Siapkan ritual perpisahan singkat.** Misalnya pelukan, doa, dan kalimat “Bunda jemput setelah kamu makan bekal”. Pamit dengan jelas, jangan menyelinap pergi.
@@ -832,23 +832,23 @@ Sekolah biasanya mengadakan **Masa Pengenalan Lingkungan Sekolah (MPLS)** di min
 
 **Bicarakan dengan guru TK, psikolog anak, atau dokter anak jika:**
 
-- Menjelang usia masuk SD, si kecil masih sangat kesulitan berpisah dari Bunda, misalnya menangis hebat setiap hari selama berminggu-minggu di TK.
+- Menjelang usia masuk SD, ananda masih sangat kesulitan berpisah dari Bunda, misalnya menangis hebat setiap hari selama berminggu-minggu di TK.
 - Ia sangat sulit memusatkan perhatian walau untuk kegiatan yang ia sukai, dan ini dikeluhkan juga oleh guru TK.
 - Kemampuan bicaranya sulit dipahami orang lain di luar keluarga.
 - Ia kesulitan sekali memegang pensil, menggunting, atau berlari dan melompat dibanding teman sebayanya.
-- Bunda berencana mendaftarkan si kecil di usia 5 tahun 6 bulan. Rekomendasi tertulis dari psikolog atau dewan guru memang diperlukan.
+- Bunda berencana mendaftarkan ananda di usia 5 tahun 6 bulan. Rekomendasi tertulis dari psikolog atau dewan guru memang diperlukan.
 
 ### Pesan Ummi
 
 Bunda, masuk SD bukan lomba siapa yang paling cepat. Ini awal perjalanan belajar yang panjang, sekitar dua belas tahun ke depan. Memulainya dengan hati yang siap jauh lebih berharga daripada memulainya setahun lebih awal.
 
-Ukuran keberhasilan bab ini sederhana: si kecil berangkat ke hari pertama sekolahnya dengan rasa ingin tahu, bukan rasa takut.
+Ukuran keberhasilan bab ini sederhana: ananda berangkat ke hari pertama sekolahnya dengan rasa ingin tahu, bukan rasa takut.
 
 ### Alat untuk Bunda
 
-- [ ] Isi **Checklist Kesiapan Masuk SD** saat si kecil berusia 5 tahun, lalu ulangi 6 bulan kemudian.
+- [ ] Isi **Checklist Kesiapan Masuk SD** saat ananda berusia 5 tahun, lalu ulangi 6 bulan kemudian.
 - [ ] Cek ulang **Checklist Kemandirian Sesuai Usia**, terutama kemampuan ke toilet dan membuka bekal sendiri.
-- [ ] Hitung usia si kecil per 1 Juli tahun rencana masuk SD, lalu cari tahu jadwal SPMB di portal daerah Bunda.
+- [ ] Hitung usia ananda per 1 Juli tahun rencana masuk SD, lalu cari tahu jadwal SPMB di portal daerah Bunda.
 - [ ] Buat daftar sekolah yang ingin dikunjungi dan bawa daftar pertanyaan di atas.
 - [ ] Tandai di kalender: mulai geser jam tidur tiga pekan sebelum hari pertama sekolah.
 
@@ -867,7 +867,7 @@ Ingin tahu lebih dalam? Bunda bisa membaca sumber resmi berikut.
 
 “Dia cuma mau nasi sama telur ceplok. Sayur dilepeh. Tiap jam makan rasanya seperti perang, dan aku khawatir dia kurang gizi.”
 
-Bunda, rasa cemas soal makan si kecil adalah salah satu kekhawatiran paling umum orang tua. Pilih-pilih makanan di usia ini sangat sering terjadi, dan bukan tanda Bunda gagal memasak atau mendidik.
+Bunda, rasa cemas soal makan ananda adalah salah satu kekhawatiran paling umum orang tua. Pilih-pilih makanan di usia ini sangat sering terjadi, dan bukan tanda Bunda gagal memasak atau mendidik.
 
 Kabar baiknya, pola makan, tidur, dan bergerak yang sehat bisa dibangun pelan-pelan lewat kebiasaan keluarga, bukan lewat paksaan. Di bab ini kita akan membahas isi piring yang seimbang, cara menghadapi anak pilih-pilih makanan, bekal sekolah, kebutuhan tidur, kebutuhan bergerak, dan pemantauan tumbuh kembang.
 
@@ -878,31 +878,31 @@ Kementerian Kesehatan memakai pedoman **Isi Piringku** sebagai pengganti slogan 
 - **Separuh piring: sayur dan buah.** Sayur lebih banyak (sekitar dua pertiga dari separuh itu), buah lebih sedikit (sekitar sepertiga).
 - **Separuh piring lagi: makanan pokok dan lauk.** Makanan pokok seperti nasi, kentang, atau jagung lebih banyak (sekitar dua pertiga dari separuh itu), lauk-pauk sumber protein lebih sedikit (sekitar sepertiga).
 
-Porsi untuk si kecil tentu lebih kecil daripada porsi orang dewasa, tetapi **perbandingannya sama**. Lengkapi dengan air putih sebagai minuman utama.
+Porsi untuk ananda tentu lebih kecil daripada porsi orang dewasa, tetapi **perbandingannya sama**. Lengkapi dengan air putih sebagai minuman utama.
 
 **Lauk sumber protein** bisa beragam sesuai yang ada di daerah Bunda: telur, ikan, ayam, daging, tahu, tempe, kacang-kacangan.
 
-**Tips Ummi:** pakai piring makan si kecil untuk “menggambar” Isi Piringku bersama: “Setengahnya untuk sayur dan buah, ya. Mau isi wortel atau buncis?” Anak lebih mau makan yang ia pilih sendiri.
+**Tips Ummi:** pakai piring makan ananda untuk “menggambar” Isi Piringku bersama: “Setengahnya untuk sayur dan buah, ya. Mau isi wortel atau buncis?” Anak lebih mau makan yang ia pilih sendiri.
 
-### Saat si kecil pilih-pilih makanan
+### Saat ananda pilih-pilih makanan
 
 Banyak anak prasekolah curiga pada makanan baru. Ini bagian normal dari perkembangan. Yang membantu adalah kesabaran dan pengulangan.
 
 1. **Tawarkan makanan baru berkali-kali.** Anak sering perlu mencoba sebuah makanan berulang kali sebelum menyukainya. Satu kali ditolak bukan berarti tidak suka selamanya.
 2. **Mulai dari porsi sangat kecil.** Satu potong brokoli di samping makanan favoritnya lebih mudah diterima daripada satu mangkuk penuh.
-3. **Makan bersama keluarga.** Si kecil meniru apa yang dimakan Bunda dan Ayah.
-4. **Bagi tugas.** Bunda menentukan apa yang disajikan dan kapan. Si kecil menentukan seberapa banyak yang ia makan dari yang disajikan.
+3. **Makan bersama keluarga.** Ananda meniru apa yang dimakan Bunda dan Ayah.
+4. **Bagi tugas.** Bunda menentukan apa yang disajikan dan kapan. Ananda menentukan seberapa banyak yang ia makan dari yang disajikan.
 5. **Jangan memaksa, menyuap sambil mengejar, atau menjanjikan hadiah.** Ini membuat waktu makan penuh tekanan.
 6. **Matikan layar saat makan.** Anak yang makan sambil menonton sulit merasakan kenyang dan lapar.
 7. **Batasi camilan dan susu di antara jam makan.** Anak yang sudah kenyang camilan wajar menolak makan utama.
 
-**Tips Ummi:** libatkan si kecil di dapur. Mencuci tomat, menyobek daun selada, atau mengaduk adonan membuatnya lebih penasaran mencicipi hasilnya.
+**Tips Ummi:** libatkan ananda di dapur. Mencuci tomat, menyobek daun selada, atau mengaduk adonan membuatnya lebih penasaran mencicipi hasilnya.
 
 Ajarkan juga adab makan sejak dini: membaca basmalah, makan dengan tangan kanan, dan mengambil makanan yang terdekat, seperti pesan Rasulullah ﷺ kepada seorang anak (HR. Bukhari dan Muslim).
 
 ### Bekal sekolah yang sehat
 
-Bekal adalah kesempatan bagus untuk menerapkan Isi Piringku dalam porsi kecil.
+Bekal adalah kesempatan bagus untuk menerapkan Isi Piringku dalam porananda.
 
 - **Satu makanan pokok:** nasi kepal, roti gandum, kentang rebus, atau ubi.
 - **Satu lauk:** telur dadar gulung, potongan ayam, tahu atau tempe goreng tepung tipis.
@@ -913,7 +913,7 @@ Kurangi minuman manis kemasan, permen, dan jajanan tinggi gula atau garam. Bukan
 
 ### Tidur yang cukup
 
-Tidur bukan sekadar istirahat. Saat tidur, tubuh dan otak si kecil tumbuh dan memproses apa yang ia pelajari sepanjang hari.
+Tidur bukan sekadar istirahat. Saat tidur, tubuh dan otak ananda tumbuh dan memproses apa yang ia pelajari sepanjang hari.
 
 | Usia | Kebutuhan tidur per hari (termasuk tidur siang) |
 | --- | --- |
@@ -944,7 +944,7 @@ WHO juga menganjurkan agar anak tidak duduk diam terlalu lama, tidak lebih dari 
 Pertumbuhan yang baik terlihat dari berat dan tinggi badan yang terus naik sesuai kurvanya.
 
 1. **Timbang dan ukur tinggi badan secara rutin** di posyandu, puskesmas, atau dokter anak.
-2. **Catat di Buku Kesehatan Ibu dan Anak (Buku KIA).** Grafik di dalamnya membantu Bunda melihat apakah pertumbuhan si kecil berada di jalur yang sehat.
+2. **Catat di Buku Kesehatan Ibu dan Anak (Buku KIA).** Grafik di dalamnya membantu Bunda melihat apakah pertumbuhan ananda berada di jalur yang sehat.
 3. **Periksakan gigi ke dokter gigi** secara berkala, karena gigi berlubang sering membuat anak malas makan.
 4. **Lengkapi imunisasi lanjutan.** Di usia sekolah ada imunisasi melalui program Bulan Imunisasi Anak Sekolah (BIAS). Jadwalnya ada di Lampiran C.
 
@@ -963,7 +963,7 @@ Pertumbuhan yang baik terlihat dari berat dan tinggi badan yang terus naik sesua
 
 **Bicarakan dengan dokter anak atau ahli gizi jika:**
 
-- Berat badan si kecil tidak naik atau malah turun dalam beberapa kali penimbangan berturut-turut.
+- Berat badan ananda tidak naik atau malah turun dalam beberapa kali penimbangan berturut-turut.
 - Grafik pertumbuhannya keluar dari jalur normal di Buku KIA, baik terlalu rendah maupun terlalu tinggi.
 - Ia hanya mau makan sangat sedikit jenis makanan sampai Bunda khawatir gizinya tidak cukup.
 - Ia sering tampak pucat, lemas, atau mudah sakit.
@@ -973,15 +973,15 @@ Pertumbuhan yang baik terlihat dari berat dan tinggi badan yang terus naik sesua
 
 ### Pesan Ummi
 
-Bunda, tidak ada piring yang selalu sempurna. Ada hari ketika si kecil hanya mau nasi kecap. Lihatlah pola makannya dalam satu pekan, bukan satu kali makan.
+Bunda, tidak ada piring yang selalu sempurna. Ada hari ketika ananda hanya mau nasi kecap. Lihatlah pola makannya dalam satu pekan, bukan satu kali makan.
 
-Ukuran keberhasilan bab ini sederhana: waktu makan di rumah terasa lebih tenang, dan si kecil mau mencoba satu makanan baru bulan ini.
+Ukuran keberhasilan bab ini sederhana: waktu makan di rumah terasa lebih tenang, dan ananda mau mencoba satu makanan baru bulan ini.
 
 ### Alat untuk Bunda
 
 - [ ] Isi **Menu Bekal Sekolah** setiap akhir pekan untuk lima hari ke depan.
 - [ ] Masukkan jam tidur dan jam bermain di luar ruangan ke **Planner Rutinitas Harian Ananda**.
-- [ ] Cek grafik pertumbuhan di Buku KIA si kecil dan jadwalkan penimbangan berikutnya.
+- [ ] Cek grafik pertumbuhan di Buku KIA ananda dan jadwalkan penimbangan berikutnya.
 - [ ] Pilih satu sayur baru untuk ditawarkan berulang kali selama dua pekan.
 - [ ] Jadwalkan pemeriksaan gigi jika sudah lebih dari enam bulan sejak kunjungan terakhir.
 
@@ -1785,7 +1785,7 @@ Ingin tahu lebih dalam? Bunda bisa membaca sumber resmi berikut.
 
 Assalamu’alaikum, Bunda.
 
-Kita sudah berjalan jauh bersama. Dari si kecil yang menangis guling-guling di minimarket, sampai ananda yang mulai bertanya tentang tubuhnya yang berubah. Dari doa makan yang pertama kali ia hafal, sampai salat yang mulai ia kerjakan atas kesadarannya sendiri.
+Kita sudah berjalan jauh bersama. Dari ananda yang menangis guling-guling di minimarket, sampai ananda yang mulai bertanya tentang tubuhnya yang berubah. Dari doa makan yang pertama kali ia hafal, sampai salat yang mulai ia kerjakan atas kesadarannya sendiri.
 
 Mungkin tidak semua bab di buku ini berjalan mulus di rumah Bunda. Ada rutinitas yang berantakan, ada PR yang berakhir dengan air mata, ada malam ketika Bunda merasa sudah kehabisan sabar. Ummi ingin Bunda tahu: itu semua bagian dari perjalanan, bukan tanda kegagalan.
 

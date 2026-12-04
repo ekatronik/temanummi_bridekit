@@ -84,7 +84,7 @@ Kesepakatan juga perlu mengatur situasi khusus:
 | “Anak kecil nggak perlu diajak bikin aturan.” | Anak 4–6 tahun pun bisa diberi pilihan sederhana. Ia lebih patuh pada aturan yang ia ikut pilih. |
 | “Aturan cuma buat anak, orang tua bebas.” | Anak meniru apa yang ia lihat. Aturan yang juga berlaku untuk orang tua terasa lebih adil dan lebih ditaati. |
 | “Kalau anak nangis, kasih tambahan waktu sedikit aja.” | Jika tangisan berhasil menambah waktu, anak belajar bahwa menangis adalah cara mendapatkan yang ia mau. |
-| “Hukuman harus berat supaya kapok.” | Konsekuensi kecil yang konsisten lebih efektif daripada hukuman berat yang jarang dijalankan. |
+| “Hukuman harus berat supaya kapok.” | Konsekuenananda yang konsisten lebih efektif daripada hukuman berat yang jarang dijalankan. |
 | “Sekali dibuat, aturan nggak boleh berubah.” | Kesepakatan perlu ditinjau berkala dan disesuaikan dengan usia dan kebutuhan ananda. |
 
 ## Kapan minta bantuan ahli?

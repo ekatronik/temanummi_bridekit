@@ -40,14 +40,14 @@ Selain itu:
 - **Jalur pendaftaran SD** adalah domisili, afirmasi, dan mutasi. Jalur domisili menggantikan jalur zonasi.
 - **Aturan teknis bisa berbeda per daerah.** Pemerintah daerah menerbitkan petunjuk teknis sendiri, termasuk jadwal dan dokumen yang diminta. Selalu cek portal SPMB kabupaten/kota Bunda.
 
-**Tips Ummi:** catat tanggal lahir si kecil, lalu hitung usianya pada 1 Juli tahun rencana masuk SD. Dari situ Bunda tahu ia masuk kategori mana, dan bisa bersiap jauh hari.
+**Tips Ummi:** catat tanggal lahir ananda, lalu hitung usianya pada 1 Juli tahun rencana masuk SD. Dari situ Bunda tahu ia masuk kategori mana, dan bisa bersiap jauh hari.
 
 ## 5.3 Masuk usia 6 atau menunggu 7?
 
 Tidak ada jawaban yang sama untuk semua anak. Pertimbangkan kesiapannya, bukan hanya angka usia atau ajakan teman.
 
 1. **Lihat enam kemampuan fondasi.** Apakah sebagian besar sudah mulai terlihat?
-2. **Tanyakan pendapat guru TK.** Guru melihat si kecil di lingkungan kelas setiap hari, dan sering bisa memberi gambaran yang berbeda dari yang Bunda lihat di rumah.
+2. **Tanyakan pendapat guru TK.** Guru melihat ananda di lingkungan kelas setiap hari, dan sering bisa memberi gambaran yang berbeda dari yang Bunda lihat di rumah.
 3. **Perhatikan kemandiriannya.** Bisakah ia ke toilet sendiri, membuka bekal, dan meminta tolong kepada guru?
 4. **Perhatikan daya tahannya.** Hari sekolah di SD lebih panjang dan lebih banyak duduk dibanding TK.
 5. **Jika ragu, tidak apa-apa menunggu.** Satu tahun tambahan di TK atau bermain di rumah dengan stimulasi yang baik bukan kemunduran.
@@ -61,11 +61,11 @@ Calistung tetap penting, tetapi caranya di usia ini adalah lewat bermain dan keb
 - **Hitung bersama.** Anak tangga, kancing baju, buah di piring.
 - **Biarkan ia “menulis”.** Coretan, gambar, dan huruf-huruf awal namanya sendiri adalah awal menulis.
 
-Wahyu pertama yang turun kepada Rasulullah ﷺ adalah perintah membaca (QS. Al-‘Alaq: 1–5). Kita ingin si kecil mencintai membaca seumur hidup, jadi pengalaman pertamanya harus menyenangkan.
+Wahyu pertama yang turun kepada Rasulullah ﷺ adalah perintah membaca (QS. Al-‘Alaq: 1–5). Kita ingin ananda mencintai membaca seumur hidup, jadi pengalaman pertamanya harus menyenangkan.
 
 ## 5.5 Memilih sekolah
 
-SD negeri, SD swasta, SD Islam terpadu, atau madrasah ibtidaiyah (MI), semuanya bisa menjadi pilihan baik. Yang penting sekolah itu cocok untuk si kecil dan keluarga. Jika memilih MI, perhatikan bahwa MI berada di bawah Kementerian Agama dan ketentuan penerimaannya bisa berbeda.
+SD negeri, SD swasta, SD Islam terpadu, atau madrasah ibtidaiyah (MI), semuanya bisa menjadi pilihan baik. Yang penting sekolah itu cocok untuk ananda dan keluarga. Jika memilih MI, perhatikan bahwa MI berada di bawah Kementerian Agama dan ketentuan penerimaannya bisa berbeda.
 
 ### Pertanyaan yang bisa Bunda ajukan saat berkunjung
 
@@ -77,13 +77,13 @@ SD negeri, SD swasta, SD Islam terpadu, atau madrasah ibtidaiyah (MI), semuanya 
 - Bagaimana komunikasi antara guru dan orang tua?
 - Berapa biaya keseluruhan, termasuk biaya yang tidak tertulis di brosur?
 
-**Tips Ummi:** ajak si kecil ikut berkunjung. Perhatikan bagaimana guru menyapa anak-anak dan apakah anak-anak di sana terlihat nyaman. Suasana sering lebih jujur daripada brosur.
+**Tips Ummi:** ajak ananda ikut berkunjung. Perhatikan bagaimana guru menyapa anak-anak dan apakah anak-anak di sana terlihat nyaman. Suasana sering lebih jujur daripada brosur.
 
 ## 5.6 Sebulan menjelang hari pertama
 
 1. **Geser jam tidur dan bangun secara bertahap.** Mulai 2–3 pekan sebelumnya, majukan 10–15 menit setiap beberapa hari sampai sesuai jam sekolah.
 2. **Kunjungi sekolah bersama.** Lihat kelas, toilet, dan tempat jemput, supaya hari pertama tidak terasa asing.
-3. **Siapkan perlengkapan bersama si kecil.** Biarkan ia memilih botol minum atau kotak bekalnya sendiri.
+3. **Siapkan perlengkapan bersama ananda.** Biarkan ia memilih botol minum atau kotak bekalnya sendiri.
 4. **Latih kemampuan kecil yang dibutuhkan di sekolah.** Membuka kotak bekal, memakai dan melepas sepatu, ke toilet umum, mengangkat tangan untuk bertanya.
 5. **Bacakan cerita tentang hari pertama sekolah.** Bicarakan apa yang mungkin terjadi, termasuk perasaan gugup.
 6. **Siapkan ritual perpisahan singkat.** Misalnya pelukan, doa, dan kalimat “Bunda jemput setelah kamu makan bekal”. Pamit dengan jelas, jangan menyelinap pergi.
@@ -105,23 +105,23 @@ Sekolah biasanya mengadakan **Masa Pengenalan Lingkungan Sekolah (MPLS)** di min
 
 ### Bicarakan dengan guru TK, psikolog anak, atau dokter anak jika
 
-- Menjelang usia masuk SD, si kecil masih sangat kesulitan berpisah dari Bunda, misalnya menangis hebat setiap hari selama berminggu-minggu di TK.
+- Menjelang usia masuk SD, ananda masih sangat kesulitan berpisah dari Bunda, misalnya menangis hebat setiap hari selama berminggu-minggu di TK.
 - Ia sangat sulit memusatkan perhatian walau untuk kegiatan yang ia sukai, dan ini dikeluhkan juga oleh guru TK.
 - Kemampuan bicaranya sulit dipahami orang lain di luar keluarga.
 - Ia kesulitan sekali memegang pensil, menggunting, atau berlari dan melompat dibanding teman sebayanya.
-- Bunda berencana mendaftarkan si kecil di usia 5 tahun 6 bulan. Rekomendasi tertulis dari psikolog atau dewan guru memang diperlukan.
+- Bunda berencana mendaftarkan ananda di usia 5 tahun 6 bulan. Rekomendasi tertulis dari psikolog atau dewan guru memang diperlukan.
 
 ## Pesan Ummi
 
 Bunda, masuk SD bukan lomba siapa yang paling cepat. Ini awal perjalanan belajar yang panjang, sekitar dua belas tahun ke depan. Memulainya dengan hati yang siap jauh lebih berharga daripada memulainya setahun lebih awal.
 
-Ukuran keberhasilan bab ini sederhana: si kecil berangkat ke hari pertama sekolahnya dengan rasa ingin tahu, bukan rasa takut.
+Ukuran keberhasilan bab ini sederhana: ananda berangkat ke hari pertama sekolahnya dengan rasa ingin tahu, bukan rasa takut.
 
 ## Alat untuk Bunda
 
-- [ ] Isi **Checklist Kesiapan Masuk SD** saat si kecil berusia 5 tahun, lalu ulangi 6 bulan kemudian.
+- [ ] Isi **Checklist Kesiapan Masuk SD** saat ananda berusia 5 tahun, lalu ulangi 6 bulan kemudian.
 - [ ] Cek ulang **Checklist Kemandirian Sesuai Usia**, terutama kemampuan ke toilet dan membuka bekal sendiri.
-- [ ] Hitung usia si kecil per 1 Juli tahun rencana masuk SD, lalu cari tahu jadwal SPMB di portal daerah Bunda.
+- [ ] Hitung usia ananda per 1 Juli tahun rencana masuk SD, lalu cari tahu jadwal SPMB di portal daerah Bunda.
 - [ ] Buat daftar sekolah yang ingin dikunjungi dan bawa daftar pertanyaan di atas.
 - [ ] Tandai di kalender: mulai geser jam tidur tiga pekan sebelum hari pertama sekolah.
 

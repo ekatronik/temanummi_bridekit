@@ -4,7 +4,7 @@
 
 *“Dia cuma mau nasi sama telur ceplok. Sayur dilepeh. Tiap jam makan rasanya seperti perang, dan aku khawatir dia kurang gizi.”*
 
-Bunda, rasa cemas soal makan si kecil adalah salah satu kekhawatiran paling umum orang tua. Pilih-pilih makanan di usia ini sangat sering terjadi, dan bukan tanda Bunda gagal memasak atau mendidik.
+Bunda, rasa cemas soal makan ananda adalah salah satu kekhawatiran paling umum orang tua. Pilih-pilih makanan di usia ini sangat sering terjadi, dan bukan tanda Bunda gagal memasak atau mendidik.
 
 Kabar baiknya, pola makan, tidur, dan bergerak yang sehat bisa dibangun pelan-pelan lewat kebiasaan keluarga, bukan lewat paksaan. Di bab ini kita akan membahas isi piring yang seimbang, cara menghadapi anak pilih-pilih makanan, bekal sekolah, kebutuhan tidur, kebutuhan bergerak, dan pemantauan tumbuh kembang.
 
@@ -15,31 +15,31 @@ Kementerian Kesehatan memakai pedoman **Isi Piringku** sebagai pengganti slogan 
 - **Separuh piring: sayur dan buah.** Sayur lebih banyak (sekitar dua pertiga dari separuh itu), buah lebih sedikit (sekitar sepertiga).
 - **Separuh piring lagi: makanan pokok dan lauk.** Makanan pokok seperti nasi, kentang, atau jagung lebih banyak (sekitar dua pertiga dari separuh itu), lauk-pauk sumber protein lebih sedikit (sekitar sepertiga).
 
-Porsi untuk si kecil tentu lebih kecil daripada porsi orang dewasa, tetapi **perbandingannya sama**. Lengkapi dengan air putih sebagai minuman utama.
+Porsi untuk ananda tentu lebih kecil daripada porsi orang dewasa, tetapi **perbandingannya sama**. Lengkapi dengan air putih sebagai minuman utama.
 
 **Lauk sumber protein** bisa beragam sesuai yang ada di daerah Bunda: telur, ikan, ayam, daging, tahu, tempe, kacang-kacangan.
 
-**Tips Ummi:** pakai piring makan si kecil untuk “menggambar” Isi Piringku bersama: “Setengahnya untuk sayur dan buah, ya. Mau isi wortel atau buncis?” Anak lebih mau makan yang ia pilih sendiri.
+**Tips Ummi:** pakai piring makan ananda untuk “menggambar” Isi Piringku bersama: “Setengahnya untuk sayur dan buah, ya. Mau isi wortel atau buncis?” Anak lebih mau makan yang ia pilih sendiri.
 
-## 6.2 Saat si kecil pilih-pilih makanan
+## 6.2 Saat ananda pilih-pilih makanan
 
 Banyak anak prasekolah curiga pada makanan baru. Ini bagian normal dari perkembangan. Yang membantu adalah kesabaran dan pengulangan.
 
 1. **Tawarkan makanan baru berkali-kali.** Anak sering perlu mencoba sebuah makanan berulang kali sebelum menyukainya. Satu kali ditolak bukan berarti tidak suka selamanya.
 2. **Mulai dari porsi sangat kecil.** Satu potong brokoli di samping makanan favoritnya lebih mudah diterima daripada satu mangkuk penuh.
-3. **Makan bersama keluarga.** Si kecil meniru apa yang dimakan Bunda dan Ayah.
-4. **Bagi tugas.** Bunda menentukan apa yang disajikan dan kapan. Si kecil menentukan seberapa banyak yang ia makan dari yang disajikan.
+3. **Makan bersama keluarga.** Ananda meniru apa yang dimakan Bunda dan Ayah.
+4. **Bagi tugas.** Bunda menentukan apa yang disajikan dan kapan. Ananda menentukan seberapa banyak yang ia makan dari yang disajikan.
 5. **Jangan memaksa, menyuap sambil mengejar, atau menjanjikan hadiah.** Ini membuat waktu makan penuh tekanan.
 6. **Matikan layar saat makan.** Anak yang makan sambil menonton sulit merasakan kenyang dan lapar.
 7. **Batasi camilan dan susu di antara jam makan.** Anak yang sudah kenyang camilan wajar menolak makan utama.
 
-**Tips Ummi:** libatkan si kecil di dapur. Mencuci tomat, menyobek daun selada, atau mengaduk adonan membuatnya lebih penasaran mencicipi hasilnya.
+**Tips Ummi:** libatkan ananda di dapur. Mencuci tomat, menyobek daun selada, atau mengaduk adonan membuatnya lebih penasaran mencicipi hasilnya.
 
 Ajarkan juga adab makan sejak dini: membaca basmalah, makan dengan tangan kanan, dan mengambil makanan yang terdekat, seperti pesan Rasulullah ﷺ kepada seorang anak (HR. Bukhari dan Muslim).
 
 ## 6.3 Bekal sekolah yang sehat
 
-Bekal adalah kesempatan bagus untuk menerapkan Isi Piringku dalam porsi kecil.
+Bekal adalah kesempatan bagus untuk menerapkan Isi Piringku dalam porananda.
 
 - **Satu makanan pokok:** nasi kepal, roti gandum, kentang rebus, atau ubi.
 - **Satu lauk:** telur dadar gulung, potongan ayam, tahu atau tempe goreng tepung tipis.
@@ -50,7 +50,7 @@ Kurangi minuman manis kemasan, permen, dan jajanan tinggi gula atau garam. Bukan
 
 ## 6.4 Tidur yang cukup
 
-Tidur bukan sekadar istirahat. Saat tidur, tubuh dan otak si kecil tumbuh dan memproses apa yang ia pelajari sepanjang hari.
+Tidur bukan sekadar istirahat. Saat tidur, tubuh dan otak ananda tumbuh dan memproses apa yang ia pelajari sepanjang hari.
 
 | Usia | Kebutuhan tidur per hari (termasuk tidur siang) |
 | --- | --- |
@@ -81,7 +81,7 @@ WHO juga menganjurkan agar anak tidak duduk diam terlalu lama, tidak lebih dari 
 Pertumbuhan yang baik terlihat dari berat dan tinggi badan yang terus naik sesuai kurvanya.
 
 1. **Timbang dan ukur tinggi badan secara rutin** di posyandu, puskesmas, atau dokter anak.
-2. **Catat di Buku Kesehatan Ibu dan Anak (Buku KIA).** Grafik di dalamnya membantu Bunda melihat apakah pertumbuhan si kecil berada di jalur yang sehat.
+2. **Catat di Buku Kesehatan Ibu dan Anak (Buku KIA).** Grafik di dalamnya membantu Bunda melihat apakah pertumbuhan ananda berada di jalur yang sehat.
 3. **Periksakan gigi ke dokter gigi** secara berkala, karena gigi berlubang sering membuat anak malas makan.
 4. **Lengkapi imunisasi lanjutan.** Di usia sekolah ada imunisasi melalui program Bulan Imunisasi Anak Sekolah (BIAS). Jadwalnya ada di Lampiran C.
 
@@ -100,7 +100,7 @@ Pertumbuhan yang baik terlihat dari berat dan tinggi badan yang terus naik sesua
 
 ### Bicarakan dengan dokter anak atau ahli gizi jika
 
-- Berat badan si kecil tidak naik atau malah turun dalam beberapa kali penimbangan berturut-turut.
+- Berat badan ananda tidak naik atau malah turun dalam beberapa kali penimbangan berturut-turut.
 - Grafik pertumbuhannya keluar dari jalur normal di Buku KIA, baik terlalu rendah maupun terlalu tinggi.
 - Ia hanya mau makan sangat sedikit jenis makanan sampai Bunda khawatir gizinya tidak cukup.
 - Ia sering tampak pucat, lemas, atau mudah sakit.
@@ -110,15 +110,15 @@ Pertumbuhan yang baik terlihat dari berat dan tinggi badan yang terus naik sesua
 
 ## Pesan Ummi
 
-Bunda, tidak ada piring yang selalu sempurna. Ada hari ketika si kecil hanya mau nasi kecap. Lihatlah pola makannya dalam satu pekan, bukan satu kali makan.
+Bunda, tidak ada piring yang selalu sempurna. Ada hari ketika ananda hanya mau nasi kecap. Lihatlah pola makannya dalam satu pekan, bukan satu kali makan.
 
-Ukuran keberhasilan bab ini sederhana: waktu makan di rumah terasa lebih tenang, dan si kecil mau mencoba satu makanan baru bulan ini.
+Ukuran keberhasilan bab ini sederhana: waktu makan di rumah terasa lebih tenang, dan ananda mau mencoba satu makanan baru bulan ini.
 
 ## Alat untuk Bunda
 
 - [ ] Isi **Menu Bekal Sekolah** setiap akhir pekan untuk lima hari ke depan.
 - [ ] Masukkan jam tidur dan jam bermain di luar ruangan ke **Planner Rutinitas Harian Ananda**.
-- [ ] Cek grafik pertumbuhan di Buku KIA si kecil dan jadwalkan penimbangan berikutnya.
+- [ ] Cek grafik pertumbuhan di Buku KIA ananda dan jadwalkan penimbangan berikutnya.
 - [ ] Pilih satu sayur baru untuk ditawarkan berulang kali selama dua pekan.
 - [ ] Jadwalkan pemeriksaan gigi jika sudah lebih dari enam bulan sejak kunjungan terakhir.
 

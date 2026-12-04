@@ -36,7 +36,7 @@ Minibook ini tidak membahas kecanduan berat yang disertai gangguan mental, seper
 
 Assalamu’alaikum, Bunda.
 
-Mungkin Bunda pernah mengalaminya: hanya ingin memasak dengan tenang, lalu menyerahkan HP kepada si kecil. Sepuluh menit berubah menjadi satu jam. Saat HP diminta kembali, tangisnya pecah. Lalu datang rasa bersalah: “Apa aku ibu yang buruk?”
+Mungkin Bunda pernah mengalaminya: hanya ingin memasak dengan tenang, lalu menyerahkan HP kepada ananda. Sepuluh menit berubah menjadi satu jam. Saat HP diminta kembali, tangisnya pecah. Lalu datang rasa bersalah: “Apa aku ibu yang buruk?”
 
 Bunda bukan ibu yang buruk. Bunda adalah ibu di zaman yang tidak pernah dialami ibu-ibu sebelum kita. Layar ada di mana-mana: di saku, di kelas, di rumah nenek. Wajar jika Bunda merasa kewalahan.
 

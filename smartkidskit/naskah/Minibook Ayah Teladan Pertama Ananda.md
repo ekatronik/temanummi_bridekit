@@ -42,7 +42,7 @@ Assalamu’alaikum, Ayah.
 
 Mungkin buku ini sampai di tangan Ayah karena Bunda yang memberikannya. Mungkin juga Ayah sendiri yang penasaran. Apa pun alasannya, terima kasih sudah membukanya.
 
-Ummi tahu, hari-hari Ayah tidak ringan. Berangkat pagi, pulang petang, memikirkan nafkah, cicilan, dan masa depan keluarga. Kadang saat sampai di rumah, tenaga sudah habis, dan si kecil sudah terlelap. Lalu muncul rasa bersalah yang diam-diam: “Apa aku sudah cukup hadir untuk anakku?”
+Ummi tahu, hari-hari Ayah tidak ringan. Berangkat pagi, pulang petang, memikirkan nafkah, cicilan, dan masa depan keluarga. Kadang saat sampai di rumah, tenaga sudah habis, dan ananda sudah terlelap. Lalu muncul rasa bersalah yang diam-diam: “Apa aku sudah cukup hadir untuk anakku?”
 
 Rasa itu tanda Ayah sayang. Kabar baiknya, menjadi Ayah yang hadir tidak selalu butuh waktu berjam-jam. Ia tumbuh dari hal-hal kecil yang dilakukan terus-menerus: sapaan di pagi hari, cerita sebelum tidur, salat berjamaah, pelukan setelah anak berbuat salah.
 

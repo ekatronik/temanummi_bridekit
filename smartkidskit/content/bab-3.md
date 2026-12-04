@@ -6,13 +6,13 @@
 
 Bunda, dua kebingungan ini sangat wajar. Banyak orang tua merasa belum cukup ilmu untuk mengajarkan agama, dan merasa canggung membicarakan tubuh dengan anak. Perasaan itu tanda Bunda ingin melakukannya dengan benar.
 
-Kabar baiknya, usia 4–6 tahun adalah waktu yang sangat baik untuk keduanya. Si kecil sedang penuh rasa ingin tahu dan mudah menyerap kebiasaan. Di bab ini kita akan membahas cara mengenalkan Allah dengan cinta, doa harian dan salat pertama, lalu cara mengajarkan si kecil menjaga tubuhnya: nama bagian tubuh, aurat, sentuhan aman dan tidak aman, serta rahasia baik dan rahasia buruk.
+Kabar baiknya, usia 4–6 tahun adalah waktu yang sangat baik untuk keduanya. Ananda sedang penuh rasa ingin tahu dan mudah menyerap kebiasaan. Di bab ini kita akan membahas cara mengenalkan Allah dengan cinta, doa harian dan salat pertama, lalu cara mengajarkan ananda menjaga tubuhnya: nama bagian tubuh, aurat, sentuhan aman dan tidak aman, serta rahasia baik dan rahasia buruk.
 
 ## 3.1 Iman ditanam dengan cinta, bukan rasa takut
 
 Rasulullah ﷺ bersabda bahwa setiap anak dilahirkan dalam keadaan **fitrah** (HR. Bukhari dan Muslim). Fitrah adalah kecenderungan bawaan untuk mengenal dan mencintai kebaikan. Tugas kita adalah merawatnya.
 
-Di usia ini, si kecil belajar lebih banyak dari apa yang ia lihat dan rasakan daripada dari penjelasan panjang. Ia akan lebih mencintai salat jika melihat Bunda salat dengan tenang, bukan dengan terburu-buru dan marah-marah.
+Di usia ini, ananda belajar lebih banyak dari apa yang ia lihat dan rasakan daripada dari penjelasan panjang. Ia akan lebih mencintai salat jika melihat Bunda salat dengan tenang, bukan dengan terburu-buru dan marah-marah.
 
 Hindari mengenalkan Allah hanya lewat ancaman, seperti “Nanti Allah marah!” atau “Nanti masuk neraka!”. Kenalkan dulu Allah yang Maha Pengasih: yang menciptakan matahari, hujan, kucing kesayangannya, dan Bunda yang menyayanginya.
 
@@ -35,7 +35,7 @@ Mulailah dari sedikit doa yang dipakai setiap hari. Satu doa baru setiap satu at
 4. **Doa naik kendaraan.** Ucapkan bersama setiap kali berangkat.
 5. **Surat-surat pendek.** Mulai dari Al-Fatihah, lalu Al-Ikhlas, Al-Falaq, dan An-Nas.
 
-Untuk salat, di usia 4–6 tahun si kecil cukup diajak ikut. Biarkan ia berdiri di samping Bunda atau Ayah, meniru gerakan, walaupun belum lengkap dan masih sering berlarian. Perintah salat secara bertahap dibahas di Bab 11.
+Untuk salat, di usia 4–6 tahun ananda cukup diajak ikut. Biarkan ia berdiri di samping Bunda atau Ayah, meniru gerakan, walaupun belum lengkap dan masih sering berlarian. Perintah salat secara bertahap dibahas di Bab 11.
 
 **Tips Ummi:** pakai **Tracker Ibadah & Hafalan** dengan stiker. Yang dicatat adalah usahanya, misalnya “hari ini ikut salat Magrib”, bukan kesempurnaan gerakannya.
 
@@ -43,33 +43,33 @@ Untuk salat, di usia 4–6 tahun si kecil cukup diajak ikut. Biarkan ia berdiri 
 
 Menjaga diri adalah bagian dari iman. Islam mengajarkan **aurat**, yaitu bagian tubuh yang harus ditutup dan dijaga. Nilai ini bisa menjadi pintu masuk yang alami untuk mengajarkan keselamatan tubuh.
 
-**Pakai nama yang benar.** Ajarkan nama bagian tubuh, termasuk alat kelamin, dengan nama yang benar, seperti “penis” dan “vagina”. Nama yang dibuat-buat bisa memberi kesan bahwa bagian itu memalukan atau rahasia. Nama yang benar juga membantu si kecil bercerita dengan jelas jika terjadi sesuatu.
+**Pakai nama yang benar.** Ajarkan nama bagian tubuh, termasuk alat kelamin, dengan nama yang benar, seperti “penis” dan “vagina”. Nama yang dibuat-buat bisa memberi kesan bahwa bagian itu memalukan atau rahasia. Nama yang benar juga membantu ananda bercerita dengan jelas jika terjadi sesuatu.
 
 **Kenalkan “bagian pribadi”.** Bagian pribadi adalah bagian tubuh yang tertutup pakaian dalam, ditambah mulut. Aturan sederhananya:
 
-- Tidak ada orang yang boleh melihat atau menyentuh bagian pribadi si kecil.
-- Si kecil juga tidak boleh diminta melihat atau menyentuh bagian pribadi orang lain.
+- Tidak ada orang yang boleh melihat atau menyentuh bagian pribadi ananda.
+- Ananda juga tidak boleh diminta melihat atau menyentuh bagian pribadi orang lain.
 - Pengecualian hanya untuk menjaga kebersihan dan kesehatan, misalnya Bunda membantu cebok atau dokter memeriksa dengan Bunda di sampingnya.
 
 **Contohkan menjaga privasi.** Ketuk pintu sebelum masuk kamar, ganti baju di tempat tertutup, dan ajarkan saudara untuk saling menghormati. Al-Qur’an bahkan mengajarkan anak-anak untuk meminta izin sebelum masuk kamar orang tua pada tiga waktu tertentu (QS. An-Nur: 58).
 
 ## 3.5 Sentuhan aman dan sentuhan tidak aman
 
-| Jenis sentuhan | Contohnya | Yang diajarkan ke si kecil |
+| Jenis sentuhan | Contohnya | Yang diajarkan ke ananda |
 | --- | --- | --- |
 | Aman | Pelukan Bunda dan Ayah saat ia mau, tos dengan teman, dimandikan saat masih perlu bantuan | “Sentuhan ini membuatmu merasa aman dan nyaman.” |
 | Untuk kesehatan | Diperiksa dokter dengan Bunda di sampingnya, diobati saat luka | “Ini boleh karena ada Bunda dan tujuannya supaya kamu sehat.” |
 | Tidak aman | Menyentuh bagian pribadi tanpa alasan kesehatan, sentuhan yang menyakitkan atau menakutkan, diminta menyentuh bagian pribadi orang lain, difoto tanpa pakaian | “Bilang ‘Jangan!’, pergi, lalu cerita ke Bunda.” |
 | Membingungkan | Sentuhan yang membuatnya ragu, atau yang diminta dirahasiakan | “Kalau bingung, selalu cerita ke Bunda. Kamu tidak akan dimarahi.” |
 
-**Jangan paksa pelukan dan ciuman.** Si kecil boleh menolak dipeluk atau dicium, termasuk oleh kerabat. Salim tetap bisa diajarkan sebagai adab, tetapi pelukan dan ciuman adalah pilihannya. Dengan begitu ia belajar bahwa tubuhnya adalah miliknya.
+**Jangan paksa pelukan dan ciuman.** Ananda boleh menolak dipeluk atau dicium, termasuk oleh kerabat. Salim tetap bisa diajarkan sebagai adab, tetapi pelukan dan ciuman adalah pilihannya. Dengan begitu ia belajar bahwa tubuhnya adalah miliknya.
 
 ## 3.6 Rahasia baik, rahasia buruk, dan berani berkata “tidak”
 
 Ajarkan perbedaan dua jenis rahasia:
 
 - **Rahasia baik** membuat orang senang dan nantinya akan diketahui, misalnya kado kejutan untuk Ayah.
-- **Rahasia buruk** membuat si kecil takut, bingung, atau sedih, dan ia diminta tidak pernah menceritakannya. Rahasia buruk **selalu boleh** diceritakan kepada Bunda.
+- **Rahasia buruk** membuat ananda takut, bingung, atau sedih, dan ia diminta tidak pernah menceritakannya. Rahasia buruk **selalu boleh** diceritakan kepada Bunda.
 
 Latih kalimat-kalimat pendek sambil bermain peran:
 
@@ -77,19 +77,19 @@ Latih kalimat-kalimat pendek sambil bermain peran:
 2. **“Aku mau pergi.”** Lalu benar-benar pergi ke orang dewasa yang aman.
 3. **“Aku mau cerita ke Bunda.”** Walaupun ada yang melarang.
 
-Bantu si kecil memilih **tiga orang dewasa terpercaya** yang bisa ia datangi, misalnya Bunda, Ayah, dan nenek atau guru kelasnya.
+Bantu ananda memilih **tiga orang dewasa terpercaya** yang bisa ia datangi, misalnya Bunda, Ayah, dan nenek atau guru kelasnya.
 
 **Tips Ummi:** bahas keselamatan tubuh di momen sehari-hari yang santai, seperti saat mandi atau sebelum tidur, dengan nada sama seperti mengajarkan menyeberang jalan. Tidak perlu menakut-nakuti.
 
-## 3.7 Jika si kecil bercerita
+## 3.7 Jika ananda bercerita
 
-Jika suatu hari si kecil menceritakan sentuhan yang tidak aman, cara Bunda merespons sangat penting.
+Jika suatu hari ananda menceritakan sentuhan yang tidak aman, cara Bunda merespons sangat penting.
 
 1. **Tetap tenang.** Tarik napas. Reaksi panik bisa membuatnya berhenti bercerita.
 2. **Dengarkan dan percayai.** “Bunda percaya sama kamu.”
 3. **Jangan menyalahkan.** “Ini bukan salahmu. Kamu tidak akan dimarahi.”
 4. **Berterima kasih.** “Terima kasih sudah berani cerita. Itu hebat sekali.”
-5. **Lindungi dan cari bantuan segera.** Jauhkan si kecil dari orang tersebut. Hubungi layanan pengaduan resmi seperti layanan SAPA 129 milik KemenPPPA, atau datangi puskesmas atau rumah sakit terdekat. Nomor lengkap ada di Lampiran D.
+5. **Lindungi dan cari bantuan segera.** Jauhkan ananda dari orang tersebut. Hubungi layanan pengaduan resmi seperti layanan SAPA 129 milik KemenPPPA, atau datangi puskesmas atau rumah sakit terdekat. Nomor lengkap ada di Lampiran D.
 
 ## Mitos vs fakta seputar iman dan keselamatan tubuh anak
 
@@ -106,7 +106,7 @@ Jika suatu hari si kecil menceritakan sentuhan yang tidak aman, cara Bunda meres
 
 ### Segera hubungi dokter anak, psikolog anak, atau layanan pengaduan resmi jika
 
-- Si kecil bercerita ada orang yang menyentuh bagian pribadinya atau memintanya merahasiakan sesuatu yang membuatnya takut.
+- Ananda bercerita ada orang yang menyentuh bagian pribadinya atau memintanya merahasiakan sesuatu yang membuatnya takut.
 - Ada nyeri, luka, kemerahan, atau cairan yang tidak biasa di area kelamin atau dubur.
 - Tiba-tiba ia sangat takut atau menolak bertemu orang tertentu atau pergi ke tempat tertentu.
 - Ia menunjukkan pengetahuan atau perilaku seksual yang tidak sesuai usianya.
@@ -116,17 +116,17 @@ Satu tanda saja tidak selalu berarti telah terjadi kekerasan, tetapi tetap layak
 
 ## Pesan Ummi
 
-Bunda, Bunda tidak perlu menjadi ustazah atau psikolog untuk mengajarkan dua hal ini. Yang dibutuhkan si kecil adalah orang tua yang hangat, yang ia percaya, dan yang tidak marah saat ia bertanya atau bercerita.
+Bunda, Bunda tidak perlu menjadi ustazah atau psikolog untuk mengajarkan dua hal ini. Yang dibutuhkan ananda adalah orang tua yang hangat, yang ia percaya, dan yang tidak marah saat ia bertanya atau bercerita.
 
-Ukuran keberhasilan bab ini sederhana: si kecil tahu bahwa Allah menyayanginya, tahu bahwa tubuhnya adalah miliknya, dan tahu bahwa Bunda adalah tempat paling aman untuk bercerita.
+Ukuran keberhasilan bab ini sederhana: ananda tahu bahwa Allah menyayanginya, tahu bahwa tubuhnya adalah miliknya, dan tahu bahwa Bunda adalah tempat paling aman untuk bercerita.
 
 ## Alat untuk Bunda
 
 - [ ] Mulai **Tracker Ibadah & Hafalan** dengan satu doa harian dan satu surat pendek.
-- [ ] Pilih bersama si kecil tiga orang dewasa terpercaya, lalu tulis namanya di halaman kontak Lampiran D.
+- [ ] Pilih bersama ananda tiga orang dewasa terpercaya, lalu tulis namanya di halaman kontak Lampiran D.
 - [ ] Latih tiga kalimat “Jangan! Itu bagian pribadiku”, “Aku mau pergi”, dan “Aku mau cerita ke Bunda” lewat bermain peran, sepekan sekali.
 - [ ] Simpan nomor layanan pengaduan resmi dari Lampiran D di HP Bunda dan Ayah.
-- [ ] Beri tahu kakek, nenek, dan pengasuh bahwa si kecil boleh menolak pelukan dan ciuman.
+- [ ] Beri tahu kakek, nenek, dan pengasuh bahwa ananda boleh menolak pelukan dan ciuman.
 
 ## Lembar Review
 

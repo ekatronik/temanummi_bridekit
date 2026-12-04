@@ -4,13 +4,13 @@
 
 *“Setiap pagi aku yang memakaikan bajunya, menyuapinya, memakaikan sepatunya. Kalau dia yang pakai sendiri, lama sekali, padahal kami sudah telat.”*
 
-Bunda, keinginan untuk cepat itu sangat bisa dipahami. Pagi hari memang sering terasa seperti lomba lari. Membantu si kecil adalah bentuk sayang, bukan kesalahan.
+Bunda, keinginan untuk cepat itu sangat bisa dipahami. Pagi hari memang sering terasa seperti lomba lari. Membantu ananda adalah bentuk sayang, bukan kesalahan.
 
 Kabar baiknya, anak usia 4–6 tahun justru sedang senang-senangnya berkata “Aku bisa sendiri!” Jika semangat itu ditangkap sekarang, pagi-pagi Bunda di masa depan akan jauh lebih ringan. Di bab ini kita akan membahas kenapa kemandirian penting, cara membangun rutinitas harian, kemampuan merawat diri yang bisa mulai dilatih, tugas rumah sesuai usia, dan cara mengajarkannya tanpa drama.
 
 ## 2.1 Kenapa kemandirian penting?
 
-Setiap kali si kecil berhasil memakai sepatunya sendiri, ia belajar satu hal penting: “Aku mampu.” Rasa mampu inilah yang menjadi dasar **kepercayaan diri**. Anak yang percaya diri lebih berani mencoba hal baru, termasuk saat masuk sekolah nanti.
+Setiap kali ananda berhasil memakai sepatunya sendiri, ia belajar satu hal penting: “Aku mampu.” Rasa mampu inilah yang menjadi dasar **kepercayaan diri**. Anak yang percaya diri lebih berani mencoba hal baru, termasuk saat masuk sekolah nanti.
 
 Kemandirian juga melatih kesabaran, tanggung jawab, dan kemampuan menyelesaikan masalah kecil sendiri. Semua ini dipelajari lewat hal-hal sederhana di rumah, bukan lewat nasihat panjang.
 
@@ -31,7 +31,7 @@ Contoh rutinitas sederhana untuk usia 4–6 tahun:
 
 **Tidur cukup** adalah bagian penting dari rutinitas. Anak yang kurang tidur lebih mudah rewel dan tantrum. Panduan kesehatan tidur menganjurkan sekitar 10–13 jam tidur per hari (termasuk tidur siang) untuk anak usia 3–5 tahun, dan 9–12 jam untuk anak usia 6 tahun ke atas. Pembahasan lengkap tentang tidur ada di Bab 6.
 
-**Tips Ummi:** buat rutinitas dalam bentuk gambar, misalnya foto si kecil saat gosok gigi dan memakai baju, lalu tempel di dinding. Anak yang belum bisa membaca tetap bisa mengikutinya sendiri.
+**Tips Ummi:** buat rutinitas dalam bentuk gambar, misalnya foto ananda saat gosok gigi dan memakai baju, lalu tempel di dinding. Anak yang belum bisa membaca tetap bisa mengikutinya sendiri.
 
 ## 2.3 Kemampuan merawat diri yang bisa mulai dilatih
 
@@ -45,11 +45,11 @@ Setiap anak punya waktunya sendiri. Tabel berikut adalah gambaran umum, bukan uj
 | Kebersihan diri | Gosok gigi dengan dibantu, mencuci tangan dan muka | Mandi dengan sedikit bantuan, menyisir rambut |
 | Barang pribadi | Menaruh tas dan sepatu di tempatnya | Menyiapkan tas sekolah dan bekal dengan diingatkan |
 
-Gosok gigi pada usia ini sebaiknya tetap dibantu atau dicek ulang oleh Bunda, karena gerakan tangan si kecil belum cukup rapi untuk membersihkan semua sisi gigi.
+Gosok gigi pada usia ini sebaiknya tetap dibantu atau dicek ulang oleh Bunda, karena gerakan tangan ananda belum cukup rapi untuk membersihkan semua sisi gigi.
 
 ## 2.4 Tugas rumah sesuai usia
 
-Tugas rumah bukan hanya membantu Bunda. Lewat tugas rumah, si kecil belajar bahwa ia adalah bagian dari tim keluarga.
+Tugas rumah bukan hanya membantu Bunda. Lewat tugas rumah, ananda belajar bahwa ia adalah bagian dari tim keluarga.
 
 **Usia 4–5 tahun**, pilih tugas yang sederhana dan aman:
 
@@ -71,7 +71,7 @@ Hindari tugas yang berbahaya, seperti memakai cairan pembersih, memegang pisau t
 
 ## 2.5 Cara mengajarkan tanpa drama
 
-1. **Pilih satu kemampuan atau tugas baru dulu.** Terlalu banyak sekaligus membuat si kecil kewalahan. Setelah lancar, baru tambah yang lain.
+1. **Pilih satu kemampuan atau tugas baru dulu.** Terlalu banyak sekaligus membuat ananda kewalahan. Setelah lancar, baru tambah yang lain.
 2. **Tunjukkan, lalu lakukan bersama.** “Lihat, Bunda lipat seperti ini. Sekarang kita lipat sama-sama.”
 3. **Biarkan ia mencoba sendiri.** Tahan keinginan untuk langsung mengambil alih. Bunda cukup mendampingi.
 4. **Lakukan di waktu yang sama setiap hari.** Misalnya membereskan mainan selalu sebelum mandi sore.
@@ -80,11 +80,11 @@ Hindari tugas yang berbahaya, seperti memakai cairan pembersih, memegang pisau t
 
 **Tips Ummi:** siapkan waktu ekstra 10–15 menit di pagi hari selama masa latihan. Bangun sedikit lebih awal jauh lebih ringan daripada berdebat sambil terburu-buru.
 
-Rasulullah ﷺ bersabda bahwa amalan yang paling dicintai Allah adalah yang dikerjakan terus-menerus walaupun sedikit (HR. Bukhari dan Muslim). Begitu juga kebiasaan baik si kecil: sedikit, tetapi setiap hari.
+Rasulullah ﷺ bersabda bahwa amalan yang paling dicintai Allah adalah yang dikerjakan terus-menerus walaupun sedikit (HR. Bukhari dan Muslim). Begitu juga kebiasaan baik ananda: sedikit, tetapi setiap hari.
 
 ## 2.6 Saat hasilnya berantakan atau ia menolak
 
-Baju terbalik, kancing tidak pas, mainan disusun asal-asalan. Itu semua bagian dari belajar. Jika Bunda selalu membetulkan di depannya, si kecil bisa merasa usahanya tidak berarti.
+Baju terbalik, kancing tidak pas, mainan disusun asal-asalan. Itu semua bagian dari belajar. Jika Bunda selalu membetulkan di depannya, ananda bisa merasa usahanya tidak berarti.
 
 - **Terima hasil yang “cukup baik”.** Baju yang sedikit miring tidak masalah untuk bermain di rumah.
 - **Beri bantuan sekecil mungkin.** “Coba lihat, lubang kancingnya di sebelah mana?” lebih baik daripada langsung mengancingkannya.
@@ -107,7 +107,7 @@ Baju terbalik, kancing tidak pas, mainan disusun asal-asalan. Itu semua bagian d
 
 ### Bicarakan dengan dokter anak, psikolog anak, atau guru TK jika
 
-- Si kecil kehilangan kemampuan yang sebelumnya sudah ia kuasai, misalnya tadinya sudah bisa ke toilet sendiri, lalu kembali mengompol terus-menerus.
+- Ananda kehilangan kemampuan yang sebelumnya sudah ia kuasai, misalnya tadinya sudah bisa ke toilet sendiri, lalu kembali mengompol terus-menerus.
 - Di usia 5 tahun, ia masih sangat kesulitan melakukan sebagian besar kemampuan dasar di tabel di atas, walaupun sudah sering dilatih.
 - Ia masih sering mengompol di siang hari setelah usia 5 tahun.
 - Ia sangat sulit mengikuti perintah sederhana dua langkah, misalnya “ambil sepatu lalu bawa ke sini”.
@@ -118,15 +118,15 @@ Baju terbalik, kancing tidak pas, mainan disusun asal-asalan. Itu semua bagian d
 
 Bunda, kemandirian tidak tumbuh dalam semalam. Akan ada pagi yang tetap kacau dan baju yang tetap terbalik. Itu bukan kegagalan, itu proses.
 
-Ukuran keberhasilan bab ini sederhana: bulan ini si kecil bisa melakukan satu hal sendiri yang bulan lalu masih Bunda kerjakan. Satu hal saja, dan itu sudah luar biasa.
+Ukuran keberhasilan bab ini sederhana: bulan ini ananda bisa melakukan satu hal sendiri yang bulan lalu masih Bunda kerjakan. Satu hal saja, dan itu sudah luar biasa.
 
 ## Alat untuk Bunda
 
-- [ ] Isi **Planner Rutinitas Harian Ananda** bersama si kecil, lalu tempel di tempat yang mudah dilihat.
+- [ ] Isi **Planner Rutinitas Harian Ananda** bersama ananda, lalu tempel di tempat yang mudah dilihat.
 - [ ] Pilih satu kebiasaan baru dan pantau dengan **Reward Chart Kebiasaan Baik** selama dua pekan.
-- [ ] Tempel **Daftar Tugas Rumah Sesuai Usia** di kulkas dan pilih satu atau dua tugas untuk si kecil.
+- [ ] Tempel **Daftar Tugas Rumah Sesuai Usia** di kulkas dan pilih satu atau dua tugas untuk ananda.
 - [ ] Centang **Checklist Kemandirian Sesuai Usia** sekarang, lalu ulangi 6 bulan lagi untuk melihat kemajuannya.
-- [ ] Sepakati dengan Ayah dan pengasuh: tugas mana yang dikerjakan si kecil sendiri, supaya tidak ada yang “mengambil alih”.
+- [ ] Sepakati dengan Ayah dan pengasuh: tugas mana yang dikerjakan ananda sendiri, supaya tidak ada yang “mengambil alih”.
 
 ## Lembar Review
 
@@ -152,4 +152,4 @@ Ingin tahu lebih dalam? Bunda bisa membaca sumber resmi berikut.
 - [Milestones by 5 Years](https://cdc.gov/act-early/milestones/5-years.html) — Centers for Disease Control and Prevention (CDC). Tonggak perkembangan usia 5 tahun dan kapan perlu bertanya ke dokter. (bahasa Inggris)
 - [Positive parenting tips for babies and children ages 0–5](https://www.unicef.org/asia-pacific/place-for-parents/positive-parenting-ages-0-5) — UNICEF Asia Pasifik. Membangun kebiasaan dengan cara yang lembut dan konsisten. (bahasa Inggris)
 
-\[Catatan penulis: (1) Angka jam tidur berbeda antar-sumber. Panduan American Academy of Sleep Medicine menyebut 10–13 jam untuk 3–5 tahun dan 9–12 jam untuk 6–12 tahun; liputan media yang mengutip IDAI menyebut 11–12 jam untuk 3–6 tahun. Mohon dicek ke materi resmi IDAI atau Kemenkes sebelum terbit, dan samakan dengan Bab 6. (2) Batas usia mengompol siang hari dan tanda mendengkur perlu dikonfirmasi dokter anak. (3) Hadis tentang Rasulullah ﷺ membantu pekerjaan rumah (HR. Bukhari, dari Aisyah r.a.) bisa dikutip lengkap setelah ditinjau ustaz/ustazah. (4) Saran ilustrasi: kartu rutinitas bergambar; si kecil memasang kancing sendiri.\]
+\[Catatan penulis: (1) Angka jam tidur berbeda antar-sumber. Panduan American Academy of Sleep Medicine menyebut 10–13 jam untuk 3–5 tahun dan 9–12 jam untuk 6–12 tahun; liputan media yang mengutip IDAI menyebut 11–12 jam untuk 3–6 tahun. Mohon dicek ke materi resmi IDAI atau Kemenkes sebelum terbit, dan samakan dengan Bab 6. (2) Batas usia mengompol siang hari dan tanda mendengkur perlu dikonfirmasi dokter anak. (3) Hadis tentang Rasulullah ﷺ membantu pekerjaan rumah (HR. Bukhari, dari Aisyah r.a.) bisa dikutip lengkap setelah ditinjau ustaz/ustazah. (4) Saran ilustrasi: kartu rutinitas bergambar; ananda memasang kancing sendiri.\]

@@ -4,7 +4,7 @@
 
 ### Teman Ummi: Panduan Mendampingi Ananda 4–10 Tahun
 
-*Menemani si kecil tumbuh dari dunia bermain ke dunia sekolah, dengan hati yang tenang dan iman yang hangat*
+*Menemani ananda tumbuh dari dunia bermain ke dunia sekolah, dengan hati yang tenang dan iman yang hangat*
 
 Bagian dari rangkaian **Smart Kids Kit — Teman Ummi**
 
@@ -45,7 +45,7 @@ Panduan resmi bisa diperbarui sewaktu-waktu. Jika ada perbedaan antara buku ini 
 
 Assalamu’alaikum, Bunda.
 
-Rasanya baru kemarin Bunda menggendong si kecil yang belum bisa berjalan. Sekarang ia sudah berlari, bertanya “kenapa?” puluhan kali sehari, dan mungkin sudah memakai seragam sekolah.
+Rasanya baru kemarin Bunda menggendong ananda yang belum bisa berjalan. Sekarang ia sudah berlari, bertanya “kenapa?” puluhan kali sehari, dan mungkin sudah memakai seragam sekolah.
 
 Usia 4 sampai 10 tahun adalah masa yang seru sekaligus melelahkan. Ada pagi-pagi yang terburu-buru. Ada tantrum di depan orang banyak. Ada PR yang berakhir dengan tangisan, entah tangisan ananda atau tangisan Bunda.
 
@@ -57,7 +57,7 @@ Buku ini ada karena Ummi tahu rasanya mencari jawaban sendirian. Informasi di in
 
 Itulah yang ingin Ummi berikan. Bukan aturan untuk menjadi ibu yang sempurna, melainkan teman untuk menjadi ibu yang cukup baik, yang hadir, dan yang terus belajar bersama buah hatinya.
 
-Untuk Bunda yang sudah mengenal Ummi lewat Mom & Baby Kit, selamat datang kembali. Si kecil yang dulu kita temani sejak bayi kini sudah siap melangkah ke dunia yang lebih luas. Kita lanjutkan perjalanannya bersama.
+Untuk Bunda yang sudah mengenal Ummi lewat Mom & Baby Kit, selamat datang kembali. Ananda yang dulu kita temani sejak bayi kini sudah siap melangkah ke dunia yang lebih luas. Kita lanjutkan perjalanannya bersama.
 
 Semoga Allah memudahkan setiap langkah Bunda, melapangkan hati Bunda di hari-hari yang berat, dan menjadikan ananda penyejuk mata bagi keluarga.
 
@@ -114,7 +114,7 @@ Agar Bunda tidak salah berharap, ada beberapa hal yang sengaja tidak dibahas:
 
 ## Cara memakai buku ini
 
-Bunda tidak harus membaca buku ini dari awal sampai akhir dalam sekali duduk. Setiap bab bisa dibaca dalam 10–15 menit, misalnya setelah si kecil tidur.
+Bunda tidak harus membaca buku ini dari awal sampai akhir dalam sekali duduk. Setiap bab bisa dibaca dalam 10–15 menit, misalnya setelah ananda tidur.
 
 1. **Lihat Peta perjalanan** di halaman berikutnya. Temukan usia ananda sekarang.
 2. **Mulai dari bab yang paling Bunda butuhkan.** Jika ananda berusia 5 tahun dan Bunda sedang memikirkan sekolah, Bab 5 bisa dibaca lebih dulu.
@@ -169,4 +169,4 @@ Smart Kids Kit berisi lebih dari sekadar buku ini. Berikut semua yang ada di dal
 
 \[Catatan penulis: tabel ini harus sama persis dengan tabel Peta isi kit di dokumen Persona & Outline dan dengan Lampiran A. Jika ada alat yang ditambah, perbarui ketiganya.\]
 
-*Selamat, Bunda sudah siap memulai perjalanan. Bagian 1 dimulai dengan hal yang paling sering membuat Bunda kewalahan: perasaan si kecil yang naik turun.*
+*Selamat, Bunda sudah siap memulai perjalanan. Bagian 1 dimulai dengan hal yang paling sering membuat Bunda kewalahan: perasaan ananda yang naik turun.*
