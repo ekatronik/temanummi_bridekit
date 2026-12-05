@@ -27,9 +27,9 @@ SRC = ROOT / "naskah" / "Mom & Baby Kit - Naskah Ebook.md"
 OUT = ROOT / "content"
 
 SPECIAL = re.compile(
-    r"^(Mitos vs fakta|Kapan ke dokter|Kapan harus bertindak|Pesan (Ummi|Abi)|Alat untuk (Bunda|Ayah)|Misi Ayah"
+    r"^(Mitos vs fakta|Kapan ke dokter|Kapan harus bertindak|Pesan Ummi|Alat untuk (Bunda|Ayah)|Misi Ayah"
     r"|Kartu kalimat|Lembar Review|Informasi lanjutan)", re.I)
-KEEP_BOLD = re.compile(r"^\*\*(Ummi|Abi|Kuncinya:.*|Bayangkan jika.*|Tentang .*|Menoleh ke belakang|Melangkah ke depan)\*\*$")
+KEEP_BOLD = re.compile(r"^\*\*(Ummi|Kuncinya:.*|Bayangkan jika.*|Tentang .*|Menoleh ke belakang|Melangkah ke depan)\*\*$")
 
 # Minibook pendamping: naskah di folder saudara, keluar sebagai content/<prefix>N.md
 MINIBOOKS = [

@@ -9,21 +9,21 @@ supaya tautan di e-course mengarah ke tempat yang benar.
 
 ## Pengantar
 
-### Surat Abi untuk Ayah
+### Surat Ummi untuk Ayah
 
-Ayah, aku masih ingat minggu pertama setelah anak pertama kami lahir. Istriku menyusui, ibuku sibuk di dapur, tamu datang silih berganti. Aku berdiri di pojok kamar, memegang HP, dan merasa seperti tamu di rumahku sendiri.
+Assalamu’alaikum, Ayah. Biasanya Ummi menemani Bunda di buku ini. Kali ini, Ummi ingin bicara langsung kepada Ayah.
 
-Aku ingin membantu, sungguh. Tapi setiap kali mendekat, aku takut salah. Menggendong saja rasanya seperti memegang barang pecah belah. Akhirnya aku lebih sering bertanya, “Ini harus diapakan?”, lalu istriku yang mengerjakan semuanya.
+Di minggu-minggu pertama setelah melahirkan, banyak istri merasakan hal yang sama. Tubuh masih sakit, mata berat karena menyusui setiap dua jam, dan rumah penuh tamu serta nasihat. Di saat seperti itu, yang paling ia harapkan bukan suami yang tahu segalanya, tapi suami yang **mau hadir dan mengambil bagian**.
 
-Butuh waktu bagiku untuk paham bahwa yang dibutuhkan istri bukan suami yang tahu segalanya, tapi suami yang **mau hadir dan mengambil bagian**. Minibook ini kutulis supaya Ayah tidak perlu menunggu selama aku untuk memahaminya.
+Ummi juga tahu, sebagian besar ayah sebenarnya ingin membantu. Hanya saja mereka bingung harus mulai dari mana, takut salah saat menggendong, lalu akhirnya berdiri di pojok kamar sambil memegang HP. Bukan karena tidak peduli, tapi karena belum ada yang memberi tahu caranya.
 
-Isinya ringkas dan langsung ke tugas. Setiap bab bisa dibaca sekitar sepuluh menit, di sela kerja atau sambil menunggu si kecil tertidur. Setelah selesai membaca satu bab, Ayah akan tahu persis apa yang bisa dikerjakan malam ini.
+Minibook ini Ummi tulis untuk Ayah. Isinya ringkas dan langsung ke tugas. Setiap bab bisa dibaca sekitar sepuluh menit, di sela kerja atau sambil menunggu si kecil tertidur. Setelah selesai membaca satu bab, Ayah akan tahu persis apa yang bisa dikerjakan malam ini.
 
 Selamat menjadi ayah. Semoga Allah memudahkan langkah Ayah memimpin dan menjaga keluarga.
 
-**Abi**
+**Ummi**
 
-&#91;Catatan penulis: sesuaikan surat ini dengan profil Abi yang ditetapkan (suami Ummi atau tokoh terpisah, cerita nyata atau tidak).\]
+&#91;Catatan penulis: Ummi tetap menjadi suara minibook ini, sama seperti di buku utama. Cerita pembuka tiap bab adalah kutipan pengalaman seorang ayah, bukan suara Ummi.\]
 
 ### Cara memakai minibook ini
 
@@ -68,7 +68,7 @@ Satu-satunya hal yang tidak bisa Ayah lakukan adalah menyusui. **Selebihnya, Aya
 | Belanja, cucian, dan beres-beres rumah | Ayah (atau dibagi dengan keluarga) |
 | Mengantar kontrol ke bidan atau puskesmas | Ayah |
 
-**Tips Abi:** Jangan menunggu disuruh. Kalimat “Kalau butuh apa-apa bilang ya” terdengar baik, tapi istri yang sedang lelah sering tidak sempat berpikir apa yang dibutuhkannya. Lebih baik bilang, “Aku yang ganti popoknya, kamu tidur dulu.”
+**Tips Ummi:** Jangan menunggu disuruh. Kalimat “Kalau butuh apa-apa bilang ya” terdengar baik, tapi istri yang sedang lelah sering tidak sempat berpikir apa yang dibutuhkannya. Lebih baik bilang, “Aku yang ganti popoknya, kamu tidur dulu.”
 
 ### Lima keterampilan dasar yang bisa Ayah kuasai minggu ini
 
@@ -97,7 +97,7 @@ Posisi menyendawakan yang lain ada di Bab 5 Mom & Baby Kit.
 4. **Pasang popok baru di bawah tali pusat** yang belum lepas, supaya tali pusat tetap kering.
 5. **Cuci tangan** setelah selesai.
 
-**Tips Abi:** Perhatikan isi popok, lalu ceritakan ke istri. Warna tinja dan jumlah popok basah adalah petunjuk penting apakah ASI cukup dan si kecil sehat (lihat Bab 2 Mom & Baby Kit).
+**Tips Ummi:** Perhatikan isi popok, lalu ceritakan ke istri. Warna tinja dan jumlah popok basah adalah petunjuk penting apakah ASI cukup dan si kecil sehat (lihat Bab 2 Mom & Baby Kit).
 
 **4. Menyeka dan memandikan**
 
@@ -129,7 +129,7 @@ Contoh pembagian untuk bayi yang disusui langsung:
 
 Sesuaikan dengan jam kerja Ayah dan kebiasaan si kecil. Yang penting, **pembagiannya disepakati di siang hari**, bukan diperdebatkan jam tiga pagi.
 
-**Tips Abi:** Siapkan “pos malam” di dekat kasur: popok, kapas, air minum untuk istri, dan lampu redup. Semakin sedikit langkah di malam hari, semakin cepat semua orang bisa tidur lagi.
+**Tips Ummi:** Siapkan “pos malam” di dekat kasur: popok, kapas, air minum untuk istri, dan lampu redup. Semakin sedikit langkah di malam hari, semakin cepat semua orang bisa tidur lagi.
 
 Tidur aman si kecil tetap aturan nomor satu: selalu telentang, di kasurnya sendiri yang datar dan kosong. Kalau Ayah sangat mengantuk saat menggendong, letakkan si kecil di kasurnya lebih dulu. Jangan tertidur bersamanya di sofa atau kursi. Aturan lengkapnya ada di Bab 4 Mom & Baby Kit.
 
@@ -181,7 +181,7 @@ Daftar lengkapnya ada di Bab 1 Mom & Baby Kit (40 hari pertama) dan Bab 7 Mom & 
 
 &#91;Catatan penulis: tanda bahaya disalin dari Bab 1 Mom & Baby Kit. Pastikan keduanya selalu diperbarui bersamaan.\]
 
-### Pesan Abi
+### Pesan Ummi
 
 Ayah, di minggu-minggu ini tidak ada yang akan memberi Ayah piala. Tidak ada yang melihat saat Ayah mengganti popok jam dua pagi atau menyuapi istri yang sedang menyusui.
 

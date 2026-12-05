@@ -24,7 +24,7 @@ Satu-satunya hal yang tidak bisa Ayah lakukan adalah menyusui. **Selebihnya, Aya
 | Belanja, cucian, dan beres-beres rumah | Ayah (atau dibagi dengan keluarga) |
 | Mengantar kontrol ke bidan atau puskesmas | Ayah |
 
-**Tips Abi:** Jangan menunggu disuruh. Kalimat “Kalau butuh apa-apa bilang ya” terdengar baik, tapi istri yang sedang lelah sering tidak sempat berpikir apa yang dibutuhkannya. Lebih baik bilang, “Aku yang ganti popoknya, kamu tidur dulu.”
+**Tips Ummi:** Jangan menunggu disuruh. Kalimat “Kalau butuh apa-apa bilang ya” terdengar baik, tapi istri yang sedang lelah sering tidak sempat berpikir apa yang dibutuhkannya. Lebih baik bilang, “Aku yang ganti popoknya, kamu tidur dulu.”
 
 ## 2.2 Lima keterampilan dasar yang bisa Ayah kuasai minggu ini
 
@@ -53,7 +53,7 @@ Posisi menyendawakan yang lain ada di Bab 5 Mom & Baby Kit.
 4. **Pasang popok baru di bawah tali pusat** yang belum lepas, supaya tali pusat tetap kering.
 5. **Cuci tangan** setelah selesai.
 
-**Tips Abi:** Perhatikan isi popok, lalu ceritakan ke istri. Warna tinja dan jumlah popok basah adalah petunjuk penting apakah ASI cukup dan si kecil sehat (lihat Bab 2 Mom & Baby Kit).
+**Tips Ummi:** Perhatikan isi popok, lalu ceritakan ke istri. Warna tinja dan jumlah popok basah adalah petunjuk penting apakah ASI cukup dan si kecil sehat (lihat Bab 2 Mom & Baby Kit).
 
 ### 4. Menyeka dan memandikan
 
@@ -85,7 +85,7 @@ Contoh pembagian untuk bayi yang disusui langsung:
 
 Sesuaikan dengan jam kerja Ayah dan kebiasaan si kecil. Yang penting, **pembagiannya disepakati di siang hari**, bukan diperdebatkan jam tiga pagi.
 
-**Tips Abi:** Siapkan “pos malam” di dekat kasur: popok, kapas, air minum untuk istri, dan lampu redup. Semakin sedikit langkah di malam hari, semakin cepat semua orang bisa tidur lagi.
+**Tips Ummi:** Siapkan “pos malam” di dekat kasur: popok, kapas, air minum untuk istri, dan lampu redup. Semakin sedikit langkah di malam hari, semakin cepat semua orang bisa tidur lagi.
 
 Tidur aman si kecil tetap aturan nomor satu: selalu telentang, di kasurnya sendiri yang datar dan kosong. Kalau Ayah sangat mengantuk saat menggendong, letakkan si kecil di kasurnya lebih dulu. Jangan tertidur bersamanya di sofa atau kursi. Aturan lengkapnya ada di Bab 4 Mom & Baby Kit.
 
@@ -137,7 +137,7 @@ Daftar lengkapnya ada di Bab 1 Mom & Baby Kit (40 hari pertama) dan Bab 7 Mom & 
 
 \[Catatan penulis: tanda bahaya disalin dari Bab 1 Mom & Baby Kit. Pastikan keduanya selalu diperbarui bersamaan.\]
 
-## Pesan Abi
+## Pesan Ummi
 
 Ayah, di minggu-minggu ini tidak ada yang akan memberi Ayah piala. Tidak ada yang melihat saat Ayah mengganti popok jam dua pagi atau menyuapi istri yang sedang menyusui.
 

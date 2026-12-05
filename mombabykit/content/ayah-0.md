@@ -1,20 +1,20 @@
 # Pengantar Ayah Siaga
 
-## Surat Abi untuk Ayah
+## Surat Ummi untuk Ayah
 
-Ayah, aku masih ingat minggu pertama setelah anak pertama kami lahir. Istriku menyusui, ibuku sibuk di dapur, tamu datang silih berganti. Aku berdiri di pojok kamar, memegang HP, dan merasa seperti tamu di rumahku sendiri.
+Assalamu’alaikum, Ayah. Biasanya Ummi menemani Bunda di buku ini. Kali ini, Ummi ingin bicara langsung kepada Ayah.
 
-Aku ingin membantu, sungguh. Tapi setiap kali mendekat, aku takut salah. Menggendong saja rasanya seperti memegang barang pecah belah. Akhirnya aku lebih sering bertanya, “Ini harus diapakan?”, lalu istriku yang mengerjakan semuanya.
+Di minggu-minggu pertama setelah melahirkan, banyak istri merasakan hal yang sama. Tubuh masih sakit, mata berat karena menyusui setiap dua jam, dan rumah penuh tamu serta nasihat. Di saat seperti itu, yang paling ia harapkan bukan suami yang tahu segalanya, tapi suami yang **mau hadir dan mengambil bagian**.
 
-Butuh waktu bagiku untuk paham bahwa yang dibutuhkan istri bukan suami yang tahu segalanya, tapi suami yang **mau hadir dan mengambil bagian**. Minibook ini kutulis supaya Ayah tidak perlu menunggu selama aku untuk memahaminya.
+Ummi juga tahu, sebagian besar ayah sebenarnya ingin membantu. Hanya saja mereka bingung harus mulai dari mana, takut salah saat menggendong, lalu akhirnya berdiri di pojok kamar sambil memegang HP. Bukan karena tidak peduli, tapi karena belum ada yang memberi tahu caranya.
 
-Isinya ringkas dan langsung ke tugas. Setiap bab bisa dibaca sekitar sepuluh menit, di sela kerja atau sambil menunggu si kecil tertidur. Setelah selesai membaca satu bab, Ayah akan tahu persis apa yang bisa dikerjakan malam ini.
+Minibook ini Ummi tulis untuk Ayah. Isinya ringkas dan langsung ke tugas. Setiap bab bisa dibaca sekitar sepuluh menit, di sela kerja atau sambil menunggu si kecil tertidur. Setelah selesai membaca satu bab, Ayah akan tahu persis apa yang bisa dikerjakan malam ini.
 
 Selamat menjadi ayah. Semoga Allah memudahkan langkah Ayah memimpin dan menjaga keluarga.
 
-**Abi**
+**Ummi**
 
-\[Catatan penulis: sesuaikan surat ini dengan profil Abi yang ditetapkan (suami Ummi atau tokoh terpisah, cerita nyata atau tidak).\]
+\[Catatan penulis: Ummi tetap menjadi suara minibook ini, sama seperti di buku utama. Cerita pembuka tiap bab adalah kutipan pengalaman seorang ayah, bukan suara Ummi.\]
 
 ## Cara memakai minibook ini
 

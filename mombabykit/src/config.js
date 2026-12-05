@@ -95,7 +95,7 @@ window.BOOK_CONFIG = {
       deck: "Ringkasan alat, checklist cepat per tahap, jadwal imunisasi, tabel milestone, nomor penting, dan sumber rujukan.",
     },
     /* ---------- Minibook: Ayah Siaga (naskah di ../ayahsiaga/naskah/) ---------- */
-    { id: "ayah-0", file: "ayah-0.md", num: 30, label: "Pengantar", navTitle: "Surat Abi & peta baca Ayah",
+    { id: "ayah-0", file: "ayah-0.md", num: 30, label: "Pengantar", navTitle: "Surat Ummi & peta baca Ayah",
       deck: "Minibook untuk Ayah: ringkas, langsung ke tugas, sepuluh menit per bab." },
     { id: "ayah-1", num: 31, label: "Bab 1", navTitle: "Menjelang hari H: Ayah siaga", comingSoon: true },
     { id: "ayah-2", file: "ayah-2.md", label: "Bab 2", navTitle: "40 hari pertama: tugas Ayah" },

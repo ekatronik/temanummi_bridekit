@@ -23,11 +23,13 @@ supaya penulisan bab berikutnya tinggal mengisi.
 
 ## 2. Suara dan gaya
 
-**Yang bersuara: Abi**, sesama ayah yang pernah melewati masa yang sama. Ia jujur soal rasa
-kikuk dan takutnya dulu, lalu langsung memberi jalan keluar. Bukan guru, bukan penceramah.
+**Yang bersuara: tetap Ummi**, sama seperti di buku utama. Kali ini Ummi bicara langsung
+kepada Ayah: menyampaikan apa yang dirasakan dan dibutuhkan istri setelah melahirkan, mengakui
+bahwa rasa kikuk Ayah itu wajar, lalu langsung memberi jalan keluar. Hangat seperti kakak,
+bukan guru, bukan penceramah. Ummi menyebut dirinya “Ummi”, bukan “aku”.
 
-&#91;Catatan penulis: tetapkan profil Abi: suami Ummi atau tokoh terpisah, jumlah anak, dan apakah
-memakai cerita nyata. Profil ini dipakai di Pengantar.\]
+Suara seorang ayah hanya muncul di **cerita pembuka** tiap bab, sebagai kutipan pengalaman
+(miring, bertanda kutip), supaya Ayah merasa “ini aku banget”.
 
 | Lakukan | Hindari |
 | --- | --- |
@@ -48,7 +50,7 @@ Urutan ini dipakai di semua bab supaya Ayah cepat terbiasa.
 4. **Kartu kalimat untuk Ayah**: 3–4 contoh kalimat untuk istri, orang tua, mertua, atasan.
 5. **Mitos vs fakta**: 3–4 baris, versi Ayah.
 6. **Kapan harus bertindak cepat?**: tanda bahaya ringkas, merujuk Mom & Baby Kit.
-7. **Pesan Abi**: penutup hangat, 1–2 paragraf.
+7. **Pesan Ummi**: penutup hangat, 1–2 paragraf.
 8. **Alat untuk Ayah**: 3–5 butir checklist (`- [ ]`).
 9. **Misi Ayah minggu ini**: satu tugas konkret yang selesai dalam 7 hari.
 10. **Lembar Review**: 6 pertanyaan reflektif (3 “Bayangkan jika …”, 3 “Tentang Ayah”).
@@ -60,9 +62,9 @@ Komponen 4–6 boleh dilewati bila tidak relevan (misalnya Bab 5 Keuangan tidak 
 
 ## 4. Rincian bab
 
-### Pengantar. Surat Abi untuk Ayah — *sudah ditulis*
+### Pengantar. Surat Ummi untuk Ayah — *sudah ditulis*
 
-- Surat pendek dari Abi: “Aku dulu juga berdiri di pojok kamar.”
+- Surat pendek dari Ummi: apa yang dibutuhkan istri di minggu-minggu pertama, dan bahwa ayah yang berdiri di pojok kamar bukan tidak peduli, hanya belum tahu caranya.
 - Cara memakai minibook ini: urutan baca sesuai usia si kecil, Misi mingguan, membaca bersama istri.
 - Peta singkat: bab mana dibaca kapan.
 
@@ -241,7 +243,7 @@ Kenapa Ayah dibutuhkan · lima keterampilan dasar · membagi jaga malam · Ayah 
 
 ### Penutup. Satu tahun pertama
 
-Refleksi Abi tentang tahun pertama; ajakan menuliskan surat untuk si kecil; doa untuk keluarga.
+Refleksi Ummi tentang tahun pertama keluarga; ajakan menuliskan surat untuk si kecil; doa untuk keluarga.
 
 ### Lampiran
 
@@ -266,7 +268,7 @@ Refleksi Abi tentang tahun pertama; ajakan menuliskan surat untuk si kecil; doa 
 - Masuk ke sidebar Mom & Baby Kit sebagai bagian **“Minibook: Ayah Siaga”**, setelah Lampiran.
 - Bab yang belum ditulis tampil “Segera hadir” dengan judulnya.
 - Ilustrasi memakai motif yang sudah ada (ayah, keluarga, kakek-nenek, gendong) dengan nada biru kabut.
-- Kotak khusus: Pesan Abi, Alat untuk Ayah, Misi Ayah minggu ini, Kapan harus bertindak cepat.
+- Kotak khusus: Pesan Ummi, Alat untuk Ayah, Misi Ayah minggu ini, Kapan harus bertindak cepat.
 
 ## 7. Urutan penulisan yang disarankan
 

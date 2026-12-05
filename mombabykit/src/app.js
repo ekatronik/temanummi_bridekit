@@ -590,7 +590,7 @@
         <h1>${ch.label ? "" : `<span class="sr-only">${chLabel(ch)}: </span>`}${esc(ch.name)}</h1>
         ${ch.deck ? `<p class="hero-deck">${esc(ch.deck)}</p>` : ""}
         <div class="hero-meta">
-          <span>${(() => { const n = ch.sections.filter((s) => /^\d+\.\d+ /.test(s.title)).length; return n ? `${n} subbab` : `${ch.sections.filter((s) => !s.intro && !/pesan (ummi|abi)|surat/i.test(s.title)).length} bagian`; })()}</span>
+          <span>${(() => { const n = ch.sections.filter((s) => /^\d+\.\d+ /.test(s.title)).length; return n ? `${n} subbab` : `${ch.sections.filter((s) => !s.intro && !/pesan ummi|surat/i.test(s.title)).length} bagian`; })()}</span>
           ${mag.figureCount(ch) ? `<span>${mag.figureCount(ch)} ilustrasi &amp; diagram</span>` : ""}
           ${todoItems ? `<span>${todoItems} poin checklist</span>` : ""}
           ${ch.questions.length ? `<span>${ch.questions.length} pertanyaan review</span>` : ""}
