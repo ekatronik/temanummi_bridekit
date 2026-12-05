@@ -13,6 +13,7 @@
  * Halaman tanpa nomor bab (Pembuka, Penutup, Lampiran) memakai `label`; `navLabel` = teks kecil di sidebar,
  * `icon` = simbol di sidebar, `heroIcon` = simbol besar di pembuka halaman, `name` = judul pengganti,
  * `sideHead` = label pemisah di sidebar, `theme` = tema warna khusus halaman itu.
+ * `book` = bab milik minibook (lihat `books`); `prefix` = pengganti kata "Bab" (mis. "Bagian").
  */
 const DARURAT =
   "Jangan menunggu jadwal kontrol, Bun. Segera hubungi bidan atau dokter, atau langsung ke IGD terdekat, dan bawa buku KIA-mu.";
@@ -53,12 +54,37 @@ window.BOOK_CONFIG = {
       "Jangan menyetir sendiri",
     ],
   },
+  // Minibook pendamping: bab dengan `book: "<id>"` tampil di kotak minibook sidebar dan bisa dibuka sendiri
+  // lewat tautan ...?baca=<id> (dikirim dari pop-up Kirim, wajib kata sandi). Tema warna: body[data-book="<id>"].
+  //   hon = sapaan penerima (lock screen, pesan kirim: "Ayah Fajar"); textHon = kata sapaan di naskah yang ikut diberi nama (opsional)
+  books: {
+    ayah: {
+      title: "Minibook untuk Ayah",
+      subtitle: "Bonus Mom To Be Kit · Teman Ummi",
+      kind: "Minibook",
+      mark: "✦",
+      hon: "Ayah",
+      recipient: "suamimu",
+      tagline: "Bekal singkat untuk suami yang sebentar lagi menjadi ayah.",
+      shareLabel: "Kirim ke suami",
+      nameLabel: "Nama panggilan suami",
+      shareIntro: "Ummi akan menyapanya dengan namanya di dalam buku, mis. “Ayah Fajar”.",
+      lockText: "Buku kecil ini dikirim dan dikunci oleh istrimu. Masukkan kata sandi yang ia berikan.",
+      lockBad: "Tautan ini tidak lengkap. Minta istrimu mengirim ulang tautannya dari halaman Bonus Mom To Be Kit, ya.",
+      bonusIntro: "Alat kecil dari Ummi untuk menemanimu, Yah. Klik tombolnya untuk membuka, lalu centang “Sudah kuambil”.",
+      bonusFoot: "Bonus ini hadiah dari istrimu, Yah. Mohon tidak disebarluaskan, ya. 🤍",
+      dcTitle: "Sebelum mulai membaca, Yah",
+      dcSource: "Daftar lengkapnya ada di Lampiran F ebook istrimu.",
+      shareText: "{hon}, ini buku kecil dari Ummi untukmu, tentang mendampingi kehamilan sampai empat puluh hari pertama si kecil. Baca pelan-pelan, ya. 🤍",
+    },
+  },
   // Pembagian bagian buku: tampil sebagai label di sidebar & di atas judul bab.
   parts: [
     { title: "Rumah Tangga yang Siap Menyambut", chapters: ["bab-1", "bab-2"] },
     { title: "Menanti Dua Garis", chapters: ["bab-3", "bab-4"] },
     { title: "Sembilan Bulan Bersama", chapters: ["bab-5", "bab-6", "bab-7", "bab-8", "bab-9"] },
     { title: "Menyambut Hari Lahir", chapters: ["bab-10", "bab-11"] },
+    { title: "Minibook untuk Ayah", book: "ayah", chapters: ["ay-pembuka", "ay-1", "ay-2", "ay-3", "ay-4", "ay-5", "ay-6", "ay-penutup"] },
   ],
   chapters: [
     {
@@ -222,27 +248,40 @@ window.BOOK_CONFIG = {
         { heading: "Bayi baru lahir", kind: "self", tone: "danger", hint: "Cek diri: centang yang kamu lihat pada si kecil.", alert: "Segera bawa si kecil ke fasilitas kesehatan, puskesmas, atau IGD rumah sakit. Jangan menunggu." },
       ],
     },
+    /* ---------- Minibook untuk Ayah (book: "ayah") ----------
+       Tampil di kotak minibook di sidebar, dan bisa dibuka sendiri oleh suami lewat tautan ...?baca=ayah
+       (tanpa bab Mom To Be Kit). Isi dari naskah/untuk-ayah.md lewat tools/convert_ayah.py. */
     {
-      id: "untuk-ayah",
-      file: "untuk-ayah.md",
-      label: "Untuk Ayah",
-      name: "Minibook untuk Ayah",
-      navLabel: "Untuk Ayah",
-      navTitle: "Minibook untuk Ayah",
-      icon: "✦",
-      heroIcon: "Yah",
-      part: "Bonus · Minibook untuk Ayah",
-      theme: "ayah", // palet Greige & Taupe (lihat style.css: body[data-theme="ayah"])
-      sideHead: { kicker: "Bonus", title: "Minibook untuk Ayah" },
-      deck: "Untuk suamimu: dari persiapan calon ayah, mendampingi kehamilan, hari persalinan, sampai empat puluh hari pertama.",
-      checklists: [
-        { heading: "Tugas Ayah — Bagian 1", hint: "Centang yang sudah Ayah kerjakan." },
-        { heading: "Tugas Ayah — Bagian 2", hint: "Centang yang sudah Ayah kerjakan." },
-        { heading: "Tugas Ayah — Bagian 3", hint: "Centang yang sudah Ayah kerjakan." },
-        { heading: "Tugas Ayah — Bagian 4", hint: "Centang yang sudah Ayah kerjakan." },
-        { heading: "Tugas Ayah — Bagian 5", hint: "Centang yang sudah Ayah kerjakan." },
-        { heading: "Tugas Ayah — Bagian 6", hint: "Centang yang sudah Ayah kerjakan." },
-      ],
+      id: "ay-pembuka", file: "ay-pembuka.md", book: "ayah", num: 0, label: "Pembuka",
+      navTitle: "Surat dari Ummi & cara membaca", deck: "Surat dari Ummi untuk para suami, dan cara membaca buku kecil ini.", checklists: [],
+    },
+    {
+      id: "ay-1", file: "ay-1.md", book: "ayah", num: 1, prefix: "Bagian",
+      navTitle: "Sebelum dua garis", checklists: [{ heading: "Tugas Ayah — Bagian 1", hint: "Centang yang sudah Ayah kerjakan." }],
+    },
+    {
+      id: "ay-2", file: "ay-2.md", book: "ayah", num: 2, prefix: "Bagian",
+      navTitle: "Sembilan bulan di sisinya", checklists: [{ heading: "Tugas Ayah — Bagian 2", hint: "Centang yang sudah Ayah kerjakan." }],
+    },
+    {
+      id: "ay-3", file: "ay-3.md", book: "ayah", num: 3, prefix: "Bagian",
+      navTitle: "Penjaga gawang: tanda bahaya", checklists: [{ heading: "Tugas Ayah — Bagian 3", hint: "Centang yang sudah Ayah kerjakan." }],
+    },
+    {
+      id: "ay-4", file: "ay-4.md", book: "ayah", num: 4, prefix: "Bagian",
+      navTitle: "Kru di pinggir lintasan: persalinan", checklists: [{ heading: "Tugas Ayah — Bagian 4", hint: "Centang yang sudah Ayah kerjakan." }],
+    },
+    {
+      id: "ay-5", file: "ay-5.md", book: "ayah", num: 5, prefix: "Bagian",
+      navTitle: "Empat puluh hari pertama", checklists: [{ heading: "Tugas Ayah — Bagian 5", hint: "Centang yang sudah Ayah kerjakan." }],
+    },
+    {
+      id: "ay-6", file: "ay-6.md", book: "ayah", num: 6, prefix: "Bagian",
+      navTitle: "Menjadi ayah dalam tuntunan Islam", checklists: [{ heading: "Tugas Ayah — Bagian 6", hint: "Centang yang sudah Ayah kerjakan." }],
+    },
+    {
+      id: "ay-penutup", file: "ay-penutup.md", book: "ayah", num: 7, label: "Penutup",
+      navTitle: "Surat penutup & Lembar Refleksi", deck: "Surat terakhir dari Ummi dan Lembar Refleksi Ayah.", checklists: [],
     },
   ],
 };

@@ -52,8 +52,9 @@ Mesin siap pakai ada di `template/` (folder skill ini). Contoh lengkap satu eboo
 - **Disclaimer** popup sekali di kunjungan pertama + tautan di footer & sidebar: penulis bukan ahli, isi dari referensi
   + pengalaman pribadi, bukan pengganti tenaga ahli, ikuti arahan ahli, kotak darurat. Sesuaikan profesi dengan tema.
 - **Nomor versi** di footer/sidebar/disclaimer dari `version` & `updated` di config.
-- **Bonus berbentuk bacaan** (mis. minibook untuk suami) → halaman sendiri di sidebar setelah Lampiran (`sideHead`),
-  boleh bertema warna sendiri (`theme`), dan kartu bonusnya memakai `read: "<id>"` (tombol "Baca di sini").
+- **Minibook untuk pasangan/keluarga** (mis. Minibook untuk Ayah) → buku terpisah di kit yang sama (`books` + `book`),
+  dipecah per Bagian, bertema warna sendiri, dengan infografis dan tombol Kirim berkata sandi. Ikuti skill
+  `minibook-infografis-kirim`. Bonus bacaan biasa yang pendek boleh tetap satu halaman (`sideHead`, `theme`, `read`).
 - Selalu tulis ringkasan ke pengguna dalam Bahasa Indonesia yang santai-sopan; jelaskan keputusan desain singkat.
 
 ## Rujukan
@@ -62,4 +63,5 @@ Mesin siap pakai ada di `template/` (folder skill ini). Contoh lengkap satu eboo
 - `reference/config.md` — semua opsi config, tata letak, peta, bonus, profil, tema per halaman.
 - `reference/palet.md` — cara memilih & menerapkan palet (persona → warna), palet yang sudah dipakai.
 - `reference/pelajaran.md` — jebakan yang pernah terjadi & solusinya. BACA sebelum mengubah CSS/JS.
+- Skill `minibook-infografis-kirim` (folder sebelah) — minibook pendamping sebagai buku terpisah (`?baca=<id>`), infografis SVG, pop-up Kirim + kata sandi. Mesin di `template/` sudah mendukungnya (`books`, `book`, `prefix`, `spots`, `flows`); contoh lengkap: `examples/momtobekit` (bab `ay-*`, `src/infographics.js`, `tools/convert_ayah.py`).
 - `scripts/check.js` — pemeriksa otomatis; `scripts/palettes.py` — membuat kartu perbandingan palet (PNG/HTML) untuk ditawarkan ke pengguna.

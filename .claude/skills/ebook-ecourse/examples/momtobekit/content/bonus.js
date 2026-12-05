@@ -10,6 +10,9 @@
  * Kolom:
  *   id          kode unik, huruf kecil tanpa spasi (jangan diubah setelah rilis)
  *   category    salah satu judul di `categories` di bawah
+ *   book        (opsional) "ayah" = bonus milik Minibook untuk Ayah
+ *   alsoFor     (opsional) ["ayah"] = bonus Mom To Be Kit yang juga tampil untuk pembaca minibook
+ *   type "minibook" = kartu untuk membuka minibook & mengirim tautannya (dengan kata sandi) ke suami
  *   type        canva | video | foto | pdf | link | kupon  (menentukan ikon & teks tombol)
  *   title       judul bonus
  *   desc        penjelasan singkat (1–2 kalimat)
@@ -25,8 +28,17 @@
 window.BOOK_BONUS = {
   intro:
     "Hadiah kecil dari Ummi untuk menemani perjalananmu. Klik tombolnya untuk membuka atau mengunduh, lalu centang “Sudah kuambil” supaya kamu ingat mana yang sudah tersimpan.",
-  categories: ["Planner & Journal", "Lembar Siap Cetak", "Template Canva", "Alat Bantu", "Bonus Lainnya"],
+  categories: ["Untuk Ayah", "Planner & Journal", "Lembar Siap Cetak", "Template Canva", "Alat Bantu", "Bonus Lainnya"],
   items: [
+    /* ---------- Untuk Ayah (minibook) ---------- */
+    {
+      id: "minibook-ayah",
+      category: "Untuk Ayah",
+      type: "minibook",
+      book: "ayah",
+      title: "Minibook untuk Ayah",
+      desc: "Buku kecil dari Ummi untuk suamimu: persiapan calon ayah, mendampingi kehamilan, tanda bahaya, tugas pendamping persalinan, sampai empat puluh hari pertama. Kirim tautannya (dengan kata sandi), lalu baca bersama.",
+    },
     /* ---------- Planner & Journal ---------- */
     {
       id: "planner-pdf",
@@ -58,6 +70,7 @@ window.BOOK_BONUS = {
     /* ---------- Lembar Siap Cetak ---------- */
     {
       id: "tanda-bahaya",
+      alsoFor: ["ayah"], // ikut tampil di halaman bonus Minibook untuk Ayah
       category: "Lembar Siap Cetak",
       type: "pdf",
       title: "Checklist Tanda Bahaya (Tempel di Kulkas)",
@@ -85,6 +98,7 @@ window.BOOK_BONUS = {
     },
     {
       id: "checklist-tas",
+      alsoFor: ["ayah"], // ikut tampil di halaman bonus Minibook untuk Ayah
       category: "Lembar Siap Cetak",
       type: "pdf",
       title: "Checklist Tas Rumah Sakit",
@@ -94,6 +108,7 @@ window.BOOK_BONUS = {
     },
     {
       id: "checklist-dokumen",
+      alsoFor: ["ayah"], // ikut tampil di halaman bonus Minibook untuk Ayah
       category: "Lembar Siap Cetak",
       type: "pdf",
       title: "Checklist Dokumen Persalinan",
@@ -151,6 +166,7 @@ window.BOOK_BONUS = {
     },
     {
       id: "nama-bayi",
+      alsoFor: ["ayah"], // ikut tampil di halaman bonus Minibook untuk Ayah
       category: "Alat Bantu",
       type: "pdf",
       title: "Daftar Nama Bayi Islami & Maknanya",
@@ -159,16 +175,5 @@ window.BOOK_BONUS = {
       chapter: "bab-11",
     },
 
-    /* ---------- Bonus Lainnya ---------- */
-    {
-      id: "untuk-ayah",
-      category: "Bonus Lainnya",
-      type: "pdf",
-      title: "Minibook “Untuk Ayah”",
-      desc: "Khusus untuk suamimu: persiapan calon ayah, mendampingi kehamilan, tanda bahaya, tugas pendamping persalinan, sampai empat puluh hari pertama.",
-      url: "",
-      icon: "📖",
-      read: "untuk-ayah", // dibaca langsung di e-course (menu sidebar); isi `url` bila ingin juga ada versi PDF
-    },
   ],
 };

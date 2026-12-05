@@ -182,26 +182,80 @@ window.BOOK_LAYOUT = {
       "Lampiran E: Ketika Kehamilan Tidak Berjalan Sesuai Harapan": "Sabar tidak berarti tidak boleh menangis.",
     },
   },
-  "untuk-ayah": {
-    hero: "keys", tone: "cream",
-    art: {
-      "Bagian 1: Sebelum Dua Garis — Persiapan Calon Ayah": "sneaker",
-      "Bagian 2: Sembilan Bulan di Sisinya — Mendampingi Istri Hamil": "bump",
-      "Bagian 3: Penjaga Gawang — Tanda Bahaya dan Saat Darurat": "shield",
-      "Bagian 4: Kru di Pinggir Lintasan — Tanda Persalinan dan Tugas Pendamping": "suitcase",
-      "Bagian 5: Empat Puluh Hari Pertama — Menyambut Si Kecil": "moon",
-      "Bagian 6: Menjadi Ayah dalam Tuntunan Islam": "lantern",
-      "Penutup: Kunci Rumah yang Baru": "keys",
-    },
+  /* ---------- Minibook untuk Ayah (ay-*) ----------
+     spots: sisipan infografis (src/infographics.js) setelah paragraf/daftar yang memuat teks `at`
+     ("awal" = di awal subbab). Angka di infografis diambil dari naskah/untuk-ayah.md. */
+  "ay-pembuka": {
+    hero: "envelope", tone: "cream",
+    art: { "Cara membaca buku ini": "book" },
     quotes: {
-      "Pembuka: Surat dari Ummi untuk Para Suami": "Istrimu tidak butuh penonton. Ia butuh orang di pinggir lapangan.",
-      "Bagian 1: Sebelum Dua Garis — Persiapan Calon Ayah": "Satu kebiasaan yang benar-benar berubah lebih berarti daripada lima janji yang berhenti di minggu kedua.",
-      "Bagian 2: Sembilan Bulan di Sisinya — Mendampingi Istri Hamil": "Tapi kamu bisa membuat sembilan bulan itu terasa tidak dijalani sendirian.",
-      "Bagian 3: Penjaga Gawang — Tanda Bahaya dan Saat Darurat": "Bila ragu, berangkat.",
-      "Bagian 4: Kru di Pinggir Lintasan — Tanda Persalinan dan Tugas Pendamping": "Ia membutuhkan suami yang hadir.",
-      "Bagian 5: Empat Puluh Hari Pertama — Menyambut Si Kecil": "Rumah dengan bayi baru lahir juga butuh jadwal ronda.",
-      "Bagian 6: Menjadi Ayah dalam Tuntunan Islam": "Cukup menjadi ayah yang hadir",
-      "Penutup: Kunci Rumah yang Baru": "Yang Ummi ingat adalah tangannya yang tidak pernah lepas.",
+      "0": "Itu sudah langkah seorang ayah.",
+      "Bukan penonton di tribun": "Istrimu tidak butuh penonton. Ia butuh orang di pinggir lapangan.",
     },
+    spots: { "Bukan penonton di tribun": [{ at: "Bayangkan pertandingan sepak bola", info: "tribun" }] },
+  },
+  "ay-1": {
+    hero: "sneaker", tone: "sage",
+    art: { "1.1": "heartbeat", "1.2": "stethoscope", "1.3": "wallet" },
+    quotes: { "1.1": "Satu kebiasaan yang benar-benar berubah lebih berarti daripada lima janji yang berhenti di minggu kedua." },
+    spots: {
+      "1.1": [{ at: "Sel sperma juga butuh waktu", info: "spermaWaktu" }, { at: "Tidur cukup dan kelola stres", info: "limaKebiasaan" }],
+      "1.2": [{ at: "Ajak istrimu periksa sebelum hamil", info: "periksaBerdua" }],
+      "1.3": [{ at: "Peserta mandiri baru punya masa tunggu", info: "bpjsWaktu" }],
+    },
+  },
+  "ay-2": {
+    hero: "bump", tone: "cream",
+    art: { "2.1": "map", "2.2": "ultrasound", "2.3": "cloud", "2.4": "lantern" },
+    quotes: { "0": "Tapi kamu bisa membuat sembilan bulan itu terasa tidak dijalani sendirian." },
+    spots: {
+      "2.1": [{ at: "awal", info: "tigaTrimester" }],
+      "2.2": [{ at: "Pemeriksaan kehamilan minimal 6 kali", info: "jadwalKontrol" }],
+      "2.3": [{ at: "Bila tanda-tanda itu muncul", info: "cuacaHati" }],
+    },
+  },
+  "ay-3": {
+    hero: "shield", tone: "sage",
+    art: { "3.1": "traffic", "3.2": "heartbeat", "3.3": "clipboard", "3.4": "phone" },
+    quotes: { "3.1": "Bila ragu, berangkat." },
+    spots: {
+      "3.2": [{ at: "Daftar lengkap beserta pembagian lampu", info: "tujuhTanda" }],
+      "3.3": [{ at: "Tiga hal yang sering membuat ibu terlambat", info: "tigaTerlambat" }],
+    },
+  },
+  "ay-4": {
+    hero: "suitcase", tone: "cream",
+    art: { "4.1": "footprints", "4.2": "calendar", "4.3": "suitcase", "4.4": "pillows", "4.5": "onesie" },
+    quotes: { "4.4": "Ia membutuhkan suami yang hadir." },
+    spots: {
+      "4.1": [{ at: "Pedoman yang dipakai di ebook istrimu", info: "hitungTendangan" }],
+      "4.2": [{ at: "Untuk anak pertama, persalinan rata-rata", info: "kapanBerangkat" }],
+      "4.4": [{ at: "Ikuti arahan tim medis", info: "ruangBersalin" }],
+    },
+  },
+  "ay-5": {
+    hero: "moon", tone: "sage",
+    art: { "5.1": "pillows", "5.2": "doors", "5.3": "stethoscope", "5.4": "cloud", "5.5": "certificate", "5.6": "cake" },
+    quotes: { "0": "Justru di masa nifas, sekitar 40 hari setelah melahirkan, istrimu paling membutuhkanmu." },
+    spots: {
+      "5.1": [{ at: "Ingat aturan tidur aman", info: "rondaMalam" }],
+      "5.3": [{ at: "Bayi juga punya jadwal kunjungan", info: "jadwalKF" }],
+      "5.4": [{ at: "Ayah juga bisa mengalaminya", info: "babyBlues" }],
+      "5.5": [{ at: "Di beberapa fasilitas kesehatan", info: "dokumenBayi" }],
+      "5.6": [{ at: "Kamu yang menyiapkan semua itu", info: "aqiqah" }],
+    },
+  },
+  "ay-6": {
+    hero: "lantern", tone: "cream",
+    art: { "6.1": "house", "6.2": "teacup", "6.3": "plant" },
+    quotes: { "6.1": "Cukup menjadi ayah yang hadir" },
+    spots: {
+      "6.1": [{ at: "Kamu tidak harus menjadi ayah yang sempurna", info: "empatPeran" }],
+      "6.2": [{ at: "awal", info: "tigaPintu" }],
+    },
+  },
+  "ay-penutup": {
+    hero: "keys", tone: "sage",
+    quotes: { "0": "Yang Ummi ingat adalah tangannya yang tidak pernah lepas." },
   },
 };

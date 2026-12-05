@@ -94,3 +94,16 @@ di akhir Bab 4, lalu `python3 build.py`.
 **Data Saya → Kirim ke perangkat lain** membuat link `…/index.html#lanjut=…` berisi centang, jawaban, penanda, profil,
 HPHT, dan HPL (dikompresi, di bagian `#` sehingga tidak terkirim ke server). Cadangan file `.json` juga tersedia.
 Data tersimpan dengan kunci `teman-ummi-momtobekit-v1`, terpisah dari Bride Kit.
+
+## Minibook untuk Ayah (buku terpisah, kirim berkata sandi)
+
+- Naskah induk: `naskah/untuk-ayah.md`. Setelah menyunting, jalankan `python3 tools/convert_ayah.py` lalu `python3 build.py`
+  (file `content/ay-*.md` ditimpa — jangan disunting langsung).
+- Di e-course, minibook tampil di kotak "Minibook untuk Ayah" di sidebar (palet C, Greige & Taupe) dan di halaman Bonus.
+- Tombol **Kirim** (sidebar / kartu bonus): istri mengisi nama panggilan suami dan **kata sandi (min. 6 karakter)**, lalu
+  mengirim lewat WhatsApp, Telegram, Email, atau Salin. Tautan `…?baca=ayah&untuk=<nama>&kunci=…` hanya membuka bab minibook;
+  suami harus mengetik kata sandi (dicek di browser, PBKDF2). Kata sandi tidak ikut di tautan.
+- Batasnya: kunci ini hanya di browser. Orang yang menghapus `?baca=…` tetap bisa membuka kit utuh, dan isi teks ada di
+  file HTML. Perlindungan sungguhan butuh hosting/membership dengan login.
+- Infografis: `src/infographics.js` (20 buah), dipasang lewat `spots` di `content/tata-letak.js`. Angkanya dari naskah;
+  bila naskah berubah, sesuaikan juga infografisnya.
