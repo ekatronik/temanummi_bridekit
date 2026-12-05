@@ -24,7 +24,7 @@ Suara seorang ayah hanya muncul di cerita pembuka, sebagai kutipan.
 | `BOOK` (id) | `ayah` | tautan `…/index.html?baca=ayah&untuk=<nama>&kunci=…#ayah-pembuka` |
 | prefiks file | `ayah-` | `content/ayah-pembuka.md`, `ayah-1.md` … `ayah-7.md`, `ayah-penutup.md` |
 | pengirim → penerima | Bunda (istri) → suami | Bunda pembeli Mom & Baby Kit, suami menerima tautan |
-| sapaan penerima | `{Ayah}` → “Ayah Fajar” | **perlu keputusan:** “Ayah + nama”, atau sapaan lain seperti “Mas” atau “Abang” |
+| sapaan penerima | `{Ayah}` → “Ayah Fajar” | disetujui: Ayah + nama |
 | sapaan di kit induk | `Bunda` | tidak boleh tertimpa sapaan minibook |
 | label bab | `prefix: "Bagian"` | Bagian 1–7, ditambah Pembuka dan Penutup |
 | kotak tugas | `### Tugas Ayah` | menjadi checklist; menggabungkan “Alat untuk Ayah” dan “Misi Ayah” |
@@ -222,13 +222,12 @@ pembagian tugas rumah dan tracker imunisasi.
 | Alur langkah bergambar | ±12 (minimal satu per bagian) |
 | Pertanyaan Lembar Review | 6 per bagian (draf sudah ada di kerangka) |
 
-## E. Yang perlu diputuskan Bunda
+## E. Keputusan (disetujui Bunda)
 
-1. **Sapaan penerima:** “Ayah Fajar”, “Mas Fajar”, atau “Abang”? Sapaan ini dipakai di pesan kirim,
-   layar kunci, dan di seluruh isi buku.
-2. **Palet “Zaitun & Kayu”**: setuju, atau ingin warna lain?
-3. **Lembar Review** dipertahankan di setiap bagian? (Untuk Calon Suami tidak memakainya; Mom & Baby Kit memakainya.)
-4. Urutan menulis: Bagian 1, lalu format ulang Bagian 2, lalu Bagian 3 dan 4.
+1. Sapaan penerima: **Ayah + nama** (“Ayah Fajar”).
+2. Palet **Zaitun & Kayu**.
+3. **Lembar Review** tetap ada di setiap bagian.
+4. Urutan menulis: Bagian 1 (selesai, di `ayah-siaga.md`), lalu format ulang Bagian 2, lalu Bagian 3 dan 4.
 
 ## F. Catatan teknis untuk tahap berikutnya
 
