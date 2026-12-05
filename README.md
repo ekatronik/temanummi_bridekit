@@ -83,6 +83,10 @@ Minibook bonus untuk calon suami ikut di file yang sama (`content/cs-*.md`), den
   Progres dan "bab terakhir dibuka" disimpan terpisah dari Bride Kit.
 - **Pengaturan**: `books.suami` dan bab ber-`book: "suami"` di `src/config.js`; bonus ber-`book: "suami"`
   (atau `alsoFor: ["suami"]` untuk bonus Bride Kit yang juga relevan) di `content/bonus.js`; ilustrasi di `content/tata-letak.js`.
+- **Diagram & infografis** (20 buah) dan **alur langkah bergambar** (5) untuk bagian yang paling padat:
+  gambarnya di `src/infographics.js` (palet biru dongker & pasir, semua angka/label dari naskah),
+  penempatannya lewat `spots` (jangkar teks) dan `flows` (ikon per langkah) di `content/tata-letak.js`.
+  Di HP, infografis bisa diketuk untuk dibuka layar penuh. Bila naskah berubah, cocokkan ulang teks di infografis.
 - Kalau nanti memakai sistem membership, pastikan tautan `?baca=suami` juga bisa dibuka calon suami.
 
 ## Pindah perangkat (tanpa server)

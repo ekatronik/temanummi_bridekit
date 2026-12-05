@@ -569,6 +569,15 @@
 
   const brandTitle = () => (MODE ? `${BOOKS[MODE].title} — ${CFG.title}` : `${CFG.title} — ${CFG.subtitle}`);
 
+  /* ---------- infografis: ketuk untuk memperbesar ---------- */
+  document.addEventListener("click", (e) => {
+    const f = e.target.closest("figure.info");
+    if (!f || !f.querySelector("svg")) return;
+    $("#zoom-body").innerHTML = f.querySelector("svg").outerHTML;
+    openDialog($("#zoom-dialog"));
+  });
+  $("#zoom-dialog").addEventListener("click", (e) => { if (e.target.id === "zoom-dialog") closeDialog(e.target); });
+
   /* ---------- kirim minibook ke calon suami: pop-up WA / Telegram / Email / Salin ---------- */
   // Nama calon suami ikut di tautan (&untuk=Fajar) supaya di minibook Ummi menyapa "Bang Fajar".
   const cleanName = (t) => String(t || "").replace(/[^\p{L}\p{M} .'-]/gu, "").replace(/\s+/g, " ").trim().slice(0, 24);
