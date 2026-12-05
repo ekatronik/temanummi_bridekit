@@ -242,7 +242,8 @@
      Dibuka dengan ?baca=suami → mode baca minibook: hanya bab minibook yang tampil, tema warnanya sendiri. */
   const BOOKS = CFG.books || {};
   const MODE = (() => {
-    try { const q = new URLSearchParams(location.search).get("baca"); return q && BOOKS[q] ? q : ""; } catch (e) { return ""; }
+    // window.BOOK_FORCE_MODE: untuk berkas pratinjau mode minibook (mis. di penampil yang membuang ?query)
+    try { const q = window.BOOK_FORCE_MODE || new URLSearchParams(location.search).get("baca"); return q && BOOKS[q] ? q : ""; } catch (e) { return ""; }
   })();
   const inScope = (c) => (MODE ? c.book === MODE : !c.book);
   const scoped = readable.filter(inScope);
