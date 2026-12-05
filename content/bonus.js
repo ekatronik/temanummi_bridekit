@@ -21,12 +21,65 @@
  *   button      (opsional) teks tombol, mis. "Unduh PDF"
  *   code        (opsional, untuk type "kupon") kode kupon; tampil dengan tombol "Salin kode"
  *   note        (opsional) keterangan kecil, mis. masa berlaku kupon
+ *   book        (opsional) "suami" = bonus milik minibook Untuk Calon Suami
+ *   alsoFor     (opsional) ["suami"] = bonus Bride Kit yang juga tampil untuk pembaca minibook
+ *   type "minibook" = kartu untuk membuka minibook & mengirim tautannya ke calon suami
  */
 window.BOOK_BONUS = {
   intro:
     "Hadiah kecil dari Ummi untuk menemani persiapanmu. Klik tombolnya untuk membuka atau mengunduh, lalu centang “Sudah kuambil” supaya kamu ingat mana yang sudah tersimpan.",
-  categories: ["Template Canva", "Foto & Video", "Lembar Siap Cetak", "Bonus Lainnya"],
+  categories: ["Untuk Calon Suami", "Template Canva", "Foto & Video", "Lembar Siap Cetak", "Bonus Lainnya"],
   items: [
+    /* ---------- Untuk Calon Suami (minibook) ---------- */
+    {
+      id: "minibook-calon-suami",
+      category: "Untuk Calon Suami",
+      type: "minibook",
+      book: "suami",
+      title: "Minibook Untuk Calon Suami",
+      desc: "Buku kecil dari Ummi untuk calon suamimu: niat dan kesiapan, bicara sebelum akad, sehat berdua, jembatan dua keluarga, latihan qabul, sampai 30 hari pertama. Kirim tautannya, lalu baca bersama.",
+    },
+    {
+      id: "hitung-kesiapan",
+      category: "Untuk Calon Suami",
+      type: "pdf",
+      book: "suami",
+      title: "Lembar Hitung Kesiapan",
+      desc: "Hitung mahar, seserahan, biaya adat, biaya KUA, nafkah bulan pertama, dan dana darurat. Lembar ini menunjukkan sisa atau kekuranganmu.",
+      url: "",
+      chapter: "cs-1",
+    },
+    {
+      id: "tracker-imam",
+      category: "Untuk Calon Suami",
+      type: "pdf",
+      book: "suami",
+      title: "Tracker 30 Hari Latihan Imam",
+      desc: "Pilih satu kebiasaan ibadah, lalu centang setiap hari selama 30 hari sebelum akad.",
+      url: "",
+      chapter: "cs-1",
+    },
+    {
+      id: "naskah-bicara",
+      category: "Untuk Calon Suami",
+      type: "pdf",
+      book: "suami",
+      title: "Naskah Bicara",
+      desc: "Contoh kalimat lamaran dan kata sambutan keluarga yang bisa disesuaikan.",
+      url: "",
+      chapter: "cs-4",
+    },
+    {
+      id: "kartu-qabul",
+      category: "Untuk Calon Suami",
+      type: "pdf",
+      book: "suami",
+      title: "Kartu Latihan Qabul",
+      desc: "Kartu saku berisi kalimat qabul dengan kolom nama calon istri, nama ayahnya, dan mahar. Bawa untuk latihan setiap hari.",
+      url: "",
+      chapter: "cs-5",
+    },
+
     /* ---------- Template Canva ---------- */
     {
       id: "undangan",
@@ -108,6 +161,7 @@ window.BOOK_BONUS = {
     },
     {
       id: "checklist-kua",
+      alsoFor: ["suami"], // ikut tampil di halaman bonus minibook Untuk Calon Suami
       category: "Lembar Siap Cetak",
       type: "pdf",
       title: "Checklist Dokumen KUA",
@@ -135,6 +189,7 @@ window.BOOK_BONUS = {
     },
     {
       id: "pertanyaan-sebelum-akad",
+      alsoFor: ["suami"], // ikut tampil di halaman bonus minibook Untuk Calon Suami
       category: "Lembar Siap Cetak",
       type: "pdf",
       title: "Daftar Pertanyaan Sebelum Akad",
@@ -144,6 +199,7 @@ window.BOOK_BONUS = {
     },
     {
       id: "riwayat-kesehatan",
+      alsoFor: ["suami"], // ikut tampil di halaman bonus minibook Untuk Calon Suami
       category: "Lembar Siap Cetak",
       type: "pdf",
       title: "Riwayat Kesehatan & Pertanyaan untuk Dokter",

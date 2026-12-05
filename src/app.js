@@ -94,7 +94,7 @@
       if (/^# /.test(t)) { title = t.slice(2).trim(); i++; continue; }
       let pm;
       if ((pm = t.match(/^\*Bride Kit\s*[—-]\s*(Bagian[^*]+)\*$/))) { part = pm[1].trim(); i++; continue; }
-      if (/^\*Bride Kit/.test(t)) { i++; continue; } // baris meta draf
+      if (/^\*(Bride Kit|Untuk Calon Suami)\b/.test(t)) { i++; continue; } // baris meta draf
       if (/^[A-Z][a-z]{2} \d{1,2}, \d{4}\s*·/.test(t)) { i++; continue; } // tanggal draf
       let m;
       if ((m = t.match(/^(#{2,4}) (.*)$/))) {
@@ -129,7 +129,7 @@
           const l = lines[i].trim();
           const re = ordered ? /^\d+\. (.*)$/ : /^[-*] (.*)$/;
           const mm = l.match(re);
-          if (mm) { items.push(mm[1]); i++; continue; }
+          if (mm) { items.push(mm[1].replace(/^\[[ xX]\]\s+/, "")); i++; continue; }
           // baris lanjutan (indent) masuk item sebelumnya
           if (l && /^\s{2,}/.test(lines[i]) && items.length) { items[items.length - 1] += " " + l; i++; continue; }
           break;
@@ -155,7 +155,7 @@
       return { ...ch, num: ch.num || numFallback, comingSoon: true, sections: [], checklists: [], questions: [] };
     }
     const { title, part, blocks } = parseBlocks(SOURCES[ch.file]);
-    const tm = title.match(/^Bab\s+(\d+)\s*:\s*(.*)$/i);
+    const tm = title.match(/^(?:Bab|Bagian)\s+(\d+)\s*:\s*(.*)$/i);
     const num = tm ? parseInt(tm[1], 10) : ch.num ?? numFallback;
     const name = tm ? tm[2] : title;
 
@@ -237,10 +237,21 @@
   const chapters = CFG.chapters.map((c, idx) => buildChapter(c, idx + 1));
   const readable = chapters.filter((c) => !c.comingSoon);
   const printable = readable.filter((c) => c.checklists.length || c.questions.length);
-  const chLabel = (c) => c.label || `Bab ${c.num}`;
-  const PARTS = (CFG.parts || []).map((pt, i) => ({ ...pt, n: i + 1 }));
+  const chLabel = (c) => c.label || `${c.prefix || "Bab"} ${c.num}`;
+  /* Minibook (mis. "Untuk Calon Suami") ikut di file yang sama, ditandai `book` di config.
+     Dibuka dengan ?baca=suami → mode baca minibook: hanya bab minibook yang tampil, tema warnanya sendiri. */
+  const BOOKS = CFG.books || {};
+  const MODE = (() => {
+    try { const q = new URLSearchParams(location.search).get("baca"); return q && BOOKS[q] ? q : ""; } catch (e) { return ""; }
+  })();
+  const inScope = (c) => (MODE ? c.book === MODE : !c.book);
+  const scoped = readable.filter(inScope);
+  const PARTS = [];
+  { const cnt = {}; (CFG.parts || []).forEach((pt) => { const k = pt.book || ""; cnt[k] = (cnt[k] || 0) + 1; PARTS.push({ ...pt, n: cnt[k] }); }); }
   const partOf = (c) => c && PARTS.find((pt) => pt.chapters.includes(c.id));
-  const partName = (pt) => `Bagian ${pt.n} · ${pt.title}`;
+  const partName = (pt) => (pt.book ? `${(BOOKS[pt.book] || {}).kind || "Minibook"} · ${pt.title}` : `Bagian ${pt.n} · ${pt.title}`);
+  // Dalam mode minibook hanya bonus milik buku itu, plus bonus Bride Kit yang ditandai `alsoFor: ["suami"]`.
+  const bonusItems = () => (MODE ? BONUS.items.filter((b) => b.book === MODE || (b.alsoFor || []).includes(MODE)) : BONUS.items);
 
   /* ---------- progress ---------- */
   function chapterProgress(ch) {
@@ -258,24 +269,33 @@
   }
   function overallProgress() {
     let total = 0, done = 0;
-    readable.forEach((c) => { const p = chapterProgress(c); total += p.total; done += p.done; });
+    scoped.forEach((c) => { const p = chapterProgress(c); total += p.total; done += p.done; });
     return total ? Math.round((done / total) * 100) : 0;
   }
 
   /* ---------- render: sidebar ---------- */
   function renderSidebar(activeId) {
-    const nav = $("#chapter-nav");
     renderSidebar.activeId = activeId;
-    let lastPart = null;
-    nav.innerHTML = chapters
-      .map((ch) => {
-        const pt = partOf(ch);
-        let head = "";
-        if (pt && pt !== lastPart) head = `<li class="part-label" aria-hidden="true"><span>Bagian ${pt.n}</span>${esc(pt.title)}</li>`;
-        lastPart = pt || lastPart;
-        return head + chapterItem(ch);
-      })
-      .join("");
+    const list = (arr) => {
+      let lastPart = null;
+      return arr
+        .map((ch) => {
+          const pt = partOf(ch);
+          let head = "";
+          if (pt && pt !== lastPart && !pt.book) head = `<li class="part-label" aria-hidden="true"><span>Bagian ${pt.n}</span>${esc(pt.title)}</li>`;
+          lastPart = pt || lastPart;
+          return head + chapterItem(ch);
+        })
+        .join("");
+    };
+    $("#chapter-nav").innerHTML = list(chapters.filter(inScope));
+    const bk = $("#book-nav");
+    if (bk) {
+      const items = MODE ? [] : chapters.filter((c) => c.book && !c.comingSoon);
+      bk.hidden = !items.length;
+      $("#book-list").innerHTML = list(items);
+      bk.classList.toggle("active", items.some((c) => c.id === activeId));
+    }
     finishSidebar(activeId);
   }
 
@@ -299,7 +319,7 @@
         return `<li class="ch${active ? " active" : ""}${p.pct === 100 ? " complete" : ""}">
           <a class="ch-link" href="#${ch.id}">
             <span class="ch-num">${p.pct === 100 ? "✓" : ch.label ? "✦" : ch.num}</span>
-            <span class="ch-text"><span class="ch-label">${ch.label ? "Mulai di sini" : chLabel(ch)}</span><span class="ch-title">${esc(ch.navTitle || ch.name)}</span>
+            <span class="ch-text"><span class="ch-label">${ch.label ? (ch.book ? esc(ch.label) : "Mulai di sini") : chLabel(ch)}</span><span class="ch-title">${esc(ch.navTitle || ch.name)}</span>
             <span class="ch-bar" aria-label="Progres ${p.pct}%"><span style="width:${p.pct}%"></span></span></span>
           </a>${subs}</li>`;
     }
@@ -311,10 +331,11 @@
     $("#overall-bar").style.width = op + "%";
     const bn = $("#bonus-nav");
     bn.classList.toggle("active", activeId === "bonus");
-    const avail = BONUS.items.filter(isReady).length;
+    const all = bonusItems();
+    const avail = all.filter(isReady).length;
     $("#bonus-count").textContent = avail
-      ? `${avail} dari ${BONUS.items.length} siap diambil`
-      : `${BONUS.items.length} bonus · segera hadir`;
+      ? `${avail} dari ${all.length} siap diambil`
+      : `${all.length} bonus · segera hadir`;
   }
 
   function updateProgressUI(ch) {
@@ -376,7 +397,7 @@
 
   function cellHtml(c) {
     const m = c.trim().match(/^Bab (\d+)$/);
-    const target = m && readable.find((x) => x.num === +m[1] && !x.label);
+    const target = m && !MODE && readable.find((x) => x.num === +m[1] && !x.label && !x.book);
     return target ? `<a class="bab-link" href="#${target.id}">${esc(c.trim())} →</a>` : inline(c);
   }
 
@@ -492,9 +513,10 @@
   const mag = window.MAG.create({ inline, plain, esc, slug, renderBlock, embed: (k) => (k === "journey" ? renderJourney() : "") });
   function renderChapter(ch) {
     const main = $("#content");
-    const idx = readable.indexOf(ch);
-    const prev = readable[idx - 1];
-    const next = readable[idx + 1];
+    const seq = readable.filter((c) => (c.book || "") === (ch.book || ""));
+    const idx = seq.indexOf(ch);
+    const prev = seq[idx - 1];
+    const next = seq[idx + 1];
     const p = chapterProgress(ch);
     const todoItems = ch.checklists.filter((c) => c.kind !== "self").reduce((a, c) => a + c.items.length, 0);
 
@@ -545,9 +567,33 @@
       </nav>`;
   }
 
+  const brandTitle = () => (MODE ? `${BOOKS[MODE].title} — ${CFG.title}` : `${CFG.title} — ${CFG.subtitle}`);
+
+  /* ---------- kirim minibook ke calon suami ---------- */
+  function bookLink(book) {
+    const base = location.href.split(/[?#]/)[0];
+    const first = chapters.find((c) => c.book === book);
+    return `${base}?baca=${encodeURIComponent(book)}${first ? "#" + first.id : ""}`;
+  }
+  async function shareBook(book) {
+    const bk = BOOKS[book];
+    const url = bookLink(book);
+    const text = bk.shareText || "";
+    if (navigator.share && /^https?:/.test(url)) {
+      try { await navigator.share({ title: bk.title, text, url }); return; } catch (e) { if (e && e.name === "AbortError") return; }
+    }
+    try { await navigator.clipboard.writeText(`${text} ${url}`.trim()); toast("Tautan disalin. Tempel di chat untuk calon suamimu. 🤍"); }
+    catch (e) { window.prompt("Salin tautan ini untuk calon suamimu:", url); }
+  }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-share-book]");
+    if (b) { e.preventDefault(); shareBook(b.dataset.shareBook); }
+  });
+
   /* ---------- bonus ---------- */
   const bonusData = () => (store.data.bonus = store.data.bonus || {});
   function bonusCard(b, compact) {
+    if (b.type === "minibook") return minibookCard(b);
     const url = safeUrl(b.url);
     const ready = isReady(b);
     const code = (b.code || "").trim();
@@ -577,8 +623,23 @@
       </div></div>`;
   }
 
+  function minibookCard(b) {
+    const first = chapters.find((c) => c.book === b.book);
+    const share = MODE ? "" : `<button class="btn small ghost" data-share-book="${esc(b.book)}">Kirim ke calon suami</button>`;
+    return `<div class="bonus-card minibook" data-cat="${esc(b.category || "")}">
+      <div class="bc-icon" aria-hidden="true">📘</div>
+      <div class="bc-body">
+        <div class="bc-tags"><span class="bc-cat">${esc(b.category || "Minibook")}</span></div>
+        <h3>${esc(b.title)}</h3>
+        ${b.desc ? `<p>${esc(b.desc)}</p>` : ""}
+        <div class="bc-actions">
+          ${first ? `<a class="btn small" href="#${first.id}">Buka minibook</a>` : ""}${share}
+        </div>
+      </div></div>`;
+  }
+
   function renderChapterBonus(ch) {
-    const list = BONUS.items.filter((b) => b.chapter === ch.id);
+    const list = bonusItems().filter((b) => b.chapter === ch.id);
     if (!list.length) return "";
     return `<section class="chapter-bonus"><div class="cb-head"><h2>🎁 Bonus untuk bab ini</h2>
       <a href="#bonus">Lihat semua bonus →</a></div>
@@ -587,17 +648,18 @@
 
   let bonusFilter = "all";
   function renderBonusPage() {
-    const cats = (BONUS.categories && BONUS.categories.length ? BONUS.categories : [...new Set(BONUS.items.map((b) => b.category))])
-      .filter((c) => BONUS.items.some((b) => b.category === c));
-    const avail = BONUS.items.filter(isReady).length;
-    const got = BONUS.items.filter((b) => isReady(b) && bonusData()[b.id]).length;
+    const items = bonusItems();
+    const cats = (BONUS.categories && BONUS.categories.length ? BONUS.categories : [...new Set(items.map((b) => b.category))])
+      .filter((c) => items.some((b) => b.category === c));
+    const avail = items.filter(isReady).length;
+    const got = items.filter((b) => isReady(b) && bonusData()[b.id]).length;
     $("#content").innerHTML = `
       <header class="ch-hero bonus-hero">
-        <div class="eyebrow">${esc(CFG.title)} — ${esc(CFG.subtitle)}</div>
+        <div class="eyebrow">${esc(brandTitle())}</div>
         <h1>Bonus & Template</h1>
-        <p class="hero-intro">${esc(BONUS.intro || "")}</p>
+        <p class="hero-intro">${esc(MODE ? BOOKS[MODE].bonusIntro || "" : BONUS.intro || "")}</p>
         <div class="hero-meta">
-          <span>${BONUS.items.length} bonus</span>
+          <span>${items.length} bonus</span>
           <span>${avail} siap diambil</span>
           <span id="bonus-got">${got} sudah kuambil</span>
         </div>
@@ -609,10 +671,10 @@
       ${cats
         .map((c) => `<section class="bonus-cat" data-cat="${esc(c)}" ${bonusFilter !== "all" && bonusFilter !== c ? "hidden" : ""}>
           <h2>${esc(c)}</h2>
-          <div class="bonus-grid">${BONUS.items.filter((b) => b.category === c).map((b) => bonusCard(b)).join("")}</div>
+          <div class="bonus-grid">${items.filter((b) => b.category === c).map((b) => bonusCard(b)).join("")}</div>
         </section>`)
         .join("")}
-      <p class="bonus-foot">Tautan bonus khusus untuk pembeli Bride Kit. Mohon tidak disebarluaskan, ya, ${esc(dik())}. 🤍</p>`;
+      <p class="bonus-foot">${MODE ? esc(BOOKS[MODE].bonusFoot || "") : `Tautan bonus khusus untuk pembeli Bride Kit. Mohon tidak disebarluaskan, ya, ${esc(dik())}. 🤍`}</p>`;
   }
   document.addEventListener("click", async (e) => {
     const cp = e.target.closest("[data-copy]");
@@ -648,14 +710,15 @@
         renderBonusPage();
         renderSidebar("bonus");
         updateFab();
-        document.title = `Bonus & Template · ${CFG.title} — ${CFG.subtitle}`;
+        document.title = `Bonus & Template · ${brandTitle()}`;
+        document.body.dataset.book = MODE;
         window.scrollTo({ top: 0 });
       }
       closeSidebar();
       return;
     }
     let ch = readable.find((c) => c.id === chId);
-    if (!ch) ch = readable.find((c) => c.id === store.data.last) || readable[0];
+    if (!ch) ch = scoped.find((c) => c.id === (MODE ? store.data["last_" + MODE] : store.data.last)) || scoped[0];
     if (current !== ch) {
       current = ch;
       renderChapter(ch);
@@ -664,9 +727,11 @@
         const side = $("#sidebar"), li = $("#chapter-nav .ch.active");
         if (li) side.scrollTop = Math.max(0, li.offsetTop - 160);
       });
-      store.data.last = ch.id;
+      if (MODE) store.data["last_" + MODE] = ch.id;
+      else if (!ch.book) store.data.last = ch.id;
       store.save();
-      document.title = `${ch.label ? ch.name : `${chLabel(ch)}: ${ch.name}`} · ${CFG.title} — ${CFG.subtitle}`;
+      document.body.dataset.book = ch.book || "";
+      document.title = `${ch.label ? ch.name : `${chLabel(ch)}: ${ch.name}`} · ${ch.book ? BOOKS[ch.book].title : `${CFG.title} — ${CFG.subtitle}`}`;
       if (!secId) window.scrollTo({ top: 0 });
     }
     const wasOpen = document.body.classList.contains("nav-open");
@@ -715,7 +780,7 @@
         x.closest(".bonus-card").classList.toggle("got", t.checked);
       });
       const g = $("#bonus-got");
-      if (g) g.textContent = `${BONUS.items.filter((b) => isReady(b) && bonusData()[b.id]).length} sudah kuambil`;
+      if (g) g.textContent = `${bonusItems().filter((b) => isReady(b) && bonusData()[b.id]).length} sudah kuambil`;
       return;
     }
     if (t.dataset.check) {
@@ -808,7 +873,7 @@
   });
 
   function buildPrint(scope, withAns, withSelf) {
-    const list = scope === "all" ? printable : printable.filter((c) => c.id === scope);
+    const list = scope === "all" ? printable.filter(inScope) : printable.filter((c) => c.id === scope);
     const today = new Date().toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
     const html = list
       .map((ch) => {
@@ -1054,13 +1119,14 @@
   /* isi pilihan bab di dialog cetak */
   $("#pr-scope").innerHTML =
     `<option value="all">Semua bab</option>` +
-    printable.map((c) => `<option value="${c.id}">${chLabel(c)}: ${esc(c.name)}</option>`).join("");
+    printable.filter((c) => !MODE || inScope(c))
+      .map((c) => `<option value="${c.id}">${c.book && !MODE ? "Minibook · " : ""}${chLabel(c)}: ${esc(c.name)}</option>`).join("");
 
   /* =====================================================================
      PROFIL: nama panggilan, tanggal lahir, rencana akad
      ===================================================================== */
   const profile = () => (store.data.profile = store.data.profile || {});
-  const nick = () => (profile().nick || "").trim();
+  const nick = () => (MODE ? "" : (profile().nick || "").trim());
   const dik = () => (nick() ? `Dik ${nick()}` : "Dik");
   const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const unNick = (t) => (nick() ? t.replace(new RegExp(`\\bDik ${escRe(nick())}`, "g"), "Dik") : t);
@@ -1108,7 +1174,7 @@
   function helloCard() {
     const old = $("#hello-card");
     if (old) old.remove();
-    if (!current || current.id !== CFG.chapters[0].id || nick() || profile().helloDismissed) return;
+    if (MODE || !current || current.id !== CFG.chapters[0].id || nick() || profile().helloDismissed) return;
     const first = $("#content .prose .sec");
     if (!first) return;
     first.insertAdjacentHTML("beforebegin", `<div class="hello-card" id="hello-card">
@@ -1186,7 +1252,7 @@
      VERSI & DISCLAIMER
      ===================================================================== */
   document.querySelectorAll("[data-version]").forEach((x) => (x.textContent = CFG.version ? `Versi ${CFG.version}` : ""));
-  document.querySelectorAll("[data-brand]").forEach((x) => (x.textContent = `${CFG.title} — ${CFG.subtitle}`));
+  document.querySelectorAll("[data-brand]").forEach((x) => (x.textContent = brandTitle()));
   const dDlg = $("#disclaimer-dialog");
   function renderDisclaimer() {
     const src = SOURCES["disclaimer.md"];
@@ -1195,7 +1261,7 @@
     let out = `<h3 class="dc-title">${esc(title || "Disclaimer")}</h3>`;
     for (let i = 0; i < blocks.length; i++) {
       const b = blocks[i];
-      if (b.type === "p" && /^Peluk hangat,?$/i.test(b.text.trim())) {
+      if (b.type === "p" && /^(Peluk hangat|Dengan sayang),?$/i.test(b.text.trim())) {
         const lines = blocks.slice(i + 1, i + 3).filter((x) => x.type === "p").map((x) => plain(x.text));
         out += `<div class="signature"><span class="sig-greet">${esc(b.text)}</span>${lines[0] ? `<span class="sig-name">${esc(lines[0])}</span>` : ""}${lines[1] ? `<span class="sig-role">${esc(lines[1])}</span>` : ""}</div>`;
         i += lines.length;
@@ -1247,7 +1313,7 @@
   /* ---------- indeks pencarian ---------- */
   const INDEX = [];
   (function buildIndex() {
-    for (const ch of readable) {
+    for (const ch of scoped) {
       for (const s of ch.sections) {
         const secTitle = s.intro ? "Pembuka bab" : plain(s.title);
         const add = (kind, text) => {
@@ -1267,7 +1333,7 @@
         }
       }
     }
-    BONUS.items.forEach((bn) => INDEX.push({ bonus: bn, secTitle: bn.category || "Bonus", kind: "bonus", text: `${bn.title}. ${bn.desc || ""}`, n: norm(`${bn.title} ${bn.desc || ""} ${bn.category || ""}`) }));
+    bonusItems().forEach((bn) => INDEX.push({ bonus: bn, secTitle: bn.category || "Bonus", kind: "bonus", text: `${bn.title}. ${bn.desc || ""}`, n: norm(`${bn.title} ${bn.desc || ""} ${bn.category || ""}`) }));
   })();
 
   function searchIndex(q) {
@@ -1465,7 +1531,8 @@
       markables.push(el);
     });
     disclaimerLinks();
-    personalize($("#content"));
+    if (!(current && current.book)) personalize($("#content")); // di minibook "Dik" diucapkan Abang kepada calon istri
+
     helloCard();
     watchMarkables();
     updateFab();
@@ -1614,9 +1681,19 @@
   });
 
   /* ---------- init ---------- */
-  $("#brand-title").textContent = CFG.title;
-  $("#brand-sub").textContent = CFG.subtitle;
-  $("#brand-tag").textContent = CFG.tagline;
+  if (MODE) {
+    const bk = BOOKS[MODE];
+    document.body.classList.add("mode-" + MODE);
+    document.body.dataset.book = MODE;
+    $("#brand-title").textContent = bk.title;
+    $("#brand-sub").textContent = bk.subtitle;
+    $("#brand-tag").textContent = bk.tagline || "";
+    const mark = $(".brand-mark"); if (mark) mark.textContent = bk.mark || "✦";
+  } else {
+    $("#brand-title").textContent = CFG.title;
+    $("#brand-sub").textContent = CFG.subtitle;
+    $("#brand-tag").textContent = CFG.tagline;
+  }
   store.load();
   updateMarksCount();
   updateProfileChip();

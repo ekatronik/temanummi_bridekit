@@ -155,4 +155,61 @@ window.BOOK_LAYOUT = {
       "11.6": "Untuk tahap ini, bekalmu sudah lengkap.",
     },
   },
+  /* ---------- Minibook: Untuk Calon Suami ---------- */
+  "cs-pembuka": {
+    hero: "envelope", tone: "sage",
+    art: { "Cara Membaca Buku Kecil Ini": "book" },
+  },
+  "cs-1": {
+    hero: "mountain", tone: "sage",
+    art: { "1.1": "lantern", "1.2": "scale", "1.3": "star", "1.4": "heartbeat", "Pesan Ummi di Akhir Bagian": "envelope" },
+    quotes: {
+      "1.1": "Akad nikah mirip seperti itu, hanya jauh lebih berat.",
+      "1.3": "Imam shalat yang baik bukan yang bacaannya paling panjang.",
+      "1.4": "Ia menyala bukan karena kamu lemah, melainkan karena ada hal penting yang sedang kamu hadapi.",
+    },
+  },
+  "cs-2": {
+    hero: "chat", tone: "cream",
+    art: { "2.1": "map", "2.2": "mirror", "2.3": "teacup", "2.4": "traffic", "Pesan Ummi di Akhir Bagian": "envelope" },
+    quotes: {
+      "2.2": "Islam tidak memintamu membuka semua masa lalu.",
+      "2.3": "Padahal yang ia butuhkan saat itu bukan pembelaan, melainkan bukti bahwa kamu mendengarkan.",
+    },
+  },
+  "cs-3": {
+    hero: "stethoscope", tone: "sage",
+    art: { "3.1": "shield", "3.2": "battery", "3.3": "chat", "Pesan Ummi di Akhir Bagian": "envelope" },
+    quotes: {
+      "3.1": "Pernikahan adalah kontrak yang jauh lebih panjang, Bang.",
+      "3.3": "Yang membuat panik adalah guncangan tanpa penjelasan.",
+    },
+  },
+  "cs-4": {
+    hero: "bridge", tone: "gold",
+    art: { "4.1": "bridge", "4.2": "house", "4.3": "gift", "4.4": "doors", "Pesan Ummi di Akhir Bagian": "envelope" },
+    quotes: {
+      "4.1": "Permintaan yang sama bisa diterima sangat berbeda tergantung siapa yang menyampaikan.",
+      "4.2": "Padahal bakti kepada ibumu adalah kewajibanmu.",
+    },
+  },
+  "cs-5": {
+    hero: "ring", tone: "cream",
+    art: { "5.1": "certificate", "5.2": "pen", "5.3": "stage", "Pesan Ummi di Akhir Bagian": "envelope" },
+    quotes: {
+      "5.3": "Di hari akad, kamu salah satu tamu kehormatannya, Bang.",
+    },
+  },
+  "cs-6": {
+    hero: "keys", tone: "gold",
+    art: { "6.1": "pillows", "6.2": "wallet", "6.3": "lantern", "6.4": "calendar", "6.5": "waves", "6.6": "tree", "Pesan Ummi di Akhir Bagian": "envelope" },
+    quotes: {
+      "6.2": "Dan istrimu berhak tahu ke mana uang rumah tangga mengalir.",
+      "6.6": "Setelah akad, kamu warga baru di keluarga istrimu, Bang.",
+    },
+  },
+  "cs-penutup": {
+    hero: "boat", tone: "sage",
+    art: { "Lembar Refleksi": "notebook" },
+  },
 };

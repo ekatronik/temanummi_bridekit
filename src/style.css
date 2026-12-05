@@ -885,3 +885,64 @@ body.nav-open #mark-fab { display: none; }
 #disclaimer-body .signature { margin-top: 18px; }
 .dc-link { margin: -6px 0 18px !important; }
 .dc-link .linkish { color: var(--rose-deep); font-size: 14.5px; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+/* =====================================================================
+   MINIBOOK "Untuk Calon Suami" — kotak di sidebar & tema "Biru Dongker & Pasir"
+   ===================================================================== */
+#book-nav {
+  margin: 12px 0 4px; padding: 10px 8px 6px; border-radius: 14px;
+  background: linear-gradient(160deg, #eef3f6, #f7f3ec); border: 1px solid #dbe4ea;
+}
+#book-nav.active { border-color: #9fb6c6; box-shadow: var(--shadow); }
+.bk-head { display: flex; align-items: center; gap: 10px; padding: 2px 4px 8px; }
+.bk-head > span:nth-child(2) { flex: 1; display: flex; flex-direction: column; line-height: 1.25; }
+.bk-icon { font-size: 20px; width: 28px; text-align: center; }
+.bk-kicker { font-size: 10.5px; text-transform: uppercase; letter-spacing: .12em; color: #6b8394; font-weight: 700; }
+.bk-title { font: 600 15px var(--serif); color: #2c4f68; }
+.bk-share {
+  border: 1px solid #b9cad6; background: #fff; color: #2c4f68; border-radius: 99px;
+  font-size: 12px; font-weight: 600; padding: 4px 10px; white-space: nowrap;
+}
+.bk-share:hover { background: #2c4f68; color: #fff; }
+#book-list { list-style: none; margin: 0; padding: 0; }
+#book-list .ch-num { background: #e2ecf2; color: #2c4f68; }
+#book-list .ch.active .ch-num { background: #3f6e8c; color: #fff; }
+#book-list .ch-bar { background: #e2ecf2; }
+#book-list .ch-bar span { background: #3f6e8c; }
+#book-list .sub { border-left-color: #e2ecf2; }
+#book-list .sub a.on, #book-list .sub a:hover { color: #2c4f68; }
+#book-list a.ch-link:hover { background: rgba(63,110,140,.08); }
+
+.bonus-card.minibook { background: linear-gradient(150deg, #eef3f6, #fbf8f2); border-color: #d6e1e8; }
+.bonus-card.minibook .bc-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+body[data-book="suami"] {
+  --bg: #f5f6f4;
+  --ink: #27313a;
+  --ink-soft: #56636e;
+  --muted: #87939c;
+  --rose: #3f6e8c;
+  --rose-deep: #2c4f68;
+  --rose-soft: #e2ecf2;
+  --blush: #edf2f4;
+  --line: #dfe6ea;
+  --shadow: 0 1px 2px rgba(30, 50, 70, .05), 0 8px 24px rgba(30, 50, 70, .07);
+}
+body[data-book="suami"] a.ch-link:hover,
+body[data-book="suami"] .sub a.on { background: rgba(63,110,140,.08); }
+body[data-book="suami"] .hero-art svg,
+body[data-book="suami"] .sh-art svg,
+body[data-book="suami"] .spot svg { filter: saturate(.55) hue-rotate(-12deg); }
+/* dalam mode baca minibook, fitur profil calon istri disembunyikan */
+body.mode-suami .profile-chip { display: none; }
+body.mode-suami #bonus-nav { margin-top: 12px; }
+/* latar yang di tema utama ditulis langsung (pink) → versi biru-pasir */
+body[data-book="suami"] .ch-hero { background: radial-gradient(120% 140% at 100% 0%, #e3edf3 0%, #fff 55%); }
+body[data-book="suami"] .ch-hero.mag { background: radial-gradient(130% 120% at 0% 0%, #fff 30%, #e6eef3 100%); }
+body[data-book="suami"] .sec.reflection { background: linear-gradient(180deg, #fff, #f8fafb); }
+body[data-book="suami"] .chapter-bonus { background: linear-gradient(135deg, #f8f4ec, #eef3f6); border-color: #dfe3e3; }
+body[data-book="suami"] .bc-icon { background: linear-gradient(135deg, #e5eef3, #f8f2e6); }
+body[data-book="suami"] .sd-hit:hover, body[data-book="suami"] .sd-hit.on, body[data-book="suami"] .mk-open:hover { background: #f1f5f8; border-color: #d6e1e8; }
+body[data-book="suami"] textarea { background-image: repeating-linear-gradient(transparent 0 25px, #e9eef1 25px 26px); }
+body[data-book="suami"] .side-actions { background: linear-gradient(180deg, rgba(237,242,244,0), var(--blush) 30%); }
+body[data-book="suami"] .topbar { background: rgba(245,246,244,.92); }

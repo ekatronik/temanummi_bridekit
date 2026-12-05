@@ -77,7 +77,7 @@
         }
 
         // tanda tangan surat: "Peluk hangat," + **Ummi** + *Teman Ummi*
-        if (b.type === "p" && /^Peluk hangat,?$/i.test(b.text.trim())) {
+        if (b.type === "p" && /^(Peluk hangat|Dengan sayang),?$/i.test(b.text.trim())) {
           let j = i + 1;
           const lines = [];
           while (j < blocks.length && blocks[j].type === "p" && /^\*/.test(blocks[j].text) && lines.length < 2) lines.push(plain(blocks[j++].text));

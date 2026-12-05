@@ -69,6 +69,20 @@ Diatur di `content/tata-letak.js`:
 Gambar sendiri: taruh di `content/images/` dengan nama `bab-4.jpg` (pembuka Bab 4) atau `bab-4-2.jpg` (subbab 4.2),
 lalu `python3 build.py`. Gambar ikut tertanam di `dist/index.html`, jadi kompres dulu (idealnya < 300 KB).
 
+## Minibook "Untuk Calon Suami"
+
+Minibook bonus untuk calon suami ikut di file yang sama (`content/cs-*.md`), dengan tema warna sendiri (biru dongker & pasir).
+
+- **Naskah induk**: `naskah/untuk-calon-suami.md` (ekspor dari Claude Docs). Ubah naskah di sana, lalu jalankan
+  `python3 tools/convert_calon_suami.py` untuk menulis ulang `content/cs-*.md` (file itu jangan disunting langsung), lalu `python3 build.py`.
+- **Di Bride Kit**: kotak "Minibook · Untuk Calon Suami" di sidebar (setelah Bonus) dan kartu di halaman Bonus.
+  Tombol **Kirim** menyalin/membagikan tautan `…/index.html?baca=suami#cs-pembuka`.
+- **Mode baca calon suami** (`?baca=suami`): hanya bab minibook dan bonusnya yang tampil, tanpa profil/sapaan "Dik {nama}".
+  Progres dan "bab terakhir dibuka" disimpan terpisah dari Bride Kit.
+- **Pengaturan**: `books.suami` dan bab ber-`book: "suami"` di `src/config.js`; bonus ber-`book: "suami"`
+  (atau `alsoFor: ["suami"]` untuk bonus Bride Kit yang juga relevan) di `content/bonus.js`; ilustrasi di `content/tata-letak.js`.
+- Kalau nanti memakai sistem membership, pastikan tautan `?baca=suami` juga bisa dibuka calon suami.
+
 ## Pindah perangkat (tanpa server)
 
 Data pengguna tersimpan di browser (localStorage). Untuk melanjutkan di perangkat lain:
