@@ -193,6 +193,27 @@
   <div class="dlg-actions"><button class="btn" data-close>Saya mengerti</button></div>
 </dialog>
 
+<dialog id="share-book-dialog" aria-label="Kirim minibook ke calon suami">
+  <h3 id="sb-title">Kirim minibook</h3>
+  <p class="muted">Ummi akan menyapanya dengan namanya di dalam buku, mis. “Bang Fajar”.</p>
+  <label class="field">Nama panggilan calon suami
+    <input type="text" id="sb-name" maxlength="24" placeholder="mis. Fajar" autocomplete="off" enterkeyhint="done">
+  </label>
+  <label class="field">Pesan
+    <textarea id="sb-msg" rows="3"></textarea>
+  </label>
+  <p class="sb-link-row"><span class="sb-link" id="sb-link"></span><button class="linkish-muted" id="sb-reset" type="button">Kembalikan pesan awal</button></p>
+  <div class="share-grid">
+    <a class="share-opt wa" id="sb-wa" target="_blank" rel="noopener"><span class="so-ic" aria-hidden="true">💬</span>WhatsApp</a>
+    <a class="share-opt tg" id="sb-tg" target="_blank" rel="noopener"><span class="so-ic" aria-hidden="true">✈️</span>Telegram</a>
+    <a class="share-opt mail" id="sb-mail"><span class="so-ic" aria-hidden="true">✉️</span>Email</a>
+    <button class="share-opt copy" id="sb-copy" type="button"><span class="so-ic" aria-hidden="true">🔗</span>Salin</button>
+  </div>
+  <button class="btn ghost small sb-more" id="sb-more" type="button" hidden>Aplikasi lain…</button>
+  <p class="muted small-note">🔒 Tautan ini hanya berisi nama panggilannya. Centang dan jawabanmu tidak ikut terkirim.</p>
+  <div class="dlg-actions"><button class="btn ghost" data-close type="button">Tutup</button></div>
+</dialog>
+
 <dialog id="marks-dialog" aria-label="Penanda saya">
   <h3>🔖 Penanda Saya</h3>
   <div id="marks-list"></div>

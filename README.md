@@ -76,7 +76,9 @@ Minibook bonus untuk calon suami ikut di file yang sama (`content/cs-*.md`), den
 - **Naskah induk**: `naskah/untuk-calon-suami.md` (ekspor dari Claude Docs). Ubah naskah di sana, lalu jalankan
   `python3 tools/convert_calon_suami.py` untuk menulis ulang `content/cs-*.md` (file itu jangan disunting langsung), lalu `python3 build.py`.
 - **Di Bride Kit**: kotak "Minibook · Untuk Calon Suami" di sidebar (setelah Bonus) dan kartu di halaman Bonus.
-  Tombol **Kirim** menyalin/membagikan tautan `…/index.html?baca=suami#cs-pembuka`.
+  Tombol **Kirim** membuka pop-up: kolom nama panggilan calon suami, pesan yang bisa diubah, dan pilihan
+  WhatsApp, Telegram, Email, Salin (plus "Aplikasi lain…" di ponsel). Tautannya `…/index.html?baca=suami&untuk=Fajar#cs-pembuka`;
+  nama di `untuk` membuat sapaan "Bang" di minibook menjadi "Bang Fajar" ("Abang" tidak diubah). Teks pesan awal: `books.suami.shareText`.
 - **Mode baca calon suami** (`?baca=suami`): hanya bab minibook dan bonusnya yang tampil, tanpa profil/sapaan "Dik {nama}".
   Progres dan "bab terakhir dibuka" disimpan terpisah dari Bride Kit.
 - **Pengaturan**: `books.suami` dan bab ber-`book: "suami"` di `src/config.js`; bonus ber-`book: "suami"`

@@ -569,25 +569,67 @@
 
   const brandTitle = () => (MODE ? `${BOOKS[MODE].title} — ${CFG.title}` : `${CFG.title} — ${CFG.subtitle}`);
 
-  /* ---------- kirim minibook ke calon suami ---------- */
-  function bookLink(book) {
+  /* ---------- kirim minibook ke calon suami: pop-up WA / Telegram / Email / Salin ---------- */
+  // Nama calon suami ikut di tautan (&untuk=Fajar) supaya di minibook Ummi menyapa "Bang Fajar".
+  const cleanName = (t) => String(t || "").replace(/[^\p{L}\p{M} .'-]/gu, "").replace(/\s+/g, " ").trim().slice(0, 24);
+  function bookLink(book, name) {
     const base = location.href.split(/[?#]/)[0];
     const first = chapters.find((c) => c.book === book);
-    return `${base}?baca=${encodeURIComponent(book)}${first ? "#" + first.id : ""}`;
+    const n = cleanName(name);
+    return `${base}?baca=${encodeURIComponent(book)}${n ? "&untuk=" + encodeURIComponent(n) : ""}${first ? "#" + first.id : ""}`;
   }
-  async function shareBook(book) {
-    const bk = BOOKS[book];
-    const url = bookLink(book);
-    const text = bk.shareText || "";
-    if (navigator.share && /^https?:/.test(url)) {
-      try { await navigator.share({ title: bk.title, text, url }); return; } catch (e) { if (e && e.name === "AbortError") return; }
-    }
-    try { await navigator.clipboard.writeText(`${text} ${url}`.trim()); toast("Tautan disalin. Tempel di chat untuk calon suamimu. 🤍"); }
-    catch (e) { window.prompt("Salin tautan ini untuk calon suamimu:", url); }
+  const shareMsg = (book, name) => {
+    const n = cleanName(name);
+    return (BOOKS[book].shareText || "{Bang}, ini buku kecil dari Ummi untukmu.").replace("{Bang}", n ? `Bang ${n}` : "Bang");
+  };
+  let shareState = null;
+  function updateShare() {
+    const { book } = shareState;
+    const name = $("#sb-name").value;
+    if (!shareState.edited) $("#sb-msg").value = shareMsg(book, name);
+    const url = bookLink(book, name);
+    const msg = $("#sb-msg").value.trim();
+    const full = `${msg}\n${url}`.trim();
+    $("#sb-link").textContent = url;
+    $("#sb-wa").href = "https://wa.me/?text=" + encodeURIComponent(full);
+    $("#sb-tg").href = "https://t.me/share/url?url=" + encodeURIComponent(url) + "&text=" + encodeURIComponent(msg);
+    $("#sb-mail").href = "mailto:?subject=" + encodeURIComponent(`${BOOKS[book].title} — dari Ummi`) + "&body=" + encodeURIComponent(full);
+    shareState.full = full;
+  }
+  function openShare(book) {
+    if (!BOOKS[book]) return;
+    shareState = { book, edited: false };
+    $("#sb-title").textContent = `Kirim “${BOOKS[book].title}”`;
+    $("#sb-name").value = profile().partner || "";
+    updateShare();
+    openDialog($("#share-book-dialog"));
+  }
+  function saveShareName() {
+    const n = cleanName($("#sb-name").value);
+    if ((profile().partner || "") !== n) { profile().partner = n; store.save(); }
+  }
+  $("#sb-name").addEventListener("input", updateShare);
+  $("#sb-name").addEventListener("change", saveShareName);
+  $("#sb-msg").addEventListener("input", () => { shareState.edited = true; updateShare(); });
+  $("#sb-reset").addEventListener("click", () => { shareState.edited = false; updateShare(); });
+  ["#sb-wa", "#sb-tg", "#sb-mail"].forEach((id) => $(id).addEventListener("click", saveShareName));
+  $("#sb-copy").addEventListener("click", async () => {
+    saveShareName();
+    try { await navigator.clipboard.writeText(shareState.full); toast("Pesan & tautan disalin. Tempel di chat untuk calon suamimu. 🤍"); }
+    catch (e) { window.prompt("Salin pesan ini untuk calon suamimu:", shareState.full); }
+  });
+  const more = $("#sb-more");
+  if (navigator.share) {
+    more.hidden = false;
+    more.addEventListener("click", async () => {
+      saveShareName();
+      const { book } = shareState;
+      try { await navigator.share({ title: BOOKS[book].title, text: $("#sb-msg").value.trim(), url: bookLink(book, $("#sb-name").value) }); } catch (e) {}
+    });
   }
   document.addEventListener("click", (e) => {
     const b = e.target.closest("[data-share-book]");
-    if (b) { e.preventDefault(); shareBook(b.dataset.shareBook); }
+    if (b) { e.preventDefault(); openShare(b.dataset.shareBook); }
   });
 
   /* ---------- bonus ---------- */
@@ -1128,6 +1170,8 @@
   const profile = () => (store.data.profile = store.data.profile || {});
   const nick = () => (MODE ? "" : (profile().nick || "").trim());
   const dik = () => (nick() ? `Dik ${nick()}` : "Dik");
+  // nama calon suami di mode minibook: dari tautan (&untuk=…), lalu diingat di perangkatnya
+  const guest = () => (MODE ? (store.data["guest_" + MODE] || "").trim() : "");
   const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const unNick = (t) => (nick() ? t.replace(new RegExp(`\\bDik ${escRe(nick())}`, "g"), "Dik") : t);
   function cleanNick(v) {
@@ -1151,15 +1195,17 @@
   }
   // "Dik" → "Dik Eka" pada teks yang sudah dirender (judul & isian pengguna tidak disentuh)
   function personalize(root) {
-    const n = nick();
+    const w = MODE ? "Bang" : "Dik"; // di minibook: "Bang" → "Bang Fajar" ("Abang" tidak tersentuh)
+    const n = MODE ? guest() : nick();
     if (!n || !root) return;
-    const re = new RegExp(`\\bDik\\b(?! ${escRe(n)})`, "g");
+    const re = new RegExp(`\\b${w}\\b(?! ${escRe(n)})`, "g");
+    const test = new RegExp(`\\b${w}\\b`);
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
     const nodes = [];
     while (walker.nextNode()) nodes.push(walker.currentNode);
     for (const node of nodes) {
-      if (!/\bDik\b/.test(node.nodeValue) || node.parentElement.closest("textarea, input, script, style")) continue;
-      node.nodeValue = node.nodeValue.replace(re, `Dik ${n}`);
+      if (!test.test(node.nodeValue) || node.parentElement.closest("textarea, input, script, style")) continue;
+      node.nodeValue = node.nodeValue.replace(re, `${w} ${n}`);
     }
   }
   function updateProfileChip() {
@@ -1531,7 +1577,7 @@
       markables.push(el);
     });
     disclaimerLinks();
-    if (!(current && current.book)) personalize($("#content")); // di minibook "Dik" diucapkan Abang kepada calon istri
+    if (MODE || !(current && current.book)) personalize($("#content")); // di minibook "Dik" diucapkan Abang kepada calon istri
 
     helloCard();
     watchMarkables();
@@ -1687,7 +1733,11 @@
     document.body.dataset.book = MODE;
     $("#brand-title").textContent = bk.title;
     $("#brand-sub").textContent = bk.subtitle;
-    $("#brand-tag").textContent = bk.tagline || "";
+    try {
+      const u = cleanName(new URLSearchParams(location.search).get("untuk"));
+      if (u) { store.data["guest_" + MODE] = u; store.save(); }
+    } catch (e) {}
+    $("#brand-tag").textContent = (guest() ? `Untuk Bang ${guest()}. ` : "") + (bk.tagline || "");
     const mark = $(".brand-mark"); if (mark) mark.textContent = bk.mark || "✦";
   } else {
     $("#brand-title").textContent = CFG.title;

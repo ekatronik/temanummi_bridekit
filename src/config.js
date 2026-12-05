@@ -44,7 +44,7 @@ window.BOOK_CONFIG = {
       tagline: "Bekal singkat untuk laki-laki yang sebentar lagi menjadi imam.",
       bonusIntro: "Alat kecil dari Ummi untuk menemani persiapanmu, Bang. Klik tombolnya untuk membuka, lalu centang “Sudah kuambil”.",
       bonusFoot: "Bonus ini hadiah dari calon istrimu, Bang. Mohon tidak disebarluaskan, ya. 🤍",
-      shareText: "Bang, ini buku kecil dari Ummi untukmu. Baca pelan-pelan, ya. 🤍",
+      shareText: "{Bang}, ini buku kecil dari Ummi untukmu. Baca pelan-pelan, ya. 🤍",
     },
   },
   chapters: [
