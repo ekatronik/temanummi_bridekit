@@ -279,6 +279,8 @@
   const partOf = (c) => c && PARTS.find((pt) => pt.chapters.includes(c.id));
   // bagian minibook (`minibook: true`) dan bagian penutup tidak bernomor
   PARTS.filter((pt) => !pt.unnumbered && !pt.minibook).forEach((pt, i) => (pt.n = i + 1));
+  // minibook sebuah bagian = `book` bab pertamanya ("utama" untuk buku utama)
+  const bookOfPart = (pt) => (CFG.chapters.find((c) => c.id === pt.chapters[0]) || {}).book || "utama";
   const partName = (pt) => (pt.unnumbered || pt.minibook ? pt.title : `Bagian ${pt.n} · ${pt.title}`);
 
   /* ---------- progress ---------- */
@@ -310,7 +312,7 @@
       .map((ch) => {
         const pt = partOf(ch);
         let head = "";
-        if (pt && pt !== lastPart) head = `<li class="part-label" aria-hidden="true"><span>${pt.minibook ? "Minibook" : pt.unnumbered ? "Akhir buku" : `Bagian ${pt.n}`}</span>${esc(pt.title)}</li>`;
+        if (pt && pt !== lastPart) head = `<li class="part-label" data-book="${esc(bookOfPart(pt))}" aria-hidden="true"><span>${pt.minibook ? "Minibook" : pt.unnumbered ? "Akhir buku" : `Bagian ${pt.n}`}</span>${esc(pt.title)}</li>`;
         lastPart = pt || lastPart;
         return head + chapterItem(ch);
       })
@@ -335,7 +337,7 @@
               .map((s) => `<li><a href="#${ch.id}/${s.id}" data-sec="${s.id}">${esc(s.title)}</a></li>`)
               .join("")}</ul>`
           : "";
-        return `<li class="ch${active ? " active" : ""}${p.pct === 100 ? " complete" : ""}">
+        return `<li class="ch${active ? " active" : ""}${p.pct === 100 ? " complete" : ""}" data-book="${esc(ch.book || "utama")}">
           <a class="ch-link" href="#${ch.id}">
             <span class="ch-num">${p.pct === 100 ? "✓" : ch.label ? "✦" : ch.num}</span>
             <span class="ch-text"><span class="ch-label">${ch.id === CFG.chapters[0].id ? "Mulai di sini" : chLabel(ch)}</span><span class="ch-title">${esc(ch.navTitle || ch.name)}</span>
@@ -561,6 +563,8 @@
   const mag = window.MAG.create({ inline, plain, esc, slug, renderBlock, embed: (k) => (k === "journey" ? renderJourney() : "") });
   function renderChapter(ch) {
     CUR_BOOK = ch.book || "";
+    // palet warna per buku: buku utama "Kebun Pagi", tiap minibook punya paletnya sendiri (style.css)
+    document.documentElement.dataset.book = ch.book || "utama";
     const main = $("#content");
     const idx = readable.indexOf(ch);
     const prev = readable[idx - 1];
@@ -716,6 +720,7 @@
     if (chId === "bonus") {
       if (!current || current.id !== "bonus") {
         current = { id: "bonus", checklists: [], questions: [] };
+        document.documentElement.dataset.book = "utama";
         renderBonusPage();
         renderSidebar("bonus");
         updateFab();

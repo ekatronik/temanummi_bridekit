@@ -44,6 +44,19 @@ src/config.js           daftar bab, bagian, minibook (`books`), checklist tambah
 | Teks | Hijau arang | `#23302f` |
 | Tanda bahaya saja | Merah bata | `#b5533c` |
 
+## Palet per minibook
+
+Setiap minibook punya warna utamanya sendiri (diatur di akhir `src/style.css`, blok `[data-book="…"]`).
+Warna ini aktif saat bab minibook dibuka, dan bab minibook di sidebar ikut diberi warnanya.
+Merah bata tetap sama di semua buku.
+
+| Buku | Nama palet | Utama | Utama gelap | Pendamping |
+| --- | --- | --- | --- | --- |
+| Buku utama | Kebun Pagi | `#3e8a84` | `#2a6461` | `#5b8ec4` |
+| Ananda dan Gawai | Layar Biru | `#3d6fb6` | `#2a4f85` | `#3e8a84` |
+| Ayah, Teladan Pertama Ananda | Kayu Jati | `#8a6538` | `#634725` | `#4f7a8c` |
+| Lindungi Ananda dari Bullying | Ungu Pelindung | `#7a5fa6` | `#58437f` | `#5b8ec4` |
+
 ## Sebelum rilis
 
 - `showEditorNotes: false` di `src/config.js`.

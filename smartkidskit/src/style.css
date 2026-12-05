@@ -52,7 +52,7 @@ main { flex: 1; margin-left: var(--side); min-width: 0; }
 .brand { display: flex; gap: 12px; align-items: center; }
 .brand-mark {
   width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
-  background: var(--rose); color: #ffffff; font-size: 22px; box-shadow: 0 4px 12px rgba(128,179,174,.35);
+  background: var(--rose); color: #ffffff; font-size: 22px; box-shadow: 0 4px 12px color-mix(in srgb, var(--rose) 35%, transparent);
 }
 .brand-title { font: 600 21px/1.1 var(--serif); color: var(--ink); }
 .brand-sub { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--rose-deep); font-weight: 600; }
@@ -71,7 +71,7 @@ main { flex: 1; margin-left: var(--side); min-width: 0; }
   display: flex; gap: 12px; align-items: flex-start; padding: 10px 10px; border-radius: 12px;
   text-decoration: none; color: var(--ink); transition: background .15s;
 }
-a.ch-link:hover { background: rgba(128,179,174,.08); }
+a.ch-link:hover { background: color-mix(in srgb, var(--rose) 8%, transparent); }
 .ch.active > .ch-link { background: #ffffff; box-shadow: var(--shadow); }
 .ch-num {
   flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center;
@@ -91,9 +91,9 @@ a.ch-link:hover { background: rgba(128,179,174,.08); }
 .sub { list-style: none; margin: 4px 0 10px 52px; padding: 0 0 0 10px; border-left: 2px solid var(--rose-soft); }
 .sub a { display: block; font-size: 13px; line-height: 1.4; padding: 5px 8px; color: var(--ink-soft); text-decoration: none; border-radius: 6px; }
 .sub a:hover { color: var(--rose-deep); }
-.sub a.on { color: var(--rose-deep); font-weight: 600; background: rgba(128,179,174,.08); }
+.sub a.on { color: var(--rose-deep); font-weight: 600; background: color-mix(in srgb, var(--rose) 8%, transparent); }
 
-.side-actions { display: grid; gap: 8px; margin-top: 18px; position: sticky; bottom: -20px; padding: 12px 0 20px; background: linear-gradient(180deg, rgba(241,249,248,0), var(--blush) 30%); }
+.side-actions { display: grid; gap: 8px; margin-top: 18px; position: sticky; bottom: -20px; padding: 12px 0 20px; background: linear-gradient(180deg, transparent, var(--blush) 30%); }
 .side-actions + .save-state { margin-top: -10px; }
 .save-state { font-size: 12px; color: var(--sage); text-align: center; margin: 0; }
 
@@ -206,7 +206,7 @@ tr:nth-child(even) td { background: #fbfefe; }
 .check input:checked + .box { background: var(--rose); border-color: var(--rose); }
 .self .check input:checked + .box { background: var(--sage); border-color: var(--sage); }
 .check input:checked + .box::after { transform: rotate(45deg) scale(1); }
-.check input:focus-visible + .box { outline: 3px solid rgba(128,179,174,.35); outline-offset: 2px; }
+.check input:focus-visible + .box { outline: 3px solid color-mix(in srgb, var(--rose) 35%, transparent); outline-offset: 2px; }
 .check .txt { flex: 1; }
 .checklist .check input:checked ~ .txt { color: var(--muted); }
 .check:hover .box { border-color: var(--rose); }
@@ -231,7 +231,7 @@ tr:nth-child(even) td { background: #fbfefe; }
   background-image: repeating-linear-gradient(transparent 0 25px, #ecf4f3 25px 26px); background-position: 0 12px; background-attachment: local;
   transition: border-color .15s, box-shadow .15s; overflow: hidden;
 }
-.q textarea:focus { outline: none; border-color: var(--rose); box-shadow: 0 0 0 4px rgba(128,179,174,.14); }
+.q textarea:focus { outline: none; border-color: var(--rose); box-shadow: 0 0 0 4px color-mix(in srgb, var(--rose) 14%, transparent); }
 .q textarea::placeholder { color: #b6c1c0; }
 
 /* ---------- finish & pager ---------- */
@@ -519,7 +519,7 @@ dialog h3 { font: 600 22px var(--serif); margin: 0 0 14px; }
    RESPONSIF & RAMAH HP
    ===================================================================== */
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
-body { -webkit-tap-highlight-color: rgba(128,179,174, .15); overflow-wrap: break-word; }
+body { -webkit-tap-highlight-color: color-mix(in srgb, var(--rose) 15%, transparent); overflow-wrap: break-word; }
 .q textarea { font-size: 16px; }               /* ≥16px: iPhone tidak memperbesar layar saat diketuk */
 dialog { box-sizing: border-box; max-height: calc(100dvh - 32px); overflow-y: auto; }
 .field select { width: 100%; max-width: 100%; font-size: 16px; }
@@ -657,7 +657,7 @@ dialog { box-sizing: border-box; max-height: calc(100dvh - 32px); overflow-y: au
 }
 .jr-date label { font-weight: 700; font-size: 15px; }
 .jr-date input { font: 16px var(--sans); color: var(--ink); padding: 8px 12px; min-height: 42px; border: 1.5px solid var(--line); border-radius: 10px; background: #fffefb; }
-.jr-date input:focus { outline: none; border-color: var(--rose); box-shadow: 0 0 0 4px rgba(128,179,174,.14); }
+.jr-date input:focus { outline: none; border-color: var(--rose); box-shadow: 0 0 0 4px color-mix(in srgb, var(--rose) 14%, transparent); }
 .jr-count { font-size: 14.5px; color: var(--ink-soft); flex: 1 1 200px; }
 .jr-count b { color: var(--rose-deep); font: 600 18px var(--serif); }
 .jr-list { list-style: none; margin: 0; padding: 0; position: relative; }
@@ -677,7 +677,7 @@ dialog { box-sizing: border-box; max-height: calc(100dvh - 32px); overflow-y: au
 .jr-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 10px; }
 .jr-chip { display: inline-flex; align-items: center; min-height: 30px; padding: 0 11px; border-radius: 99px; background: var(--sage-soft); color: #4b5e73; font-weight: 700; text-decoration: none; }
 .jr-chip:hover { background: #d6dee7; }
-.jr-stage.now .jr-dot { background: var(--rose); color: #ffffff; border-color: var(--rose); box-shadow: 0 0 0 6px rgba(128,179,174,.16); }
+.jr-stage.now .jr-dot { background: var(--rose); color: #ffffff; border-color: var(--rose); box-shadow: 0 0 0 6px color-mix(in srgb, var(--rose) 16%, transparent); }
 .jr-stage.now .jr-card { border-color: #c2dfdc; background: linear-gradient(160deg, #ffffff, #f8fdfc); }
 .jr-stage.past .jr-dot { background: var(--sage); color: #ffffff; border-color: var(--sage); }
 .jr-stage.past .jr-card { opacity: .72; }
@@ -844,7 +844,7 @@ body.nav-open #mark-fab { display: none; }
   font: 16px var(--sans); color: var(--ink); padding: 10px 12px; min-height: 44px; width: 100%; box-sizing: border-box;
   border: 1.5px solid var(--line); border-radius: 10px; background: #fffefb; font-weight: 400;
 }
-#profile-dialog input:focus { outline: none; border-color: var(--rose); box-shadow: 0 0 0 4px rgba(128,179,174,.14); }
+#profile-dialog input:focus { outline: none; border-color: var(--rose); box-shadow: 0 0 0 4px color-mix(in srgb, var(--rose) 14%, transparent); }
 .pf-hint { font-size: 13.5px; color: var(--ink-soft); margin: 4px 2px 0; line-height: 1.5; min-height: 1.5em; }
 .pf-hint b { color: var(--rose-deep); }
 .pf-warn { display: block; margin-top: 4px; color: #8c5e04; background: #fff5e2; border-radius: 8px; padding: 6px 10px; }
@@ -1027,3 +1027,34 @@ figure.info figcaption { margin-top: 8px; }
 .jr-anytime p { margin: 4px 0 8px !important; font-size: 15px; }
 @media (max-width: 600px) { .jr-anytime { margin-left: 0; } }
 @media print { figure.spot, figure.info, .fl-icon { break-inside: avoid; } }
+
+/* =====================================================================
+   PALET PER BUKU — dipasang lewat data-book (pada <html> untuk bab yang dibuka,
+   dan pada tiap item sidebar supaya setiap minibook tetap terlihat warnanya).
+   utama    "Kebun Pagi"      hijau toska  (buku utama)
+   gawai    "Layar Biru"      biru layar   (Minibook Ananda dan Gawai)
+   ayah     "Kayu Jati"       cokelat kayu (Minibook Ayah, Teladan Pertama Ananda)
+   bullying "Ungu Pelindung"  ungu lembut  (Minibook Lindungi Ananda dari Bullying)
+   Merah bata (--danger) tetap sama di semua buku: hanya untuk tanda bahaya.
+   ===================================================================== */
+[data-book="utama"] {
+  --rose: #3e8a84; --rose-deep: #2a6461; --rose-soft: #e0efec; --blush: #f1f7f4;
+  --sage: #5b8ec4; --sage-soft: #e4edf7;
+}
+[data-book="gawai"] {
+  --rose: #3d6fb6; --rose-deep: #2a4f85; --rose-soft: #e1eaf7; --blush: #f2f6fc;
+  --sage: #3e8a84; --sage-soft: #e0efec;
+}
+[data-book="ayah"] {
+  --rose: #8a6538; --rose-deep: #634725; --rose-soft: #f1e7d8; --blush: #faf5ec;
+  --sage: #4f7a8c; --sage-soft: #e3edf1;
+}
+[data-book="bullying"] {
+  --rose: #7a5fa6; --rose-deep: #58437f; --rose-soft: #ece5f6; --blush: #f7f3fb;
+  --sage: #5b8ec4; --sage-soft: #e4edf7;
+}
+/* penanda warna minibook di sidebar */
+#chapter-nav .part-label[data-book]:not([data-book="utama"]) { border-left: 4px solid var(--rose); padding-left: 10px; }
+#chapter-nav .ch[data-book]:not([data-book="utama"]) .ch-num { background: var(--rose-soft); color: var(--rose-deep); }
+#chapter-nav .ch.active[data-book]:not([data-book="utama"]) .ch-num { background: var(--rose); color: #fff; }
+#chapter-nav .ch.complete[data-book]:not([data-book="utama"]) .ch-num { background: var(--sage); color: #fff; }
