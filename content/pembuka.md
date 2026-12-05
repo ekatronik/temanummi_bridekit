@@ -1,6 +1,6 @@
 # Pembuka
 
-*Mom To Be Kit — Teman Ummi* · Draf Dec 3, 2026 · @ekatronik
+*Mom To Be Kit — Teman Ummi*
 
 ## Surat dari Ummi
 
