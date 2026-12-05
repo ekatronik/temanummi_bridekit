@@ -1006,3 +1006,24 @@ figure.info { cursor: zoom-in; position: relative; }
 .zoom-close { position: fixed; top: max(10px, env(safe-area-inset-top)); right: 12px; z-index: 2; width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line); background: #fff; font-size: 18px; box-shadow: var(--shadow); }
 .zoom-hint { text-align: center; font-size: 12px; color: var(--muted); margin: 0; padding: 8px; }
 @media (min-width: 900px) { .zoom-body svg { width: min(100%, 1100px); } }
+
+/* ---------- kata sandi minibook ---------- */
+.pass-row { display: flex; gap: 8px; }
+.pass-row input { flex: 1; min-width: 0; font: 16px var(--sans); padding: 11px 14px; border: 1.5px solid var(--line); border-radius: 12px; background: #fff; color: var(--ink); }
+.pass-row input:focus { outline: none; border-color: var(--rose); box-shadow: 0 0 0 4px rgba(63,110,140,.14); }
+.pass-eye { flex: none; border: 1.5px solid var(--line); background: #fff; border-radius: 12px; padding: 0 12px; font-size: 13px; font-weight: 600; color: var(--ink-soft); min-height: 44px; }
+#sb-pass-hint.ok { color: var(--sage); font-weight: 600; }
+.share-opt.off, #sb-more.off { opacity: .45; filter: grayscale(.6); }
+body.locked #app, body.locked #mark-fab { display: none !important; }
+#book-lock { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 24px 18px; overflow-y: auto;
+  background: radial-gradient(120% 90% at 50% 0%, #e3edf3 0%, #f5f6f4 60%); }
+#book-lock[hidden] { display: none; }
+.lk-card { width: min(420px, 100%); background: #fff; border: 1px solid #dfe6ea; border-radius: 24px; padding: 30px 26px 24px; box-shadow: 0 10px 40px rgba(30,50,70,.12); text-align: center; color: #27313a; }
+.lk-mark { width: 64px; height: 64px; margin: 0 auto 10px; border-radius: 50%; display: grid; place-items: center; font-size: 28px; background: #e2ecf2; }
+.lk-kicker { margin: 0; font-size: 12px; font-weight: 700; color: #6b8394; letter-spacing: .04em; }
+.lk-card h1 { font: 600 28px/1.15 var(--serif); margin: 4px 0 6px; color: #2c4f68; }
+.lk-hello { font: italic 400 17px var(--serif); color: #56636e; margin: 0 0 14px; }
+.lk-text { font-size: 14.5px; color: #56636e; margin: 0 0 14px; }
+.lk-card .field { text-align: left; }
+.lk-card .btn { width: 100%; background: #3f6e8c; border-color: #3f6e8c; }
+.lk-err { min-height: 20px; margin: -4px 0 10px; font-size: 13.5px; color: #b5533c; font-weight: 600; }

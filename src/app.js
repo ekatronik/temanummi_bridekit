@@ -570,6 +570,57 @@
 
   const brandTitle = () => (MODE ? `${BOOKS[MODE].title} — ${CFG.title}` : `${CFG.title} — ${CFG.subtitle}`);
 
+  /* ---------- kunci minibook: calon suami memasukkan kata sandi dari calon istri ---------- */
+  function unlockBook() {
+    if (!MODE) return Promise.resolve();
+    let kunci = window.BOOK_FORCE_KUNCI || "";
+    try { kunci = kunci || new URLSearchParams(location.search).get("kunci") || ""; } catch (e) {}
+    const memo = "unlock_" + MODE;
+    if (!kunci && window.BOOK_FORCE_MODE) return Promise.resolve(); // berkas pratinjau tanpa kunci
+    if (kunci && store.data[memo] === kunci) return Promise.resolve(); // sudah pernah dibuka di perangkat ini
+    const bk = BOOKS[MODE];
+    const lock = $("#book-lock");
+    document.body.classList.add("locked");
+    lock.hidden = false;
+    $("#lk-title").textContent = bk.title;
+    $("#lk-hello").textContent = guest() ? `Assalamu'alaikum, Bang ${guest()}.` : "Assalamu'alaikum, Bang.";
+    const bad = !kunci || !/^[\w-]+\.[\w-]+$/.test(kunci);
+    $("#lk-form").hidden = bad;
+    $("#lk-bad").hidden = !bad;
+    if (bad) return new Promise(() => {}); // tautan rusak: tetap terkunci
+    if (!cryptoOk()) { $("#lk-err").textContent = "Buka tautan ini di browser utama (Chrome/Safari) lewat https."; }
+    setTimeout(() => $("#lk-pass").focus(), 50);
+    return new Promise((resolve) => {
+      let tries = 0;
+      $("#lk-eye").addEventListener("click", () => {
+        const i = $("#lk-pass"); const show = i.type === "password";
+        i.type = show ? "text" : "password";
+        $("#lk-eye").textContent = show ? "Sembunyikan" : "Lihat";
+      });
+      $("#lk-form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const btn = $("#lk-go"), err = $("#lk-err");
+        const pass = $("#lk-pass").value.trim();
+        if (!pass) { err.textContent = "Ketik kata sandinya dulu, Bang."; return; }
+        btn.disabled = true; err.textContent = "Memeriksa…";
+        const ok = cryptoOk() && (await checkKunci(pass, kunci));
+        if (!ok) {
+          tries++;
+          await new Promise((r) => setTimeout(r, Math.min(4000, 400 * tries))); // perlambat tebakan beruntun
+          btn.disabled = false;
+          err.textContent = tries >= 3 ? "Kata sandi belum cocok. Tanyakan lagi kepada calon istrimu, ya. Huruf besar dan kecil dibedakan." : "Kata sandi belum cocok. Coba lagi.";
+          $("#lk-pass").select();
+          return;
+        }
+        store.data[memo] = kunci;
+        store.save();
+        lock.hidden = true;
+        document.body.classList.remove("locked");
+        resolve();
+      });
+    });
+  }
+
   /* ---------- infografis: ketuk untuk memperbesar ---------- */
   document.addEventListener("click", (e) => {
     const f = e.target.closest("figure.info");
@@ -582,11 +633,33 @@
   /* ---------- kirim minibook ke calon suami: pop-up WA / Telegram / Email / Salin ---------- */
   // Nama calon suami ikut di tautan (&untuk=Fajar) supaya di minibook Ummi menyapa "Bang Fajar".
   const cleanName = (t) => String(t || "").replace(/[^\p{L}\p{M} .'-]/gu, "").replace(/\s+/g, " ").trim().slice(0, 24);
-  function bookLink(book, name) {
+  /* Kata sandi minibook: tautan hanya membawa "kunci" = garam + hash PBKDF2 dari kata sandi
+     (kata sandinya sendiri tidak pernah ikut di tautan). Penerima harus mengetik kata sandi yang sama. */
+  const KDF_ITER = 120000;
+  const b64u = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  const unb64u = (s) => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0));
+  const cryptoOk = () => !!(window.crypto && crypto.subtle && window.TextEncoder);
+  async function kdf(pass, salt) {
+    const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(pass), "PBKDF2", false, ["deriveBits"]);
+    const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt, iterations: KDF_ITER }, key, 128);
+    return b64u(bits);
+  }
+  async function makeKunci(pass) {
+    const salt = crypto.getRandomValues(new Uint8Array(9));
+    return `${b64u(salt)}.${await kdf(pass, salt)}`;
+  }
+  async function checkKunci(pass, kunci) {
+    const [s, h] = String(kunci || "").split(".");
+    if (!s || !h) return false;
+    try { return (await kdf(pass, unb64u(s))) === h; } catch (e) { return false; }
+  }
+  const PASS_MIN = 6;
+
+  function bookLink(book, name, kunci) {
     const base = location.href.split(/[?#]/)[0];
     const first = chapters.find((c) => c.book === book);
     const n = cleanName(name);
-    return `${base}?baca=${encodeURIComponent(book)}${n ? "&untuk=" + encodeURIComponent(n) : ""}${first ? "#" + first.id : ""}`;
+    return `${base}?baca=${encodeURIComponent(book)}${n ? "&untuk=" + encodeURIComponent(n) : ""}${kunci ? "&kunci=" + kunci : ""}${first ? "#" + first.id : ""}`;
   }
   const shareMsg = (book, name) => {
     const n = cleanName(name);
@@ -597,7 +670,12 @@
     const { book } = shareState;
     const name = $("#sb-name").value;
     if (!shareState.edited) $("#sb-msg").value = shareMsg(book, name);
-    const url = bookLink(book, name);
+    const ready = !!shareState.kunci;
+    document.querySelectorAll("#share-book-dialog .share-opt, #sb-more").forEach((b) => {
+      b.classList.toggle("off", !ready);
+      b.setAttribute("aria-disabled", ready ? "false" : "true");
+    });
+    const url = bookLink(book, name, shareState.kunci);
     const msg = $("#sb-msg").value.trim();
     const full = `${msg}\n${url}`.trim();
     $("#sb-link").textContent = url;
@@ -608,9 +686,12 @@
   }
   function openShare(book) {
     if (!BOOKS[book]) return;
-    shareState = { book, edited: false };
+    shareState = { book, edited: false, kunci: "" };
     $("#sb-title").textContent = `Kirim “${BOOKS[book].title}”`;
     $("#sb-name").value = profile().partner || "";
+    $("#sb-pass").value = "";
+    $("#sb-pass-hint").textContent = cryptoOk() ? `Minimal ${PASS_MIN} karakter. Huruf besar dan kecil dibedakan.` : "Kata sandi butuh halaman yang dibuka lewat https.";
+    $("#sb-pass-hint").classList.remove("ok");
     updateShare();
     openDialog($("#share-book-dialog"));
   }
@@ -619,6 +700,41 @@
     if ((profile().partner || "") !== n) { profile().partner = n; store.save(); }
   }
   $("#sb-name").addEventListener("input", updateShare);
+  let passTimer = 0, passSeq = 0;
+  $("#sb-pass").addEventListener("input", () => {
+    shareState.kunci = "";
+    updateShare();
+    clearTimeout(passTimer);
+    const pass = $("#sb-pass").value.trim();
+    const hint = $("#sb-pass-hint");
+    hint.classList.remove("ok");
+    if (pass.length < PASS_MIN || !cryptoOk()) {
+      hint.textContent = cryptoOk() ? `Minimal ${PASS_MIN} karakter. Huruf besar dan kecil dibedakan.` : "Kata sandi butuh halaman yang dibuka lewat https.";
+      return;
+    }
+    const seq = ++passSeq;
+    passTimer = setTimeout(async () => {
+      const k = await makeKunci(pass);
+      if (seq !== passSeq) return;
+      shareState.kunci = k;
+      hint.textContent = "✓ Tautan terkunci. Beri tahu kata sandinya langsung, jangan di pesan yang sama.";
+      hint.classList.add("ok");
+      updateShare();
+    }, 250);
+  });
+  $("#sb-pass-eye").addEventListener("click", () => {
+    const i = $("#sb-pass"); const show = i.type === "password";
+    i.type = show ? "text" : "password";
+    $("#sb-pass-eye").textContent = show ? "Sembunyikan" : "Lihat";
+  });
+  // tombol kirim belum aktif sebelum kata sandi diisi
+  document.querySelector("#share-book-dialog").addEventListener("click", (e) => {
+    const b = e.target.closest(".share-opt.off, #sb-more.off");
+    if (!b) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    toast(`Isi kata sandi dulu (minimal ${PASS_MIN} karakter), ya.`);
+    $("#sb-pass").focus();
+  }, true);
   $("#sb-name").addEventListener("change", saveShareName);
   $("#sb-msg").addEventListener("input", () => { shareState.edited = true; updateShare(); });
   $("#sb-reset").addEventListener("click", () => { shareState.edited = false; updateShare(); });
@@ -634,7 +750,7 @@
     more.addEventListener("click", async () => {
       saveShareName();
       const { book } = shareState;
-      try { await navigator.share({ title: BOOKS[book].title, text: $("#sb-msg").value.trim(), url: bookLink(book, $("#sb-name").value) }); } catch (e) {}
+      try { await navigator.share({ title: BOOKS[book].title, text: $("#sb-msg").value.trim(), url: bookLink(book, $("#sb-name").value, shareState.kunci) }); } catch (e) {}
     });
   }
   document.addEventListener("click", (e) => {
@@ -1737,6 +1853,7 @@
   });
 
   /* ---------- init ---------- */
+  store.load(); // muat dulu sebelum menyimpan apa pun (mis. nama dari tautan), supaya data lama tidak tertimpa
   if (MODE) {
     const bk = BOOKS[MODE];
     document.body.classList.add("mode-" + MODE);
@@ -1754,10 +1871,9 @@
     $("#brand-sub").textContent = CFG.subtitle;
     $("#brand-tag").textContent = CFG.tagline;
   }
-  store.load();
   updateMarksCount();
   updateProfileChip();
-  checkIncomingLink().finally(() => {
+  unlockBook().then(() => checkIncomingLink()).finally(() => {
     window.addEventListener("hashchange", async () => {
       if (await checkIncomingLink()) return;
       route();

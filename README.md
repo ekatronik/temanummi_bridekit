@@ -79,6 +79,12 @@ Minibook bonus untuk calon suami ikut di file yang sama (`content/cs-*.md`), den
   Tombol **Kirim** membuka pop-up: kolom nama panggilan calon suami, pesan yang bisa diubah, dan pilihan
   WhatsApp, Telegram, Email, Salin (plus "Aplikasi lain…" di ponsel). Tautannya `…/index.html?baca=suami&untuk=Fajar#cs-pembuka`;
   nama di `untuk` membuat sapaan "Bang" di minibook menjadi "Bang Fajar" ("Abang" tidak diubah). Teks pesan awal: `books.suami.shareText`.
+- **Kata sandi**: calon istri wajib mengisi kata sandi (min. 6 karakter) sebelum tombol kirim aktif. Tautan membawa `&kunci=garam.hash`
+  (PBKDF2-SHA256, 120.000 putaran), bukan kata sandinya. Calon suami harus mengetik kata sandi yang sama; setelah cocok,
+  perangkatnya mengingat dan tidak bertanya lagi. Tautan tanpa `kunci` ditolak.
+  Batasannya: ini kunci di sisi browser untuk mencegah orang lain yang menerima tautan terusan. Karena seluruh e-course ada di
+  satu file, orang yang paham teknis tetap bisa membuka isinya (mis. menghapus `?baca=…` dari alamat membuka Bride Kit utuh).
+  Perlindungan sungguhan butuh login/membership di server.
 - **Mode baca calon suami** (`?baca=suami`): hanya bab minibook dan bonusnya yang tampil, tanpa profil/sapaan "Dik {nama}".
   Progres dan "bab terakhir dibuka" disimpan terpisah dari Bride Kit.
 - **Pengaturan**: `books.suami` dan bab ber-`book: "suami"` di `src/config.js`; bonus ber-`book: "suami"`
