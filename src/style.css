@@ -961,7 +961,6 @@ body[data-book="suami"] .topbar { background: rgba(245,246,244,.92); }
 }
 .share-opt:hover { box-shadow: var(--shadow); transform: translateY(-1px); }
 .so-ic { width: 42px; height: 42px; display: block; }
-.sb-more { width: 100%; margin-top: 10px; }
 @media (max-width: 380px) { .share-grid { grid-template-columns: repeat(2, 1fr); } }
 
 /* =====================================================================
@@ -1013,7 +1012,7 @@ figure.info { cursor: zoom-in; position: relative; }
 .pass-row input:focus { outline: none; border-color: var(--rose); box-shadow: 0 0 0 4px rgba(63,110,140,.14); }
 .pass-eye { flex: none; border: 1.5px solid var(--line); background: #fff; border-radius: 12px; padding: 0 12px; font-size: 13px; font-weight: 600; color: var(--ink-soft); min-height: 44px; }
 #sb-pass-hint.ok { color: var(--sage); font-weight: 600; }
-.share-opt.off, #sb-more.off { opacity: .45; filter: grayscale(.6); }
+.share-opt.off { opacity: .45; filter: grayscale(.6); }
 body.locked #app, body.locked #mark-fab { display: none !important; }
 #book-lock { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 24px 18px; overflow-y: auto;
   background: radial-gradient(120% 90% at 50% 0%, #e3edf3 0%, #f5f6f4 60%); }
@@ -1027,3 +1026,5 @@ body.locked #app, body.locked #mark-fab { display: none !important; }
 .lk-card .field { text-align: left; }
 .lk-card .btn { width: 100%; background: #3f6e8c; border-color: #3f6e8c; }
 .lk-err { min-height: 20px; margin: -4px 0 10px; font-size: 13.5px; color: #b5533c; font-weight: 600; }
+.pass-min { font-weight: 500; font-size: 12.5px; color: var(--muted); margin-left: 4px; }
+#share-book-dialog .share-grid { margin-bottom: 4px; }

@@ -671,7 +671,7 @@
     const name = $("#sb-name").value;
     if (!shareState.edited) $("#sb-msg").value = shareMsg(book, name);
     const ready = !!shareState.kunci;
-    document.querySelectorAll("#share-book-dialog .share-opt, #sb-more").forEach((b) => {
+    document.querySelectorAll("#share-book-dialog .share-opt").forEach((b) => {
       b.classList.toggle("off", !ready);
       b.setAttribute("aria-disabled", ready ? "false" : "true");
     });
@@ -709,7 +709,9 @@
     const hint = $("#sb-pass-hint");
     hint.classList.remove("ok");
     if (pass.length < PASS_MIN || !cryptoOk()) {
-      hint.textContent = cryptoOk() ? `Minimal ${PASS_MIN} karakter. Huruf besar dan kecil dibedakan.` : "Kata sandi butuh halaman yang dibuka lewat https.";
+      hint.textContent = !cryptoOk() ? "Kata sandi butuh halaman yang dibuka lewat https."
+        : pass.length ? `Kurang ${PASS_MIN - pass.length} karakter lagi (minimal ${PASS_MIN}).`
+        : `Minimal ${PASS_MIN} karakter. Huruf besar dan kecil dibedakan.`;
       return;
     }
     const seq = ++passSeq;
@@ -729,7 +731,7 @@
   });
   // tombol kirim belum aktif sebelum kata sandi diisi
   document.querySelector("#share-book-dialog").addEventListener("click", (e) => {
-    const b = e.target.closest(".share-opt.off, #sb-more.off");
+    const b = e.target.closest(".share-opt.off");
     if (!b) return;
     e.preventDefault(); e.stopImmediatePropagation();
     toast(`Isi kata sandi dulu (minimal ${PASS_MIN} karakter), ya.`);
@@ -744,15 +746,6 @@
     try { await navigator.clipboard.writeText(shareState.full); toast("Pesan & tautan disalin. Tempel di chat untuk calon suamimu. 🤍"); }
     catch (e) { window.prompt("Salin pesan ini untuk calon suamimu:", shareState.full); }
   });
-  const more = $("#sb-more");
-  if (navigator.share) {
-    more.hidden = false;
-    more.addEventListener("click", async () => {
-      saveShareName();
-      const { book } = shareState;
-      try { await navigator.share({ title: BOOKS[book].title, text: $("#sb-msg").value.trim(), url: bookLink(book, $("#sb-name").value, shareState.kunci) }); } catch (e) {}
-    });
-  }
   document.addEventListener("click", (e) => {
     const b = e.target.closest("[data-share-book]");
     if (b) { e.preventDefault(); openShare(b.dataset.shareBook); }
