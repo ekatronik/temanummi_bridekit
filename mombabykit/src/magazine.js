@@ -10,15 +10,15 @@
   const IMAGES = window.BOOK_IMAGES || {};
 
   const TIP_RE = /^(Tips|Saran Ummi|Latihan|Cara menyendawakan)/i;
-  const LETTER_RE = /pesan ummi|surat (dari|untuk|penutup)|kenalan dengan ummi/i;
+  const LETTER_RE = /pesan (ummi|abi)|surat (dari|untuk|penutup|abi)|kenalan dengan ummi/i;
   const WARN_RE = /^(Yang sebaiknya tidak dilakukan|Segera periksakan|Kapan demam harus|Kalau Bunda sudah terlanjur|Tanda bahaya)/i;
   const TOC_RE = /(akan (kita )?(membahas|bicara|obrolkan)|hal yang akan kita|Di bab ini)/i;
   const MYTH_RE = /^Mitos vs fakta/i;
-  const DOC_RE = /^Kapan (ke dokter|dan ke mana|perlu konsultasi)/i;
-  const TOOLS_RE = /^Alat untuk Bunda/i;
+  const DOC_RE = /^Kapan (ke dokter|dan ke mana|perlu konsultasi|harus bertindak)/i;
+  const TOOLS_RE = /^(Alat untuk (Bunda|Ayah)|Misi Ayah)/i;
   const SRC_RE = /^Informasi lanjutan/i;
   const REVIEW_RE = /^Lembar (Review|Refleksi)/i;
-  const LABEL_RE = /^\*\*(Tips Ummi|Pesan Ummi|Catatan Ummi)\s*:?\*\*\s*:?\s*/i;
+  const LABEL_RE = /^\*\*(Tips (Ummi|Abi)|Pesan (Ummi|Abi)|Catatan Ummi)\s*:?\*\*\s*:?\s*/i;
   const WARN_P_RE = /^\*\*(Jangan pernah|Jangan |Waspada|Segera bawa|Segera ke IGD|Bunda perlu segera|Penting)/i;
 
   function create(h) {
@@ -55,6 +55,7 @@
     const SPECIAL_HEAD = [
       [MYTH_RE, "myth", "Mitos vs Fakta", "rose"],
       [DOC_RE, "stethoscope", "Kapan ke Dokter", "cream"],
+      [/^Misi Ayah/i, "star", "Misi minggu ini", "gold"],
       [TOOLS_RE, "toolkit", "Checklist", "sage"],
       [SRC_RE, "bookshelf", "Bacaan lanjutan", "gold"],
       [REVIEW_RE, "pen", "Isi sendiri", "rose"],

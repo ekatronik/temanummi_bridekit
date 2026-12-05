@@ -69,6 +69,15 @@ Pertanyaan ditulis di `naskah/Lembar Review.md` (bagian `## Bab N` / `## Penutup
 checklist "Alat untuk Bunda". Jawaban pembaca tersimpan di browser, ikut dihitung di progres,
 dan bisa dicetak (Cetak Checklist → "Sertakan jawaban Lembar Review").
 
+## Minibook (Ayah Siaga)
+
+Naskah minibook ada di `../ayahsiaga/naskah/` (`Ayah Siaga - Kerangka.md` = rencana lengkap,
+`Ayah Siaga - Naskah.md` = bab yang sudah ditulis). `tools/convert.py` (daftar `MINIBOOKS`) mengubahnya
+menjadi `content/ayah-0.md` (Pengantar) dan `content/ayah-N.md`. Di `src/config.js` minibook tampil
+sebagai bagian bertag "Minibook"; bab yang belum ditulis diberi `comingSoon: true` ("segera hadir").
+`CFG.minibooks` membuat tautan "Bab N" di dalam minibook menunjuk ke bab minibook itu sendiri;
+tulis "Bab N Mom & Baby Kit" untuk merujuk buku utama.
+
 ## Sebelum rilis
 
 - `showEditorNotes: false` di `src/config.js` (menyembunyikan kotak "Catatan penulis").

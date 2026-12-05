@@ -1,169 +1,46 @@
-# Ayah Siaga — Kerangka & Bab Contoh
+# Ayah Siaga — Naskah
 
-*Draf 0.1 · minibook pendamping Mom & Baby Kit · Teman Ummi*
+*Draf 0.2 · minibook pendamping Mom & Baby Kit · Teman Ummi*
 
-Dokumen ini berisi dua hal:
+Naskah yang sudah ditulis. Kerangka lengkap ada di `Ayah Siaga - Kerangka.md`.
+Format sama dengan naskah Mom & Baby Kit: `## Pengantar`, `## Bab N. Judul`, `###` subbab.
+Rujuk bab minibook ini dengan “Bab N Ayah Siaga” dan bab buku utama dengan “Bab N Mom & Baby Kit”,
+supaya tautan di e-course mengarah ke tempat yang benar.
 
-1. **Kerangka minibook**: tujuan, pembaca, suara, struktur tiap bab, dan rincian 7 bab.
-2. **Satu bab contoh yang ditulis lengkap** (Bab 2), sebagai patokan gaya untuk bab-bab lainnya.
+## Pengantar
 
-Format naskah sengaja disamakan dengan naskah Mom & Baby Kit (`## Bab N.`, `###` subbab, tabel, daftar `- [ ]`, catatan penulis), supaya nanti bisa langsung dikonversi menjadi e-course dengan mesin yang sama.
+### Surat Abi untuk Ayah
 
----
+Ayah, aku masih ingat minggu pertama setelah anak pertama kami lahir. Istriku menyusui, ibuku sibuk di dapur, tamu datang silih berganti. Aku berdiri di pojok kamar, memegang HP, dan merasa seperti tamu di rumahku sendiri.
 
-# Bagian A — Kerangka
+Aku ingin membantu, sungguh. Tapi setiap kali mendekat, aku takut salah. Menggendong saja rasanya seperti memegang barang pecah belah. Akhirnya aku lebih sering bertanya, “Ini harus diapakan?”, lalu istriku yang mengerjakan semuanya.
 
-## Gambaran umum
+Butuh waktu bagiku untuk paham bahwa yang dibutuhkan istri bukan suami yang tahu segalanya, tapi suami yang **mau hadir dan mengambil bagian**. Minibook ini kutulis supaya Ayah tidak perlu menunggu selama aku untuk memahaminya.
 
-| | |
+Isinya ringkas dan langsung ke tugas. Setiap bab bisa dibaca sekitar sepuluh menit, di sela kerja atau sambil menunggu si kecil tertidur. Setelah selesai membaca satu bab, Ayah akan tahu persis apa yang bisa dikerjakan malam ini.
+
+Selamat menjadi ayah. Semoga Allah memudahkan langkah Ayah memimpin dan menjaga keluarga.
+
+**Abi**
+
+&#91;Catatan penulis: sesuaikan surat ini dengan profil Abi yang ditetapkan (suami Ummi atau tokoh terpisah, cerita nyata atau tidak).\]
+
+### Cara memakai minibook ini
+
+1. **Baca sesuai waktunya.** Lihat peta baca di bawah, lalu mulai dari bab yang paling dekat dengan keadaan keluarga Ayah sekarang.
+2. **Kerjakan satu Misi setiap minggu.** Setiap bab ditutup dengan satu tugas konkret yang bisa selesai dalam tujuh hari.
+3. **Isi Lembar Review dengan jujur.** Pertanyaannya tidak punya jawaban benar atau salah. Jawaban Ayah tersimpan di HP ini.
+4. **Bicarakan dengan istri.** Bacalah bersama, atau ceritakan bagian yang paling mengena. Banyak hal di buku ini baru berjalan kalau disepakati berdua.
+
+### Peta baca Ayah
+
+| Waktu | Bab yang dibaca |
 | --- | --- |
-| **Judul kerja** | Ayah Siaga: Panduan Ringkas untuk Ayah Baru |
-| **Subjudul** | Dari hari menjelang kelahiran sampai si kecil berusia 1 tahun |
-| **Seri** | Teman Ummi, pendamping Mom & Baby Kit |
-| **Posisi** | Bonus di dalam Mom & Baby Kit (versi pertama). Bila peminatnya tinggi, bisa dijual terpisah. |
-| **Pembaca** | Suami yang istrinya sedang hamil tua atau baru melahirkan; usia sekitar 25–35 tahun; ingin terlibat tapi bingung mulai dari mana; waktu membaca sedikit, sering lewat HP di sela kerja. |
-| **Panjang** | 7 bab, masing-masing ±10 menit baca (±1.500–2.000 kata per bab) |
-| **Janji buku** | “Setelah membaca satu bab, Ayah tahu persis apa yang bisa dikerjakan malam ini.” |
-
-## Suara dan gaya
-
-**Yang bersuara: Abi.** Tokoh pendamping laki-laki dari Teman Ummi, seorang ayah yang pernah melewati masa yang sama. Ia bicara sebagai sesama ayah, bukan guru: jujur soal rasa kikuk dan takutnya dulu, lalu langsung memberi jalan keluar.
-
-&#91;Catatan penulis: profil Abi perlu ditetapkan, misalnya suami Ummi atau tokoh terpisah, berapa anaknya, dan apakah memakai cerita nyata. Di bab contoh, Abi hanya muncul di bagian “Tips Abi” dan “Pesan Abi”.\]
-
-Pedoman gaya:
-
-- **Langsung ke tugas.** Kalimat pendek, satu gagasan per paragraf, banyak langkah bernomor.
-- **Menyapa “Ayah”**, menyebut istri sebagai **“istri”** (bukan “Bunda”), dan bayi sebagai **“si kecil”**.
-- **Tidak menggurui dan tidak menyalahkan.** Ayah yang kikuk itu normal; yang penting mau mencoba.
-- **Islami secara wajar**: sunnah dan doa disebut saat relevan, tanpa ceramah panjang.
-- **Tidak mengulang buku utama.** Untuk detail medis, rujuk bab Mom & Baby Kit (misalnya “lihat Bab 4 Mom & Baby Kit”).
-
-## Komponen tetap di setiap bab
-
-1. **Cerita pembuka**: satu atau dua kalimat dari sudut pandang seorang ayah (miring, dalam tanda kutip).
-2. **Pengantar singkat**: kenapa bab ini penting bagi Ayah, dan apa hasilnya setelah membaca.
-3. **3–5 subbab** (`###`), masing-masing dengan langkah, tabel, atau contoh nyata.
-4. **Kartu kalimat**: contoh kalimat siap pakai untuk istri, orang tua, mertua, atau atasan.
-5. **Mitos vs fakta** versi Ayah.
-6. **Kapan harus bertindak cepat**: tanda bahaya yang perlu Ayah kenali (ringkas, merujuk Mom & Baby Kit).
-7. **Pesan Abi**: penutup yang hangat, 1–2 paragraf.
-8. **Alat untuk Ayah**: checklist (`- [ ]`) yang bisa dicentang di e-course.
-9. **Misi Ayah minggu ini**: satu tugas konkret yang bisa selesai dalam 7 hari.
-10. **Lembar Review**: 6 pertanyaan reflektif (“Bayangkan jika …” dan “Tentang Ayah”).
-11. **Informasi lanjutan**: 2–3 sumber resmi.
-
-## Rincian bab
-
-### Bab 1. Menjelang hari H: Ayah siaga
-
-**Tujuan:** Ayah siap secara praktis dan hati saat istri melahirkan.
-
-- Tas persalinan dan dokumen yang harus dibawa (KTP, KK, Buku KIA, kartu BPJS/asuransi).
-- Rute ke rumah sakit: waktu tempuh siang dan malam, rencana cadangan bila tengah malam atau macet.
-- Tanda-tanda persalinan dan kapan harus berangkat (merujuk Buku KIA).
-- Mendampingi saat persalinan: yang membantu (menemani, memijat, mengingatkan napas, menjadi juru bicara) dan yang sebaiknya tidak.
-- Sunnah menyambut kelahiran: azan, tahnik, memberi nama yang baik, aqiqah.
-- Urusan administrasi: akta kelahiran, memperbarui KK, mendaftarkan si kecil ke BPJS, cuti pendampingan.
-
-**Alat:** Checklist tas persalinan Ayah · Kartu rencana hari H (nomor penting, rute, siapa menjaga rumah)
-**Misi:** Uji coba rute ke rumah sakit di jam yang berbeda.
-
-&#91;Catatan penulis: cek aturan cuti pendampingan suami terbaru (UU No. 4 Tahun 2024 tentang KIA menyebut cuti pendampingan 2 hari dan dapat ditambah paling lama 3 hari), serta batas waktu pelaporan kelahiran di Dukcapil, sebelum terbit.\]
-
-### Bab 2. 40 hari pertama: tugas yang bisa Ayah ambil alih *(bab contoh, ditulis lengkap di Bagian B)*
-
-**Tujuan:** Ayah punya peran yang jelas di rumah, bukan sekadar “membantu kalau disuruh”.
-
-- Kenapa Ayah dibutuhkan di 40 hari pertama.
-- Lima keterampilan dasar: menggendong, menyendawakan, mengganti popok, menyeka/memandikan, menenangkan tangis.
-- Membagi jaga malam.
-- Ayah sebagai penjaga pintu: tamu dan nasihat keluarga.
-- Saat Ayah merasa kikuk atau tidak berguna.
-
-### Bab 3. Ayah dan keberhasilan menyusui
-
-**Tujuan:** Ayah paham bahwa perannya ikut menentukan apakah menyusui berhasil.
-
-- Kenapa dukungan suami berpengaruh besar pada keberhasilan ASI.
-- Yang bisa Ayah lakukan di setiap sesi menyusu: mengantar si kecil ke istri, menyiapkan minum dan camilan, menyendawakan, mengambil alih setelahnya.
-- Menangkis komentar “ASI-mu kurang” dari keluarga, dengan santun.
-- Saat istri kembali bekerja: ASIP, cooler bag, dan peran Ayah dalam memberi ASIP.
-- Kapan mencari bantuan konselor laktasi.
-
-**Alat:** Kartu “Yang bisa Ayah lakukan saat istri menyusui” · Checklist perlengkapan ASIP
-**Misi:** Ambil alih satu sesi sendawa dan ganti popok setiap malam.
-
-### Bab 4. Saat istri tidak baik-baik saja, dan saat Ayah juga tidak
-
-**Tujuan:** Ayah bisa mengenali tanda istri butuh bantuan, dan berani mengakui kondisinya sendiri.
-
-- Baby blues dan depresi pascamelahirkan dari sudut pandang suami: tanda yang perlu diperhatikan.
-- Kalimat yang menguatkan dan kalimat yang (tanpa sadar) melukai.
-- Ayah juga bisa mengalami depresi setelah anak lahir: tandanya sering berbeda (mudah marah, menarik diri, lari ke kerja atau HP).
-- Kapan dan ke mana mencari bantuan, untuk istri maupun Ayah sendiri.
-
-**Alat:** Kartu tanda bahaya kesehatan jiwa · Daftar layanan bantuan
-**Misi:** Tanyakan kabar istri setiap malam dengan satu pertanyaan terbuka, lalu dengarkan tanpa memberi solusi.
-
-&#91;Catatan penulis: data tentang depresi pada ayah setelah kelahiran (sering dikutip sekitar 1 dari 10 ayah) perlu dicek sumbernya dan ditinjau tenaga kesehatan jiwa sebelum terbit.\]
-
-### Bab 5. Keuangan keluarga baru
-
-**Tujuan:** Keuangan tidak menjadi sumber pertengkaran di tahun pertama.
-
-- Anggaran kebutuhan bayi per bulan: yang wajib, yang bisa ditunda, yang bisa lungsuran.
-- Dana darurat kesehatan dan perlindungan (BPJS, asuransi).
-- Menyiapkan biaya aqiqah dan imunisasi tambahan.
-- Mengambil keputusan keuangan berdua: rapat keluarga bulanan 30 menit.
-
-**Alat:** Template anggaran bulanan keluarga baru · Checklist dokumen perlindungan
-**Misi:** Rapat keuangan pertama bersama istri, maksimal 30 menit.
-
-### Bab 6. Ayah sebagai pemimpin, teladan, dan teman bermain
-
-**Tujuan:** Ayah membangun kedekatan dengan si kecil dan menjadi teladan di rumah.
-
-- Makna *qawwam*: melindungi dan menanggung, bukan sekadar memerintah.
-- Teladan ibadah di rumah: shalat berjamaah, doa harian, membaca Al-Qur’an di dekat si kecil.
-- Cara Ayah bermain: bermain fisik yang aman, membacakan buku, mengajak ngobrol.
-- Waktu berkualitas meski jam kerja panjang: ritual 15 menit sepulang kerja.
-
-**Alat:** Kalender main bersama Ayah (0–12 bulan) · Kartu doa harian
-**Misi:** Ritual 15 menit tanpa HP bersama si kecil setiap hari kerja.
-
-### Bab 7. Tetap menjadi suami, bukan hanya ayah
-
-**Tujuan:** Hubungan suami istri tetap hangat di tengah kelelahan.
-
-- Beban pikiran (*mental load*): tugas tak terlihat yang sering ditanggung istri sendirian.
-- Komunikasi saat sama-sama lelah: aturan sederhana sebelum berdebat.
-- Keintiman setelah masa nifas dan KB yang diputuskan bersama (merujuk Bab 17 Mom & Baby Kit).
-- Menjadi penengah yang adil antara istri dan orang tua sendiri.
-- Ayah yang bekerja jauh: tetap hadir dari jauh.
-
-**Alat:** Template pembagian tugas (merujuk Mom & Baby Kit Bab 18) · Kartu “check-in mingguan suami istri”
-**Misi:** Satu kencan sederhana di rumah setelah si kecil tidur.
-
-### Penutup. Surat Abi untuk Ayah
-
-Refleksi satu tahun pertama, dan ajakan untuk terus hadir.
-
-### Lampiran
-
-- Ringkasan satu halaman untuk ditempel di kulkas: nomor darurat, tanda bahaya, jadwal jaga malam.
-- Daftar alat Ayah Siaga.
-- Sumber rujukan.
-
-## Tampilan e-course (usulan)
-
-- Mesin dan komponen sama dengan Mom & Baby Kit (alur langkah bergambar, checklist, Lembar Review, peta perjalanan).
-- Palet turunan Senja Lavender dengan **biru kabut** sebagai warna utama dan **plum** sebagai aksen, supaya tetap satu keluarga dengan buku Bunda tetapi terasa lebih maskulin.
-- Peta perjalanan Ayah: Menjelang lahir → 0–6 minggu → 1–3 bulan → 3–6 bulan → 6–12 bulan.
-
----
-
-# Bagian B — Bab contoh
+| Hamil 8–9 bulan | Pengantar, Bab 1, Bab 2, dan Bab 3 Ayah Siaga |
+| 0–6 minggu | Bab 2, Bab 3, dan Bab 4 Ayah Siaga |
+| 1–3 bulan | Bab 4, Bab 5, dan Bab 7 Ayah Siaga |
+| 3–12 bulan | Bab 6, Bab 7, dan Penutup |
+| Kapan saja | Bab 4 Ayah Siaga, bila istri atau Ayah sedang tidak baik-baik saja |
 
 ## Bab 2. 40 hari pertama: tugas yang bisa Ayah ambil alih
 
@@ -282,7 +159,7 @@ Ada saat-saat si kecil menangis di gendongan Ayah, lalu langsung tenang di peluk
 
 Ingatlah, si kecil sudah mengenal suara, detak jantung, dan bau ibunya selama sembilan bulan di dalam rahim. Ayah baru berkenalan beberapa hari. **Kedekatan Ayah dibangun dari pengulangan**: menggendong, memandikan, mengajak bicara, setiap hari. Bayi yang sering diurus ayahnya akan mengenali dan merasa aman bersama ayahnya.
 
-Ayah juga boleh mengaku lelah. Bekerja di siang hari, berjaga di malam hari, dan menahan cemas soal biaya bukan hal ringan. Ceritakan pada istri atau sahabat yang bisa dipercaya. Kalau rasa lelah, mudah marah, atau ingin menghindar dari rumah tidak kunjung reda, Bab 4 buku ini membahasnya lebih lanjut.
+Ayah juga boleh mengaku lelah. Bekerja di siang hari, berjaga di malam hari, dan menahan cemas soal biaya bukan hal ringan. Ceritakan pada istri atau sahabat yang bisa dipercaya. Kalau rasa lelah, mudah marah, atau ingin menghindar dari rumah tidak kunjung reda, Bab 4 Ayah Siaga membahasnya lebih lanjut.
 
 ### Mitos vs fakta
 
@@ -300,9 +177,9 @@ Ayah sering menjadi orang yang paling tenang dan yang menyetir ke fasilitas kese
 - **Si kecil:** tidak mau menyusu, demam (37,5°C atau lebih) atau badan sangat dingin, napas sangat cepat atau dada tertarik ke dalam, kejang, sangat lemas, kuning yang menyebar sampai telapak tangan dan kaki, atau tali pusat kemerahan dan berbau.
 - **Istri:** perdarahan banyak, demam, sakit kepala hebat atau pandangan kabur, bengkak di wajah dan kaki, atau perasaan sedih yang dalam hingga ingin menyakiti diri sendiri atau si kecil.
 
-Daftar lengkapnya ada di Bab 1 dan Bab 7 Mom & Baby Kit. Simpan nomor bidan, puskesmas, IGD terdekat, dan 119 di HP Ayah.
+Daftar lengkapnya ada di Bab 1 Mom & Baby Kit (40 hari pertama) dan Bab 7 Mom & Baby Kit (saat si kecil sakit). Simpan nomor bidan, puskesmas, IGD terdekat, dan 119 di HP Ayah.
 
-&#91;Catatan penulis: tanda bahaya disalin dari naskah Mom & Baby Kit Bab 1. Pastikan keduanya selalu diperbarui bersamaan.\]
+&#91;Catatan penulis: tanda bahaya disalin dari Bab 1 Mom & Baby Kit. Pastikan keduanya selalu diperbarui bersamaan.\]
 
 ### Pesan Abi
 

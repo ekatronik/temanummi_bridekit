@@ -38,13 +38,22 @@
       const b = bonusByPlaceholder.get(k.trim().toLowerCase());
       return b ? bonusLink(b) : m;
     }));
-  // "Bab 3" di dalam kalimat → tautan ke bab itu (tidak di dalam tautan lain)
+  // "Bab 3" di dalam kalimat → tautan ke bab itu (tidak di dalam tautan lain).
+  // Di dalam bab minibook (CFG.minibooks), "Bab 3" berarti bab minibook itu;
+  // "Bab 3 Mom & Baby Kit" selalu ke buku utama, "Bab 3 Ayah Siaga" selalu ke minibook.
+  let LINK_BOOK = null; // minibook bab yang sedang dirender, diisi renderChapter
   function babLinks(html) {
     if (!BABS) return html;
+    const books = (CFG.minibooks || []).map((b) => ({ ...b, key: esc(b.name) }));
+    const main = esc(CFG.title);
+    const alt = [main, ...books.map((b) => b.key)].map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
+    const re = new RegExp(`\\bBab (\\d{1,2})((?: (?:${alt}))?)\\b`, "g");
     return html.split(/(<a\b[^>]*>.*?<\/a>|<[^>]+>)/).map((part) => {
       if (part.startsWith("<")) return part;
-      return part.replace(/\bBab (\d{1,2})\b/g, (m, n) => {
-        const c = BABS.find((x) => x.num === +n && !x.label);
+      return part.replace(re, (m, n, suffix) => {
+        const named = suffix.trim();
+        const mb = named ? books.find((b) => b.key === named) : named === "" && !suffix ? LINK_BOOK : null;
+        const c = mb ? BABS.find((x) => x.id === `${mb.prefix}${n}`) : BABS.find((x) => x.num === +n && !x.label);
         return c ? `<a class="xref" href="#${c.id}">${m}</a>` : m;
       });
     }).join("");
@@ -301,7 +310,7 @@
       .map((ch) => {
         const pt = partOf(ch);
         let head = "";
-        if (pt && pt !== lastPart) head = `<li class="part-label" aria-hidden="true"><span>${pt.unnumbered ? "Akhir buku" : `Bagian ${pt.n}`}</span>${esc(pt.title)}</li>`;
+        if (pt && pt !== lastPart) head = `<li class="part-label" aria-hidden="true"><span>${pt.tag || (pt.unnumbered ? "Akhir buku" : `Bagian ${pt.n}`)}</span>${esc(pt.title)}</li>`;
         lastPart = pt || lastPart;
         return head + chapterItem(ch);
       })
@@ -314,8 +323,8 @@
     {
         if (ch.comingSoon) {
           return `<li class="ch soon"><div class="ch-link" aria-disabled="true">
-            <span class="ch-num">${ch.num}</span>
-            <span class="ch-text"><span class="ch-label">Bab ${ch.num}</span><span class="ch-title">Segera hadir</span></span>
+            <span class="ch-num">${ch.label ? "✦" : ch.num}</span>
+            <span class="ch-text"><span class="ch-label">${esc(chLabel(ch))}${ch.navTitle ? " · segera hadir" : ""}</span><span class="ch-title">${esc(ch.navTitle || "Segera hadir")}</span></span>
           </div></li>`;
         }
         const p = chapterProgress(ch);
@@ -550,6 +559,7 @@
   /* ---------- render: chapter ---------- */
   const mag = window.MAG.create({ inline, plain, esc, slug, renderBlock, embed: (k) => (k === "journey" ? renderJourney() : "") });
   function renderChapter(ch) {
+    LINK_BOOK = (CFG.minibooks || []).find((b) => ch.id.startsWith(b.prefix)) || null;
     const main = $("#content");
     const idx = readable.indexOf(ch);
     const prev = readable[idx - 1];
@@ -580,7 +590,7 @@
         <h1>${ch.label ? "" : `<span class="sr-only">${chLabel(ch)}: </span>`}${esc(ch.name)}</h1>
         ${ch.deck ? `<p class="hero-deck">${esc(ch.deck)}</p>` : ""}
         <div class="hero-meta">
-          <span>${ch.label ? ch.sections.filter((s) => !s.intro && !/pesan ummi|surat/i.test(s.title)).length : ch.sections.filter((s) => /^\d+\.\d+ /.test(s.title)).length} ${ch.label ? "bagian" : "subbab"}</span>
+          <span>${(() => { const n = ch.sections.filter((s) => /^\d+\.\d+ /.test(s.title)).length; return n ? `${n} subbab` : `${ch.sections.filter((s) => !s.intro && !/pesan (ummi|abi)|surat/i.test(s.title)).length} bagian`; })()}</span>
           ${mag.figureCount(ch) ? `<span>${mag.figureCount(ch)} ilustrasi &amp; diagram</span>` : ""}
           ${todoItems ? `<span>${todoItems} poin checklist</span>` : ""}
           ${ch.questions.length ? `<span>${ch.questions.length} pertanyaan review</span>` : ""}

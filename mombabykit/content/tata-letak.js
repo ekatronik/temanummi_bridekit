@@ -278,6 +278,28 @@ window.BOOK_LAYOUT = {
     },
   },
 
+  /* ---------- Minibook: Ayah Siaga ---------- */
+  "ayah-0": {
+    hero: "dad", tone: "sage",
+    art: { "Cara memakai minibook ini": "phone", "Peta baca Ayah": "footprints" },
+    flows: { "Baca sesuai waktunya": ["age", "calendar", "note", "talk"] },
+  },
+  "ayah-2": {
+    hero: "dad", tone: "sage",
+    art: { "2.1": "family", "2.2": "hug", "2.3": "moonbaby", "2.4": "doors", "2.5": "balance", "Kartu kalimat untuk Ayah": "chat" },
+    quotes: { "2.1": "Selebihnya, Ayah bisa." },
+    spots: {
+      "2.2": [{ at: "2. Menyendawakan", art: "burp", tone: "cream" }, { at: "4. Menyeka dan memandikan", art: "bath", tone: "rose" }],
+      "2.3": [{ at: "awal", art: "clock", tone: "gold" }],
+      "2.4": [{ at: "awal", art: "grandparents", tone: "cream" }],
+    },
+    flows: {
+      "Letakkan kain bersih": ["towel", "hugheart", "breathe", "sit"],
+      "Siapkan semua perlengkapan": ["list", "clean", "towel", "pants", "wash"],
+      "Cek kebutuhan dasarnya": ["list", "hugheart", "talk", "calm", "door"],
+    },
+  },
+
   "lampiran": {
     hero: "clipboard", tone: "sage",
     art: { "Lampiran A. Ringkasan alat dan checklist": "toolkit", "Lampiran B. Jadwal imunisasi": "vaccine", "Lampiran C. Tabel milestone 0–36 bulan": "footprints", "Lampiran D. Nomor penting": "phonecall", "Lampiran E. Sumber rujukan": "bookshelf" },

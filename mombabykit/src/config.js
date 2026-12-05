@@ -16,6 +16,8 @@ window.BOOK_CONFIG = {
   showEditorNotes: true,
   // Nomor versi yang tampil di footer, sidebar, dan hasil cetak. Naikkan setiap rilis.
   version: "0.1",
+  // Minibook pendamping: bab ber-id <prefix>N. "Bab N" di dalam minibook menaut ke bab minibook itu.
+  minibooks: [{ name: "Ayah Siaga", prefix: "ayah-" }],
   disclaimerLinks: [
     { chapter: "pembuka", after: "Namun, buku ini tidak menggantikan pemeriksaan" },
   ],
@@ -26,6 +28,8 @@ window.BOOK_CONFIG = {
     { title: "Tumbuh cerdas dan berkarakter", chapters: ["bab-13", "bab-14", "bab-15", "bab-16"] },
     { title: "Bunda juga perlu dirawat", chapters: ["bab-17", "bab-18"] },
     { title: "Penutup & Lampiran", chapters: ["penutup", "lampiran"], unnumbered: true },
+    { title: "Ayah Siaga", tag: "Minibook", unnumbered: true,
+      chapters: ["ayah-0", "ayah-1", "ayah-2", "ayah-3", "ayah-4", "ayah-5", "ayah-6", "ayah-7"] },
   ],
   chapters: [
     {
@@ -90,5 +94,15 @@ window.BOOK_CONFIG = {
       navTitle: "Ringkasan, jadwal & nomor penting",
       deck: "Ringkasan alat, checklist cepat per tahap, jadwal imunisasi, tabel milestone, nomor penting, dan sumber rujukan.",
     },
+    /* ---------- Minibook: Ayah Siaga (naskah di ../ayahsiaga/naskah/) ---------- */
+    { id: "ayah-0", file: "ayah-0.md", num: 30, label: "Pengantar", navTitle: "Surat Abi & peta baca Ayah",
+      deck: "Minibook untuk Ayah: ringkas, langsung ke tugas, sepuluh menit per bab." },
+    { id: "ayah-1", num: 31, label: "Bab 1", navTitle: "Menjelang hari H: Ayah siaga", comingSoon: true },
+    { id: "ayah-2", file: "ayah-2.md", label: "Bab 2", navTitle: "40 hari pertama: tugas Ayah" },
+    { id: "ayah-3", num: 33, label: "Bab 3", navTitle: "Ayah dan keberhasilan menyusui", comingSoon: true },
+    { id: "ayah-4", num: 34, label: "Bab 4", navTitle: "Saat istri, atau Ayah, tidak baik-baik saja", comingSoon: true },
+    { id: "ayah-5", num: 35, label: "Bab 5", navTitle: "Keuangan keluarga baru", comingSoon: true },
+    { id: "ayah-6", num: 36, label: "Bab 6", navTitle: "Pemimpin, teladan, teman bermain", comingSoon: true },
+    { id: "ayah-7", num: 37, label: "Bab 7", navTitle: "Tetap menjadi suami", comingSoon: true },
   ],
 };
