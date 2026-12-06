@@ -30,12 +30,7 @@ Toko dan member area tetap di **sebarin.my.id**. Isi e-course ada di domain send
 3. cPanel → **SSL/TLS Status** → centang temanummi.my.id → **Run AutoSSL**.
    Tunggu sampai `https://temanummi.my.id` terbuka dengan gembok. **Wajib https.**
 
-## Langkah 2 · Buat email pengirim
-
-cPanel → **Email Accounts** → **Create** → `noreply@temanummi.my.id`. Simpan kata sandinya untuk Langkah 4.
-Di **Connect Devices**, catat *Outgoing Server* (biasanya `mail.temanummi.my.id`, port SSL **465**).
-
-## Langkah 3 · Unggah file
+## Langkah 2 · Unggah file
 
 1. cPanel → **File Manager** → buka **Document Root** temanummi.my.id dari Langkah 1.
    (Klik ⚙ Settings → centang *Show Hidden Files* supaya file `.htaccess` terlihat.)
@@ -47,17 +42,18 @@ Di **Connect Devices**, catat *Outgoing Server* (biasanya `mail.temanummi.my.id`
 > Saat memperbarui isi e-course nanti, ekstrak zip versi baru di tempat yang sama dan pilih timpa.
 > `config.php` dan database pembeli tidak ada di dalam zip, jadi tidak akan tertimpa.
 
-## Langkah 4 · Isi konfigurasi
+## Langkah 3 · Isi konfigurasi
 
 1. Di `_data/`, salin `config.sample.php` menjadi **`config.php`** (klik kanan → Copy).
 2. Klik kanan `config.php` → **Edit**. Isi semua nilai yang diawali `ISI_`:
 
    | Isian | Ambil dari |
    |---|---|
-   | `webhook_secret` | Secret webhook yang dibuat di Langkah 6 |
+   | `webhook_secret` | Secret webhook yang dibuat di Langkah 5 |
    | `redirect_secret` | Rahasia penanda tangan token auto-login (lihat catatan di bawah) |
    | `admin_key` | Buat sendiri, minimal 16 karakter acak |
-   | `mail.pass` | Kata sandi `noreply@temanummi.my.id` |
+   | `mail.host`, `port`, `secure`, `user`, `pass` | Sama persis dengan pengaturan **SMTP di Sebarin** (layanan SMTP berbayar) |
+   | `mail.from` | Alamat pengirim yang sudah dipakai Sebarin (mis. `noreply@sebarin.my.id`) |
    | `member_url` | Alamat login / member area Sebarin |
 
 3. Simpan. **Jangan kirim isi `config.php` ke siapa pun**, termasuk lewat chat.
@@ -68,15 +64,16 @@ admin.php mencatat **"tanda tangan token tidak cocok"**, berarti rahasianya beda
 nilai `AVERION_REDIRECT_SECRET` yang benar. Rahasia ini sudah dua kali terlihat di luar server (dokumen panduan
 dan tangkapan layar). Bila Sebarin/developer Averion bisa membuatnya ulang, buat ulang lalu pakai yang baru.
 
-## Langkah 5 · Cek di halaman admin
+## Langkah 4 · Cek di halaman admin
 
 Buka `https://temanummi.my.id/admin.php` → masukkan `admin_key`. Semua baris **Pemeriksaan** harus ✅
-(kecuali `webhook_secret` bila Langkah 6 belum selesai). Kirim **email uji** ke email pribadimu.
+(kecuali `webhook_secret` bila Langkah 5 belum selesai). Kirim **email uji** ke email pribadimu. Kalau gagal, lihat Catatan (jenis `email`): biasanya host/port/enkripsi
+belum sama dengan Sebarin. Bila penyedia SMTP membatasi IP pengirim, izinkan IP hosting (sama dengan IP sebarin.my.id).
 
 Cek folder data tertutup: buka `https://temanummi.my.id/_data/config.php`. Hasilnya harus
 **403 Forbidden** atau halaman kosong, bukan isi file.
 
-## Langkah 6 · Webhook di Sebarin (sekali saja)
+## Langkah 5 · Webhook di Sebarin (sekali saja)
 
 Sebarin → **Integrasi Webhook** → **+ Tambah Webhook**:
 
@@ -91,7 +88,7 @@ Sebarin → **Integrasi Webhook** → **+ Tambah Webhook**:
 Simpan. Salin secret yang muncul di daftar webhook → tempel ke `webhook_secret` di `config.php`.
 Lalu klik **Tes Kirim**, dan lihat di admin.php → Catatan: harus ada baris `webhook`.
 
-## Langkah 7 · Pengaturan produk Bride Kit di Sebarin
+## Langkah 6 · Pengaturan produk Bride Kit di Sebarin
 
 Produk → Edit Bride Kit → **Integrasi & Otomasi**:
 
@@ -106,7 +103,7 @@ kedaluwarsa, jadi bisa disebar dan dipakai orang lain. `{token}` hanya berlaku 1
 Kit lain nanti: `MOMTOBEKIT`, `MOMBABYKIT`, `SMARTKIDSKIT`; paket bundling `TEMANUMMI_ALL`.
 Redirect Setelah Bayar untuk semuanya sama (`…/api/login.php?token={token}`); server mengarahkan ke kit yang dibeli.
 
-## Langkah 8 · Uji pembelian
+## Langkah 7 · Uji pembelian
 
 1. Beli Bride Kit dengan email lain (atau pesanan uji di Sebarin).
 2. Setelah bayar, kamu harus langsung masuk ke `temanummi.my.id/bridekit/`. Unduh satu bonus PDF, lalu coba

@@ -55,7 +55,8 @@ $checks = [
     ['admin_key ≥ 16 karakter', $keyOk],
     ['situs memakai https', tu_is_https()],
     ['folder _data bisa ditulis', is_writable(TU_DATA)],
-    ['email: ' . ($c['mail']['mode'] ?? 'smtp') . (($c['mail']['mode'] ?? 'smtp') === 'smtp' ? ' (sandi diisi)' : ''), ($c['mail']['mode'] ?? 'smtp') !== 'smtp' || $filled($c['mail']['pass'] ?? '')],
+    ['email: ' . ($c['mail']['mode'] ?? 'smtp') . (($c['mail']['mode'] ?? 'smtp') === 'smtp' ? ' (host, user, password SMTP Sebarin diisi)' : ''),
+        ($c['mail']['mode'] ?? 'smtp') !== 'smtp' || ($filled($c['mail']['host'] ?? '') && $filled($c['mail']['user'] ?? '') && $filled($c['mail']['pass'] ?? ''))],
 ];
 foreach ($c['kits'] as $slug => $k) {
     if (!is_dir(tu_kit_dir($slug))) continue;
