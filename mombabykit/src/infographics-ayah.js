@@ -549,6 +549,24 @@
         ${t(340, 30, "Jauh di mata, tetap hadir lewat tiga tali", { size: 16, serif: true, fill: INK })}`,
       "Ayah yang bekerja jauh: tiga tali penghubung");
     },
+
+    /* ---------- Penutup ---------- */
+    // garis waktu satu tahun: satu peran Ayah per titik
+    tahunPertamaAyah: () => {
+      const st = [["Hari H", "🎒", "Siaga di ruang bersalin", "Bagian 1"], ["Minggu 1–6", "🌙", "Popok, sendawa, jaga malam", "Bagian 2"], ["Bulan 1–3", "🛡️", "Tameng ASI, jaga perasaan", "Bagian 3–4"], ["Bulan 3–6", "🧊", "ASIP dan rapat keuangan", "Bagian 3, 5"], ["Bulan 6–9", "🥣", "MPASI, ciluk-ba, imunisasi", "Bagian 6"], ["Bulan 9–12", "🏠", "Rumah aman, ritual 15 menit", "Bagian 6–7"], ["1 tahun", "🎂", "Syukur dan surat untuknya", "Penutup"]];
+      const cols = [OL, BL, KY, OL, BL, KY, OLD];
+      return svg(680, 330, `
+        <path d="M40 165 H640" stroke="${OLS}" stroke-width="10" stroke-linecap="round"/>
+        ${st.map(([when, e, role, where], k) => {
+          const x = 52 + k * 96, up = k % 2 === 0, y = up ? 18 : 186, c = cols[k];
+          return `<path d="M${x} ${up ? 144 : 186} v${up ? 8 : -8}" stroke="${c}" stroke-width="2"/><circle cx="${x}" cy="165" r="${k === 6 ? 14 : 10}" fill="${c}" stroke="#fff" stroke-width="3"/>
+            ${card(x - 46, y, 92, 126, k === 6 ? KYS : k % 2 ? LIN : OLL, "none", 14)}
+            ${t(x, y + 20, when, { size: 12, w: 700, fill: c === OLD ? OLD : INK })}${t(x, y + 50, e, { size: 22, w: 400 })}
+            ${TL(x, y + 74, wrapLines(role, 13), { size: 10.5, w: 600, fill: INK, lh: 13 })}
+            ${t(x, y + 118, where, { size: 9.5, w: 700, fill: MUTE })}`;
+        }).join("")}`,
+      "Satu tahun pertama: satu peran Ayah di setiap tahap");
+    },
   };
 
   /* ---------- ikon langkah (64×64) ---------- */

@@ -151,6 +151,16 @@ window.BOOK_BONUS = {
       "chapter": "ayah-7"
     },
     {
+      "id": "lembar-kulkas-ayah",
+      "category": "Ayah Siaga",
+      "type": "pdf",
+      "book": "ayah",
+      "title": "Lembar Kulkas Ayah",
+      "desc": "Satu halaman untuk ditempel di kulkas: nomor darurat, tanda bahaya si kecil dan istri, dan jadwal jaga malam.",
+      "url": "",
+      "chapter": "ayah-penutup"
+    },
+    {
       "id": "checklist-perlengkapan-bayi",
       "category": "Checklist siap cetak",
       "type": "pdf",

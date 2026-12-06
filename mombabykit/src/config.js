@@ -121,6 +121,6 @@ window.BOOK_CONFIG = {
     { id: "ayah-5", file: "ayah-5.md", book: "ayah", num: 5, prefix: "Bagian", navTitle: "Keuangan keluarga baru", deck: "Biaya yang sering terlupa, anggaran berpos, payung perlindungan berlapis, dan rapat keuangan 30 menit." },
     { id: "ayah-6", file: "ayah-6.md", book: "ayah", num: 6, prefix: "Bagian", navTitle: "Pemimpin, teladan, teman bermain", deck: "Makna qawwam, teladan ibadah di rumah, bermain sesuai usia dengan aman, dan ritual 15 menit tanpa HP." },
     { id: "ayah-7", file: "ayah-7.md", book: "ayah", num: 7, prefix: "Bagian", navTitle: "Tetap menjadi suami", deck: "Beban yang tidak terlihat, bicara saat sama-sama lelah, keintiman setelah nifas, menjadi jembatan, dan hadir dari jauh." },
-    { id: "ayah-penutup", book: "ayah", num: 8, label: "Penutup", navTitle: "Satu tahun pertama", comingSoon: true },
+    { id: "ayah-penutup", file: "ayah-penutup.md", book: "ayah", num: 8, label: "Penutup", navTitle: "Satu tahun pertama", deck: "Menoleh ke belakang, menulis surat bagi si kecil, dan doa untuk keluarga." },
   ],
 };

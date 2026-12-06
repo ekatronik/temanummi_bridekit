@@ -394,6 +394,15 @@ window.BOOK_LAYOUT = {
     },
   },
 
+  "ayah-penutup": {
+    hero: "footprints", tone: "sage",
+    art: { "Menoleh ke belakang": "cake3", "Menulis surat bagi si kecil": "pen", "Doa untuk keluarga": "duaHands" },
+    quotes: { "Menulis surat bagi si kecil": "Tapi Ayah bisa menyimpan kenangan itu untuknya, dalam sebuah surat." },
+    spots: {
+      "Menoleh ke belakang": [{ at: "Satu tahun pertama terasa panjang", info: "tahunPertamaAyah" }],
+    },
+  },
+
   "lampiran": {
     hero: "clipboard", tone: "sage",
     art: { "Lampiran A. Ringkasan alat dan checklist": "toolkit", "Lampiran B. Jadwal imunisasi": "vaccine", "Lampiran C. Tabel milestone 0–36 bulan": "footprints", "Lampiran D. Nomor penting": "phonecall", "Lampiran E. Sumber rujukan": "bookshelf" },
