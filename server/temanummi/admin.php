@@ -39,6 +39,12 @@ if ($post) {
         if (!filter_var($em, FILTER_VALIDATE_EMAIL) || !tu_known_code($code)) $msg = 'Email atau kode program tidak sah.';
         elseif ($act === 'grant') { tu_grant($em, $code, null, null, 'admin'); tu_log('admin', true, "akses ditambah $code", $em); $msg = "Akses $code untuk $em ditambahkan."; }
         else { $db->prepare('UPDATE grants SET active = 0, updated_at = ? WHERE email = ? AND program_code = ?')->execute([time(), $em, $code]); tu_log('admin', true, "akses dicabut $code", $em); $msg = "Akses $code untuk $em dicabut."; }
+    } elseif ($act === 'rotate' && ($_POST['yakin'] ?? '') === 'GANTI') {
+        tu_key_secret(true);
+        tu_log('admin', true, 'semua kunci harian diganti');
+        $msg = 'Semua kunci sudah diganti. Halaman Kunci di Sebarin otomatis menampilkan kunci baru. Perangkat yang sudah terbuka tetap terbuka sampai masa 7 harinya habis.';
+    } elseif ($act === 'rotate') {
+        $msg = 'Ketik GANTI (huruf besar) untuk mengganti semua kunci.';
     } elseif ($act === 'mail' && filter_var($em, FILTER_VALIDATE_EMAIL)) {
         $ok = tu_send_mail($em, 'Uji email Teman Ummi', '<p>Email uji dari server Teman Ummi berhasil terkirim. 🌸</p>', 'Email uji dari server Teman Ummi berhasil terkirim.');
         $msg = $ok ? "Email uji dikirim ke $em. Cek kotak masuk & Spam." : 'Email GAGAL dikirim. Lihat catatan di bawah (jenis: email).';
@@ -49,21 +55,26 @@ if ($post) {
 $c = tu_cfg();
 $filled = fn($v) => is_string($v) && $v !== '' && !str_starts_with($v, 'ISI_');
 $checks = [
-    ['webhook_secret diisi', $filled($c['webhook_secret'] ?? '')],
-    ['redirect_secret diisi', $filled($c['redirect_secret'] ?? '')],
-    ['webhook_secret ≠ redirect_secret', ($c['webhook_secret'] ?? '') !== ($c['redirect_secret'] ?? '')],
     ['admin_key ≥ 16 karakter', $keyOk],
     ['situs memakai https', tu_is_https()],
     ['folder _data bisa ditulis', is_writable(TU_DATA)],
-    ['email: ' . ($c['mail']['mode'] ?? 'smtp') . (($c['mail']['mode'] ?? 'smtp') === 'smtp' ? ' (host, user, password diisi)' : ''),
-        ($c['mail']['mode'] ?? 'smtp') !== 'smtp' || ($filled($c['mail']['host'] ?? '') && $filled($c['mail']['user'] ?? '') && $filled($c['mail']['pass'] ?? ''))],
+    ['daftar kata kunci ada', is_file(TU_DATA . '/kata-kunci.php')],
+    ['Halaman Kunci boleh dari: ' . implode(', ', (array)$c['key_origins']), (bool)$c['key_origins']],
 ];
+if ($c['email_login']) {
+    $checks[] = ['link email: pengaturan mail diisi', ($c['mail']['mode'] ?? 'smtp') !== 'smtp' || ($filled($c['mail']['host'] ?? '') && $filled($c['mail']['user'] ?? '') && $filled($c['mail']['pass'] ?? ''))];
+}
 foreach ($c['kits'] as $slug => $k) {
     if (!is_dir(tu_kit_dir($slug))) continue;
     $man = tu_manifest($slug);
     $pdf = 0; foreach (array_keys($man['bonus'] ?? []) as $f) $pdf += is_file(tu_kit_dir($slug) . '/bonus/' . $f) ? 1 : 0;
     $checks[] = [$k['title'] . ': isi e-course terunggah', is_file(tu_kit_dir($slug) . '/app.html')];
     $checks[] = [$k['title'] . ": bonus PDF $pdf/" . count($man['bonus'] ?? []), $pdf === count($man['bonus'] ?? [])];
+}
+$keys = '';
+foreach ($c['kits'] as $slug => $k) {
+    if (!is_file(tu_kit_dir($slug) . '/app.html')) continue;
+    $keys .= '<tr><td>' . tu_h($k['title']) . '</td><td><code style="font-size:15px">' . tu_h(tu_key_for($slug, date('Y-m-d'))) . '</code></td><td><code>' . tu_h(tu_key_for($slug, date('Y-m-d', time() + 86400))) . '</code></td></tr>';
 }
 $rows = '';
 foreach ($checks as [$label, $ok]) $rows .= '<tr><td>' . ($ok ? '✅' : '❌') . '</td><td>' . tu_h($label) . '</td></tr>';
@@ -93,6 +104,13 @@ header('Content-Type: text/html; charset=utf-8');
 <h1>🛠️ Admin Teman Ummi <small style="font-size:13px"><a href="?keluar=1">keluar</a></small></h1>
 <?php if ($msg) echo '<p class="msg">' . tu_h($msg) . '</p>'; ?>
 <section><h2>Pemeriksaan</h2><table><?= $rows ?></table></section>
+<section><h2>Kunci harian · <?= tu_h(tu_tanggal(time())) ?></h2>
+<table><tr><td><b>Seri</b></td><td><b>Hari ini</b></td><td><b>Besok</b></td></tr><?= $keys ?: '<tr><td>Belum ada seri yang terunggah.</td></tr>' ?></table>
+<p style="font-size:13px;color:#7a6a6f">Berganti pukul 00.00 WIB. Kunci kemarin masih diterima sampai pukul <?= (int)$c['key_grace_hour'] ?>.00 WIB.
+Halaman Kunci di Sebarin mengambil kunci dari <code><?= tu_h(tu_abs('api/kunci.php')) ?>?kit=…</code></p>
+<form method="post" onsubmit="return confirm('Ganti SEMUA kunci sekarang? Kunci hari ini langsung tidak berlaku.')"><?= $csrf ?>
+Kunci bocor? Ketik <b>GANTI</b>: <input name="yakin" size="8"> <button name="act" value="rotate" style="background:#8a4a4a">Ganti semua kunci</button></form></section>
+<details><summary style="cursor:pointer;margin:0 0 12px;color:#a4505f;font-weight:600">Opsional: webhook Sebarin, akses per email, uji email</summary>
 <section><h2>Alamat untuk Sebarin</h2>
 <p>Webhook (Konfigurasi → Integrasi Webhook):<br><code><?= tu_h(tu_abs('api/webhook.php')) ?></code></p>
 <p>Redirect Setelah Bayar / link Member Akses tiap produk:<br><code><?= tu_h(tu_abs('api/login.php')) ?>?token={token}</code></p>
@@ -103,5 +121,6 @@ header('Content-Type: text/html; charset=utf-8');
 <form method="post" style="margin-top:10px"><?= $csrf ?><input type="email" name="email" placeholder="email pembeli" required> <?= $codes ?>
 <button name="act" value="grant">Tambah akses</button> <button name="act" value="revoke" style="background:#8a4a4a" onclick="return confirm('Cabut akses ini?')">Cabut akses</button></form></section>
 <section><h2>Uji kirim email</h2><form method="post"><?= $csrf ?><input type="email" name="email" placeholder="email tujuan" required> <button name="act" value="mail">Kirim email uji</button></form></section>
+</details>
 <section><h2>Catatan terbaru</h2><table><?= $logs ?: '<tr><td>Belum ada catatan.</td></tr>' ?></table></section>
 </main></body></html>

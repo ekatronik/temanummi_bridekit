@@ -2,11 +2,12 @@
 /*
  * Teman Ummi · gerbang member untuk e-course di temanummi.my.id (pembelian di sebarin.my.id)
  * ------------------------------------------------------------------------
- * Dua cara masuk:
- *   1. Token dari Sebarin/Averion (setelah bayar, atau dari member area) → api/login.php?token=…
- *   2. Link masuk lewat email                                             → masuk.php
- * Keduanya memberi "tiket" (cookie bertanda tangan) yang berlaku `ticket_days` hari.
- * Hak akses (email → kode program) dicatat dari webhook Averion dan dari token yang sah.
+ * Cara masuk utama: KUNCI HARIAN.
+ *   Pembeli melihat "kunci hari ini" di Halaman Kunci (materi HTML di member area Sebarin, yang mengambil
+ *   kunci dari api/kunci.php), lalu memasukkannya di halaman kit. Kunci benar → "tiket" (cookie bertanda
+ *   tangan) untuk kit itu, berlaku `ticket_days` hari di perangkat tersebut.
+ *   Kunci dibuat dari kata Indonesia yang mudah dibaca, berganti tiap hari (WIB), berbeda per kit.
+ * Cara lama (opsional, tetap ada): token Averion (api/login.php) & link email (masuk.php, bila email_login = true).
  *
  * Folder _data/ WAJIB tertutup dari luar (lihat _data/.htaccess). Jangan pernah menaruh
  * kunci rahasia di luar config.php, dan jangan menuliskan token/secret ke log.
@@ -32,6 +33,10 @@ function tu_cfg(?string $key = null)
         $c['base_path'] = $bp === '' ? '/' : '/' . $bp . '/';
         $c['ticket_days'] = max(1, (int)($c['ticket_days'] ?? 7));
         $c['all_code'] = strtoupper($c['all_code'] ?? 'TEMANUMMI_ALL');
+        // nilai bawaan untuk config.php versi lama
+        $c['key_origins'] ??= ['https://sebarin.my.id'];
+        $c['key_grace_hour'] ??= 6;
+        $c['email_login'] ??= false;
     }
     return $key === null ? $c : ($c[$key] ?? null);
 }
@@ -123,6 +128,13 @@ function tu_log(string $kind, bool $ok, string $detail, ?string $email = null): 
     } catch (Throwable $e) { /* log tidak boleh menggagalkan permintaan */ }
 }
 
+/** Sudah mencapai batas? (tidak menambah hitungan) */
+function tu_rate_full(string $key, int $max, int $windowSec): bool
+{
+    $st = tu_db()->prepare('SELECT COUNT(*) FROM rate WHERE k = ? AND t > ?');
+    $st->execute([$key, time() - $windowSec]);
+    return (int)$st->fetchColumn() >= $max;
+}
 /** Batasi percobaan: true bila masih boleh. */
 function tu_rate_ok(string $key, int $max, int $windowSec): bool
 {
@@ -176,31 +188,107 @@ function tu_has_kit(?string $email, string $slug): bool
 }
 
 /* ---------------- tiket (cookie) ---------------- */
+// Isi tiket: e = email (bila masuk lewat token/email), k = {slug kit: kedaluwarsa} (bila masuk lewat kunci harian)
 const TU_COOKIE = 'tu_tiket';
-function tu_ticket_issue(string $email): void
+function tu_ticket(): array
+{
+    static $t = null;
+    if ($t !== null) return $t;
+    $t = ['e' => null, 'k' => []];
+    $c = (string)($_COOKIE[TU_COOKIE] ?? '');
+    if (!preg_match('/^([\w-]+)\.([\w-]+)$/', $c, $m)) return $t;
+    $want = tu_b64u(hash_hmac('sha256', $m[1], tu_ticket_secret(), true));
+    if (!hash_equals($want, $m[2])) return $t;
+    $d = json_decode(tu_unb64u($m[1]), true);
+    if (!is_array($d)) return $t;
+    $now = time();
+    if (!empty($d['e']) && ($d['x'] ?? 0) >= $now) $t['e'] = (string)$d['e'];
+    foreach ((array)($d['k'] ?? []) as $slug => $exp) if ((int)$exp >= $now) $t['k'][(string)$slug] = (int)$exp;
+    return $t;
+}
+function tu_ticket_write(array $t): void
 {
     $exp = time() + 86400 * tu_cfg('ticket_days');
-    $payload = tu_b64u(json_encode(['e' => tu_email($email), 'x' => $exp]));
-    $sig = tu_b64u(hash_hmac('sha256', $payload, tu_ticket_secret(), true));
-    setcookie(TU_COOKIE, $payload . '.' . $sig, [
-        'expires' => $exp, 'path' => tu_cfg('base_path'), 'secure' => tu_is_https(),
-        'httponly' => true, 'samesite' => 'Lax',
-    ]);
-    $_COOKIE[TU_COOKIE] = $payload . '.' . $sig;
+    $max = max(array_merge([$t['e'] ? $exp : 0], array_values($t['k'])));
+    $payload = tu_b64u(json_encode(['e' => $t['e'], 'x' => $t['e'] ? $exp : 0, 'k' => (object)$t['k']]));
+    $val = $payload . '.' . tu_b64u(hash_hmac('sha256', $payload, tu_ticket_secret(), true));
+    setcookie(TU_COOKIE, $val, ['expires' => $max, 'path' => tu_cfg('base_path'), 'secure' => tu_is_https(), 'httponly' => true, 'samesite' => 'Lax']);
+    $_COOKIE[TU_COOKIE] = $val;
 }
-function tu_ticket_email(): ?string
+function tu_ticket_issue(string $email): void
 {
-    $c = (string)($_COOKIE[TU_COOKIE] ?? '');
-    if (!preg_match('/^([\w-]+)\.([\w-]+)$/', $c, $m)) return null;
-    $want = tu_b64u(hash_hmac('sha256', $m[1], tu_ticket_secret(), true));
-    if (!hash_equals($want, $m[2])) return null;
-    $d = json_decode(tu_unb64u($m[1]), true);
-    if (!is_array($d) || ($d['x'] ?? 0) < time() || empty($d['e'])) return null;
-    return (string)$d['e'];
+    $t = tu_ticket();
+    $t['e'] = tu_email($email);
+    tu_ticket_write($t);
 }
+function tu_ticket_add_kit(string $slug): void
+{
+    $t = tu_ticket();
+    $t['k'][$slug] = time() + 86400 * tu_cfg('ticket_days');
+    tu_ticket_write($t);
+}
+function tu_ticket_email(): ?string { return tu_ticket()['e']; }
 function tu_ticket_clear(): void
 {
     setcookie(TU_COOKIE, '', ['expires' => time() - 3600, 'path' => tu_cfg('base_path'), 'secure' => tu_is_https(), 'httponly' => true, 'samesite' => 'Lax']);
+}
+/** Apakah perangkat ini boleh membuka kit: lewat kunci harian, atau lewat email pembeli yang tercatat. */
+function tu_access(string $slug): bool
+{
+    $t = tu_ticket();
+    return isset($t['k'][$slug]) || tu_has_kit($t['e'], $slug);
+}
+
+/* ---------------- kunci harian ---------------- */
+/** Rahasia pembuat kunci: dibuat otomatis sekali di _data/rahasia-kunci.php. Ganti = semua kunci berubah. */
+function tu_key_secret(bool $renew = false): string
+{
+    $f = TU_DATA . '/rahasia-kunci.php';
+    if ($renew || !is_file($f)) {
+        if (@file_put_contents($f, "<?php return '" . bin2hex(random_bytes(32)) . "';\n", LOCK_EX) === false) {
+            tu_fail(500, 'Folder _data tidak bisa ditulis. Atur izin folder _data menjadi 755 (atau 775).');
+        }
+        @chmod($f, 0600);
+        if (function_exists('opcache_invalidate')) @opcache_invalidate($f, true);
+        if ($renew) return (string)(require $f);
+    }
+    static $s = null;
+    return $s ??= (string)(require $f);
+}
+function tu_words(): array
+{
+    static $w = null;
+    return $w ??= require TU_DATA . '/kata-kunci.php';
+}
+/** Kunci untuk kit pada tanggal (Y-m-d, WIB). Contoh: "melatiteduh27" (kata + kata + 2 angka) */
+function tu_key_for(string $slug, string $date): string
+{
+    [$a, $b] = tu_words();
+    $h = hash_hmac('sha256', $slug . '|' . $date, tu_key_secret(), true);
+    $n = unpack('N2', $h);
+    return $a[$n[1] % count($a)] . $b[$n[2] % count($b)] . (10 + ord($h[8]) % 90);
+}
+function tu_key_norm(string $s): string { return preg_replace('/[^a-z0-9]/', '', strtolower($s)); }
+/** Tanggal yang kuncinya masih diterima saat ini: hari ini, ditambah kemarin sampai jam `key_grace_hour` pagi. */
+function tu_key_dates(?int $now = null): array
+{
+    $now ??= time();
+    $d = [date('Y-m-d', $now)];
+    if ((int)date('G', $now) < (int)(tu_cfg('key_grace_hour') ?? 6)) $d[] = date('Y-m-d', $now - 86400);
+    return $d;
+}
+function tu_key_check(string $slug, string $input, ?int $now = null): bool
+{
+    $in = tu_key_norm($input);
+    if ($in === '') return false;
+    foreach (tu_key_dates($now) as $d) if (hash_equals(tu_key_for($slug, $d), $in)) return true;
+    return false;
+}
+function tu_tanggal(int $t): string
+{
+    $hari = ['Minggu', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu'];
+    $bln = [1 => 'Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'];
+    return $hari[(int)date('w', $t)] . ', ' . (int)date('j', $t) . ' ' . $bln[(int)date('n', $t)] . ' ' . date('Y', $t);
 }
 
 /* ---------------- JWT HS256 dari Averion ---------------- */
@@ -305,6 +393,8 @@ function tu_page(string $title, string $body, int $code = 200): void
         . '.or{display:flex;align-items:center;gap:10px;color:#a99;font-size:13px;margin:18px 0 12px}.or:before,.or:after{content:"";flex:1;height:1px;background:var(--line)}'
         . '.note{background:var(--blush);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--soft);margin:12px 0 0;text-align:left}'
         . '.small{font-size:13px;color:#a99}a{color:var(--rosed)}'
+        . 'input.key{width:100%;padding:14px;border:1.5px solid var(--line);border-radius:12px;font-size:20px;text-align:center;letter-spacing:.06em;margin:4px 0 6px;text-transform:lowercase}'
+        . '.err{color:#b23b3b;font-size:14px;margin:4px 0 8px}'
         . '</style></head><body><main class="card">' . $body . '</main></body></html>';
     exit;
 }
@@ -313,33 +403,33 @@ function tu_fail(int $code, string $msg): void
     tu_page('Ada kendala', '<div class="mark">🌿</div><h1>Ada kendala kecil</h1><p>' . tu_h($msg) . '</p>', $code);
 }
 
-/** Formulir masuk lewat email (dipakai di halaman gerbang kit & masuk.php) */
+/** Formulir masuk lewat email (hanya bila email_login = true di config.php) */
 function tu_email_form(string $kit = '', string $email = ''): string
 {
+    if (!tu_cfg('email_login')) return '';
     return '<form method="post" action="' . tu_h(tu_url('masuk.php')) . '">'
         . '<input type="hidden" name="ke" value="' . tu_h($kit) . '">'
         . '<input type="email" name="email" required placeholder="email yang dipakai saat membeli" value="' . tu_h($email) . '" autocomplete="email">'
         . '<button class="btn ghost" type="submit">Kirim link masuk ke email</button></form>';
 }
 
-/** Halaman "silakan masuk" untuk kit tertentu */
-function tu_gate(array $kit, ?string $email): void
+/** Halaman "Masukkan kunci" untuk kit tertentu */
+function tu_gate(array $kit, string $err = '', int $code = 401): void
 {
     $member = (string)tu_cfg('member_url');
-    if ($email) { // sudah punya tiket, tapi belum membeli kit ini
-        $sales = (string)($kit['sales_url'] ?? '');
-        tu_page($kit['title'], '<div class="mark">🔒</div><p class="kick">Teman Ummi</p><h1>' . tu_h($kit['title']) . '</h1>'
-            . '<p>Email <b>' . tu_h($email) . '</b> belum tercatat sebagai pembeli ' . tu_h($kit['title']) . '.</p>'
-            . ($sales ? '<a class="btn" href="' . tu_h($sales) . '">Lihat ' . tu_h($kit['title']) . '</a>' : '')
-            . '<div class="or">sudah membeli dengan email lain?</div>' . tu_email_form($kit['slug'])
-            . '<p class="small" style="margin-top:14px"><a href="' . tu_h(tu_url('masuk.php?keluar=1')) . '">Keluar dari ' . tu_h($email) . '</a></p>', 403);
-    }
-    tu_page($kit['title'], '<div class="mark">🔒</div><p class="kick">Teman Ummi</p><h1>' . tu_h($kit['title']) . '</h1>'
-        . '<p>Halaman ini khusus pembeli. Masuk dulu, ya.</p>'
-        . ($member ? '<a class="btn" href="' . tu_h($member) . '">Masuk lewat member area Sebarin</a>'
-            . '<p class="small">Setelah login di Sebarin, klik ' . tu_h($kit['title']) . ' di daftar produkmu.</p>' : '')
-        . '<div class="or">atau</div>' . tu_email_form($kit['slug'])
-        . '<p class="small">Kami kirim link masuk ke email yang kamu pakai saat membeli. Berlaku ' . (int)tu_cfg('ticket_days') . ' hari di perangkat ini.</p>', 401);
+    $days = (int)tu_cfg('ticket_days');
+    $email = tu_email_form($kit['slug']);
+    tu_page($kit['title'], '<div class="mark">🔑</div><p class="kick">Teman Ummi</p><h1>' . tu_h($kit['title']) . '</h1>'
+        . '<p>Masukkan <b>kunci hari ini</b> untuk membuka ' . tu_h($kit['title']) . '.</p>'
+        . '<form method="post" action="' . tu_h(tu_url($kit['slug'] . '/')) . '" autocomplete="off">'
+        . '<input class="key" name="kunci" required placeholder="kunci hari ini" autocapitalize="none" autocorrect="off" spellcheck="false" autofocus>'
+        . ($err ? '<p class="err">' . tu_h($err) . '</p>' : '')
+        . '<button class="btn" type="submit">Buka ' . tu_h($kit['title']) . '</button></form>'
+        . '<div class="note"><b>Di mana kuncinya?</b><br>Login ke member area Sebarin, buka produk ' . tu_h($kit['title'])
+        . ', lalu lihat <b>Halaman Kunci</b>. Kunci berganti setiap hari pukul 00.00 WIB. Setelah terbuka, perangkat ini tetap masuk selama ' . $days . ' hari.</div>'
+        . ($member ? '<a class="btn ghost" style="margin-top:14px" href="' . tu_h($member) . '">Lihat kunci di member area Sebarin</a>' : '')
+        . ($email ? '<div class="or">atau</div>' . $email : '')
+        . '<p class="small" style="margin-top:14px"><a href="' . tu_h(tu_url('')) . '">← Semua seri Teman Ummi</a></p>', $code);
 }
 
 /* ---------------- menyajikan e-course & bonus ---------------- */
@@ -363,8 +453,23 @@ function tu_inject(string $html, array $vars): string
 function tu_serve_kit(string $slug): void
 {
     $kit = tu_kit($slug);
+    if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST' && isset($_POST['kunci'])) {
+        // hanya percobaan SALAH yang dihitung: 20 per jam per alamat IP
+        if (tu_rate_full('kunci:' . tu_ip(), 20, 3600)) {
+            tu_log('kunci', false, "$slug: terlalu banyak percobaan salah dari " . tu_ip());
+            tu_gate($kit, 'Terlalu banyak percobaan yang salah. Coba lagi satu jam lagi.', 429);
+        }
+        if (!tu_key_check($slug, (string)$_POST['kunci'])) {
+            tu_rate_ok('kunci:' . tu_ip(), PHP_INT_MAX, 3600);
+            tu_log('kunci', false, "$slug: kunci salah");
+            tu_gate($kit, 'Kunci belum cocok. Pastikan itu kunci HARI INI dari Halaman Kunci ' . $kit['title'] . '.');
+        }
+        tu_ticket_add_kit($slug);
+        tu_log('kunci', true, "$slug: terbuka");
+        tu_redirect(tu_url($slug . '/'));
+    }
+    if (!tu_access($slug)) tu_gate($kit);
     $email = tu_ticket_email();
-    if (!tu_has_kit($email, $slug)) tu_gate($kit, $email);
     $f = tu_kit_dir($slug) . '/app.html';
     if (!is_file($f)) tu_fail(503, 'Isi ' . $kit['title'] . ' belum diunggah ke server.');
     $base = tu_url($slug . '/');
@@ -375,7 +480,6 @@ function tu_serve_kit(string $slug): void
         'share' => $base . 'share.php',
         'minibook' => $base . 'suami.php',
         'keluar' => tu_url('masuk.php?keluar=1'),
-        'email' => $email,
     ]]);
     exit;
 }
@@ -395,8 +499,8 @@ function tu_stream_pdf(string $slug, string $file): void
 function tu_serve_bonus(string $slug): void
 {
     $kit = tu_kit($slug);
+    if (!tu_access($slug)) tu_gate($kit);
     $email = tu_ticket_email();
-    if (!tu_has_kit($email, $slug)) tu_gate($kit, $email);
     $file = basename((string)($_GET['f'] ?? ''));
     $man = tu_manifest($slug)['bonus'] ?? [];
     if (!isset($man[$file])) tu_fail(404, 'File bonus tidak ditemukan.');
@@ -407,8 +511,8 @@ function tu_serve_bonus(string $slug): void
 /** Pembeli membuat link minibook untuk calon suami (dipanggil dari tombol Kirim) */
 function tu_share(string $slug): void
 {
+    if (!tu_access($slug)) tu_json(['error' => 'Sesi masuk sudah habis. Muat ulang halaman, lalu masukkan kunci lagi.'], 401);
     $email = tu_ticket_email();
-    if (!tu_has_kit($email, $slug)) tu_json(['error' => 'Sesi masuk sudah habis. Muat ulang halaman, lalu masuk lagi.'], 401);
     if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') tu_json(['error' => 'metode salah'], 405);
     $in = json_decode((string)file_get_contents('php://input'), true) ?: [];
     $kunci = (string)($in['kunci'] ?? '');
@@ -416,7 +520,7 @@ function tu_share(string $slug): void
     if (!preg_match('/^[\w-]{8,40}\.[\w-]{16,40}$/', $kunci) || !isset((tu_manifest($slug)['books'] ?? [])[$book])) {
         tu_json(['error' => 'data tidak lengkap'], 400);
     }
-    if (!tu_rate_ok("share:" . $email, 120, 3600)) tu_json(['error' => 'Terlalu sering. Coba lagi sebentar lagi.'], 429);
+    if (!tu_rate_ok('share:' . ($email ?: tu_ip()), 120, 3600)) tu_json(['error' => 'Terlalu sering. Coba lagi sebentar lagi.'], 429);
     $id = tu_b64u(random_bytes(12));
     tu_db()->prepare('INSERT INTO shares (id, email, kit, book, kunci, created_at) VALUES (?,?,?,?,?,?)')
         ->execute([$id, $email, $slug, $book, $kunci, time()]);
@@ -434,7 +538,8 @@ function tu_minibook(string $slug, string $book): void
     $sh = $st->fetch();
     $bad = '<div class="mark">📘</div><p class="kick">Teman Ummi</p><h1>Tautan tidak berlaku</h1>'
         . '<p>Tautan minibook ini tidak lengkap atau sudah tidak berlaku. Minta calon istrimu mengirim ulang tautannya dari halaman ' . tu_h($kit['title']) . ', ya.</p>';
-    if (!$sh || $sh['revoked'] || !tu_has_kit($sh['email'], $slug)) tu_page('Minibook', $bad, 404);
+    // Tautan berlaku setahun sejak dibuat (bisa dicabut dari database: shares.revoked = 1)
+    if (!$sh || $sh['revoked'] || $sh['created_at'] < time() - 366 * 86400) tu_page('Minibook', $bad, 404);
 
     if (isset($_GET['f'])) { // unduh bonus milik minibook
         $file = basename((string)$_GET['f']);

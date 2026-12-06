@@ -17,12 +17,23 @@ SRV = ROOT / "server" / "temanummi"
 OUT = ROOT / "dist" / "server" / "temanummi"
 ZIP = ROOT / "dist" / "temanummi-server.zip"
 KIT = "bridekit"
-SKIP = {"config.php", "rahasia-tiket.php", "temanummi.sqlite", "surat-uji.log"}
+SKIP = {"config.php", "rahasia-tiket.php", "rahasia-kunci.php", "temanummi.sqlite", "surat-uji.log"}
+SITE = "https://temanummi.my.id"
+KITS = {"bridekit": "Bride Kit", "momtobekit": "Mom To Be Kit", "mombabykit": "Mom & Baby Kit", "smartkidskit": "Smart Kids Kit"}
 
 
 def bonus_items() -> list:
     js = "global.window={};require(process.argv[1]);process.stdout.write(JSON.stringify(window.BOOK_BONUS.items))"
     return json.loads(subprocess.check_output(["node", "-e", js, str(ROOT / "content" / "bonus.js")]))
+
+
+def halaman_kunci(server: str = SITE, out: Path = ROOT / "dist" / "halaman-kunci") -> None:
+    """Materi HTML untuk member area Sebarin: satu per seri + satu untuk paket bundling."""
+    tpl = (ROOT / "server" / "sebarin" / "halaman-kunci.html").read_text(encoding="utf-8")
+    out.mkdir(parents=True, exist_ok=True)
+    for kit, judul in list(KITS.items()) + [("all", "Semua Seri")]:
+        html = tpl.replace("{{SERVER}}", server).replace("{{KIT}}", kit).replace("{{JUDUL}}", judul)
+        (out / f"halaman-kunci-{kit}.html").write_text(html, encoding="utf-8")
 
 
 def main() -> None:
@@ -61,6 +72,8 @@ def main() -> None:
     with zipfile.ZipFile(ZIP, "w", zipfile.ZIP_DEFLATED) as z:
         for p in sorted(OUT.rglob("*")):
             z.write(p, p.relative_to(OUT))
+    halaman_kunci()
+    print("OK → dist/halaman-kunci/ (tempel ke materi HTML produk di Sebarin)")
     print(f"OK → {ZIP} ({ZIP.stat().st_size // 1024} KB): {len(bonus)} PDF, minibook: {', '.join(books) or '-'}")
 
 

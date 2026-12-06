@@ -9,3 +9,4 @@ dist/*.zip
 server/temanummi/_data/config.php
 server/temanummi/_data/rahasia-tiket.php
 server/temanummi/_data/*.sqlite
+server/temanummi/_data/rahasia-kunci.php

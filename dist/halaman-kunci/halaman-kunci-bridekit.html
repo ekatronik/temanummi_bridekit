@@ -1,0 +1,86 @@
+<!--
+  HALAMAN KUNCI Bride Kit · Teman Ummi
+  Tempel SELURUH isi file ini ke materi HTML produk di member area Sebarin.
+  Kunci hari ini diambil dari server temanummi.my.id, tidak ada daftar kunci di halaman ini.
+-->
+<div id="tu-kunci" data-server="https://temanummi.my.id" data-kit="bridekit">
+<style>
+#tu-kunci{--rose:#c46f7e;--rosed:#a4505f;--ink:#3b2f33;--soft:#6f5f64;--line:#efe3df;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);max-width:620px;margin:0 auto}
+#tu-kunci *{box-sizing:border-box}
+#tu-kunci .tk-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px 22px;box-shadow:0 10px 30px rgba(80,40,50,.07);text-align:center}
+#tu-kunci .tk-kick{margin:0;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--rosed)}
+#tu-kunci h2{font:600 26px/1.2 Georgia,serif;margin:6px 0 4px;color:var(--ink)}
+#tu-kunci .tk-date{color:var(--soft);margin:0 0 16px;font-size:15px}
+#tu-kunci .tk-kit{border:1.5px dashed var(--rose);border-radius:16px;padding:16px 14px;margin:0 0 12px;background:#fdf6f5}
+#tu-kunci .tk-kit h3{margin:0 0 6px;font-size:15px;color:var(--rosed)}
+#tu-kunci .tk-key{font:700 clamp(26px,7vw,34px)/1.2 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.04em;color:var(--ink);word-break:break-all;margin:2px 0 12px;user-select:all}
+#tu-kunci .tk-row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+#tu-kunci .tk-btn{display:inline-block;border:0;border-radius:12px;padding:11px 16px;font-weight:700;font-size:15px;cursor:pointer;text-decoration:none;background:var(--rose);color:#fff}
+#tu-kunci .tk-btn.tk-ghost{background:#fff;color:var(--rosed);border:1.5px solid var(--rose)}
+#tu-kunci .tk-soon{color:var(--soft);font-style:italic;margin:4px 0}
+#tu-kunci .tk-msg{color:var(--soft);padding:18px 6px}
+#tu-kunci .tk-err{color:#a33;background:#fdeeee;border-radius:12px;padding:14px}
+#tu-kunci .tk-guide{text-align:left;background:#fbf6f2;border-radius:14px;padding:16px 18px;margin-top:16px;font-size:15px;color:var(--soft)}
+#tu-kunci .tk-guide b{color:var(--ink)}
+#tu-kunci .tk-guide ol{margin:6px 0 10px;padding-left:20px}
+#tu-kunci .tk-guide p{margin:6px 0 0}
+</style>
+<div class="tk-card">
+  <p class="tk-kick">Teman Ummi</p>
+  <h2>Halaman Kunci Bride Kit</h2>
+  <p class="tk-date" id="tk-date">Memuat kunci hari ini…</p>
+  <div id="tk-body"><p class="tk-msg">⏳ Sebentar, ya…</p></div>
+  <div class="tk-guide">
+    <b>Cara memakai kunci</b>
+    <ol>
+      <li>Klik <b>Salin kunci</b>.</li>
+      <li>Klik <b>Buka</b>, lalu tempel kuncinya di kolom <b>"kunci hari ini"</b>.</li>
+      <li>Selesai. Perangkatmu tetap terbuka selama <b id="tk-days">7</b> hari. Setelah itu, kembali ke halaman ini untuk mengambil kunci baru.</li>
+    </ol>
+    <p>🔄 Kunci berganti setiap hari pukul 00.00 WIB.</p>
+    <p>🤍 Kunci ini khusus untukmu sebagai pembeli. Mohon tidak dibagikan, ya.</p>
+  </div>
+</div>
+<script>
+(function () {
+  var root = document.getElementById("tu-kunci");
+  var server = root.getAttribute("data-server"), kit = root.getAttribute("data-kit");
+  var body = document.getElementById("tk-body");
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function fail(msg) {
+    document.getElementById("tk-date").textContent = "";
+    body.innerHTML = '<p class="tk-err">' + esc(msg) + '</p><p><button type="button" class="tk-btn tk-ghost" id="tk-retry">Muat ulang</button></p>';
+    document.getElementById("tk-retry").onclick = load;
+  }
+  function copy(text, btn) {
+    function done() { var t = btn.textContent; btn.textContent = "✓ Tersalin"; setTimeout(function () { btn.textContent = t; }, 1800); }
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, function () { window.prompt("Salin kunci ini:", text); });
+    else window.prompt("Salin kunci ini:", text);
+  }
+  function load() {
+    body.innerHTML = '<p class="tk-msg">⏳ Sebentar, ya…</p>';
+    fetch(server + "/api/kunci.php?kit=" + encodeURIComponent(kit), { credentials: "omit", cache: "no-store" })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || "HTTP " + r.status); return j; }); })
+      .then(function (d) {
+        document.getElementById("tk-date").textContent = "Kunci untuk " + d.tanggal;
+        document.getElementById("tk-days").textContent = d.hari_berlaku;
+        body.innerHTML = d.kits.map(function (k, i) {
+          return '<div class="tk-kit">' + (d.kits.length > 1 ? "<h3>" + esc(k.title) + "</h3>" : "") +
+            (k.siap
+              ? '<div class="tk-key">' + esc(k.kunci) + '</div><div class="tk-row">' +
+                '<button type="button" class="tk-btn tk-ghost" data-i="' + i + '">Salin kunci</button>' +
+                '<a class="tk-btn" href="' + esc(k.url) + '" target="_blank" rel="noopener">Buka ' + esc(k.title) + " →</a></div>"
+              : '<p class="tk-soon">Segera hadir</p>') + "</div>";
+        }).join("");
+        Array.prototype.forEach.call(body.querySelectorAll("button[data-i]"), function (b) {
+          b.onclick = function () { copy(d.kits[+b.getAttribute("data-i")].kunci, b); };
+        });
+      })
+      .catch(function (e) {
+        fail("Kunci belum bisa dimuat (" + (e && e.message ? e.message : "koneksi") + "). Periksa internet lalu muat ulang. Bila tetap gagal, hubungi admin.");
+      });
+  }
+  load();
+})();
+</script>
+</div>

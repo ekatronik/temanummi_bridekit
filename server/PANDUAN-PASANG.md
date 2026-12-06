@@ -1,150 +1,85 @@
-# Panduan pasang Teman Ummi di temanummi.my.id
+# Panduan Teman Ummi · model KUNCI HARIAN
 
-Toko dan member area tetap di **sebarin.my.id**. Isi e-course ada di domain sendiri, **temanummi.my.id**:
+Toko dan member area tetap di **sebarin.my.id**. E-book ada di **temanummi.my.id**.
 
 | Alamat | Isi |
 |---|---|
-| `temanummi.my.id/bridekit/` | Bride Kit (khusus pembeli) |
-| `temanummi.my.id/momtobekit/` · `/mombabykit/` · `/smartkidskit/` | kit berikutnya (menyusul) |
-| `temanummi.my.id/all/` | semua kit milik pembeli (paket bundling) |
-| `temanummi.my.id/masuk.php` | masuk lewat email |
-| `temanummi.my.id/admin.php` | admin: cek pemasangan, catatan, tambah/cabut akses |
-| `temanummi.my.id/api/webhook.php` | penerima webhook dari Sebarin |
-| `temanummi.my.id/api/login.php?token=…` | auto-login dari Sebarin |
+| `temanummi.my.id` | Halaman depan: 4 seri, tombol **AKSES** dan **CARI TAU** |
+| `temanummi.my.id/bridekit/` | Bride Kit, terbuka dengan **kunci hari ini** |
+| `temanummi.my.id/admin.php` | Admin: kunci hari ini & besok, ganti semua kunci, catatan |
+| `temanummi.my.id/api/kunci.php` | Sumber "kunci hari ini" untuk Halaman Kunci di Sebarin |
 
 ## Cara kerjanya
 
-1. Pembeli membayar di Sebarin. Sebarin mengirim **webhook** ke temanummi.my.id: "email X membeli BRIDEKIT".
-2. Setelah bayar, Sebarin mengarahkan pembeli ke `temanummi.my.id/api/login.php?token=…`. Token itu
-   diperiksa, lalu pembeli mendapat **tiket masuk 7 hari** di perangkatnya dan langsung masuk ke Bride Kit.
-3. Bila tiket habis atau ganti HP, halaman Bride Kit menawarkan dua cara:
-   - **Masuk lewat member area Sebarin**: login di Sebarin, klik Bride Kit, lalu masuk otomatis.
-   - **Kirim link masuk ke email**: link berlaku 30 menit dan sekali pakai.
-4. Bonus PDF dan tautan minibook untuk calon suami hanya bisa dibuat atau diunduh pembeli.
+1. Pembeli membeli Bride Kit di Sebarin. Di member area ada materi **Halaman Kunci Bride Kit**.
+2. Halaman Kunci mengambil **kunci hari ini** dari temanummi.my.id dan menampilkannya, lengkap dengan
+   tombol **Salin kunci** dan **Buka Bride Kit**. Tidak ada daftar kunci di halaman itu.
+3. Pembeli membuka temanummi.my.id → **AKSES** → menempel kunci. Server memeriksa kuncinya;
+   bila benar, perangkat itu terbuka **7 hari**. Setelah itu pembeli mengambil kunci baru di Sebarin.
+4. Kunci berganti setiap hari pukul **00.00 WIB**, berbeda untuk tiap seri, dan berbentuk kata yang mudah
+   dibaca, misalnya `melatiteduh27`. Kunci kemarin masih diterima sampai pukul 06.00 WIB.
+5. Bila kunci tersebar, ganti semua kunci dari admin.php. Halaman Kunci di Sebarin otomatis ikut berganti.
 
-## Langkah 1 · Tambahkan domain di cPanel
+## Memperbarui server yang sudah terpasang
 
-1. Pastikan **nameserver** temanummi.my.id (di tempat membeli domain) sama dengan nameserver hosting sebarin.my.id.
-2. cPanel → **Domains** → **Create A New Domain** → `temanummi.my.id`.
-   Catat **Document Root**-nya (mis. `/home/akun/temanummi.my.id` atau `public_html/temanummi.my.id`).
-3. cPanel → **SSL/TLS Status** → centang temanummi.my.id → **Run AutoSSL**.
-   Tunggu sampai `https://temanummi.my.id` terbuka dengan gembok. **Wajib https.**
+1. cPanel → **File Manager** → Document Root temanummi.my.id.
+2. Upload `temanummi-server.zip` → klik kanan → **Extract** → timpa semua.
+   `config.php` dan database tidak ada di zip, jadi aman.
+3. (Opsional) Edit `_data/config.php`: isi `sales_url` tiap seri untuk tombol **CARI TAU**, misalnya
+   `'sales_url' => 'https://sebarin.my.id/…halaman-jual-bride-kit…'`.
+4. Buka `https://temanummi.my.id/admin.php` → bagian **Kunci harian** harus menampilkan kunci hari ini dan besok.
 
-## Langkah 2 · Email pengirim milik temanummi.my.id
+## Memasang Halaman Kunci di Sebarin
 
-1. cPanel → **Email Accounts** → **Create** → `noreply@temanummi.my.id`. Simpan kata sandinya untuk Langkah 4.
-2. cPanel → **Email Deliverability** → temanummi.my.id → **Repair** sampai SPF dan DKIM hijau.
-3. cPanel → **Zone Editor** → temanummi.my.id → tambah TXT `_dmarc` berisi `v=DMARC1; p=none;`.
+1. Sebarin → Produk **Bride Kit** → materi / konten member → tambah materi **HTML**.
+   Judul materi, misalnya: **Halaman Kunci Bride Kit**.
+2. Buka file `halaman-kunci-bridekit.html`, salin **seluruh** isinya, tempel ke materi HTML itu, lalu simpan.
+   (Paket bundling: pakai `halaman-kunci-all.html`, yang menampilkan kunci semua seri.)
+3. Buka materi itu sebagai pembeli. Harus tampil tanggal hari ini dan sebuah kunci.
+4. Klik **Salin kunci** → **Buka Bride Kit** → tempel → Bride Kit terbuka.
 
-> **Jangan** memakai SMTP/sender Sebarin (Mailketing) untuk Teman Ummi. Email dengan nama sebarin.my.id
-> yang dikirim dari server lain gagal SPF/DKIM, dan Mailketing menghapus sender sebarin.my.id karenanya.
-> Dengan email sendiri, nama baik Sebarin tidak ikut terbawa. (Hasil uji mail-tester: 10/10.)
+**Bila tertulis "Kunci belum bisa dimuat (…)":**
+buka admin.php → Catatan, cari baris `kunci-api ✗ ditolak: asal …`. Alamat yang tertulis di situ adalah
+alamat halaman member Sebarin. Tambahkan alamat itu ke `key_origins` di `_data/config.php`, contoh:
 
-## Langkah 3 · Unggah file
+```php
+'key_origins' => ['https://sebarin.my.id', 'https://member.sebarin.my.id'],
+```
 
-1. cPanel → **File Manager** → buka **Document Root** temanummi.my.id dari Langkah 1.
-   (Klik ⚙ Settings → centang *Show Hidden Files* supaya file `.htaccess` terlihat.)
-2. **Upload** `temanummi-server.zip`, klik kanan → **Extract** di folder itu juga.
-   Hasilnya langsung `bridekit/`, `api/`, `_data/`, `all/`, `index.php`, `masuk.php`, `admin.php`, `.htaccess`
-   (tidak ada subfolder tambahan).
-3. Folder `_data` berizin **755** (klik kanan → Change Permissions).
+Bila yang tertulis `asal null`, Sebarin menampilkan materi HTML di dalam bingkai tertutup (iframe sandbox).
+Kabari pengembang; menambahkan `'null'` bisa membuatnya berjalan, tetapi lebih longgar.
 
-> Saat memperbarui isi e-course nanti, ekstrak zip versi baru di tempat yang sama dan pilih timpa.
-> `config.php` dan database pembeli tidak ada di dalam zip, jadi tidak akan tertimpa.
+## Pengaturan produk di Sebarin
 
-## Langkah 4 · Isi konfigurasi
-
-1. Di `_data/`, salin `config.sample.php` menjadi **`config.php`** (klik kanan → Copy).
-2. Klik kanan `config.php` → **Edit**. Isi semua nilai yang diawali `ISI_`:
-
-   | Isian | Ambil dari |
-   |---|---|
-   | `webhook_secret` | Secret webhook yang dibuat di Langkah 6 |
-   | `redirect_secret` | Rahasia penanda tangan token auto-login (lihat catatan di bawah) |
-   | `admin_key` | Buat sendiri, minimal 16 karakter acak |
-   | `mail.pass` | Kata sandi `noreply@temanummi.my.id` (Langkah 2) |
-   | `member_url` | Alamat login / member area Sebarin |
-
-3. Simpan. **Jangan kirim isi `config.php` ke siapa pun**, termasuk lewat chat.
-
-**Catatan `redirect_secret`:** di form produk Sebarin tertulis *"Signing secret {sig} = …"*. Kemungkinan besar
-itu rahasia yang sama dengan `AVERION_REDIRECT_SECRET` yang menandatangani `{token}`. Kalau di Langkah 8
-admin.php mencatat **"tanda tangan token tidak cocok"**, berarti rahasianya beda: tanyakan ke developer Averion
-nilai `AVERION_REDIRECT_SECRET` yang benar. Rahasia ini sudah dua kali terlihat di luar server (dokumen panduan
-dan tangkapan layar). Bila Sebarin/developer Averion bisa membuatnya ulang, buat ulang lalu pakai yang baru.
-
-## Langkah 5 · Cek di halaman admin
-
-Buka `https://temanummi.my.id/admin.php` → masukkan `admin_key`. Semua baris **Pemeriksaan** harus ✅
-(kecuali `webhook_secret` bila Langkah 6 belum selesai). Kirim **email uji** ke email pribadimu. Kalau gagal, lihat Catatan (jenis `email`): periksa kata sandi akun noreply.
-Bila tertulis gagal terhubung, ganti `mode` menjadi `'mail'`. cPanel → Track Delivery menunjukkan nasib tiap email.
-Uji nilai kiriman sekali di mail-tester.com (target 8/10 ke atas).
-
-Cek folder data tertutup: buka `https://temanummi.my.id/_data/config.php`. Hasilnya harus
-**403 Forbidden** atau halaman kosong, bukan isi file.
-
-## Langkah 6 · Webhook di Sebarin (sekali saja)
-
-Sebarin → **Integrasi Webhook** → **+ Tambah Webhook**:
-
-| Kolom | Isi |
-|---|---|
-| Nama | `Teman Ummi Grant Akses` |
-| URL Tujuan | `https://temanummi.my.id/api/webhook.php` |
-| Event | order.paid (pembelian lunas) |
-| Status | Aktif |
-| Secret | **kosongkan** (dibuat otomatis) |
-
-Simpan. Salin secret yang muncul di daftar webhook → tempel ke `webhook_secret` di `config.php`.
-Lalu klik **Tes Kirim**, dan lihat di admin.php → Catatan: harus ada baris `webhook`.
-
-## Langkah 7 · Pengaturan produk Bride Kit di Sebarin
-
-Produk → Edit Bride Kit → **Integrasi & Otomasi**:
-
-| Kolom | Isi |
-|---|---|
-| Kode Program Eksternal | `BRIDEKIT` |
-| Redirect Setelah Bayar | `https://temanummi.my.id/api/login.php?token={token}` |
-
-Tulis `{token}` persis seperti itu. **Jangan pakai `{sig}` atau `{email}`**: link dengan `{sig}` tidak pernah
-kedaluwarsa, jadi bisa disebar dan dipakai orang lain. `{token}` hanya berlaku 15 menit dan sekali pakai.
-
-Kit lain nanti: `MOMTOBEKIT`, `MOMBABYKIT`, `SMARTKIDSKIT`; paket bundling `TEMANUMMI_ALL`.
-Redirect Setelah Bayar untuk semuanya sama (`…/api/login.php?token={token}`); server mengarahkan ke kit yang dibeli.
-
-## Langkah 8 · Uji pembelian
-
-1. Beli Bride Kit dengan email lain (atau pesanan uji di Sebarin).
-2. Setelah bayar, kamu harus langsung masuk ke `temanummi.my.id/bridekit/`. Unduh satu bonus PDF, lalu coba
-   "Kirim ke calon suami" dan buka tautannya di HP lain.
-3. Buka `temanummi.my.id/bridekit/` di jendela penyamaran (incognito) → harus muncul "Halaman ini khusus pembeli".
-   Coba **Kirim link masuk ke email** → buka email → **Masuk sekarang**.
-4. Di member area Sebarin, klik Bride Kit sekali lagi. Kalau alamatnya menuju `temanummi.my.id/api/login.php?token=`,
-   pola "masuk lewat member area" berjalan. Kalau tidak, pembeli tetap bisa memakai link email.
+- **Redirect Setelah Bayar**: kosongkan, atau arahkan ke halaman member area produk, supaya pembeli langsung
+  melihat Halaman Kunci.
+- **Webhook** dan **Kode Program Eksternal** tidak dibutuhkan model ini. Boleh dibiarkan atau dihapus.
 
 ## Sehari-hari
 
-- **Refund / cabut akses**: admin.php → Cari / tambah / cabut akses → email + kode → **Cabut akses**.
-- **Pembeli tidak bisa masuk**: cari emailnya di admin.php. Kalau belum ada, webhook belum masuk;
-  tambahkan dengan **Tambah akses**, lalu minta pembeli memakai link email.
-- **Bonus DRAF** (Doa-Doa Pilihan, Naskah Bicara): setelah ditinjau, hapus baris `draft:` di
-  `bonus/build.js`, buat ulang PDF, buka komentar `// file:` di `content/bonus.js`, lalu buat paket baru.
+- **Kunci tersebar?** admin.php → ketik `GANTI` → **Ganti semua kunci**. Kunci hari ini langsung tidak berlaku;
+  perangkat yang sudah terbuka tetap terbuka sampai 7 harinya habis.
+- **Pembeli bilang kuncinya ditolak:** pastikan ia memakai kunci **hari ini** (bukan hasil salinan kemarin),
+  dan untuk seri yang benar. Kunci bisa diketik huruf besar/kecil, spasi diabaikan.
+- **20 kali kunci salah** dari satu jaringan dalam satu jam → diblokir satu jam (mencegah tebak-tebakan).
+- **Seri baru** (Mom To Be Kit, dst.): setelah isinya diunggah, tombol AKSES di halaman depan aktif sendiri,
+  dan materi HTML-nya memakai `halaman-kunci-momtobekit.html`, dst.
 
-## Memperbarui isi (untuk pengembang)
+## Untuk pengembang
 
 ```bash
 node bonus/build.js          # bila ada PDF bonus yang berubah
-python3 server/paket.py      # → dist/temanummi-server.zip (diekstrak di root domain)
+python3 server/paket.py      # → dist/temanummi-server.zip + dist/halaman-kunci/*.html
 ```
 
-Uji lokal sebelum diunggah (pakai rahasia uji, bukan rahasia asli):
+Uji lokal (rahasia uji, bukan yang asli): ekstrak zip ke folder uji, buat `_data/config.php` dari sampel dengan
+`site_url` `http://127.0.0.1:8090` dan `key_origins` `['http://127.0.0.1:8091']`, buat Halaman Kunci untuk server uji
+(`paket.halaman_kunci('http://127.0.0.1:8090', <folder>)`), salin menjadi `kunci-bridekit.html` & `kunci-all.html`, lalu:
 
 ```bash
-# ekstrak zip ke folder uji, buat _data/config.php dari sampel dengan site_url http://127.0.0.1:8099 dan mail.mode 'log'
-php -S 127.0.0.1:8099 -t <folder-uji>
-node server/uji-server.js http://127.0.0.1:8099/ <webhook-uji> <redirect-uji> <folder-uji>/_data
+php -S 127.0.0.1:8090 -t <folder-uji> &  php -S 127.0.0.1:8091 -t <folder-halaman-kunci> &
+node server/uji-server.js http://127.0.0.1:8090/ http://127.0.0.1:8091/kunci-bridekit.html <folder-uji>/_data <admin_key-uji>
 ```
 
-Kit baru (mis. Mom To Be Kit): buat folder `server/temanummi/momtobekit/` berisi salinan 4 file PHP Bride Kit
-dengan nama kit diganti, lalu sesuaikan `server/paket.py` supaya isi kit itu ikut ke `_data/momtobekit/`.
+Cara masuk lama (webhook + token Averion + link email) masih ada di kode tetapi tidak dipakai.
+Untuk mengaktifkan link email lagi: `'email_login' => true` di config.php.
