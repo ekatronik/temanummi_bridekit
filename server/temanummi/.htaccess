@@ -1,0 +1,6 @@
+# Teman Ummi · jangan tampilkan isi folder, buka index.php
+Options -Indexes
+DirectoryIndex index.php index.html
+<FilesMatch "^\.">
+  Require all denied
+</FilesMatch>
