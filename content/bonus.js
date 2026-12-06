@@ -93,13 +93,13 @@ window.BOOK_BONUS = {
     },
     {
       id: "daftar-tamu",
-      category: "Template Canva",
-      type: "canva",
-      title: "Template Daftar Tamu",
-      desc: "Daftar tamu induk lengkap dengan kolom pihak pengundang, bentuk undangan, dan konfirmasi kehadiran.",
+      category: "Lembar Siap Cetak",
+      type: "pdf",
+      title: "Daftar Tamu",
+      desc: "Daftar tamu induk siap cetak: kuota tiap pihak, tiga lingkaran tamu, kolom pihak pengundang, bentuk undangan, konfirmasi kehadiran, dan rekap untuk katering.",
       url: "",
       chapter: "bab-9",
-      placeholder: "tautan template daftar tamu",
+      placeholder: "tautan daftar tamu siap cetak",
     },
     {
       id: "terima-kasih",
