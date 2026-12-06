@@ -224,6 +224,7 @@ window.BOOK_BONUS = {
       desc: "Doa istikharah, doa untuk pengantin, dan doa-doa lain yang disebut di dalam buku.",
       url: "",
       chapter: "bab-2",
+      alsoFor: ["suami"], // doa malam pertama juga untuk pembaca minibook
     },
 
     /* ---------- Bonus Lainnya ---------- */

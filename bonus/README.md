@@ -25,9 +25,13 @@ Kalau naskah berubah (mis. aturan KUA, urutan akad), sunting teksnya di `build.j
 | hitung-kesiapan | UntukCalonSuami-Lembar-Hitung-Kesiapan.pdf | 3 | Bagian 1.2, 4, 6.2; Bab 6.3, 6.6 |
 | tracker-imam | UntukCalonSuami-Tracker-30-Hari-Latihan-Imam.pdf | 1 | Bagian 1.3 |
 | kartu-qabul | UntukCalonSuami-Kartu-Latihan-Qabul.pdf | 2 | Bagian 5.2 |
+| doa-istikharah | BrideKit-Doa-Doa-Pilihan.pdf | 3 | Bab 2.5, 9.3, 10.5, 11 · minibook 1.4, 5.3, 6, Penutup — **DRAF** |
+| naskah-bicara | UntukCalonSuami-Naskah-Bicara.pdf | 3 | Bagian 4 (+ Bab 2.4, 6.4) — **DRAF**, teks disusun baru |
 
-Belum dibuat (perlu tinjauan ahli atau bahan dari luar): Doa-Doa Pilihan (teks Arab, tinjauan ustadz),
-Naskah Bicara (adat), template Canva undangan & kartu terima kasih, template video, ide pose foto,
+**DRAF:** Doa-Doa Pilihan dan Naskah Bicara memakai bingkai "DRAF, BELUM DITINJAU". Setelah ditinjau
+ustadz/tokoh adat, hapus baris `draft:` pada bonus itu di `build.js`, lalu buat ulang.
+
+Belum dibuat (bahan dari luar): template Canva undangan & kartu terima kasih, template video, ide pose foto,
 kupon Mom To Be Kit.
 
 Sebelum rilis: Checklist Dokumen KUA dicek ulang ke petugas KUA; urutan akad di Rundown dan bagian

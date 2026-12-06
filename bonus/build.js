@@ -122,6 +122,7 @@ table.form tfoot td{font-weight:700;background:var(--blush)}
 .box{border:.8pt solid var(--line);border-radius:3mm;padding:3mm;break-inside:avoid}
 .box h3{margin-top:0}
 .pb{break-before:page}
+.draft{border:1.2pt dashed #b5533c;color:#b5533c;background:#fff5f2;border-radius:2mm;padding:2mm 3mm;margin:0 0 4mm;font:700 8.4pt/1.35 "Plus Jakarta Sans"}
 .end{margin-top:6mm;text-align:center;font:italic 500 9.4pt Fraunces,Georgia,serif;color:var(--soft)}
 .small{font-size:8pt;color:var(--muted)}
 .q{break-inside:avoid;margin:0 0 3.2mm}
@@ -513,12 +514,111 @@ ${note("<p><b>Kalau terbata-bata</b>, penghulu akan meminta kalian mengulang ija
 .qn{position:absolute;left:5mm;right:5mm;bottom:3mm;margin:0;font-size:6.8pt;color:var(--muted)}`,
 };
 
-const ALL = [checklist12, anggaran, seserahan, vendor, rundown, pertanyaanAkad, riwayat, pohon, kua, tamu, hitung, tracker, qabul];
+/* ======================================================================
+ * 14. DOA-DOA PILIHAN (TEKS ARAB LENGKAP) — Bab 2.5, 9.3, 10.5, 11 · minibook 1.4, 5.3, 6, Penutup
+ * Arti doa diambil persis dari naskah. Teks Arab = DRAF, wajib ditinjau ustadz sebelum terbit
+ * (lihat catatan penulis di Bab 10 dan Bab 11). Setelah ditinjau: hapus `draft` di bawah.
+ * ==================================================================== */
+function doa(o) {
+  return `<div class="doa">
+    <div class="dh"><h3>${md(o.title)}</h3><span class="hafal">${CB} sudah hafal</span></div>
+    ${o.when ? `<p class="when">${md(o.when)}</p>` : ""}
+    <p class="ar" lang="ar" dir="rtl">${esc(o.ar)}</p>
+    <p class="lat">${md(o.lat)}</p>
+    <p class="arti">"${md(o.arti)}"</p>
+    <p class="src">${md(o.src)}</p>
+    ${o.note ? `<p class="dn">${md(o.note)}</p>` : ""}
+  </div>`;
+}
+const doaDoa = {
+  id: "doa-istikharah",
+  file: "BrideKit-Doa-Doa-Pilihan",
+  draft: "DRAF · teks Arab, transliterasi, dan terjemahan doa istikharah serta QS Ar-Rum: 21 menunggu tinjauan ustadz. Jangan dibagikan sebelum ditinjau.",
+  html: () => `
+${head({ title: "Doa-Doa Pilihan", art: "lantern", tone: "gold", lead: "Doa-doa yang disebut di dalam buku, lengkap dengan teks Arab. Baca setelah shalat, di sepertiga malam, atau di sela-sela antrean fitting baju. Tidak perlu menunggu momen khusus.", ref: "Bab 2.5, 10.5, dan 11 · minibook Untuk Calon Suami" })}
+${sec("Masa persiapan", [
+  doa({ title: "Saat memikirkan masa depan bersamanya", when: "Manis sekali kalau dibaca berdua, dan terus dibaca sampai kalian beruban nanti.", ar: "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا", lat: "*Rabbanā hab lanā min azwājinā wa dzurriyyātinā qurrata a'yun, waj'alnā lil-muttaqīna imāmā.*", arti: "Ya Tuhan kami, anugerahkanlah kepada kami pasangan dan keturunan sebagai penyejuk hati kami, dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.", src: "QS Al-Furqan: 74" }),
+  doa({ title: "Saat merasa butuh pertolongan", when: "Doa Nabi Musa saat sendirian, lelah, dan jauh dari kampung halaman.", ar: "رَبِّ إِنِّي لِمَا أَنْزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ", lat: "*Rabbi innī limā anzalta ilayya min khairin faqīr.*", arti: "Ya Tuhanku, sesungguhnya aku sangat membutuhkan kebaikan apa pun yang Engkau turunkan kepadaku.", src: "QS Al-Qashash: 24" }),
+  doa({ title: "Saat gugup", when: "Sebelum bertemu calon mertua, sebelum acara lamaran, sebelum membicarakan hal sensitif, atau sesaat sebelum akad.", ar: "رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ۝ وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي ۝ يَفْقَهُوا قَوْلِي", lat: "*Rabbisyrah lī shadrī, wa yassir lī amrī, wahlul 'uqdatam min lisānī, yafqahū qaulī.*", arti: "Ya Tuhanku, lapangkanlah dadaku, mudahkanlah urusanku, dan lepaskanlah kekakuan dari lidahku, agar mereka memahami perkataanku.", src: "QS Thaha: 25–28" }),
+].join(""))}
+${sec("Saat hati masih bimbang: doa istikharah", `
+${p("Shalat istikharah dua rakaat, lalu baca doa ini. Pada kalimat *hādzal-amra* (\"urusan ini\"), sebutkan urusanmu di dalam hati, misalnya \"pernikahanku dengan [nama]\". Istikharah tidak harus menunggu mimpi. Setelah berdoa, melangkahlah, sambil perhatikan apakah jalannya terasa dimudahkan atau justru terus tersendat.", "small")}
+${doa({ title: "Doa istikharah", ar: "اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ، فَإِنَّكَ تَقْدِرُ وَلَا أَقْدِرُ، وَتَعْلَمُ وَلَا أَعْلَمُ، وَأَنْتَ عَلَّامُ الْغُيُوبِ. اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي، فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي، ثُمَّ بَارِكْ لِي فِيهِ. وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي، فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ، وَاقْدُرْ لِيَ الْخَيْرَ حَيْثُ كَانَ، ثُمَّ أَرْضِنِي بِهِ", lat: "*Allāhumma innī astakhīruka bi'ilmika, wa astaqdiruka biqudratika, wa as'aluka min fadhlikal-'azhīm. Fa innaka taqdiru wa lā aqdiru, wa ta'lamu wa lā a'lamu, wa anta 'allāmul-ghuyūb. Allāhumma in kunta ta'lamu anna hādzal-amra khairun lī fī dīnī wa ma'āsyī wa 'āqibati amrī, faqdurhu lī wa yassirhu lī, tsumma bārik lī fīh. Wa in kunta ta'lamu anna hādzal-amra syarrun lī fī dīnī wa ma'āsyī wa 'āqibati amrī, fashrifhu 'annī washrifnī 'anhu, waqdur liyal-khaira haitsu kān, tsumma ardhinī bih.*", arti: "Ya Allah, aku memohon pilihan kepada-Mu dengan ilmu-Mu, memohon kekuatan dengan kuasa-Mu, dan memohon kepada-Mu sebagian karunia-Mu yang agung. Sesungguhnya Engkau Mahakuasa sedangkan aku tidak kuasa, Engkau Maha Mengetahui sedangkan aku tidak mengetahui, dan Engkaulah Yang Maha Mengetahui perkara gaib. Ya Allah, jika Engkau mengetahui bahwa urusan ini baik bagiku dalam agamaku, kehidupanku, dan akhir urusanku, maka takdirkanlah ia untukku, mudahkanlah, lalu berkahilah aku di dalamnya. Dan jika Engkau mengetahui bahwa urusan ini buruk bagiku dalam agamaku, kehidupanku, dan akhir urusanku, maka jauhkanlah ia dariku dan jauhkanlah aku darinya, takdirkanlah kebaikan untukku di mana pun ia berada, kemudian jadikanlah aku ridha dengannya.", src: "HR Bukhari" })}`)}
+${sec("Hari akad", doa({ title: "Doa untuk pengantin", when: "Doa yang akan sering kamu dengar dari tamu. Aminkan dengan sepenuh hati, lalu suatu hari ucapkan untuk adik, sahabat, atau anakmu sendiri.", ar: "بَارَكَ اللَّهُ لَكَ، وَبَارَكَ عَلَيْكَ، وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ", lat: "*Bārakallāhu laka wa bāraka 'alaika wa jama'a bainakumā fī khair.*", arti: "Semoga Allah memberkahimu, melimpahkan keberkahan atasmu, dan mengumpulkan kalian berdua dalam kebaikan.", src: "HR Abu Dawud dan Tirmidzi", note: "Untuk pengantin perempuan: بَارَكَ اللَّهُ لَكِ وَبَارَكَ عَلَيْكِ · *bārakallāhu laki wa bāraka 'alaiki*." }))}
+${sec("Malam pertama", [
+  doa({ title: "Saat suami meletakkan tangan di ubun-ubun istri", ar: "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا وَخَيْرَ مَا جَبَلْتَهَا عَلَيْهِ، وَأَعُوذُ بِكَ مِنْ شَرِّهَا وَشَرِّ مَا جَبَلْتَهَا عَلَيْهِ", lat: "*Allāhumma innī as'aluka khairahā wa khaira mā jabaltahā 'alaih, wa a'ūdzu bika min syarrihā wa syarri mā jabaltahā 'alaih.*", arti: "Ya Allah, aku memohon kepada-Mu kebaikannya dan kebaikan watak yang Engkau ciptakan padanya, dan aku berlindung kepada-Mu dari keburukannya dan keburukan watak yang Engkau ciptakan padanya.", src: "HR Abu Dawud" }),
+  doa({ title: "Sebelum berhubungan", ar: "بِسْمِ اللَّهِ، اللَّهُمَّ جَنِّبْنَا الشَّيْطَانَ، وَجَنِّبِ الشَّيْطَانَ مَا رَزَقْتَنَا", lat: "*Bismillāh, Allāhumma jannibnasy-syaithāna wa jannibisy-syaithāna mā razaqtanā.*", arti: "Dengan nama Allah. Ya Allah, jauhkanlah kami dari setan dan jauhkanlah setan dari apa yang Engkau karuniakan kepada kami.", src: "HR Bukhari dan Muslim" }),
+].join(""), { sub: "Bab 11 · minibook Bagian 6" })}
+${sec("Ayat yang sering dicantumkan di undangan", doa({ title: "QS Ar-Rum: 21", when: "Untuk undangan cetak, sebagian keluarga memilih hanya menuliskan terjemahannya (Bab 9.3).", ar: "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِقَوْمٍ يَتَفَكَّرُونَ", lat: "*Wa min āyātihī an khalaqa lakum min anfusikum azwājal litaskunū ilaihā wa ja'ala bainakum mawaddataw wa rahmah, inna fī dzālika la'āyātil liqaumiy yatafakkarūn.*", arti: "Di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda bagi kaum yang berpikir.", src: "QS Ar-Rum: 21" }))}
+<p class="end">Doa itulah bensinnya, Dik. Kita boleh berusaha sekuat tenaga, tapi yang menggerakkan semuanya tetap Allah. 🤍</p>`,
+  css: `.doa{border:.8pt solid var(--line);border-radius:3mm;padding:3.4mm 4.4mm;margin:0 0 3.6mm;break-inside:avoid}
+.doa .dh{display:flex;justify-content:space-between;align-items:baseline;gap:4mm}.doa h3{margin:0;font:600 11.5pt/1.25 Fraunces,Georgia,serif;color:var(--accd)}
+.hafal{font-size:7.6pt;color:var(--muted);white-space:nowrap}.hafal .cb{width:3mm;height:3mm;margin-right:1mm}
+.when{margin:1mm 0 0;font-size:8.4pt;color:var(--soft)}
+.ar{font:400 19pt/2.05 Amiri,"Scheherazade New","Noto Naskh Arabic",serif;text-align:right;margin:2.4mm 0 1.6mm;color:var(--ink)}
+.lat{margin:0 0 1.4mm;color:var(--accd);font-size:9.2pt}
+.arti{margin:0 0 1.2mm;font-size:9.2pt}
+.src{margin:0;font:700 7.4pt "Plus Jakarta Sans";letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.dn{margin:1.6mm 0 0;font-size:8.4pt;color:var(--soft);border-top:.6pt dashed var(--line);padding-top:1.6mm}`,
+};
+
+/* ======================================================================
+ * 15. NASKAH BICARA — minibook Untuk Calon Suami, Bagian 4 (+ Bab 2.4, 6.4, 10.2)
+ * Naskah tidak memuat teksnya: ini DRAF Ummi, perlu disesuaikan dengan adat dan ditinjau
+ * (tokoh adat/ustadz) sebelum terbit. Setelah ditinjau: hapus `draft` di bawah.
+ * ==================================================================== */
+const say = (lines) => `<div class="say">${lines.map((l) => (l.startsWith("~") ? `<p class="cue">${md(l.slice(1))}</p>` : `<p>${md(l)}</p>`)).join("")}</div>`;
+const SALAM = "*Bismillāhirrahmānirrahīm. Assalāmu'alaikum warahmatullāhi wabarakātuh.*";
+const PENUTUP = "*Wabillāhit taufīq wal hidāyah. Wassalāmu'alaikum warahmatullāhi wabarakātuh.*";
+const bicara = {
+  id: "naskah-bicara",
+  file: "UntukCalonSuami-Naskah-Bicara",
+  theme: "suami",
+  draft: "DRAF · contoh kalimat ini disusun Ummi dan perlu disesuaikan dengan adat keluarga serta ditinjau sebelum terbit.",
+  html: () => `
+${head({ kicker: KS, title: "Naskah Bicara", icon: "voice", lead: "Contoh kalimat lamaran dan kata sambutan keluarga. Ini kerangka, bukan hafalan: ganti kata-katanya dengan bahasa keluargamu sendiri, dan isi bagian dalam kurung siku.", ref: "Bagian 4: Menjadi Jembatan Dua Keluarga" })}
+${note(ul(["**Tanyakan adatnya dulu.** Di banyak daerah, lamaran disampaikan oleh juru bicara keluarga atau tetua, lengkap dengan urutan dan bahasa daerahnya. Tanyakan kepada calon istrimu dan orang tuamu.", "**Pendek lebih baik.** Sambutan yang singkat dan tulus lebih diingat daripada yang panjang.", "**Angka bukan untuk hari lamaran.** Kisaran mahar, seserahan, dan biaya adat sebaiknya sudah diketahui sebelum lamaran resmi, bukan saat keluarga sudah duduk berhadapan.", "**Baca doa Nabi Musa sebelum berbicara:** *Rabbisyrah lī shadrī, wa yassir lī amrī, wahlul 'uqdatam min lisānī, yafqahū qaulī* (QS Thaha: 25–28)."]), "Sebelum memakai naskah ini")}
+${sec("1. Menyampaikan niat kepada ayahnya", `${p("Diucapkan sendiri, saat berkunjung sebelum lamaran resmi.", "small")}${say(["\"Pak, saya serius ingin menikahi putri Bapak. Saya tahu saya belum sempurna. Saya ingin belajar dari Bapak, bagaimana menjaga dia seperti Bapak menjaganya selama ini.\"", "~Lanjutkan dengan rencanamu: pekerjaan, rencana tempat tinggal, dan kapan keluargamu siap datang melamar. Lalu minta nasihat beliau."])}`, { keep: true })}
+${sec("2. Lamaran: juru bicara keluarga laki-laki", say([SALAM,
+  "Alhamdulillāh, segala puji bagi Allah yang telah mempertemukan kita dalam suasana penuh kekeluargaan ini. Shalawat dan salam semoga tercurah kepada Nabi Muhammad ﷺ.",
+  "Yang kami hormati Bapak **[nama ayah calon istri]** dan Ibu **[nama ibu]**, beserta keluarga besar.",
+  "Perkenankan saya, **[nama juru bicara]**, **[hubungan, mis. paman]** dari **[nama calon suami]**, mewakili keluarga untuk menyampaikan maksud kedatangan kami. Terlebih dahulu kami berterima kasih atas sambutan yang begitu hangat.",
+  "Bapak dan Ibu, kami datang membawa niat yang baik. Putra kami, **[nama calon suami]** bin **[nama ayahnya]**, telah mengenal putri Bapak dan Ibu dengan cara yang baik, dan ingin membangun rumah tangga bersamanya dengan niat ibadah. Maka dengan segala kerendahan hati, kami datang untuk melamar **[nama calon istri]** binti **[nama ayahnya]** untuk putra kami.",
+  "Kami menyadari putra kami masih memiliki banyak kekurangan. Namun ia bersungguh-sungguh untuk belajar menjadi suami yang bertanggung jawab, dan kami sekeluarga siap mendampinginya.",
+  "~Bila membawa bingkisan atau cincin (tradisi, bukan syarat agama):",
+  "Sebagai tanda kesungguhan, kami membawa sedikit bingkisan. Mohon diterima dengan lapang hati.",
+  "Kami menantikan jawaban Bapak, Ibu, dan tentu saja **[nama calon istri]** sendiri. Apa pun jawabannya, kami terima dengan baik. Mohon maaf atas segala kekurangan kata dan sikap kami.",
+  PENUTUP]))}
+${sec("3. Jawaban keluarga perempuan", `
+<h3>Bila menerima</h3>${say([SALAM, "Terima kasih atas kedatangan dan niat yang mulia ini. Karena yang akan menjalani adalah putri kami, izinkan kami menanyakan langsung kepadanya.",
+  "~Ayah bertanya kepada putrinya, dan ia menyampaikan jawabannya.",
+  "Alhamdulillāh, putri kami menerima. Dengan memohon ridha Allah, kami sekeluarga menerima lamaran **[nama calon suami]** untuk putri kami, **[nama calon istri]**. Selanjutnya, mari kita musyawarahkan bersama rencana akad dan hal-hal yang perlu disiapkan.", PENUTUP])}
+<h3>Bila perlu waktu</h3>${say(["Kami sangat menghargai niat baik ini. Karena ini keputusan besar bagi putri kami, izinkan kami bermusyawarah dan shalat istikharah terlebih dahulu. Insya Allah jawabannya kami sampaikan dalam **[waktu]** melalui **[perantara]**."])}
+<h3>Bila tidak dilanjutkan: kalimat untuk pihak laki-laki</h3>${say(["\"Kami menghormati keputusan Bapak dan Ibu. Semoga Allah memberikan yang terbaik untuk putri Bapak dan Ibu, dan untuk putra kami. Insya Allah silaturahmi kita tetap terjaga.\"", "~Apa yang sudah diceritakan selama proses tetap menjadi amanah. Jaga rahasianya."])}`)}
+${sec("4. Setelah lamaran diterima: yang dimusyawarahkan", check(["Tanggal dan tempat akad, serta rencana resepsi bila ada", "Mahar: bentuk dan jumlahnya, ditulis persis untuk berkas dan kalimat kabul", "Seserahan: jumlah nampan dan batas nilainya", "Biaya adat (uang panai, jujuran, sinamot, dll.), bila dijalankan", "Skala acara dan siapa menanggung apa", "Siapa penghubung dari masing-masing keluarga"]), { keep: true })}
+${sec("5. Sambutan keluarga laki-laki di hari akad atau resepsi", say([SALAM,
+  "Yang kami hormati Bapak **[nama]** dan Ibu **[nama]**, keluarga besar, serta para tamu undangan.",
+  "Alhamdulillāh, hari ini **[nama suami]** dan **[nama istri]** telah sah menjadi suami istri. Atas nama keluarga besar **[nama suami]**, kami mengucapkan terima kasih kepada Bapak dan Ibu yang telah mempercayakan putri tercinta kepada putra kami. Kami menerima **[nama istri]** sebagai anak kami sendiri.",
+  "Terima kasih pula kepada keluarga, panitia, dan para tamu yang telah hadir dan mendoakan. Mohon doakan agar keduanya menjadi keluarga yang sakinah, mawaddah, wa rahmah. Mohon maaf atas segala kekurangan kami.",
+  "Semoga Allah memberkahi keduanya, melimpahkan keberkahan atas keduanya, dan mengumpulkan keduanya dalam kebaikan.", PENUTUP]), { keep: true })}
+${sec("6. Sambutan tuan rumah (keluarga perempuan)", say([SALAM,
+  "Yang kami hormati keluarga besar **[nama suami]**, para sesepuh, dan para tamu undangan.",
+  "Kami sekeluarga mengucapkan terima kasih atas kehadiran dan doa Bapak, Ibu, dan Saudara sekalian. Hari ini kami melepas putri kami, **[nama istri]**, untuk memulai rumah tangga bersama **[nama suami]**. Kepada **[nama suami]**: kami titipkan putri kami. Jagalah ia dengan baik, sebagaimana kami menjaganya selama ini.",
+  "Silakan menikmati hidangan yang tersedia. Mohon maaf apabila ada penyambutan yang kurang berkenan.", PENUTUP]), { keep: true })}
+${sec("7. Dari kamu sendiri, setelah kabul", `${say(["~Kepada ayah dan ibu mertua, sambil mencium tangan mereka:", "\"Pak, Bu, terima kasih sudah mempercayakan **[nama istri]** kepada saya. Doakan saya bisa menjaganya.\"", "~Kepada istrimu, di menit-menit berdua:", "\"Alhamdulillah, Dik. Sekarang kamu istri Abang. Terima kasih sudah mau. Abang akan berusaha menjaga kamu sebaik-baiknya.\""])}`, { keep: true })}
+<p class="end">Kalimat yang tulus tidak perlu indah. Cukup jujur, singkat, dan diucapkan dengan hormat. 🤍</p>`,
+  css: `.say{border-left:2.2pt solid var(--acc);background:var(--blush);border-radius:0 3mm 3mm 0;padding:3mm 4.4mm;margin:0 0 3mm}
+.say p{margin:0 0 1.8mm;font:400 10pt/1.55 Fraunces,Georgia,serif}.say p:last-child{margin:0}
+.say p.cue{font:600 8pt/1.4 "Plus Jakarta Sans";color:var(--soft);font-style:italic}
+.say p b{font-family:"Plus Jakarta Sans";font-size:9pt;color:var(--accd);font-weight:700}`,
+};
+
+const ALL = [checklist12, anggaran, seserahan, vendor, rundown, pertanyaanAkad, riwayat, pohon, kua, tamu, hitung, tracker, qabul, doaDoa, bicara];
 
 /* ---------------- render ---------------- */
 const page = (b) => `<!doctype html><html lang="id"><head><meta charset="utf-8"><title>${esc(b.file)}</title>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>${CSS}${b.css || ""}</style></head><body class="${b.theme || ""}">${b.html()}</body></html>`;
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>${CSS}${b.css || ""}</style></head><body class="${b.theme || ""}">${b.draft ? `<div class="draft">${esc(b.draft)}</div>` : ""}${b.html()}</body></html>`;
 
 (async () => {
   const only = process.argv[2];
@@ -539,7 +639,7 @@ const page = (b) => `<!doctype html><html lang="id"><head><meta charset="utf-8">
       printBackground: true,
       displayHeaderFooter: true,
       headerTemplate: "<span></span>",
-      footerTemplate: `<div style="width:100%;font:7px sans-serif;color:${color};padding:0 14mm;display:flex;justify-content:space-between"><span>${label} — hanya untuk pembeli, mohon tidak disebarluaskan</span><span><span class="pageNumber"></span>/<span class="totalPages"></span></span></div>`,
+      footerTemplate: `<div style="width:100%;font:7px sans-serif;color:${color};padding:0 14mm;display:flex;justify-content:space-between"><span>${b.draft ? '<b style="color:#b5533c">DRAF, BELUM DITINJAU</b> · ' : ""}${label} — hanya untuk pembeli, mohon tidak disebarluaskan</span><span><span class="pageNumber"></span>/<span class="totalPages"></span></span></div>`,
       margin: { top: "13mm", bottom: "15mm", left: "14mm", right: "14mm" },
     });
     const pages = await (async () => { const buf = fs.readFileSync(path.join(OUT, b.file + ".pdf"), "latin1"); return (buf.match(/\/Type\s*\/Page[^s]/g) || []).length; })();
