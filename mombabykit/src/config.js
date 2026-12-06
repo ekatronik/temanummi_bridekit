@@ -118,9 +118,9 @@ window.BOOK_CONFIG = {
       deck: "Lima keterampilan dasar, jaga malam bergiliran, dan Ayah sebagai penjaga pintu." },
     { id: "ayah-3", file: "ayah-3.md", book: "ayah", num: 3, prefix: "Bagian", navTitle: "Ayah dan keberhasilan menyusui", deck: "Di setiap sesi menyusu, menjadi tameng dari komentar, rantai dingin ASIP, dan kapan mencari bantuan." },
     { id: "ayah-4", file: "ayah-4.md", book: "ayah", num: 4, prefix: "Bagian", navTitle: "Saat istri, atau Ayah, tidak baik-baik saja", deck: "Baby blues atau depresi, mendengar tanpa menghakimi, tanda bahaya, dan pintu-pintu bantuan, juga untuk Ayah." },
-    { id: "ayah-5", book: "ayah", num: 5, prefix: "Bagian", navTitle: "Keuangan keluarga baru", comingSoon: true },
-    { id: "ayah-6", book: "ayah", num: 6, prefix: "Bagian", navTitle: "Pemimpin, teladan, teman bermain", comingSoon: true },
-    { id: "ayah-7", book: "ayah", num: 7, prefix: "Bagian", navTitle: "Tetap menjadi suami", comingSoon: true },
+    { id: "ayah-5", file: "ayah-5.md", book: "ayah", num: 5, prefix: "Bagian", navTitle: "Keuangan keluarga baru", deck: "Biaya yang sering terlupa, anggaran berpos, payung perlindungan berlapis, dan rapat keuangan 30 menit." },
+    { id: "ayah-6", file: "ayah-6.md", book: "ayah", num: 6, prefix: "Bagian", navTitle: "Pemimpin, teladan, teman bermain", deck: "Makna qawwam, teladan ibadah di rumah, bermain sesuai usia dengan aman, dan ritual 15 menit tanpa HP." },
+    { id: "ayah-7", file: "ayah-7.md", book: "ayah", num: 7, prefix: "Bagian", navTitle: "Tetap menjadi suami", deck: "Beban yang tidak terlihat, bicara saat sama-sama lelah, keintiman setelah nifas, menjadi jembatan, dan hadir dari jauh." },
     { id: "ayah-penutup", book: "ayah", num: 8, label: "Penutup", navTitle: "Satu tahun pertama", comingSoon: true },
   ],
 };

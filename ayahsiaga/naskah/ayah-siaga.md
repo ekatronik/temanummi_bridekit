@@ -8,7 +8,7 @@ Naskah induk dengan format baru, mengikuti `Ayah Siaga - Outline.md`. Pola penul
 `### Lembar Review`, `### Informasi lanjutan`, dan `### Catatan penulis (hapus sebelum terbit)`.
 Rujuk bab buku utama dengan “Bab N Mom & Baby Kit”.
 
-Status: Pembuka dan Bagian 1–4 sudah ditulis. Bagian 5–7 dan Penutup menyusul.
+Status: Pembuka dan Bagian 1–7 sudah ditulis. Penutup menyusul.
 
 ## Pembuka: Surat dari Ummi
 
@@ -929,3 +929,482 @@ Bayangkan situasinya, lalu tuliskan apa yang akan Ayah lakukan, rasakan, dan but
 **Perumpamaan yang sudah dipakai di Bagian 4:** hujan sore dan musim hujan, gunung es.
 
 **Bonus yang disebut:** Kartu Tanda Bahaya Kesehatan Jiwa, Daftar Layanan Bantuan.
+
+## Bagian 5: Keuangan Keluarga Baru
+
+*“Bulan pertama aku diam-diam pinjam uang ke teman, dan tidak bilang ke istriku.”*
+
+Kehadiran si kecil membawa kebahagiaan, dan juga daftar pengeluaran baru. Banyak Ayah merasa harus menanggung semua kecemasan soal uang sendirian, lalu diam. Padahal diam soal uang sering menjadi awal masalah yang lebih besar.
+
+Bagian ini tidak berisi angka rupiah, karena biaya hidup setiap keluarga dan setiap kota berbeda. Isinya adalah **cara berpikir dan kebiasaan**: mengenali biaya yang sering terlupa, menyusun anggaran, membangun perlindungan, dan membicarakan uang berdua dengan tenang.
+
+### 5.1 Biaya tahun pertama yang sering terlupa
+
+Biaya persalinan dan perlengkapan bayi biasanya sudah direncanakan. Yang sering membuat dompet kaget justru pengeluaran kecil yang datang terus-menerus, atau yang datang sekali tapi lupa disiapkan.
+
+Bayangkan ember yang bocor halus di beberapa titik. Tiap tetesnya kecil, tapi dalam sebulan embernya bisa kosong. Tugas Ayah adalah **menemukan titik bocornya lebih dulu**, lalu menyiapkan wadahnya.
+
+| Biasanya sudah direncanakan | Yang sering terlupa |
+| --- | --- |
+| Biaya persalinan | Kontrol nifas dan kontrol bayi di luar jadwal BPJS |
+| Perlengkapan bayi baru lahir | Popok dan tisu basah, setiap minggu sepanjang tahun |
+| Baju dan perlengkapan tidur | Baju yang cepat kekecilan setiap 2–3 bulan |
+| Imunisasi rutin dari pemerintah | Imunisasi tambahan yang dianjurkan IDAI, bila dipilih |
+| | Aqiqah, bila direncanakan di tahun pertama |
+| | Perlengkapan memerah dan menyimpan ASIP |
+| | Bahan dan alat MPASI mulai usia 6 bulan |
+| | Pengasuh atau daycare bila istri kembali bekerja |
+| | Obat, vitamin, dan ongkos ke fasilitas kesehatan saat si kecil sakit |
+
+Kalau anggaran terbatas, dahulukan imunisasi rutin dari pemerintah. Imunisasi tambahan bisa dicicil dan didiskusikan dengan dokter (Bab 6 Mom & Baby Kit).
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Yuk, kita daftar semua pengeluaran si kecil setahun ke depan, termasuk yang kecil-kecil. Biar kita tidak kaget di tengah jalan.”
+
+### 5.2 Anggaran bulanan keluarga baru
+
+Anggaran bukan untuk membatasi, tapi untuk memberi setiap rupiah tugasnya, sebelum rupiah itu hilang entah ke mana. Mulailah dengan membagi penghasilan ke beberapa pos.
+
+Contoh pembagian yang sering dipakai sebagai titik awal:
+
+| Pos | Contoh persentase | Isinya |
+| --- | --- | --- |
+| Kebutuhan pokok | 50–60% | Makan, sewa atau cicilan rumah, listrik, air, transportasi, popok |
+| Tabungan dan dana darurat | 10–20% | Disisihkan di awal bulan, bukan dari sisa |
+| Zakat, infak, sedekah | sesuai kemampuan | Ditunaikan lebih dulu, termasuk zakat penghasilan bila sudah wajib |
+| Cicilan utang | sebaiknya tidak lebih dari 30% | Semua cicilan dijumlahkan |
+| Kebutuhan pribadi dan keluarga | sisanya | Hiburan, hadiah, kebutuhan Ayah dan istri |
+
+Angka ini hanya contoh. Sesuaikan dengan keadaan keluarga Ayah.
+
+Saat menyusun anggaran, bagi kebutuhan si kecil menjadi tiga kelompok:
+
+- **Wajib:** popok, kebutuhan kesehatan, imunisasi, dan makanan bergizi untuk istri yang menyusui.
+- **Bisa ditunda:** stroller mahal, mainan, baju bermerek, sesi foto.
+- **Bisa lungsuran atau pinjaman:** baju bayi, bak mandi, gendongan, kasur bayi yang masih kokoh dan sesuai aturan tidur aman.
+
+**Tips Ummi:** Sisihkan tabungan dan sedekah di hari gajian, lalu hidup dari sisanya. Kalau menunggu sisa di akhir bulan, biasanya tidak ada yang tersisa.
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Gajiku segini, pengeluaran rutin kita segini. Aku ingin kita atur sama-sama, supaya kamu juga tenang.”
+
+### 5.3 Dana darurat dan perlindungan
+
+Si kecil bisa demam tengah malam, motor bisa rusak, atau penghasilan bisa terhenti sementara. Keluarga butuh perlindungan berlapis, seperti payung bertingkat yang menahan hujan dari atas ke bawah.
+
+1. **Dana darurat.** Uang yang disimpan terpisah dan mudah dicairkan, hanya untuk keadaan darurat. Untuk keluarga dengan anak, perencana keuangan sering menyarankan setidaknya 6 bulan pengeluaran. Kalau terasa berat, mulai dari target satu bulan dulu.
+2. **BPJS Kesehatan untuk semua anggota keluarga.** Daftarkan si kecil paling lambat 28 hari setelah lahir (Bagian 1). Pastikan iurannya tidak menunggak, supaya kartunya bisa dipakai saat dibutuhkan.
+3. **Asuransi tambahan bila perlu.** Misalnya asuransi jiwa untuk pencari nafkah utama, supaya keluarga tetap terlindungi bila terjadi sesuatu pada Ayah. Pelajari isi polisnya dan pilih yang sesuai kemampuan. Bila ingin produk syariah, tanyakan akadnya.
+
+Simpan semua dokumen perlindungan di **satu map**, bersama dokumen kelahiran si kecil: kartu BPJS, polis asuransi, buku tabungan, dan daftar rekening. Pastikan istri tahu letak map itu dan cara mengakses rekening penting.
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Ini map dokumen keluarga kita. Kalau terjadi apa-apa sama aku, semua yang kamu butuhkan ada di sini.”
+
+### 5.4 Rapat keuangan berdua
+
+Membicarakan uang sering terasa canggung, atau berakhir dengan saling menyalahkan. Supaya tidak begitu, jadikan rutin: **rapat keuangan 30 menit, sebulan sekali**, di waktu yang tenang, misalnya akhir pekan setelah si kecil tidur.
+
+Agendanya:
+
+1. **Syukuri dulu.** Mulai dengan satu hal baik bulan ini, misalnya “Alhamdulillah, bulan ini kita bisa menabung.” (5 menit)
+2. **Lihat pemasukan.** Berapa yang masuk bulan ini, dari siapa saja. (5 menit)
+3. **Lihat pengeluaran.** Bandingkan dengan anggaran. Pos mana yang lebih, pos mana yang kurang. (10 menit)
+4. **Rencanakan bulan depan.** Pengeluaran besar apa yang akan datang, misalnya imunisasi, aqiqah, atau kebutuhan MPASI. (5 menit)
+5. **Sepakati satu langkah.** Satu keputusan yang akan dijalankan berdua, lalu tutup dengan doa. (5 menit)
+
+**Tips Ummi:** Aturan rapatnya sederhana: **tidak ada rahasia dan tidak ada yang disalahkan.** Kalau ada utang atau pengeluaran yang belum diceritakan, inilah tempatnya. Lebih baik jujur di rapat daripada ketahuan di kemudian hari.
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Ada yang perlu aku ceritakan soal uang. Aku tidak ingin menyimpannya sendiri lagi.”
+
+### 5.5 Saat penghasilan berubah
+
+Setelah si kecil lahir, penghasilan keluarga bisa berubah. Istri mungkin cuti tanpa gaji penuh, memutuskan berhenti bekerja untuk mengasuh si kecil, atau sebaliknya, kembali bekerja dan keluarga perlu membayar pengasuh.
+
+Apa pun keputusannya, **putuskan berdua dan hitung ulang bersama**:
+
+- Hitung anggaran baru dengan penghasilan yang ada sekarang, bukan yang dulu.
+- Daftar pengeluaran yang bisa dikurangi atau ditunda untuk sementara.
+- Bila istri berhenti bekerja, hargai pilihannya sebagai kerja yang sama berharganya. Pastikan ia tetap punya uang pribadi yang tidak perlu ia mintakan setiap kali.
+- Bila istri kembali bekerja, hitung biaya pengasuh atau daycare, transportasi, dan perlengkapan ASIP, lalu bagi tugas rumah dengan adil (Bab 18 Mom & Baby Kit).
+- Cek hak cuti melahirkan istri dan hak cuti pendampingan Ayah menurut Undang-Undang Kesejahteraan Ibu dan Anak dan aturan kantor masing-masing.
+
+Kalau keuangan terasa sangat berat, jangan memikulnya sendirian dan jangan menutupinya dengan utang diam-diam. Bicarakan dengan istri, lalu cari nasihat dari orang yang paham, misalnya perencana keuangan atau keluarga yang bisa dipercaya.
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Apa pun pilihanmu soal kerja, kita hitung sama-sama dan kita jalani sama-sama.”
+
+### Mitos vs fakta
+
+| Mitos yang sering terdengar | Faktanya |
+| --- | --- |
+| “Urusan uang cukup suami yang tahu. Istri tidak perlu dibebani.” | Istri yang tahu keadaan keuangan justru lebih tenang dan bisa ikut merencanakan. Menyembunyikan masalah membuat beban Ayah makin berat. |
+| “Punya anak berarti harus beli semua barang baru.” | Banyak perlengkapan bayi bisa lungsuran atau pinjaman, asalkan masih aman. Si kecil butuh perhatian, bukan barang mahal. |
+| “Nanti saja menabung, kalau penghasilan sudah naik.” | Kebutuhan cenderung naik seiring penghasilan. Menabung sedikit tapi rutin sejak sekarang lebih bermanfaat daripada menunggu. |
+| “Utang diam-diam lebih baik daripada membuat istri cemas.” | Utang yang disembunyikan biasanya membesar dan merusak kepercayaan. Lebih baik dibicarakan sejak awal. |
+
+### Pesan Ummi
+
+> Ayah, nafkah yang Ayah berikan untuk keluarga bukan sekadar kewajiban. Rasulullah ﷺ bersabda bahwa dari semua harta yang dibelanjakan, yang paling besar pahalanya adalah yang dibelanjakan untuk keluarga (HR. Muslim). Setiap bungkus popok yang Ayah beli tercatat sebagai kebaikan.
+
+> Tapi istri Ayah tidak membutuhkan suami yang menanggung semuanya sendirian sambil diam. Ia ingin menjadi teman Ayah, juga dalam urusan uang. Kejujuran Ayah tentang keadaan keuangan, sekecil atau seberat apa pun, adalah bentuk kepercayaan yang paling ia hargai.
+
+### Tugas Ayah
+
+- [ ] Daftar semua **biaya tahun pertama** si kecil bersama istri, termasuk yang sering terlupa.
+- [ ] Isi **Template Anggaran Keluarga Baru** bersama istri.
+- [ ] Lengkapi **Checklist Dokumen Perlindungan** dan simpan di satu map.
+- [ ] Cek status BPJS Kesehatan seluruh anggota keluarga, termasuk si kecil.
+- [ ] Buka rekening atau tempat terpisah untuk dana darurat, walau baru diisi sedikit.
+- [ ] **Misi minggu ini:** adakan rapat keuangan pertama selama 30 menit, dengan aturan tidak ada rahasia dan tidak ada yang disalahkan.
+
+### Lembar Review
+
+Bayangkan situasinya, lalu tuliskan apa yang akan Ayah lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah.
+
+**Bayangkan jika …**
+
+1. Di akhir bulan, uang tinggal sedikit, dan si kecil harus dibawa ke dokter. Apa yang akan Ayah lakukan, dan apa yang akan Ayah katakan kepada istri?
+2. Istri ingin berhenti bekerja untuk mengasuh si kecil, tapi Ayah khawatir penghasilan tidak cukup. Bagaimana Ayah akan membicarakannya?
+3. Keluarga besar meminta bantuan uang di bulan yang sama dengan biaya aqiqah. Bagaimana Ayah dan istri akan memutuskannya?
+
+**Tentang Ayah**
+
+4. Apa kekhawatiran terbesar Ayah soal keuangan keluarga saat ini?
+5. Bagaimana orang tua Ayah dulu mengatur uang, dan kebiasaan apa yang ingin Ayah teruskan atau ubah?
+6. Apa yang membuat Ayah sulit membicarakan uang dengan istri, dan apa yang akan membantu?
+
+### Informasi lanjutan
+
+- [Undang-Undang Nomor 4 Tahun 2024 tentang Kesejahteraan Ibu dan Anak](https://peraturan.go.id/files/uu-no-4-tahun-2024.pdf) — Peraturan.go.id. Hak cuti melahirkan bagi ibu dan cuti pendampingan bagi suami.
+- [BPJS Kesehatan](https://www.bpjs-kesehatan.go.id/) — Situs resmi BPJS Kesehatan. Pendaftaran bayi baru lahir dan informasi iuran.
+
+### Catatan penulis (hapus sebelum terbit)
+
+*Bagian ini perlu ditinjau perencana keuangan sebelum terbit.*
+
+- Persentase anggaran dan target dana darurat adalah contoh umum, bukan aturan. Mohon dicek perencana keuangan, terutama target 6 bulan pengeluaran untuk keluarga dengan anak.
+- Batas pendaftaran BPJS bayi 28 hari disalin dari Bagian 1. Cek ulang aturan terbaru BPJS Kesehatan.
+- Hadis nafkah untuk keluarga merujuk HR. Muslim (dinar yang dibelanjakan untuk keluarga). Mohon dicek redaksinya oleh ustadz atau ustadzah.
+- Sengaja tidak memakai angka rupiah. Bila nanti dipakai, beri tanggal dan sumbernya.
+
+**Infografis dan alur yang direncanakan:** 5.1 `biayaTersembunyi`; 5.2 `posDompet`; 5.3 `tigaLapis`; 5.4 `rapat30Menit` dan alur agenda rapat.
+
+**Perumpamaan yang sudah dipakai di Bagian 5:** ember bocor, payung bertingkat.
+
+**Bonus yang disebut:** Template Anggaran Keluarga Baru, Checklist Dokumen Perlindungan.
+
+## Bagian 6: Pemimpin, Teladan, dan Teman Bermain
+
+*“Kalau menangis, ia selalu mencari ibunya. Aku ingin jadi ayah yang dicari saat senang dan saat susah.”*
+
+Banyak laki-laki tumbuh dengan gambaran ayah yang tegas, jarang di rumah, dan jarang bermain. Ayahnya mungkin baik dan bertanggung jawab, tapi terasa jauh.
+
+Ayah boleh memilih menjadi ayah yang berbeda. Bagian ini membahas arti pemimpin keluarga dalam Islam, cara menjadi teladan ibadah yang dilihat si kecil setiap hari, cara bermain sesuai usia dengan aman, dan cara tetap hadir walau jam kerja panjang.
+
+### 6.1 Makna *qawwam*
+
+Allah berfirman bahwa laki-laki adalah *qawwam* bagi perempuan (QS. An-Nisa: 34). Kata ini sering dipahami sebatas “pemimpin yang memerintah”. Padahal para ulama menjelaskan maknanya lebih luas: **orang yang berdiri menjaga, menanggung, dan mengurus** keluarganya.
+
+Bayangkan atap rumah yang ditopang tiga tiang:
+
+1. **Melindungi.** Menjaga keselamatan, kesehatan, dan perasaan istri serta si kecil, termasuk dari komentar yang menyakitkan (Bagian 2 dan 3).
+2. **Menanggung.** Memberi nafkah dan memikul tanggung jawab keputusan, bukan melemparkannya kepada istri (Bagian 5).
+3. **Melayani dan membimbing.** Turun tangan mengurus rumah dan si kecil, serta mengajak keluarga dekat kepada Allah.
+
+Kalau satu tiang hilang, atapnya miring. Ayah yang memberi nafkah tapi tidak pernah hadir, atau yang hadir tapi tidak melindungi, belum sepenuhnya menjadi *qawwam*.
+
+Rasulullah ﷺ, pemimpin terbaik, biasa membantu pekerjaan rumah keluarganya (HR. Bukhari), dan bersabda, “Sebaik-baik kalian adalah yang paling baik kepada keluarganya, dan aku adalah yang paling baik kepada keluargaku” (HR. Tirmidzi).
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Aku mau jadi kepala keluarga yang bisa kamu andalkan, bukan yang cuma bisa menyuruh. Bilang ke aku kalau aku mulai lupa, ya.”
+
+### 6.2 Teladan ibadah di rumah
+
+Si kecil belum mengerti kata-kata, tapi ia merekam semua yang ia lihat dan dengar. Ayah yang shalat di dekatnya, berdoa dengan suara terdengar, dan membaca Al-Qur’an di rumah sedang mengajarinya tanpa perlu memberi ceramah.
+
+- **Shalat di dekat si kecil.** Shalat berjamaah bersama istri di rumah, atau shalat sunnah di kamar tempat si kecil bermain. Di usia 6–12 bulan, ia mulai memperhatikan gerakan shalat.
+- **Doa yang terdengar.** Ucapkan *Bismillah* saat menggendongnya, doa sebelum tidur saat menidurkannya, dan doa keluar rumah saat berangkat kerja.
+- **Bacaan Al-Qur’an.** Bacakan beberapa ayat dengan suara lembut sebelum ia tidur. Tidak perlu panjang, yang penting rutin.
+- **Adzan dan iqamah sendiri,** bila shalat di rumah. Suara Ayah yang mengumandangkan adzan akan menjadi suara yang ia kenal.
+
+Daftar doa harian dan apa yang bisa dikenalkan di tiap usia ada di Bab 16 Mom & Baby Kit.
+
+**Tips Ummi:** Jangan khawatir kalau si kecil merangkak ke sajadah atau naik ke punggung Ayah saat sujud. Rasulullah ﷺ pernah memanjangkan sujudnya karena cucunya naik ke punggung beliau, dan beliau tidak ingin terburu-buru menurunkannya (HR. An-Nasa’i).
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Mulai malam ini, doa sebelum tidur aku yang bacakan buat si kecil, ya.”
+
+### 6.3 Cara Ayah bermain, sesuai usia
+
+Bermain bukan sekadar hiburan. Bagi si kecil, bermain adalah cara belajar bergerak, berbicara, dan merasa aman. Ayah sering punya gaya bermain yang berbeda dari ibunya: lebih aktif, lebih banyak tantangan, lebih banyak tawa. Itu justru melengkapi.
+
+| Usia | Yang sedang dipelajari si kecil | Ide bermain bersama Ayah |
+| --- | --- | --- |
+| **0–3 bulan** | Mengenal wajah dan suara, mengangkat kepala | Tatap matanya dari jarak 20–30 cm sambil tersenyum dan bicara. Kontak kulit ke kulit di dada Ayah. Tummy time di dada Ayah atau di lantai beralas, dengan diawasi |
+| **3–6 bulan** | Meraih, berguling, mengoceh | Balas ocehannya seperti sedang mengobrol. Letakkan mainan sedikit di luar jangkauannya. Nyanyikan lagu sambil menggerakkan tangan dan kakinya pelan |
+| **6–12 bulan** | Duduk, merangkak, ciluk-ba, menunjuk | Ciluk-ba dengan kain. Terowongan bantal untuk dirangkak. Tunjuk dan sebut nama benda di sekitar rumah. Bacakan buku bergambar sebelum tidur |
+
+Cukup 10–15 menit dengan penuh perhatian, beberapa kali sehari. Ide bermain sampai usia 3 tahun ada di Bab 13 Mom & Baby Kit.
+
+#### Bermain fisik yang aman
+
+Bayi suka gerakan, tapi leher dan otaknya masih rentan. Kenali mana yang aman dan mana yang tidak:
+
+| Boleh, dengan pengawasan | Jangan |
+| --- | --- |
+| Mengayun pelan dalam dekapan Ayah | Mengguncang bayi, walau sebentar atau sambil bercanda |
+| Mengangkat pelan sambil menopang kepala dan badannya | Melempar bayi ke udara lalu menangkapnya |
+| “Pesawat-pesawatan” pelan di lengan Ayah, setelah lehernya kuat | Mengayun-ayunkan bayi dengan memegang tangan atau lengannya saja |
+| Tummy time di dada Ayah | Bermain kasar saat Ayah lelah, mengantuk, atau sedang memegang HP |
+| Menggelitik sebentar, lalu berhenti saat ia memalingkan wajah | Menggelitik terus walau ia sudah tampak tidak nyaman |
+
+Guncangan dan lemparan bisa menyebabkan cedera otak yang serius pada bayi, walaupun ia tampak tertawa. Sampaikan aturan ini kepada siapa pun yang ikut mengasuh (Bab 5 Mom & Baby Kit).
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Habis mandi sore, giliran aku main sama si kecil, ya. Kamu istirahat dulu.”
+
+### 6.4 Hadir walau jam kerja panjang
+
+Ayah mungkin berangkat sebelum si kecil bangun dan pulang saat ia hampir tidur. Kehadiran tidak diukur dari banyaknya jam, tapi dari **perhatian penuh di waktu yang singkat**. Seperti menabung: setoran kecil yang rutin setiap hari lama-lama menjadi tabungan besar.
+
+Buat **ritual 15 menit** setiap hari kerja, tanpa HP:
+
+1. **Salam dan peluk (5 menit).** Simpan HP di tempat lain begitu sampai rumah. Cuci tangan, ganti baju, lalu peluk si kecil dan sapa istri.
+2. **Main atau ngobrol (5 menit).** Ikuti apa yang ia sukai malam itu: ciluk-ba, bernyanyi, atau sekadar mengobrol sambil menatap matanya.
+3. **Buku dan doa (5 menit).** Bacakan satu buku pendek, lalu doa sebelum tidur.
+
+Beberapa cara lain untuk tetap hadir:
+
+- **Pilih satu “waktu Ayah”** yang tetap, misalnya memandikan si kecil setiap pagi sebelum berangkat, atau menemaninya sarapan di akhir pekan.
+- **Video call saat dinas atau lembur.** Video call dengan keluarga dekat adalah pengecualian aturan layar, karena ada interaksi dua arah (Bab 14 Mom & Baby Kit). Minta istri mendampingi si kecil.
+- **Akhir pekan untuk keluarga.** Sisihkan setidaknya setengah hari tanpa urusan pekerjaan.
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Begitu aku sampai rumah, HP-ku taruh di sini. Lima belas menit pertama buat kalian.”
+
+### Mitos vs fakta
+
+| Mitos yang sering terdengar | Faktanya |
+| --- | --- |
+| “Pemimpin keluarga cukup memberi perintah dan nafkah.” | Makna *qawwam* mencakup melindungi, menanggung, dan melayani. Rasulullah ﷺ sendiri membantu pekerjaan rumah keluarganya. |
+| “Bayi belum mengerti apa-apa, nanti saja diajak bermain.” | Bayi belajar sejak hari pertama dari wajah, suara, dan sentuhan orang tuanya. Bermain sejak dini membantu perkembangannya. |
+| “Melempar bayi ke udara membuatnya berani.” | Lemparan dan guncangan bisa mencederai otak dan leher bayi. Ada banyak cara bermain aktif yang aman. |
+| “Laki-laki yang sering memeluk dan mencium anak kurang wibawa.” | Rasulullah ﷺ mencium cucunya dan bersabda, “Siapa yang tidak menyayangi, tidak akan disayangi” (HR. Bukhari dan Muslim). |
+
+### Pesan Ummi
+
+> Ayah, suatu hari si kecil akan belajar tentang Allah, tentang shalat, dan tentang cara memperlakukan orang lain. Sebagian besar pelajaran itu tidak ia dapat dari buku, tapi dari melihat Ayahnya setiap hari.
+
+> Ia akan ingat bagaimana Ayah berbicara kepada ibunya, bagaimana Ayah bangun untuk shalat, dan bagaimana Ayah tertawa saat bermain dengannya di lantai. Jadilah ayah yang ia cari, bukan hanya saat susah, tapi juga saat ia ingin berbagi kebahagiaan.
+
+### Tugas Ayah
+
+- [ ] Tempel **Kalender Main 0–12 Bulan** di dekat tempat bermain si kecil.
+- [ ] Simpan **Kartu Doa Harian** di dekat kasur si kecil, lalu bacakan doa sebelum tidur setiap malam.
+- [ ] Sampaikan aturan **bermain fisik yang aman** kepada semua yang ikut mengasuh si kecil.
+- [ ] Tentukan satu **“waktu Ayah”** yang tetap setiap minggu.
+- [ ] **Misi minggu ini:** jalankan ritual 15 menit tanpa HP setiap hari kerja, sejak Ayah sampai di rumah.
+
+### Lembar Review
+
+Bayangkan situasinya, lalu tuliskan apa yang akan Ayah lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah.
+
+**Bayangkan jika …**
+
+1. Ayah pulang larut dan lelah, sementara si kecil masih terjaga dan mengulurkan tangannya. Apa yang akan Ayah lakukan?
+2. Saudara Ayah melempar-lempar si kecil ke udara sambil tertawa. Apa yang akan Ayah katakan?
+3. Si kecil merangkak ke sajadah saat Ayah sedang shalat. Apa yang akan Ayah lakukan, dan apa yang Ayah rasakan?
+
+**Tentang Ayah**
+
+4. Seperti apa ayah Ayah dulu? Apa yang ingin Ayah teruskan, dan apa yang ingin Ayah lakukan berbeda?
+5. Dari tiga tiang *qawwam*, mana yang sudah kuat, dan mana yang ingin Ayah perkuat?
+6. Permainan apa yang paling ingin Ayah lakukan bersama si kecil saat ia sudah lebih besar?
+
+### Informasi lanjutan
+
+- [Shaken Baby Syndrome](https://www.nuh.com.sg/Health-Information/Diseases-Conditions/Pages/Shaken-Baby-Syndrome.aspx) — National University Hospital, Singapura (bahasa Inggris). Kenapa bayi tidak boleh diguncang atau dilempar.
+- [Kumpulan Doa Sehari-hari: Arab, Latin, dan Terjemah](https://www.nu.or.id/jabar/kumpulan-doa-sehari-hari-arab-latin-dan-terjemah-mD2xA) — NU Online. Doa harian untuk dibacakan kepada si kecil.
+
+### Catatan penulis (hapus sebelum terbit)
+
+*Bagian ini perlu ditinjau ustadz atau ustadzah (makna qawwam dan hadis) dan dokter anak (bermain fisik yang aman) sebelum terbit.*
+
+- Penjelasan *qawwam* (QS. An-Nisa: 34) perlu dicek dengan tafsir yang dirujuk, misalnya Tafsir Kemenag.
+- Hadis yang dipakai: membantu pekerjaan rumah (HR. Bukhari), “sebaik-baik kalian” (HR. Tirmidzi), cucu naik ke punggung saat sujud (HR. An-Nasa’i), “siapa yang tidak menyayangi” (HR. Bukhari dan Muslim). Mohon dicek redaksi dan derajatnya.
+- Tabel ide bermain diringkas dari Bab 13 Mom & Baby Kit. Pastikan keduanya diperbarui bersamaan.
+
+**Infografis dan alur yang direncanakan:** 6.1 `tigaPeranQawwam`; 6.3 `mainSesuaiUsia` dan `mainAman`; 6.4 `ritual15Menit` dan alur ritual.
+
+**Perumpamaan yang sudah dipakai di Bagian 6:** atap dengan tiga tiang, menabung.
+
+**Bonus yang disebut:** Kalender Main 0–12 Bulan, Kartu Doa Harian.
+
+## Bagian 7: Tetap Menjadi Suami, Bukan Hanya Ayah
+
+*“Suatu malam istriku bertanya, ‘Kapan terakhir kita ngobrol soal kita?’ Aku tidak bisa menjawab.”*
+
+Setelah si kecil lahir, hampir semua percakapan berubah menjadi soal popok, jadwal menyusu, dan tagihan. Ayah dan istri bisa berubah menjadi rekan kerja yang sama-sama lelah, bukan lagi sepasang kekasih.
+
+Itu wajar di bulan-bulan pertama, tapi jangan dibiarkan terlalu lama. Hubungan Ayah dan istri yang hangat adalah fondasi rasa aman bagi si kecil. Bagian ini membahas beban yang sering tidak terlihat, cara berbicara saat sama-sama lelah, keintiman setelah masa nifas, posisi Ayah di antara istri dan orang tua sendiri, dan cara tetap hadir bila Ayah bekerja jauh.
+
+### 7.1 Beban yang tidak terlihat
+
+Ayah mungkin sudah mengganti popok, memandikan, dan berbelanja. Tapi siapa yang **ingat** bahwa popok tinggal sedikit, bahwa jadwal imunisasi minggu depan, bahwa baju si kecil mulai kekecilan, dan bahwa adik ipar ulang tahun lusa?
+
+Ini disebut **beban mental**: tugas memikirkan, mengingat, dan merencanakan. Bentuknya seperti aplikasi yang terus berjalan di latar belakang HP. Tidak terlihat di layar, tapi diam-diam menghabiskan baterai. Banyak istri lelah bukan hanya karena pekerjaannya, tapi karena kepalanya tidak pernah berhenti menyimpan daftar.
+
+| Yang terlihat dikerjakan | Yang dipikirkan di baliknya |
+| --- | --- |
+| Mengganti popok | Mengecek stok popok, membeli sebelum habis, tahu ukuran berikutnya |
+| Membawa si kecil imunisasi | Mengingat jadwal, membuat janji, menyiapkan buku KIA |
+| Memasak MPASI | Merencanakan menu, belanja bahan, tahu tahap teksturnya |
+| Datang ke acara keluarga | Mengingat tanggalnya, menyiapkan hadiah, mengatur jadwal tidur si kecil |
+| Memberi ASIP ke pengasuh | Menghitung stok, memeriksa tanggal, mengajari cara memberi |
+
+Cara Ayah mengambil sebagian beban ini: **ambil satu urusan secara utuh**, dari memikirkan sampai mengerjakan. Misalnya, “Urusan popok dan tisu semuanya aku yang pegang: cek stok, beli, dan ganti ukuran.” Langkah membagi tugas ada di Bab 18 Mom & Baby Kit.
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Mulai bulan ini, urusan jadwal imunisasi dan kontrol aku yang ingat dan atur. Kamu tidak perlu mengingatkan aku.”
+
+### 7.2 Bicara saat sama-sama lelah
+
+Kurang tidur membuat siapa pun mudah tersinggung. Kalimat kecil bisa berubah menjadi pertengkaran besar, terutama di tengah malam. Empat aturan ini membantu:
+
+- **Jangan berdebat jam dua pagi.** Masalah yang dibicarakan saat sama-sama lelah hampir selalu terasa lebih besar. Katakan, “Kita bahas besok siang, ya,” lalu benar-benar bahas besok.
+- **Satu topik dalam satu waktu.** Jangan mengungkit kesalahan bulan lalu saat sedang membahas cucian hari ini.
+- **Pakai “aku”, bukan “kamu selalu”.** “Aku capek dan butuh tidur dua jam” lebih mudah didengar daripada “Kamu tidak pernah mau gantian.”
+- **Ambil jeda bila emosi memuncak.** Jeda bukan kabur, tapi cara supaya tidak ada kata-kata yang disesali.
+
+Saat emosi mulai naik, coba alur jeda 20 menit ini:
+
+1. **Sadari tandanya.** Suara meninggi, dada panas, atau ingin membanting sesuatu.
+2. **Sampaikan dengan tenang.** “Aku butuh jeda 20 menit supaya bisa bicara dengan baik. Nanti aku kembali.”
+3. **Tenangkan diri.** Duduk, minum air, ambil wudhu, atau berjalan sebentar. Jangan membuka HP untuk mencari pembenaran.
+4. **Kembali dan lanjutkan.** Mulai dengan satu kalimat yang mengakui perasaannya, lalu bahas satu topik saja.
+
+Rasulullah ﷺ menasihati, bila seseorang marah dalam keadaan berdiri, hendaklah ia duduk, dan bila belum reda, hendaklah ia berbaring (HR. Abu Dawud). Mengubah posisi dan memberi waktu adalah cara menahan amarah yang diajarkan sejak dulu.
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Aku tidak mau bertengkar sama kamu, aku cuma capek. Kita tidur dulu, besok siang kita bicarakan, ya.”
+
+### 7.3 Keintiman setelah masa nifas
+
+Setelah melahirkan, tubuh istri butuh waktu untuk pulih. Hubungan suami istri tidak dilakukan selama masa nifas, sampai darah nifas berhenti. Setelah itu pun, kesiapan setiap istri berbeda-beda. Ada yang butuh beberapa minggu, ada yang butuh beberapa bulan.
+
+Beberapa hal yang perlu Ayah ketahui:
+
+- **Kesiapan perasaan sama pentingnya dengan kesiapan tubuh.** Istri mungkin masih kelelahan, merasa tidak nyaman dengan tubuhnya, atau cemas akan rasa sakit. Itu bukan penolakan terhadap Ayah.
+- **Keintiman bukan hanya hubungan badan.** Pelukan, pijatan di punggung, pujian yang tulus, dan waktu mengobrol berdua juga merawat kedekatan.
+- **Bicarakan dengan terbuka dan lembut.** Tanyakan apa yang ia rasakan, tanpa mendesak.
+- **Tanyakan ke bidan atau dokter** bila istri merasa nyeri, atau bila ada keluhan yang tidak kunjung membaik.
+- **KB diputuskan berdua bersama tenaga kesehatan.** WHO menganjurkan jarak minimal 24 bulan sebelum hamil lagi. Istri bisa kembali subur bahkan sebelum haid pertama datang. Menyusui hanya bisa menjadi KB alami bila tiga syarat terpenuhi: si kecil belum 6 bulan, masih ASI eksklusif dan sering menyusu siang-malam, dan istri belum haid. Penjelasan lengkapnya ada di Bab 17 Mom & Baby Kit.
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Aku kangen kita berdua. Tapi aku mau kamu benar-benar siap. Kita jalani pelan-pelan saja.”
+
+### 7.4 Di antara istri dan orang tua sendiri
+
+Setelah ada cucu, orang tua Ayah biasanya ingin terlibat. Kasih sayang mereka adalah berkah. Tapi kadang muncul perbedaan pendapat soal cara mengasuh, dan istri merasa terjepit di antara suami dan mertuanya.
+
+Di sini Ayah berperan sebagai **jembatan**: menghubungkan dua pihak yang sama-sama Ayah sayangi, tanpa membiarkan salah satunya runtuh.
+
+- **Keputusan pengasuhan adalah keputusan suami istri.** Dengarkan saran orang tua dengan hormat, lalu putuskan berdua dengan istri.
+- **Ayah yang bicara kepada orang tua Ayah sendiri**, dan istri kepada orang tuanya sendiri. Cara ini biasanya mengurangi rasa tersinggung.
+- **Bicarakan secara pribadi**, bukan di depan istri atau keluarga besar.
+- **Sebutkan sumber**, misalnya “Kata dokter di posyandu, sekarang anjurannya begini, Bu.”
+- **Tetap hormat dan berbakti.** Berbakti kepada orang tua tetap wajib. Menjaga istri dan si kecil juga amanah. Keduanya bisa berjalan bersama dengan cara yang santun.
+- **Untuk hal yang menyangkut keselamatan**, seperti posisi tidur bayi, madu sebelum usia 1 tahun, atau obat tanpa resep, tetap tegas dengan lembut.
+
+#### Kalimat yang bisa Ayah ucapkan
+
+Untuk orang tua Ayah, secara pribadi:
+
+> “Bu, terima kasih sudah sayang sekali sama cucunya. Soal yang tadi, kami sudah sepakat ikut saran bidan dulu, ya. Kalau ada yang Ibu khawatirkan, bilang ke aku saja.”
+
+### 7.5 Ayah yang bekerja jauh
+
+Sebagian Ayah bekerja di luar kota, di kapal, di tambang, atau di luar negeri, dan hanya pulang sesekali. Jarak membuat semuanya lebih berat, tapi Ayah tetap bisa hadir lewat tiga tali penghubung:
+
+1. **Tali komunikasi.** Jadwal video call yang tetap, misalnya setiap malam sebelum si kecil tidur. Minta istri mengirim foto dan video pendek setiap hari. Tanyakan kabar istri juga, bukan hanya kabar si kecil.
+2. **Tali urusan.** Urusan yang bisa dikerjakan dari jauh: membayar tagihan dan iuran BPJS, belanja kebutuhan rumah secara daring, membuat janji imunisasi dan kontrol, serta mengatur jadwal pengasuh.
+3. **Tali bantuan.** Siapkan orang yang bisa dihubungi istri di dekat rumah: keluarga, tetangga, atau sahabat. Simpan nomor-nomor mereka di HP Ayah dan istri, termasuk nomor darurat.
+
+Saat pulang, beri waktu untuk menyesuaikan diri. Si kecil mungkin canggung dulu, dan istri sudah punya rutinitas sendiri. Ikuti ritmenya dulu, lalu ambil alih tugas sedikit demi sedikit.
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Aku memang jauh, tapi urusan tagihan dan jadwal imunisasi biar aku yang pegang dari sini. Kalau ada apa-apa, telepon Mas Andi dulu, nomornya sudah aku simpan.”
+
+### Mitos vs fakta
+
+| Mitos yang sering terdengar | Faktanya |
+| --- | --- |
+| “Setelah punya anak, wajar kalau suami istri jadi dingin.” | Wajar terasa berbeda, tapi kedekatan bisa dijaga dengan hal kecil setiap hari: mengobrol 10–15 menit, berterima kasih, dan kencan sederhana di rumah. |
+| “Kalau istri belum mau berhubungan, berarti ia tidak sayang lagi.” | Tubuh dan perasaan istri butuh waktu pulih setelah melahirkan. Kesabaran dan pengertian Ayah justru menguatkan kedekatan. |
+| “Membela istri di depan orang tua sendiri itu durhaka.” | Berbakti kepada orang tua dan menjaga istri bisa berjalan bersama. Sampaikan dengan santun, secara pribadi, dan dengan alasan yang jelas. |
+| “Ayah yang bekerja jauh tidak bisa banyak membantu.” | Banyak urusan bisa dipegang dari jauh, dan video call rutin membuat si kecil tetap mengenal Ayahnya. |
+
+### Pesan Ummi
+
+> Ayah, sebelum Ayah menjadi ayah, Ayah lebih dulu menjadi suami. Perempuan yang sekarang menyusui di tengah malam itu adalah perempuan yang dulu Ayah pilih dan Ayah doakan.
+
+> Si kecil akan tumbuh dan suatu hari meninggalkan rumah. Yang akan tinggal di samping Ayah adalah istri Ayah. Rawatlah hubungan itu mulai sekarang, sedikit demi sedikit, supaya saat rumah kembali sepi, Ayah dan istri masih saling mengenal, dan masih saling sayang.
+
+### Tugas Ayah
+
+- [ ] Pilih **satu urusan yang Ayah pegang utuh**, dari memikirkan sampai mengerjakan, misalnya stok popok atau jadwal imunisasi.
+- [ ] Susun pembagian tugas bersama istri memakai **Template Pembagian Tugas Rumah Tangga** dari Mom & Baby Kit.
+- [ ] Pakai **Kartu Check-in Mingguan** untuk mengobrol berdua setiap akhir pekan.
+- [ ] Sepakati aturan jeda 20 menit bersama istri di waktu yang tenang.
+- [ ] Bila bekerja jauh, susun **jadwal video call** dan daftar orang yang bisa dihubungi istri.
+- [ ] **Misi minggu ini:** buat satu kencan sederhana di rumah setelah si kecil tidur, misalnya makan malam berdua atau minum teh di teras, tanpa membicarakan popok dan tagihan.
+
+### Lembar Review
+
+Bayangkan situasinya, lalu tuliskan apa yang akan Ayah lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah.
+
+**Bayangkan jika …**
+
+1. Pukul dua pagi, istri berkata, “Kamu enak, bisa tidur nyenyak.” Ayah merasa sudah banyak membantu. Apa yang akan Ayah katakan saat itu, dan apa yang akan Ayah lakukan besok?
+2. Ibu Ayah berkata kepada istri bahwa cara mengasuhnya salah, dan istri tampak sedih. Bagaimana Ayah akan menanganinya?
+3. Sudah beberapa bulan Ayah dan istri jarang mengobrol berdua. Apa langkah pertama yang akan Ayah lakukan?
+
+**Tentang Ayah**
+
+4. Urusan apa di rumah yang selama ini “dipikirkan” istri, dan mana yang bisa Ayah ambil alih?
+5. Apa yang biasanya membuat Ayah dan istri bertengkar akhir-akhir ini, dan apa yang ingin Ayah lakukan berbeda?
+6. Apa yang paling Ayah rindukan dari hubungan Ayah dan istri sebelum si kecil lahir, dan bagaimana Ayah bisa menghidupkannya kembali?
+
+### Informasi lanjutan
+
+- [Hadis tentang Nabi ﷺ membantu pekerjaan rumah](https://hadeethenc.com/id/browse/hadith/6220) — HadeethEnc (bahasa Indonesia). Teks hadis riwayat Bukhari beserta penjelasannya.
+
+### Catatan penulis (hapus sebelum terbit)
+
+*Bagian ini perlu ditinjau bidan atau dokter kandungan (keintiman dan KB) serta ustadz atau ustadzah (hadis dan adab kepada orang tua) sebelum terbit.*
+
+- Bagian 7.3 sengaja ditulis halus. Pastikan bahasanya tetap sopan untuk pembaca umum.
+- Informasi KB dan jarak kehamilan disalin dari Bab 17 Mom & Baby Kit. Pastikan keduanya diperbarui bersamaan.
+- Hadis menahan amarah dengan duduk dan berbaring merujuk HR. Abu Dawud. Mohon dicek redaksi dan derajatnya.
+- Nama “Mas Andi” di kalimat 7.5 hanya contoh.
+
+**Infografis dan alur yang direncanakan:** 7.1 `bebanTakTerlihat`; 7.2 `empatAturanBicara` dan alur jeda 20 menit; 7.4 `jembatanKeluarga`; 7.5 `hadirDariJauh`.
+
+**Perumpamaan yang sudah dipakai di Bagian 7:** aplikasi di latar belakang HP, jembatan, tali penghubung.
+
+**Bonus yang disebut:** Kartu Check-in Mingguan, Template Pembagian Tugas Rumah Tangga (dari Mom & Baby Kit).

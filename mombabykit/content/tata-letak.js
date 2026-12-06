@@ -350,6 +350,50 @@ window.BOOK_LAYOUT = {
     },
   },
 
+  "ayah-5": {
+    hero: "coins", tone: "sage",
+    art: { "5.1": "basket", "5.2": "wallet", "5.3": "safehome", "5.4": "calendar", "5.5": "balance" },
+    quotes: { "5.4": "tidak ada rahasia dan tidak ada yang disalahkan.", "5.5": "putuskan berdua dan hitung ulang bersama" },
+    spots: {
+      "5.1": [{ at: "Bayangkan ember yang bocor", info: "biayaTersembunyi" }],
+      "5.2": [{ at: "Contoh pembagian yang sering dipakai", info: "posDompet" }],
+      "5.3": [{ at: "Si kecil bisa demam tengah malam", info: "tigaLapis" }],
+      "5.4": [{ at: "Agendanya:", info: "rapat30Menit" }],
+    },
+    flows: {
+      "Syukuri dulu.": ["syukur", "koin", "struk", "rencana", "sepakat"],
+    },
+  },
+
+  "ayah-6": {
+    hero: "family", tone: "sage",
+    art: { "6.1": "house", "6.2": "prayer", "6.3": "blocks", "6.4": "clock" },
+    quotes: { "6.2": "Si kecil belum mengerti kata-kata, tapi ia merekam semua yang ia lihat dan dengar.", "6.4": "perhatian penuh di waktu yang singkat" },
+    spots: {
+      "6.1": [{ at: "Bayangkan atap rumah yang ditopang tiga tiang", info: "tigaPeranQawwam" }],
+      "6.3": [{ at: "Bermain bukan sekadar hiburan", info: "mainSesuaiUsia" }, { at: "Bayi suka gerakan, tapi leher", info: "mainAman" }],
+      "6.4": [{ at: "setiap hari kerja, tanpa HP", info: "ritual15Menit" }],
+    },
+    flows: {
+      "Salam dan peluk": ["peluk", "mainbola", "bukudoa"],
+    },
+  },
+
+  "ayah-7": {
+    hero: "hug", tone: "sage",
+    art: { "7.1": "battery", "7.2": "chat", "7.3": "flower", "7.4": "bridge", "7.5": "map" },
+    quotes: { "7.3": "Setelah itu pun, kesiapan setiap istri berbeda-beda." },
+    spots: {
+      "7.1": [{ at: "Ini disebut", info: "bebanTakTerlihat" }],
+      "7.2": [{ at: "Kurang tidur membuat siapa pun", info: "empatAturanBicara" }],
+      "7.4": [{ at: "Di sini Ayah berperan sebagai", info: "jembatanKeluarga" }],
+      "7.5": [{ at: "Sebagian Ayah bekerja di luar kota", info: "hadirDariJauh" }],
+    },
+    flows: {
+      "Sadari tandanya.": ["sadari", "sampaikan", "tenang", "kembali"],
+    },
+  },
+
   "lampiran": {
     hero: "clipboard", tone: "sage",
     art: { "Lampiran A. Ringkasan alat dan checklist": "toolkit", "Lampiran B. Jadwal imunisasi": "vaccine", "Lampiran C. Tabel milestone 0–36 bulan": "footprints", "Lampiran D. Nomor penting": "phonecall", "Lampiran E. Sumber rujukan": "bookshelf" },

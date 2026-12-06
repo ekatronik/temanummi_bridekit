@@ -377,6 +377,178 @@
         ${TL(366, 248, ["Ingin menyakiti diri atau si kecil, halusinasi,", "atau tidak tidur berhari-hari."], { size: 11.5, w: 500, anchor: "start", lh: 16 })}`,
       "Peta bantuan kesehatan jiwa: bidan, dokter, psikolog, psikiater, Healing119, IGD");
     },
+
+    /* ---------- Bagian 5 ---------- */
+    // 5.1 ember bocor: yang direncanakan vs yang sering terlupa
+    biayaTersembunyi: () => {
+      const plan = ["Biaya persalinan", "Perlengkapan bayi", "Baju dan alat tidur", "Imunisasi rutin"];
+      const lupa = [["🧷", "Popok dan tisu, tiap minggu"], ["👕", "Baju kekecilan tiap 2–3 bulan"], ["🩺", "Kontrol di luar jadwal"], ["💉", "Imunisasi tambahan"], ["🐐", "Aqiqah"], ["🍼", "Perlengkapan ASIP"], ["🥣", "MPASI mulai 6 bulan"], ["👩‍🍼", "Pengasuh atau daycare"], ["💊", "Obat saat si kecil sakit"]];
+      return svg(680, 300, `
+        ${card(14, 14, 200, 272, LIN, "none", 20)}
+        <path d="M66 70 h96 l-12 84 h-72z" fill="${BLS}" ${L}/><path d="M62 70 q52 -26 104 0" fill="none" ${L}/>
+        <path d="M74 92 h80" stroke="${BL}" stroke-width="2" opacity=".6"/>
+        ${[[86, 160], [114, 160], [140, 160]].map(([x, y], k) => `<path d="M${x} ${y + k * 4} q4 8 0 12 q-4 -4 0 -12z" fill="${BL}"/>`).join("")}
+        ${t(114, 200, "Direncanakan", { size: 14, serif: true, fill: OLD })}
+        ${plan.map((s, j) => `${check(40, 222 + j * 17 - 4, OL).replace(/r="11"/, 'r="6"').replace(/stroke-width="2.6"/, 'stroke-width="1.6"')}${t(52, 222 + j * 17, s, { size: 11, w: 500, anchor: "start" })}`).join("")}
+        ${card(228, 14, 438, 272, YELS, "none", 20)}
+        ${t(250, 44, "Sering terlupa · titik bocornya", { size: 15, serif: true, anchor: "start", fill: "#8a6418" })}
+        ${lupa.map(([e, s], k) => { const col = k % 2, row = Math.floor(k / 2), x = 246 + col * 206, y = 62 + row * 44;
+          return `<rect x="${x}" y="${y}" width="196" height="36" rx="12" fill="#fff"/>${t(x + 18, y + 24, e, { size: 15, w: 400 })}${t(x + 36, y + 23, s, { size: 11.5, w: 600, anchor: "start" })}`; }).join("")}`,
+      "Biaya tahun pertama: yang direncanakan dan yang sering terlupa");
+    },
+    // 5.2 dompet dibagi pos (persen contoh)
+    posDompet: () => {
+      const pos = [["🏠", "Kebutuhan pokok", "50–60%", OL, OLL], ["🛟", "Tabungan & dana darurat", "10–20%", BL, BLS], ["🤲", "Zakat, infak, sedekah", "sesuai kemampuan", KY, KYS], ["🧾", "Cicilan utang", "≤ 30%", RED, REDS], ["🎈", "Pribadi & keluarga", "sisanya", "#8a6418", YELS]];
+      return svg(680, 250, `
+        ${t(20, 30, "Hari gajian: beri setiap rupiah tugasnya", { size: 17, serif: true, anchor: "start" })}${t(660, 30, "angka hanya contoh", { size: 12, w: 500, fill: MUTE, anchor: "end" })}
+        ${pos.map(([e, a, p, c, bg], k) => { const x = 14 + k * 132;
+          return `<path d="M${x} 58 h124 v128 a10 10 0 0 1 -10 10 h-104 a10 10 0 0 1 -10 -10z" fill="${bg}"/><path d="M${x} 58 l62 34 l62 -34" fill="none" stroke="${c}" stroke-width="2" opacity=".5"/>
+            ${t(x + 62, 122, e, { size: 24, w: 400 })}${TL(x + 62, 150, wrapLines(a, 15), { size: 12, w: 700, fill: INK, lh: 15 })}
+            ${t(x + 62, 220, p, { size: p.length > 8 ? 12 : 17, w: 700, fill: c })}`; }).join("")}
+        ${t(340, 244, "Tabungan dan sedekah disisihkan di awal, bukan dari sisa", { size: 12, w: 600, fill: SUB })}`,
+      "Contoh pembagian penghasilan ke lima pos");
+    },
+    // 5.3 tiga lapis perlindungan
+    tigaLapis: () => {
+      const lay = [["Dana darurat", "target 6 bulan pengeluaran, mulai dari 1 bulan", KY, KYS], ["BPJS Kesehatan", "semua anggota, si kecil ≤ 28 hari, iuran lancar", OL, OLS], ["Asuransi tambahan", "bila perlu, misalnya asuransi jiwa pencari nafkah", BL, BLS]];
+      const arc = (r, c, f) => `<path d="M${190 - r} 236 a${r} ${r * .78} 0 0 1 ${r * 2} 0" fill="${f}" stroke="${c}" stroke-width="3"/>`;
+      return svg(680, 290, `
+        ${arc(170, KY, KYS)}${arc(128, OL, OLS)}${arc(86, BL, BLS)}
+        <path d="M190 236 v30" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>
+        ${house(190, 210)}
+        ${t(190, 276, "keluarga Ayah", { size: 12, w: 700, fill: SUB })}
+        ${lay.map(([a, b, c, bg], k) => { const y = 34 + k * 80;
+          return `${card(384, y, 280, 68, bg, "none", 16)}<circle cx="408" cy="${y + 34}" r="13" fill="${c}"/>${t(408, y + 39, String(k + 1), { size: 13, fill: "#fff" })}
+            ${t(430, y + 28, a, { size: 14, serif: true, anchor: "start", fill: INK })}${TL(430, y + 46, wrapLines(b, 34), { size: 11, w: 500, anchor: "start", fill: SUB, lh: 14 })}`; }).join("")}
+        ${t(20, 34, "Payung bertingkat", { size: 17, serif: true, anchor: "start" })}
+        ${t(384, 280, "Semua dokumen di satu map · istri tahu letaknya", { size: 11.5, w: 700, anchor: "start", fill: OLD })}`,
+      "Tiga lapis perlindungan keluarga: dana darurat, BPJS, asuransi");
+    },
+    // 5.4 rapat keuangan 30 menit
+    rapat30Menit: () => {
+      const ag = [["Syukuri dulu", 5, OL], ["Pemasukan", 5, BL], ["Pengeluaran vs anggaran", 10, KY], ["Rencana bulan depan", 5, YEL], ["Satu langkah + doa", 5, OLD]];
+      const cx = 150, cy = 140, R = 96, r0 = 56;
+      let a0 = -Math.PI / 2;
+      const segs = ag.map(([l, m, c], k) => {
+        const a1 = a0 + (m / 30) * Math.PI * 2, p = (a, r) => `${cx + r * Math.cos(a)} ${cy + r * Math.sin(a)}`, big = a1 - a0 > Math.PI ? 1 : 0;
+        const d = `M${p(a0, R)} A${R} ${R} 0 ${big} 1 ${p(a1, R)} L${p(a1, r0)} A${r0} ${r0} 0 ${big} 0 ${p(a0, r0)}z`;
+        const am = (a0 + a1) / 2; a0 = a1;
+        return `<path d="${d}" fill="${c}" stroke="#fff" stroke-width="3"/>${t(cx + (R + r0) / 2 * Math.cos(am), cy + (R + r0) / 2 * Math.sin(am) + 5, m + "′", { size: 13, w: 700, fill: "#fff" })}`;
+      }).join("");
+      return svg(680, 290, `
+        ${segs}${t(cx, cy - 2, "30", { size: 26, serif: true, fill: OLD })}${t(cx, cy + 18, "menit", { size: 12, w: 600, fill: SUB })}
+        ${t(cx, 266, "sebulan sekali, saat tenang", { size: 12, w: 600, fill: SUB })}
+        ${ag.map(([l, m, c], k) => { const y = 30 + k * 40;
+          return `<circle cx="300" cy="${y + 12}" r="11" fill="${c}"/>${t(300, y + 17, String(k + 1), { size: 12, fill: "#fff" })}${t(320, y + 17, l, { size: 13.5, w: 600, anchor: "start" })}${t(660, y + 17, m + " menit", { size: 12, w: 600, anchor: "end", fill: MUTE })}`; }).join("")}
+        ${card(284, 228, 380, 46, REDS, "none", 14)}${t(474, 256, "Tidak ada rahasia · tidak ada yang disalahkan", { size: 13, w: 700, fill: RED })}`,
+      "Agenda rapat keuangan 30 menit");
+    },
+
+    /* ---------- Bagian 6 ---------- */
+    // 6.1 atap dengan tiga tiang
+    tigaPeranQawwam: () => {
+      const tiang = [["🛡️", "Melindungi", ["keselamatan, kesehatan,", "dan perasaan keluarga"]], ["🤝", "Menanggung", ["nafkah dan tanggung", "jawab keputusan"]], ["🧹", "Melayani & membimbing", ["turun tangan di rumah,", "mengajak kepada Allah"]]];
+      return svg(680, 300, `
+        <path d="M40 92 L340 18 L640 92z" fill="${KY}" ${L}/>${t(340, 74, "qawwam", { size: 20, serif: true, fill: "#fff", italic: true })}
+        <rect x="56" y="92" width="568" height="14" rx="4" fill="${KYS}" ${L} stroke-width="2"/>
+        ${tiang.map(([e, a, b], k) => { const x = 130 + k * 210;
+          return `<rect x="${x - 22}" y="106" width="44" height="120" fill="${OLS}" ${L} stroke-width="2"/>${t(x, 150, e, { size: 22, w: 400 })}
+            ${t(x, 246, a, { size: 14, serif: true, fill: OLD })}${TL(x, 266, b, { size: 11.5, w: 500, fill: SUB, lh: 15 })}`; }).join("")}
+        <rect x="40" y="226" width="600" height="6" rx="3" fill="${INK}"/>`,
+      "Qawwam: atap keluarga yang ditopang tiga tiang");
+    },
+    // 6.3 bermain sesuai usia
+    mainSesuaiUsia: () => {
+      const st = [["0–3 bulan", "mengenal wajah & suara", ["Tatap mata 20–30 cm", "Kulit ke kulit di dada", "Tummy time di dada Ayah"], OL, OLL], ["3–6 bulan", "meraih & mengoceh", ["Balas ocehannya", "Mainan sedikit di luar jangkauan", "Bernyanyi sambil bergerak"], BL, BLS], ["6–12 bulan", "duduk, merangkak, menunjuk", ["Ciluk-ba dengan kain", "Terowongan bantal", "Buku bergambar sebelum tidur"], KY, KYS]];
+      return svg(680, 270, `
+        <path d="M60 46 H620" stroke="${LINE}" stroke-width="8" stroke-linecap="round"/>
+        ${st.map(([age, learn, ideas, c, bg], k) => { const x = 14 + k * 222;
+          return `<circle cx="${x + 104}" cy="46" r="12" fill="${c}" stroke="#fff" stroke-width="4"/>
+            ${card(x, 70, 208, 186, bg, "none", 18)}${t(x + 104, 100, age, { size: 16, serif: true, fill: INK })}${t(x + 104, 120, learn, { size: 11.5, w: 600, fill: SUB })}
+            ${ideas.map((s, j) => `<circle cx="${x + 20}" cy="${150 + j * 34}" r="4" fill="${c}"/>${TL(x + 32, 154 + j * 34, wrapLines(s, 24), { size: 12, w: 600, anchor: "start", lh: 14 })}`).join("")}`; }).join("")}
+        ${t(340, 24, "10–15 menit penuh perhatian, beberapa kali sehari", { size: 12.5, w: 700, fill: OLD })}`,
+      "Cara Ayah bermain sesuai usia si kecil");
+    },
+    // 6.3 bermain fisik yang aman
+    mainAman: () => {
+      const yes = ["Mengayun pelan dalam dekapan", "Mengangkat sambil menopang kepala", "Pesawat-pesawatan pelan, leher kuat", "Tummy time di dada Ayah", "Gelitik sebentar, berhenti bila ia berpaling"];
+      const no = ["Mengguncang, walau bercanda", "Melempar ke udara lalu menangkap", "Mengayun dengan memegang tangannya", "Bermain kasar saat lelah atau ber-HP", "Terus menggelitik saat ia tak nyaman"];
+      const col = (x, title, items, ok) => `${card(x, 16, 316, 250, ok ? OLL : REDS, "none", 20)}
+        ${t(x + 158, 46, title, { size: 16, serif: true, fill: ok ? OLD : RED })}
+        ${items.map((s, j) => `${ok ? check(x + 28, 78 + j * 38, OL) : cross(x + 28, 78 + j * 38, RED)}${t(x + 48, 83 + j * 38, s, { size: 12, w: 500, anchor: "start" })}`).join("")}`;
+      return svg(680, 282, col(16, "Boleh, dengan pengawasan", yes, true) + col(348, "Jangan", no, false), "Bermain fisik yang aman dan yang tidak boleh");
+    },
+    // 6.4 ritual 15 menit
+    ritual15Menit: () => {
+      const st = [["🤗", "Salam & peluk", "HP disimpan, cuci tangan, peluk", OL, OLL], ["🧸", "Main & ngobrol", "ikuti yang ia sukai malam itu", KY, KYS], ["📖", "Buku & doa", "satu buku pendek, doa tidur", BL, BLS]];
+      const cx = 120, cy = 132, R = 92;
+      const seg = (k, c) => { const a0 = -Math.PI / 2 + k * 2 * Math.PI / 3, a1 = a0 + 2 * Math.PI / 3, p = (a) => `${cx + R * Math.cos(a)} ${cy + R * Math.sin(a)}`;
+        return `<path d="M${cx} ${cy} L${p(a0)} A${R} ${R} 0 0 1 ${p(a1)}z" fill="${c}" stroke="#fff" stroke-width="3"/>${t(cx + R * .6 * Math.cos((a0 + a1) / 2), cy + R * .6 * Math.sin((a0 + a1) / 2) + 6, "5′", { size: 15, w: 700, fill: "#fff" })}`; };
+      return svg(680, 270, `
+        ${st.map(([, , , c], k) => seg(k, c)).join("")}<circle cx="${cx}" cy="${cy}" r="30" fill="#fff" ${L}/>${t(cx, cy + 6, "15′", { size: 16, serif: true, fill: OLD })}
+        ${t(cx, 250, "setiap hari kerja · tanpa HP", { size: 12, w: 700, fill: SUB })}
+        ${st.map(([e, a, b, c, bg], k) => { const y = 28 + k * 76;
+          return `${card(250, y, 414, 64, bg, "none", 16)}${t(278, y + 40, e, { size: 24, w: 400 })}${t(306, y + 28, (k + 1) + ". " + a + " · 5 menit", { size: 14, serif: true, anchor: "start", fill: c })}${t(306, y + 48, b, { size: 12, w: 500, anchor: "start", fill: SUB })}`; }).join("")}`,
+      "Ritual 15 menit Ayah setiap hari kerja");
+    },
+
+    /* ---------- Bagian 7 ---------- */
+    // 7.1 aplikasi di latar belakang
+    bebanTakTerlihat: () => {
+      const bg = ["Stok popok & ukuran berikutnya", "Jadwal imunisasi & kontrol", "Menu dan bahan MPASI", "Baju yang mulai kekecilan", "Acara & hadiah keluarga", "Stok dan tanggal ASIP"];
+      return svg(680, 320, `
+        <rect x="40" y="14" width="200" height="292" rx="26" fill="${INK}"/><rect x="52" y="40" width="176" height="240" rx="10" fill="#fff"/>
+        <rect x="118" y="24" width="44" height="6" rx="3" fill="#555"/>
+        <rect x="186" y="48" width="30" height="14" rx="3" fill="none" stroke="${RED}" stroke-width="2"/><rect x="189" y="51" width="6" height="8" fill="${RED}"/><path d="M218 52 v6" stroke="${RED}" stroke-width="2"/>${t(182, 60, "12%", { size: 10, w: 700, fill: RED, anchor: "end" })}
+        ${t(140, 100, "yang terlihat", { size: 11, w: 700, fill: MUTE })}
+        ${card(66, 112, 148, 70, OLL, "none", 14)}${t(140, 142, "🧷", { size: 22, w: 400 })}${t(140, 168, "Mengganti popok", { size: 12.5, w: 700, fill: OLD })}
+        ${t(140, 216, "baterai terkuras oleh", { size: 11, w: 600, fill: SUB })}${t(140, 232, "yang berjalan di", { size: 11, w: 600, fill: SUB })}${t(140, 248, "latar belakang", { size: 11, w: 600, fill: SUB })}
+        ${t(270, 34, "Berjalan di latar belakang · yang dipikirkan", { size: 15, serif: true, anchor: "start", fill: OLD })}
+        ${bg.map((s, k) => { const y = 50 + k * 36;
+          return `<rect x="270" y="${y}" width="394" height="28" rx="10" fill="${k % 2 ? LIN : BLS}"/><circle cx="290" cy="${y + 14}" r="6" fill="${k % 2 ? KY : BL}"/>${t(306, y + 19, s, { size: 12.5, w: 600, anchor: "start" })}`; }).join("")}
+        ${card(270, 296 - 26, 394, 38, OLL, OL, 12)}${t(467, 294, "Ambil satu urusan utuh: dari memikirkan sampai mengerjakan", { size: 11.5, w: 700, fill: OLD })}`,
+      "Beban mental: yang terlihat dan yang berjalan di latar belakang");
+    },
+    // 7.2 empat rambu bicara
+    empatAturanBicara: () => {
+      const r = [["🌙", "Jangan debat jam 2 pagi", "“Kita bahas besok siang.”"], ["1", "Satu topik saja", "tanpa mengungkit yang lalu"], ["aku", "“Aku”, bukan “kamu selalu”", "“Aku capek, butuh tidur.”"], ["⏸", "Jeda 20 menit", "bukan kabur, lalu kembali"]];
+      return svg(680, 250, r.map(([sym, a, b], k) => { const x = 14 + k * 166, cx = x + 76;
+        return `${card(x, 14, 152, 222, k % 2 ? LIN : OLL, "none", 18)}
+          <path d="M${cx} 34 l40 40 l-40 40 l-40 -40z" fill="${YEL}" ${L}/><path d="M${cx} 114 v20" stroke="${INK}" stroke-width="4"/>
+          ${t(cx, sym.length > 2 ? 80 : 84, sym, { size: sym === "aku" ? 18 : sym === "1" ? 26 : 22, w: sym === "1" || sym === "aku" ? 800 : 400, fill: INK, serif: sym === "1" })}
+          ${TL(cx, 162, wrapLines(a, 17), { size: 13, w: 700, fill: OLD, lh: 16 })}${TL(cx, 204, wrapLines(b, 20), { size: 11, w: 500, fill: SUB, lh: 14 })}`; }).join(""),
+      "Empat rambu bicara saat sama-sama lelah");
+    },
+    // 7.4 Ayah sebagai jembatan
+    jembatanKeluarga: () => {
+      const planks = ["Putuskan berdua dengan istri", "Bicara ke orang tua sendiri", "Bicara secara pribadi", "Sebut sumber: bidan, dokter", "Tetap hormat dan berbakti"];
+      return svg(680, 300, `
+        <path d="M0 210 h150 v90 h-150z M530 210 h150 v90 h-150z" fill="${OLS}"/><path d="M150 300 q190 -30 380 0" fill="${BLS}"/>
+        <path d="M150 196 q190 -70 380 0" fill="none" stroke="${KY}" stroke-width="5" stroke-linecap="round"/>
+        <path d="M150 210 h380" stroke="${KY}" stroke-width="10" stroke-linecap="round"/>
+        ${[190, 250, 310, 370, 430, 490].map((x) => `<path d="M${x} 210 V${196 - 70 * (1 - Math.pow((x - 340) / 190, 2)) * .75}" stroke="${KY}" stroke-width="2"/>`).join("")}
+        ${dad(340, 132, 1)}
+        ${t(75, 196, "👩‍🍼", { size: 34, w: 400 })}${t(75, 240, "Istri & si kecil", { size: 13, serif: true, fill: OLD })}
+        ${t(605, 196, "👵👴", { size: 30, w: 400 })}${t(605, 240, "Orang tua Ayah", { size: 13, serif: true, fill: OLD })}
+        ${t(340, 236, "Ayah, sang jembatan", { size: 13, serif: true, fill: "#8a5a30" })}
+        ${planks.map((s, k) => { const x = k < 3 ? 14 + k * 222 : 125 + (k - 3) * 222, y = k < 3 ? 14 : 54;
+          return `<rect x="${x}" y="${y}" width="208" height="32" rx="10" fill="#fff" stroke="${KY}" stroke-width="1.4"/>${t(x + 104, y + 21, s, { size: 11.5, w: 600 })}`; }).join("")}`,
+      "Ayah sebagai jembatan antara istri dan orang tua sendiri");
+    },
+    // 7.5 hadir dari jauh: tiga tali
+    hadirDariJauh: () => {
+      const ropes = [["📱", "Tali komunikasi", "video call tetap, foto harian, tanya kabar istri", BL], ["🧾", "Tali urusan", "tagihan, iuran BPJS, belanja daring, janji imunisasi", KY], ["🤝", "Tali bantuan", "keluarga, tetangga, sahabat di dekat rumah", OL]];
+      return svg(680, 290, `
+        ${house(70, 150)}${t(70, 206, "Rumah", { size: 13, serif: true, fill: OLD })}
+        <g transform="translate(610 120)"><rect x="-34" y="0" width="22" height="60" fill="${BLS}" ${L} stroke-width="2"/><rect x="-10" y="-24" width="26" height="84" fill="${LIN}" ${L} stroke-width="2"/><rect x="18" y="14" width="18" height="46" fill="${OLS}" ${L} stroke-width="2"/></g>
+        ${t(610, 206, "Kota tugas", { size: 13, serif: true, fill: OLD })}
+        ${ropes.map(([e, a, b, c], k) => { const y = 120 + (k - 1) * 30;
+          return `<path d="M104 ${y + 30} C220 ${y - 40 + k * 20}, 460 ${y + 70 - k * 20}, 572 ${y + 30}" fill="none" stroke="${c}" stroke-width="4" stroke-linecap="round" stroke-dasharray="${k === 1 ? "10 6" : k === 2 ? "2 6" : "0"}"/>`; }).join("")}
+        ${ropes.map(([e, a, b, c], k) => { const x = 14 + k * 222;
+          return `${card(x, 222, 208, 62, "#fff", c, 14)}${t(x + 22, 248, e, { size: 17, w: 400 })}${t(x + 40, 246, a, { size: 13, w: 700, anchor: "start", fill: c })}${TL(x + 14, 266, wrapLines(b, 32), { size: 10.5, w: 500, anchor: "start", fill: SUB, lh: 12 })}`; }).join("")}
+        ${t(340, 30, "Jauh di mata, tetap hadir lewat tiga tali", { size: 16, serif: true, fill: INK })}`,
+      "Ayah yang bekerja jauh: tiga tali penghubung");
+    },
   };
 
   /* ---------- ikon langkah (64×64) ---------- */
@@ -406,6 +578,18 @@
     akui: () => ic(`<path d="M8 14 h48 v28 h-26 l-10 10 v-10 h-12z" fill="${OLS}" ${L}/><path d="M32 36 l-8 -8 a5 5 0 0 1 8 -6 a5 5 0 0 1 8 6z" fill="${KY}"/>`),
     sendok: () => ic(`<ellipse cx="22" cy="20" rx="10" ry="13" fill="#fff" ${L}/><path d="M28 30 L52 56" ${LN} stroke-width="4"/><ellipse cx="22" cy="20" rx="5" ry="7" fill="${LIN}"/>`),
     bantu: () => ic(`<path d="M6 40 q8 -8 16 -4 l8 4 h12 q4 0 4 4 t-4 4 h-12" fill="${SK}" ${L} stroke-width="2"/><path d="M6 52 l12 -2 l16 4 q6 2 12 -2 l12 -10 q2 -4 -2 -6 l-12 6" fill="none" ${L} stroke-width="2"/><path d="M40 22 l-6 -6 a4 4 0 0 1 6 -6 a4 4 0 0 1 6 6z" fill="${KY}"/>`),
+    syukur: () => ic(`<path d="M14 50 q-4 -16 4 -28 q4 -4 6 2 l2 14 M50 50 q4 -16 -4 -28 q-4 -4 -6 2 l-2 14" fill="${SK}" ${L} stroke-width="2"/><path d="M26 38 q6 10 12 0" fill="none" ${L} stroke-width="2"/><circle cx="32" cy="16" r="5" fill="${YEL}"/>`),
+    koin: () => ic(`<ellipse cx="32" cy="44" rx="18" ry="7" fill="${KY}" ${L}/><ellipse cx="32" cy="36" rx="18" ry="7" fill="${KYS}" ${L}/><ellipse cx="32" cy="28" rx="18" ry="7" fill="${YEL}" ${L}/><path d="M32 8 v12 M26 14 l6 6 l6 -6" ${LN} stroke-width="2"/>`),
+    struk: () => ic(`<path d="M16 8 h32 v48 l-5 -4 l-5 4 l-6 -4 l-6 4 l-5 -4 l-5 4z" fill="#fff" ${L}/><path d="M22 20 h20 M22 28 h20 M22 36 h12" ${LN} stroke-width="2"/><path d="M38 40 l4 4 l8 -10" fill="none" stroke="${OL}" stroke-width="2.6" stroke-linecap="round"/>`),
+    rencana: () => ic(`<rect x="10" y="14" width="44" height="40" rx="6" fill="#fff" ${L}/><path d="M10 26 h44" ${LN}/><path d="M22 8 v10 M42 8 v10" ${LN}/><rect x="34" y="34" width="12" height="10" rx="2" fill="${KY}"/>`),
+    sepakat: () => ic(`<path d="M6 30 l12 -8 l10 4 l8 -4 l10 2 l12 8 l-10 14 l-14 4 l-16 -6z" fill="${SK}" ${L} stroke-width="2"/><path d="M28 26 l10 10 M34 24 l8 8" ${LN} stroke-width="1.8"/>`),
+    peluk: () => ic(`<circle cx="24" cy="18" r="8" fill="${SK}" ${L}/><path d="M10 54 q2 -24 14 -26 q10 2 12 12" fill="${OL}" ${L}/><circle cx="40" cy="34" r="6" fill="${SK}" ${L}/><path d="M32 54 q0 -12 8 -14 q8 2 8 14z" fill="${BLS}" ${L} stroke-width="2"/><path d="M14 40 q16 10 32 2" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`),
+    mainbola: () => ic(`<circle cx="32" cy="32" r="20" fill="${YELS}" ${L}/><path d="M12 32 h40 M32 12 q-12 20 0 40 M32 12 q12 20 0 40" fill="none" stroke="${KY}" stroke-width="2"/>`),
+    bukudoa: () => ic(`<path d="M8 16 q12 -4 24 4 q12 -8 24 -4 v34 q-12 -4 -24 4 q-12 -8 -24 -4z" fill="${OLS}" ${L}/><path d="M32 20 v34" ${LN} stroke-width="2"/><path d="M44 26 a5 5 0 1 0 2 8 a4 4 0 1 1 -2 -8z" fill="${KY}"/>`),
+    sadari: () => ic(`<circle cx="32" cy="34" r="20" fill="${REDS}" ${L}/><path d="M24 30 l6 2 M40 30 l-6 2 M24 44 q8 -6 16 0" ${LN} stroke-width="2.2"/><path d="M14 12 l4 6 M32 6 v8 M50 12 l-4 6" stroke="${RED}" stroke-width="2.6" stroke-linecap="round"/>`),
+    sampaikan: () => ic(`<path d="M8 12 h40 v26 h-24 l-10 10 v-10 h-6z" fill="#fff" ${L}/><text x="28" y="31" font-family="sans-serif" font-size="12" font-weight="800" fill="${OLD}" text-anchor="middle">20′</text><path d="M50 30 q8 4 6 14" fill="none" stroke="${KY}" stroke-width="2.4" stroke-linecap="round"/>`),
+    tenang: () => ic(`<path d="M20 20 h24 l-4 34 h-16z" fill="${BLS}" ${L}/><path d="M22 32 h20" stroke="${BL}" stroke-width="2"/><path d="M48 12 q6 6 0 12 q-6 -6 0 -12z" fill="${BL}"/>`),
+    kembali: () => ic(`<path d="M46 22 a16 16 0 1 0 4 16" fill="none" stroke="${OL}" stroke-width="4" stroke-linecap="round"/><path d="M48 10 v14 h-14" fill="none" stroke="${OL}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 36 l-4 -4 a3 3 0 0 1 4 -4 a3 3 0 0 1 4 4z" fill="${KY}"/>`),
   };
 
   window.INFO.add(F, ICONS);

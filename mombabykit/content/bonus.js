@@ -111,6 +111,46 @@ window.BOOK_BONUS = {
       "chapter": "ayah-4"
     },
     {
+      "id": "template-anggaran-keluarga-baru",
+      "category": "Ayah Siaga",
+      "type": "pdf",
+      "book": "ayah",
+      "title": "Template Anggaran Keluarga Baru",
+      "desc": "Lima pos dari hari gajian, daftar biaya tahun pertama yang sering terlupa, dan catatan rapat keuangan bulanan.",
+      "url": "",
+      "chapter": "ayah-5"
+    },
+    {
+      "id": "checklist-dokumen-perlindungan",
+      "category": "Ayah Siaga",
+      "type": "pdf",
+      "book": "ayah",
+      "title": "Checklist Dokumen Perlindungan",
+      "desc": "Kartu BPJS seluruh keluarga, polis asuransi, rekening, dana darurat, dan dokumen si kecil dalam satu map.",
+      "url": "",
+      "chapter": "ayah-5"
+    },
+    {
+      "id": "kalender-main-0-12-bulan",
+      "category": "Ayah Siaga",
+      "type": "pdf",
+      "book": "ayah",
+      "title": "Kalender Main 0–12 Bulan",
+      "desc": "Satu ide bermain Ayah untuk setiap minggu, plus aturan bermain fisik yang aman.",
+      "url": "",
+      "chapter": "ayah-6"
+    },
+    {
+      "id": "kartu-check-in-mingguan",
+      "category": "Ayah Siaga",
+      "type": "pdf",
+      "book": "ayah",
+      "title": "Kartu Check-in Mingguan",
+      "desc": "Lima pertanyaan untuk mengobrol berdua setiap akhir pekan, bukan soal popok dan tagihan.",
+      "url": "",
+      "chapter": "ayah-7"
+    },
+    {
       "id": "checklist-perlengkapan-bayi",
       "category": "Checklist siap cetak",
       "type": "pdf",
@@ -334,7 +374,8 @@ window.BOOK_BONUS = {
       "title": "Kartu doa harian anak",
       "desc": "Dipakai: sejak dini, dibacakan dalam rutinitas harian.",
       "url": "",
-      "chapter": "bab-16"
+      "chapter": "bab-16",
+      "alsoFor": ["ayah"]
     },
     {
       "id": "jurnal-perasaan-bunda",
