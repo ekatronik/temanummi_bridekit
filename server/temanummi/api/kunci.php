@@ -18,7 +18,10 @@ if ($origin === '' || !in_array(rtrim(strtolower($origin), '/'), $allowed, true)
     if (tu_rate_ok('kunci-api-log:' . $origin, 3, 3600)) { // jangan banjiri catatan
         tu_log('kunci-api', false, 'ditolak: asal ' . ($origin === '' ? '(dibuka langsung, tanpa Origin)' : $origin) . '. Bila ini halaman Sebarin, tambahkan ke key_origins di config.php');
     }
-    tu_json(['error' => 'Kunci hanya bisa dilihat dari Halaman Kunci di member area Sebarin.'], 403);
+    // Izinkan browser MEMBACA penolakan ini (tanpa kunci), supaya Halaman Kunci bisa menampilkan alasannya
+    if ($origin !== '') header('Access-Control-Allow-Origin: *');
+    tu_json(['error' => 'Halaman ini belum terdaftar. Asal: ' . ($origin === '' ? '(tidak ada)' : $origin)
+        . ' · Tambahkan ke key_origins di config.php'], 403);
 }
 header('Access-Control-Allow-Origin: ' . $origin);
 header('Access-Control-Allow-Methods: GET');
