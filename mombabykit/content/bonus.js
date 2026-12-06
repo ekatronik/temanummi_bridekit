@@ -71,6 +71,46 @@ window.BOOK_BONUS = {
       "chapter": "ayah-2"
     },
     {
+      "id": "kartu-ayah-saat-menyusui",
+      "category": "Ayah Siaga",
+      "type": "pdf",
+      "book": "ayah",
+      "title": "Kartu Yang Bisa Ayah Lakukan Saat Istri Menyusui",
+      "desc": "Antar si kecil, air minum, bantal, sendawa, popok, plus jawaban sopan untuk komentar soal ASI. Tempel di dekat pos menyusui.",
+      "url": "",
+      "chapter": "ayah-3"
+    },
+    {
+      "id": "checklist-perlengkapan-asip",
+      "category": "Ayah Siaga",
+      "type": "pdf",
+      "book": "ayah",
+      "title": "Checklist Perlengkapan ASIP",
+      "desc": "Pompa, wadah, label, cooler bag, es batu, dan alat untuk memberi ASIP. Lengkapi 2–4 minggu sebelum istri kembali bekerja.",
+      "url": "",
+      "chapter": "ayah-3"
+    },
+    {
+      "id": "kartu-tanda-bahaya-jiwa",
+      "category": "Ayah Siaga",
+      "type": "pdf",
+      "book": "ayah",
+      "title": "Kartu Tanda Bahaya Kesehatan Jiwa",
+      "desc": "Merah, kuning, hijau: kapan harus hari ini juga, kapan buat janji minggu ini. Tempel di pintu kulkas.",
+      "url": "",
+      "chapter": "ayah-4"
+    },
+    {
+      "id": "daftar-layanan-bantuan",
+      "category": "Ayah Siaga",
+      "type": "pdf",
+      "book": "ayah",
+      "title": "Daftar Layanan Bantuan",
+      "desc": "Isi nama dan nomor puskesmas, dokter, psikolog, psikiater, IGD terdekat, dan Healing119 (119 ekstensi 8).",
+      "url": "",
+      "chapter": "ayah-4"
+    },
+    {
       "id": "checklist-perlengkapan-bayi",
       "category": "Checklist siap cetak",
       "type": "pdf",
@@ -125,7 +165,8 @@ window.BOOK_BONUS = {
       "title": "Tabel penyimpanan ASIP",
       "desc": "Dipakai: saat mulai memerah ASI.",
       "url": "",
-      "chapter": "bab-3"
+      "chapter": "bab-3",
+      "alsoFor": ["ayah"]
     },
     {
       "id": "template-catatan-tidur",

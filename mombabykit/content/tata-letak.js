@@ -319,6 +319,37 @@ window.BOOK_LAYOUT = {
     },
   },
 
+  "ayah-3": {
+    hero: "nursing", tone: "sage",
+    art: { "3.1": "circle", "3.2": "pillows", "3.3": "shield", "3.4": "milkbag", "3.5": "stethoscope" },
+    quotes: { "3.3": "Ayah tidak perlu menang debat.", "3.5": "itu bukan kegagalan." },
+    spots: {
+      "3.1": [{ at: "Satu komentar seperti", info: "lingkaranTenang", caption: "Ayah menjaga keran tetap terbuka: mengurangi rasa tegang, sakit, dan ragu." }],
+      "3.3": [{ at: "Di sinilah Ayah menjadi", info: "tamengKomentar" }],
+      "3.4": [{ at: "Batas waktu penyimpanan yang perlu Ayah hafal", info: "batasASIP" }],
+      "3.5": [{ at: "awal", info: "lampuLaktasi" }],
+    },
+    flows: {
+      "Antar si kecil ke istri": ["bayi", "water", "bantal", "sendawa", "popok"],
+      "Perah.": ["pompa", "label", "kulkas", "hangat", "sendok"],
+    },
+  },
+
+  "ayah-4": {
+    hero: "calmhug", tone: "sage",
+    art: { "4.1": "cloud", "4.2": "talk", "4.3": "traffic", "4.4": "mountain", "4.5": "phonecall" },
+    quotes: { "4.2": "Berobat juga bagian dari ikhtiar.", "4.4": "Ayah juga bisa mengalami depresi setelah anaknya lahir." },
+    spots: {
+      "4.1": [{ at: "Bayangkan cuaca.", info: "bluesVsDepresi" }],
+      "4.3": [{ at: "awal", info: "lampuJiwa" }],
+      "4.4": [{ at: "Pada laki-laki, depresi jarang", info: "gunungEsAyah" }],
+      "4.5": [{ at: "awal", info: "petaBantuan" }],
+    },
+    flows: {
+      "Berhenti dan hadir.": ["hpmati", "dengar", "akui", "bantu"],
+    },
+  },
+
   "lampiran": {
     hero: "clipboard", tone: "sage",
     art: { "Lampiran A. Ringkasan alat dan checklist": "toolkit", "Lampiran B. Jadwal imunisasi": "vaccine", "Lampiran C. Tabel milestone 0–36 bulan": "footprints", "Lampiran D. Nomor penting": "phonecall", "Lampiran E. Sumber rujukan": "bookshelf" },

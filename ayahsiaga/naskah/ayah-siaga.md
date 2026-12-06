@@ -8,7 +8,7 @@ Naskah induk dengan format baru, mengikuti `Ayah Siaga - Outline.md`. Pola penul
 `### Lembar Review`, `### Informasi lanjutan`, dan `### Catatan penulis (hapus sebelum terbit)`.
 Rujuk bab buku utama dengan “Bab N Mom & Baby Kit”.
 
-Status: Pembuka, Bagian 1, dan Bagian 2 sudah ditulis. Bagian 3–7 dan Penutup menyusul.
+Status: Pembuka dan Bagian 1–4 sudah ditulis. Bagian 5–7 dan Penutup menyusul.
 
 ## Pembuka: Surat dari Ummi
 
@@ -472,7 +472,7 @@ Ada saat-saat si kecil menangis di gendongan Ayah, lalu langsung tenang di peluk
 
 Ingatlah, si kecil sudah mengenal suara, detak jantung, dan bau ibunya selama sembilan bulan di dalam rahim. Ayah baru berkenalan beberapa hari. **Kedekatan Ayah dibangun dari pengulangan**: menggendong, memandikan, mengajak bicara, setiap hari. Bayi yang sering diurus ayahnya akan mengenali dan merasa aman bersama ayahnya.
 
-Ayah juga boleh mengaku lelah. Bekerja di siang hari, berjaga di malam hari, dan menahan cemas soal biaya bukan hal ringan. Ceritakan pada istri atau sahabat yang bisa dipercaya. Kalau rasa lelah, mudah marah, atau ingin menghindar dari rumah tidak kunjung reda, Bab 4 Ayah Siaga membahasnya lebih lanjut.
+Ayah juga boleh mengaku lelah. Bekerja di siang hari, berjaga di malam hari, dan menahan cemas soal biaya bukan hal ringan. Ceritakan pada istri atau sahabat yang bisa dipercaya. Kalau rasa lelah, mudah marah, atau ingin menghindar dari rumah tidak kunjung reda, Bagian 4 membahasnya lebih lanjut.
 
 #### Kalimat yang bisa Ayah ucapkan
 
@@ -547,3 +547,385 @@ Bayangkan situasinya, lalu tuliskan apa yang akan Ayah lakukan, rasakan, dan but
 
 **Bonus yang disebut:** Kartu Lima Keterampilan Dasar, Jadwal Jaga Malam.
 
+
+## Bagian 3: Ayah dan Keberhasilan Menyusui
+
+*“Ibuku bilang ASI istriku encer, makanya bayinya rewel terus. Istriku diam saja, tapi malamnya aku dengar ia menangis di kamar mandi.”*
+
+Menyusui terlihat seperti urusan istri dan si kecil saja. Ayah tidak punya payudara, jadi apa yang bisa Ayah lakukan?
+
+Ternyata banyak. Menyusui jarang gagal karena tubuh ibu tidak mampu. Lebih sering menyusui berhenti di tengah jalan karena ibunya kelelahan, kesakitan, ragu, dan terus-menerus mendengar bahwa ASI-nya kurang. **Ayah bisa menjadi orang yang menjaga semua itu.** Bagian ini membahas peran Ayah di setiap sesi menyusu, cara melindungi istri dari komentar yang menjatuhkan, persiapan ASI perah saat istri kembali bekerja, dan kapan harus mencari bantuan.
+
+### 3.1 Kenapa dukungan Ayah menentukan
+
+ASI tidak hanya dibuat oleh payudara. Hormon yang mengalirkan ASI sangat dipengaruhi perasaan ibu. Saat istri tenang, merasa didukung, dan percaya diri, ASI lebih mudah mengalir. Saat ia tegang, kesakitan, atau malu karena terus dikritik, ASI bisa terasa seret, walaupun sebenarnya produksinya cukup.
+
+Bayangkan seperti keran air. Airnya ada di dalam tangki, tapi kalau kerannya terjepit, yang keluar hanya tetesan. Tugas Ayah adalah **menjaga keran itu tetap terbuka**: mengurangi rasa tegang, rasa sakit, dan rasa ragu.
+
+Lingkarannya bekerja seperti ini:
+
+1. **Istri merasa tenang dan didukung.**
+2. **ASI mengalir lebih lancar.**
+3. **Si kecil menyusu dengan kenyang dan puas.**
+4. **Istri makin percaya diri**, lalu lingkaran berulang.
+
+Satu komentar seperti “ASI-mu kurang, ya?” bisa memutus lingkaran ini di langkah pertama. Satu kalimat seperti “Kamu hebat, dia kelihatan kenyang” bisa menyambungnya kembali.
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Aku lihat kamu berjuang keras. Apa pun yang orang bilang, aku percaya sama kamu.”
+
+### 3.2 Di setiap sesi menyusu
+
+Si kecil menyusu 8–12 kali dalam 24 jam, masing-masing bisa 10–40 menit. Artinya, istri Ayah duduk menyusui beberapa jam setiap hari, termasuk tengah malam. Ayah bisa mengurus semua yang ada di sekitar sesi itu.
+
+1. **Antar si kecil ke istri** saat ia mulai menunjukkan tanda lapar: menoleh mencari puting, mengecap, atau memasukkan tangan ke mulut. Menangis adalah tanda lapar yang sudah terlambat.
+2. **Bawakan air minum dan camilan.** Ibu menyusui cepat haus. Letakkan segelas air di dekat istri setiap kali ia mulai menyusui.
+3. **Atur bantal** di punggung dan di bawah lengan istri, supaya ia duduk nyaman dan tidak membungkuk.
+4. **Ambil alih sendawa** setelah si kecil selesai menyusu, supaya istri bisa langsung beristirahat.
+5. **Ganti popoknya sesudah menyusu**, lalu tidurkan kembali.
+
+**Tips Ummi:** Siapkan “pos menyusui” di sudut yang nyaman: kursi atau kasur dengan bantal, botol air minum, camilan, tisu, kain sendawa, dan pengisi daya HP. Isi ulang setiap malam sebelum tidur.
+
+Kalau istri meringis kesakitan setiap kali si kecil mulai menyusu, jangan dianggap biasa. Puting yang lecet sering terjadi karena pelekatan belum tepat dan bisa diperbaiki. Cara pelekatan dan posisi menyusui ada di Bab 3 Mom & Baby Kit. Ayah bisa membacanya bersama istri.
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Kamu fokus menyusui saja. Airnya sudah aku taruh di situ, nanti sendawanya aku yang pegang.”
+
+### 3.3 Menjadi tameng dari komentar
+
+Komentar tentang ASI sering datang dari orang terdekat, kadang dari orang tua Ayah sendiri. Niatnya biasanya baik, tetapi bagi ibu yang baru belajar menyusui, komentar ini terasa seperti vonis. Istri sering sungkan membantah, terutama kepada mertuanya.
+
+Di sinilah Ayah menjadi **tameng**: menahan komentar sebelum sampai ke istri, lalu menjawab dengan sopan tapi tegas.
+
+| Komentar yang sering terdengar | Yang sebenarnya | Jawaban yang bisa Ayah berikan |
+| --- | --- | --- |
+| “ASI-nya encer, pantas bayinya rewel.” | ASI di awal sesi memang tampak lebih encer dan di akhir lebih kental. Keduanya dibutuhkan bayi. | “Kata bidan memang begitu, Bu. ASI yang awal lebih encer, yang akhir lebih kental.” |
+| “Bayinya lapar terus, ASI-nya kurang tuh.” | Bayi menyusu sering adalah hal normal, apalagi saat ia sedang tumbuh pesat. | “Memang normal sering menyusu, Bu. Popok basahnya banyak, kok.” |
+| “Kasih susu formula saja, biar kenyang.” | Formula diberikan atas saran tenaga kesehatan bila ada alasan medis. Menambah formula tanpa alasan bisa menurunkan produksi ASI. | “Kami ikuti saran bidan dulu, ya, Bu. Kalau perlu tambahan, nanti bidan yang memutuskan.” |
+| “Kok payudaranya lembek? ASI-nya habis.” | Payudara yang terasa lebih lunak setelah minggu-minggu awal justru tanda tubuh sudah menyesuaikan diri. | “Itu normal, Bu. Yang penting berat badannya naik.” |
+
+**Tips Ummi:** Ayah tidak perlu menang debat. Cukup sampaikan dengan tenang, lalu alihkan pembicaraan atau antar istri ke kamar untuk menyusui dengan tenang. Bicarakan dengan orang tua Ayah secara pribadi, bukan di depan istri.
+
+Ayah juga bisa memegang ukuran yang lebih bisa dipercaya daripada komentar: **si kecil cukup ASI bila popok basahnya 6 kali atau lebih sehari sejak hari kelima**, dan berat badannya kembali ke berat lahir pada usia 10–14 hari. Ayah yang sering mengganti popok tahu angka ini lebih dulu.
+
+#### Kalimat yang bisa Ayah ucapkan
+
+Untuk istri, setelah tamu pulang:
+
+> “Tadi omongan Ibu jangan dimasukkan ke hati, ya. Aku lihat sendiri popoknya basah terus. Kamu sudah memberinya cukup.”
+
+### 3.4 Saat istri kembali bekerja
+
+Kalau istri akan kembali bekerja, ASI perah (ASIP) adalah cara supaya si kecil tetap mendapat ASI. Pekerjaan ini panjang dan detail, sangat cocok dibagi berdua. Mulailah berlatih memerah dan menyimpan **2–4 minggu sebelum istri masuk kerja**.
+
+Ayah bisa memegang “rantai dingin” ASIP, dari tas istri sampai ke mulut si kecil:
+
+1. **Perah.** Istri memerah kira-kira setiap 3 jam di tempat kerja. Pastikan perlengkapannya lengkap dan bersih setiap pagi.
+2. **Label.** Tulis tanggal dan jam memerah di setiap kantong atau botol.
+3. **Simpan.** Bawa pulang dengan cooler bag berisi es batu (tahan sampai 24 jam), lalu masukkan ke kulkas atau freezer. Yang paling lama disimpan dipakai lebih dulu.
+4. **Hangatkan.** Cairkan ASIP beku di kulkas semalaman. Hangatkan dengan merendam wadahnya di air hangat. Jangan memakai microwave atau merebusnya.
+5. **Berikan.** Berikan dengan cara yang sudah disepakati bersama istri dan bidan, misalnya sendok, gelas kecil, atau pipet. Terutama di bulan pertama, cara ini membantu si kecil tidak bingung puting.
+
+Batas waktu penyimpanan yang perlu Ayah hafal:
+
+| Tempat | Batas waktu |
+| --- | --- |
+| Suhu ruang (25°C atau kurang) | 4 jam |
+| Cooler bag dengan es batu | 24 jam |
+| Kulkas (bukan pintu) | 4 hari |
+| Freezer kulkas satu pintu | 2 minggu |
+| Freezer kulkas dua pintu | 3–6 bulan |
+| ASIP beku yang sudah dicairkan | 24 jam di kulkas, jangan dibekukan lagi |
+| Sisa ASIP yang sudah diminum si kecil | Habiskan dalam 1–2 jam, sisanya dibuang |
+
+Tabel lengkap dan cara memerah ada di Bab 3 Mom & Baby Kit.
+
+**Tips Ummi:** Ajak pengasuh, orang tua, atau siapa pun yang menjaga si kecil di rumah untuk berlatih memberi ASIP bersama Ayah, sebelum hari pertama istri bekerja. Ayah yang paham caranya akan lebih mudah menjelaskan kepada mereka.
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Mulai minggu ini, urusan cuci perlengkapan pompa dan label ASIP biar aku yang pegang. Kamu fokus memerah saja.”
+
+### 3.5 Kapan mencari bantuan
+
+Banyak kesulitan menyusui bisa diatasi kalau ditangani lebih awal. Ayah bisa membantu istri mengenali kapan harus mencari bantuan, dan menemaninya ke sana.
+
+**Cari konselor laktasi, bidan, atau klinik laktasi dalam beberapa hari bila:**
+
+- Puting lecet, berdarah, atau terasa sangat sakit setiap kali menyusui.
+- Payudara bengkak dan keras, biasanya di hari ke-3 sampai ke-5, sehingga si kecil sulit melekat.
+- Ada benjolan yang terasa nyeri di payudara.
+- Istri ragu ASI-nya cukup, atau ingin mulai memerah dan butuh panduan.
+
+**Segera ke bidan, dokter, atau fasilitas kesehatan bila:**
+
+- **Si kecil:** popok basahnya kurang dari 6 kali sehari setelah hari kelima, belum kembali ke berat lahir di usia 2 minggu, sangat mengantuk atau menolak menyusu, mulut kering atau ubun-ubun cekung, atau kulitnya makin kuning.
+- **Istri:** payudara merah, panas, dan nyeri disertai demam atau badan meriang, keluar nanah, atau nyeri yang tidak kunjung membaik.
+
+Kalau suatu saat si kecil perlu tambahan susu formula atas saran tenaga kesehatan, **itu bukan kegagalan.** Ayah bisa menjadi orang pertama yang mengatakannya kepada istri.
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Kita konsultasi ke konselor laktasi, yuk. Aku yang cari jadwalnya dan antar kamu. Kita belajar bareng.”
+
+### Mitos vs fakta
+
+| Mitos yang sering terdengar | Faktanya |
+| --- | --- |
+| “Ayah tidak ada perannya dalam menyusui.” | Dukungan Ayah adalah salah satu kunci keberhasilan menyusui. Ibu yang merasa didukung pasangannya cenderung lebih percaya diri dan menyusui lebih lama. |
+| “Bayi sering menyusu berarti ASI-nya kurang.” | Menyusu 8–12 kali sehari adalah normal. Ukuran yang lebih bisa dipercaya adalah jumlah popok basah dan kenaikan berat badan. |
+| “ASIP lebih praktis diberikan dengan dot sejak awal.” | Di bulan pertama, dot dan empeng sebaiknya dihindari karena bisa membuat si kecil bingung puting. Sendok, gelas kecil, atau pipet bisa menjadi pilihan. Bicarakan dengan bidan atau konselor laktasi. |
+| “Ibu menyusui harus makan dua kali lipat.” | Ibu menyusui memang butuh tambahan makan dan banyak minum, tetapi tidak perlu dua kali lipat. Yang penting makannya bergizi dan teratur. |
+
+### Kapan harus bertindak cepat?
+
+Bawa si kecil **segera** ke fasilitas kesehatan bila ia sangat lemas atau sulit dibangunkan untuk menyusu, tidak mau menyusu sama sekali, hampir tidak buang air kecil, atau kuningnya menyebar sampai telapak tangan dan kaki. Bawa istri ke dokter bila payudaranya merah, panas, dan nyeri disertai demam tinggi, atau keluar nanah.
+
+Tanda bahaya lainnya ada di Bab 1 dan Bab 3 Mom & Baby Kit.
+
+### Pesan Ummi
+
+> Ayah, istri Ayah mungkin akan menangis karena puting yang lecet, karena si kecil tidak mau melekat, atau karena satu kalimat dari orang yang ia sayangi. Di saat seperti itu, ia tidak butuh solusi yang cepat. Ia butuh tahu bahwa suaminya ada di pihaknya.
+
+> Setiap gelas air yang Ayah letakkan di sampingnya, setiap sendawa yang Ayah ambil alih, setiap komentar yang Ayah tahan di pintu, ikut mengalir bersama ASI yang diminum si kecil.
+
+### Tugas Ayah
+
+- [ ] Tempel **Kartu Yang Bisa Ayah Lakukan Saat Istri Menyusui** di dekat tempat istri biasa menyusui.
+- [ ] Siapkan **pos menyusui**: bantal, air minum, camilan, tisu, kain sendawa, dan pengisi daya HP.
+- [ ] Kalau istri akan kembali bekerja, lengkapi **Checklist Perlengkapan ASIP** bersama istri.
+- [ ] Simpan nomor konselor laktasi, bidan, atau klinik laktasi terdekat di HP.
+- [ ] Bicarakan secara pribadi dengan orang tua Ayah tentang cara keluarga mendukung istri menyusui.
+- [ ] **Misi minggu ini:** setiap malam sebelum tidur, Ayah yang menyiapkan dan mengisi ulang pos menyusui, lalu mengambil alih semua sendawa malam.
+
+### Lembar Review
+
+Bayangkan situasinya, lalu tuliskan apa yang akan Ayah lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah.
+
+**Bayangkan jika …**
+
+1. Ibu Ayah berkata di depan istri bahwa ASI-nya tidak cukup dan sebaiknya diberi susu formula. Apa yang akan Ayah katakan saat itu, dan apa yang akan Ayah lakukan setelahnya?
+2. Pukul tiga pagi, istri menyusui sambil meringis menahan sakit puting yang lecet. Apa yang akan Ayah lakukan malam itu, dan keesokan harinya?
+3. Istri akan kembali bekerja bulan depan. Bagian mana dari urusan ASIP yang akan Ayah pegang?
+
+**Tentang Ayah**
+
+4. Apa yang Ayah rasakan saat melihat istri berjuang menyusui?
+5. Kalau perjalanan menyusui tidak berjalan sesuai harapan, apa yang ingin Ayah katakan kepada istri?
+6. Apa yang Ayah butuhkan supaya bisa lebih terlibat dalam urusan menyusui, dan dari siapa?
+
+### Informasi lanjutan
+
+- [Penyimpanan ASI Perah](https://www.idai.or.id/artikel/klinik/asi/penyimpanan-asi-perah) — Ikatan Dokter Anak Indonesia (IDAI). Wadah, label, dan aturan menyimpan ASIP.
+- [Sukses Menyusui Saat Bekerja](https://www.idai.or.id/artikel/klinik/asi/sukses-menyusui-saat-bekerja-2) — Ikatan Dokter Anak Indonesia (IDAI). Persiapan menyusui sampai kembali bekerja.
+
+### Catatan penulis (hapus sebelum terbit)
+
+*Bagian ini perlu ditinjau konselor laktasi atau bidan sebelum terbit.*
+
+- Angka frekuensi menyusu, popok basah, dan tabel penyimpanan ASIP disalin dari Bab 3 Mom & Baby Kit. Pastikan keduanya diperbarui bersamaan.
+- Pernyataan bahwa dukungan ayah berhubungan dengan lamanya menyusui perlu dicek sumbernya (misalnya tinjauan sistematis tentang peran ayah dalam menyusui), lalu tambahkan ke Informasi lanjutan.
+
+**Infografis dan alur yang direncanakan:** 3.1 `lingkaranTenang`; 3.2 alur lima langkah di setiap sesi menyusu; 3.3 `tamengKomentar`; 3.4 `alurASIP` dan tabel penyimpanan; 3.5 `lampuLaktasi`.
+
+**Perumpamaan yang sudah dipakai di Bagian 3:** keran air, tameng.
+
+**Bonus yang disebut:** Kartu Yang Bisa Ayah Lakukan Saat Istri Menyusui, Checklist Perlengkapan ASIP.
+
+## Bagian 4: Saat Istri Tidak Baik-baik Saja, dan Saat Ayah Juga Tidak
+
+*“Istriku bilang ia merasa seperti ibu yang buruk. Aku jawab, ‘Ah, perasaanmu saja.’ Belakangan aku tahu, kalimat itu membuatnya makin merasa sendirian.”*
+
+Setelah melahirkan, banyak ibu mengalami hari-hari ketika ia menangis tanpa sebab, merasa cemas berlebihan, atau tidak mengenali dirinya sendiri. Sebagian besar akan membaik dengan sendirinya. Sebagian lainnya butuh pertolongan, dan orang yang paling mungkin melihat tandanya lebih dulu adalah suaminya.
+
+Bagian ini membantu Ayah membedakan baby blues dan depresi, mendampingi istri tanpa menghakimi, mengenali tanda bahaya, dan mengenali saat Ayah sendiri tidak baik-baik saja. **Ayah tidak harus menjadi dokter atau psikolog.** Ayah cukup menjadi orang yang memperhatikan, mendengarkan, dan menemani istri mencari bantuan.
+
+### 4.1 Baby blues atau depresi?
+
+Baby blues dan depresi pascamelahirkan sering tertukar, padahal penanganannya berbeda.
+
+Bayangkan cuaca. **Baby blues seperti hujan sore**: datang tiba-tiba, kadang deras, lalu reda dengan sendirinya. **Depresi seperti musim hujan** yang tidak kunjung berganti: langit terus mendung selama berminggu-minggu, dan tidak cukup ditunggu saja.
+
+| | Baby blues | Depresi pascamelahirkan |
+| --- | --- | --- |
+| Kapan mulai | Hari ke-2 sampai ke-5 setelah melahirkan | Bisa kapan saja di tahun pertama, paling sering di 3 bulan pertama |
+| Berapa lama | Membaik dalam 2 minggu | Lebih dari 2 minggu, bisa makin berat |
+| Seperti apa | Mudah menangis, perasaan naik-turun, cemas, mudah tersinggung, tapi masih bisa menikmati si kecil | Sedih atau hampa hampir setiap hari, kehilangan minat, merasa bersalah atau tidak berharga, sulit tidur walau si kecil tidur, sulit merawat diri atau si kecil |
+| Yang dibutuhkan | Istirahat, dukungan, dan ditemani | Diperiksa tenaga kesehatan, ditambah dukungan keluarga |
+
+Ada juga **kecemasan pascamelahirkan**: istri terus-menerus khawatir, misalnya takut si kecil berhenti bernapas, sampai sulit tidur dan tegang sepanjang hari. Kecemasan yang berlebihan dan berlangsung lama juga perlu diperiksakan.
+
+Penjelasan lengkapnya ada di Bab 17 Mom & Baby Kit. Ayah bisa membacanya bersama istri.
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Aku perhatikan kamu kelihatan sedih terus beberapa minggu ini. Aku tidak menyalahkan kamu. Aku cuma ingin kamu tidak menanggungnya sendirian.”
+
+### 4.2 Mendampingi tanpa menghakimi
+
+Saat istri bercerita bahwa ia merasa sedih, gagal, atau kewalahan, Ayah mungkin langsung ingin memperbaikinya, memberi nasihat, atau menghiburnya dengan “Sudahlah, jangan dipikirkan.” Niatnya baik, tapi bagi istri, kalimat itu bisa terasa seperti perasaannya ditolak.
+
+Coba empat langkah ini:
+
+1. **Berhenti dan hadir.** Letakkan HP, matikan TV, duduk di dekatnya, dan tatap matanya.
+2. **Dengarkan sampai selesai.** Jangan memotong, membantah, atau langsung memberi solusi.
+3. **Akui perasaannya.** Ulangi apa yang Ayah dengar, misalnya “Kamu capek sekali, ya, dan merasa semua harus kamu kerjakan sendiri.”
+4. **Tawarkan bantuan yang nyata.** Tanyakan apa yang ia butuhkan, atau langsung ambil alih satu tugas.
+
+Beberapa kalimat bisa menjadi obat, beberapa lainnya bisa menjadi racun:
+
+| Kalimat yang melukai | Kalimat yang menguatkan |
+| --- | --- |
+| “Ah, perasaanmu saja.” | “Ceritakan lagi, aku dengarkan.” |
+| “Kurang bersyukur, sih.” | “Wajar kamu merasa begitu. Ini memang berat.” |
+| “Ibu-ibu lain juga bisa, kok.” | “Kamu tidak harus sempurna. Kita jalani bareng.” |
+| “Banyak-banyak ibadah saja, nanti juga hilang.” | “Kita berdoa sama-sama, dan kita juga cari bantuan, ya.” |
+| “Kamu kenapa, sih?” | “Apa yang paling berat hari ini?” |
+
+**Tips Ummi:** Ibadah, doa, dan dzikir memang menenangkan hati, dan Ayah bisa mengajak istri melakukannya bersama. Tapi depresi bukan tanda kurang iman. Berobat juga bagian dari ikhtiar.
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Kamu tidak sendirian. Aku di sini. Bagian paling berat hari ini apa?”
+
+### 4.3 Tanda bahaya
+
+Sebagian keadaan tidak bisa ditunggu. Ayah perlu tahu kapan harus bertindak dalam hari yang sama, dan kapan perlu memeriksakan istri dalam minggu itu.
+
+**Hari ini juga, jangan ditunda:**
+
+- Istri berbicara tentang ingin mati, ingin menghilang, atau ingin menyakiti dirinya sendiri atau si kecil.
+- Istri melihat atau mendengar sesuatu yang tidak ada, bingung, atau bicaranya kacau.
+- Istri sama sekali tidak tidur selama beberapa hari, walau ada kesempatan.
+
+Dalam keadaan ini, **jangan tinggalkan istri sendirian**, dan minta orang lain menjaga si kecil untuk sementara. Segera bawa ke **IGD rumah sakit terdekat**, atau hubungi **119**. Untuk dukungan kesehatan jiwa, hubungi **Healing119 di 119 ekstensi 8**, layanan gratis dari Kementerian Kesehatan yang bisa dihubungi 24 jam.
+
+**Dalam minggu ini, buat janji dengan tenaga kesehatan:**
+
+- Perasaan sedih, hampa, atau cemas berlangsung lebih dari 2 minggu.
+- Istri kehilangan minat pada hal-hal yang dulu ia sukai, termasuk pada si kecil.
+- Istri merasa sangat kewalahan sampai sulit mengurus diri atau si kecil.
+- Ayah atau keluarga merasa istri “berubah” dan mengkhawatirkannya.
+
+**Cukup diperhatikan dan didukung:** mudah menangis dan perasaan naik-turun di 2 minggu pertama, yang perlahan membaik.
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Aku khawatir sama kamu, dan aku sayang kamu. Hari ini kita ke dokter, ya. Aku temani dari awal sampai selesai.”
+
+### 4.4 Ayah juga bisa tidak baik-baik saja
+
+Setelah si kecil lahir, Ayah juga menghadapi perubahan besar: kurang tidur, tanggung jawab bertambah, biaya membengkak, dan hubungan dengan istri yang tidak lagi seperti dulu. **Ayah juga bisa mengalami depresi setelah anaknya lahir.** Penelitian menunjukkan hal ini cukup sering terjadi, tapi jarang dikenali.
+
+Pada laki-laki, depresi jarang terlihat sebagai tangisan. Ia lebih sering muncul seperti gunung es: yang tampak di permukaan hanya sedikit, sedangkan yang besar tersembunyi di bawahnya.
+
+**Yang terlihat di permukaan:**
+
+- Mudah marah dan tersinggung, atau sering membentak.
+- Pulang makin larut, lembur terus, atau mencari alasan untuk tidak di rumah.
+- Lebih lama di HP, main game, atau menonton sampai larut malam.
+- Merokok atau minum kopi makin banyak.
+- Menarik diri dari istri dan si kecil.
+
+**Yang sering tersembunyi di bawahnya:**
+
+- Rasa lelah yang tidak hilang walau sudah tidur.
+- Cemas soal uang dan masa depan.
+- Merasa tidak berguna atau tidak dibutuhkan.
+- Merasa kehilangan istri dan kehilangan diri sendiri.
+- Sedih atau hampa yang tidak bisa diceritakan.
+
+Kalau Ayah mengenali beberapa tanda di atas dan berlangsung lebih dari 2 minggu, **itu bukan kelemahan.** Itu tanda Ayah juga butuh perhatian. Ceritakan pada istri, sahabat yang dipercaya, atau tenaga kesehatan. Ayah yang merawat dirinya sendiri adalah Ayah yang bisa terus menjaga keluarganya.
+
+Hal-hal kecil yang membantu: tidur bergiliran dengan istri (Bagian 2), bergerak atau berjalan kaki 15–30 menit sehari, mengurangi rokok dan begadang dengan HP, dan punya satu orang yang bisa diajak bicara jujur.
+
+#### Kalimat yang bisa Ayah ucapkan
+
+Untuk istri:
+
+> “Aku juga sedang tidak baik-baik saja akhir-akhir ini. Aku ingin cerita, supaya kita bisa saling menjaga.”
+
+### 4.5 Ke mana mencari bantuan
+
+Mencari bantuan tidak harus langsung ke psikiater. Ada beberapa pintu yang bisa Ayah ketuk, sesuai keadaannya:
+
+- **Bidan atau puskesmas.** Pintu pertama yang paling dekat. Bisa melakukan skrining dan merujuk bila perlu. Sampaikan keluhan saat kunjungan nifas atau imunisasi.
+- **Dokter umum atau dokter kandungan.** Bisa memeriksa kemungkinan penyebab fisik, misalnya anemia atau gangguan tiroid, dan merujuk ke layanan kesehatan jiwa.
+- **Psikolog klinis.** Membantu lewat konseling dan terapi bicara.
+- **Psikiater.** Dokter spesialis kesehatan jiwa. Bila perlu, psikiater bisa meresepkan obat yang aman untuk ibu menyusui.
+- **Healing119 (119 ekstensi 8).** Layanan dukungan kesehatan jiwa gratis dari Kementerian Kesehatan, bisa dihubungi 24 jam. Informasi lainnya ada di [healing119.id](https://www.healing119.id/).
+- **IGD rumah sakit dan 119.** Untuk keadaan darurat, seperti tanda bahaya di 4.3.
+
+Peran Ayah di sini sangat praktis: **cari jadwalnya, antar, temani masuk bila istri mau, dan jaga si kecil** selama istri diperiksa. Bagi istri yang sedang tenggelam, langkah-langkah kecil seperti mendaftar dan berangkat bisa terasa sangat berat. Ayah bisa mengambil alih bagian itu.
+
+#### Kalimat yang bisa Ayah ucapkan
+
+> “Aku sudah cari jadwal psikolog di dekat sini. Kamis sore aku izin pulang cepat, kita berangkat bareng, ya. Si kecil biar aku yang gendong.”
+
+### Mitos vs fakta
+
+| Mitos yang sering terdengar | Faktanya |
+| --- | --- |
+| “Depresi itu tanda kurang iman.” | Depresi adalah gangguan kesehatan yang bisa dialami siapa saja, termasuk orang yang taat beribadah. Berdoa dan berobat bisa berjalan bersama. |
+| “Laki-laki tidak bisa depresi setelah anaknya lahir.” | Ayah baru juga bisa mengalami depresi. Tandanya sering berbeda: mudah marah, menarik diri, atau lari ke pekerjaan dan HP. |
+| “Nanti juga hilang sendiri.” | Baby blues memang membaik dalam 2 minggu. Depresi tidak cukup ditunggu, dan makin cepat ditangani, makin cepat pulih. |
+| “Ibu yang minum obat kejiwaan tidak boleh menyusui.” | Ada obat yang aman untuk ibu menyusui. Psikiater akan memilihkan yang sesuai. Jangan berhenti menyusui atau berhenti minum obat tanpa bertanya dulu. |
+
+### Kapan harus bertindak cepat?
+
+Bila istri, atau Ayah sendiri, berpikir untuk mengakhiri hidup atau menyakiti si kecil, melihat atau mendengar hal yang tidak ada, atau tidak tidur selama beberapa hari, **jangan ditunda**. Jangan tinggalkan ia sendirian, lalu segera ke IGD rumah sakit terdekat atau hubungi 119. Untuk dukungan kesehatan jiwa, hubungi Healing119 di 119 ekstensi 8.
+
+Simpan nomor IGD terdekat, 119, Healing119, dan bidan atau puskesmas di HP Ayah dan istri sekarang juga.
+
+### Pesan Ummi
+
+> Ayah, istri Ayah tidak butuh suami yang selalu punya jawaban. Ia butuh suami yang mau duduk di sampingnya saat ia tidak bisa menjelaskan apa yang ia rasakan, dan yang tidak pergi saat ia sedang tidak menyenangkan.
+
+> Dan Ayah juga tidak harus kuat sendirian. Rasulullah ﷺ pun pernah pulang dengan hati yang gemetar, lalu berkata kepada istrinya, “Selimuti aku.” Meminta ditemani bukan kelemahan. Itu cara Allah menguatkan kita lewat orang-orang yang kita cintai.
+
+### Tugas Ayah
+
+- [ ] Simpan nomor **Healing119 (119 ekstensi 8)**, IGD terdekat, 119, dan bidan atau puskesmas di HP Ayah dan istri.
+- [ ] Tempel **Kartu Tanda Bahaya Kesehatan Jiwa** di tempat yang mudah dilihat, misalnya pintu kulkas.
+- [ ] Isi **Daftar Layanan Bantuan** dengan nama dan nomor puskesmas, psikolog, atau psikiater terdekat.
+- [ ] Ceritakan perasaan Ayah sendiri minggu ini kepada satu orang yang Ayah percaya.
+- [ ] **Misi minggu ini:** setiap malam, ajukan satu pertanyaan terbuka kepada istri, misalnya “Bagian paling berat hari ini apa?”, lalu dengarkan sampai selesai tanpa memberi solusi.
+
+### Lembar Review
+
+Bayangkan situasinya, lalu tuliskan apa yang akan Ayah lakukan, rasakan, dan butuhkan. Tidak ada jawaban benar atau salah.
+
+**Bayangkan jika …**
+
+1. Sudah tiga minggu istri sering menangis, sulit tidur walau si kecil tidur, dan tidak lagi tertarik pada hal-hal yang dulu ia sukai. Apa yang akan Ayah lakukan minggu ini?
+2. Saat Ayah mencoba menghibur, istri berkata, “Kamu tidak mengerti rasanya.” Apa yang akan Ayah katakan atau lakukan?
+3. Ayah mulai sering marah, malas pulang, dan lebih lama di HP. Siapa yang pertama kali akan Ayah ajak bicara?
+
+**Tentang Ayah**
+
+4. Adakah kalimat yang pernah Ayah ucapkan kepada istri dan ternyata melukainya? Kalimat apa yang ingin Ayah ucapkan sebagai gantinya?
+5. Kepada siapa Ayah biasanya bercerita saat sedang berat? Kalau belum ada, siapa yang bisa Ayah coba?
+6. Apa yang ingin Ayah lakukan supaya istri tidak merasa sendirian?
+
+### Informasi lanjutan
+
+- [Depresi Pascapartum](https://www.msdmanuals.com/id/home/masalah-kesehatan-wanita/perawatan-pascapartum/depresi-pascapartum) — MSD Manual Edisi Konsumen (bahasa Indonesia). Perbedaan baby blues dan depresi pascapartum, gejala, dan pengobatannya.
+- [Healing119.id](https://www.healing119.id/) — Kementerian Kesehatan RI. Layanan dukungan kesehatan jiwa gratis.
+- [Prevalence of paternal depression in pregnancy and the postpartum: an updated meta-analysis](https://pubmed.ncbi.nlm.nih.gov/27475890/) — Journal of Affective Disorders, 2016 (bahasa Inggris). Ringkasan penelitian tentang depresi pada ayah selama kehamilan istri dan setelah anak lahir.
+
+### Catatan penulis (hapus sebelum terbit)
+
+*Bagian ini perlu ditinjau psikolog klinis atau psikiater sebelum terbit.*
+
+- Angka “1 dari 10 ayah” sengaja tidak dipakai. Meta-analisis Paulson & Bazemore (JAMA, 2010) melaporkan sekitar 10% dan Cameron dkk. (2016) sekitar 8%, tapi keduanya menggabungkan masa kehamilan dan setelah melahirkan. Bila ingin mencantumkan angka, sebutkan sumber dan rentang waktunya.
+- Cek ulang nomor dan jam layanan Healing119 sebelum terbit.
+- Kutipan “Selimuti aku” merujuk pada hadis awal turunnya wahyu (HR. Bukhari, dari Aisyah). Mohon dicek redaksinya oleh ustadz atau ustadzah.
+- Tanda bahaya dan daftar layanan disalin dari Bab 17 Mom & Baby Kit. Pastikan keduanya diperbarui bersamaan.
+
+**Infografis dan alur yang direncanakan:** 4.1 `bluesVsDepresi`; 4.2 alur `dengarDulu` (empat langkah) dan `kalimatObatRacun`; 4.3 `lampuJiwa`; 4.4 `gunungEsAyah`; 4.5 `petaBantuan`.
+
+**Perumpamaan yang sudah dipakai di Bagian 4:** hujan sore dan musim hujan, gunung es.
+
+**Bonus yang disebut:** Kartu Tanda Bahaya Kesehatan Jiwa, Daftar Layanan Bantuan.

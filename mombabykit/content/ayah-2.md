@@ -129,7 +129,7 @@ Ada saat-saat si kecil menangis di gendongan Ayah, lalu langsung tenang di peluk
 
 Ingatlah, si kecil sudah mengenal suara, detak jantung, dan bau ibunya selama sembilan bulan di dalam rahim. Ayah baru berkenalan beberapa hari. **Kedekatan Ayah dibangun dari pengulangan**: menggendong, memandikan, mengajak bicara, setiap hari. Bayi yang sering diurus ayahnya akan mengenali dan merasa aman bersama ayahnya.
 
-Ayah juga boleh mengaku lelah. Bekerja di siang hari, berjaga di malam hari, dan menahan cemas soal biaya bukan hal ringan. Ceritakan pada istri atau sahabat yang bisa dipercaya. Kalau rasa lelah, mudah marah, atau ingin menghindar dari rumah tidak kunjung reda, Bab 4 Ayah Siaga membahasnya lebih lanjut.
+Ayah juga boleh mengaku lelah. Bekerja di siang hari, berjaga di malam hari, dan menahan cemas soal biaya bukan hal ringan. Ceritakan pada istri atau sahabat yang bisa dipercaya. Kalau rasa lelah, mudah marah, atau ingin menghindar dari rumah tidak kunjung reda, Bagian 4 membahasnya lebih lanjut.
 
 ### Kalimat yang bisa Ayah ucapkan
 
