@@ -38,18 +38,18 @@ return [
     // Kode paket bundling: pemiliknya boleh membuka SEMUA kit
     'all_code' => 'TEMANUMMI_ALL',
 
-    // Pengirim link masuk lewat email: pakai SMTP berbayar yang SAMA dengan pengaturan SMTP di Sebarin.
-    // Salin host, port, enkripsi, username, dan password dari pengaturan SMTP Sebarin.
-    // from = alamat pengirim yang sudah dipakai & terverifikasi di Sebarin (mis. noreply@sebarin.my.id).
-    // mode: 'smtp' (dipakai) | 'log' (uji coba, tidak mengirim)
+    // Pengirim link masuk lewat email: akun email cPanel milik temanummi.my.id sendiri
+    // (cPanel → Email Accounts → noreply@temanummi.my.id; Email Deliverability: SPF & DKIM hijau).
+    // JANGAN pakai SMTP/sender Sebarin (Mailketing): sender sebarin.my.id pernah dihapus karena itu.
+    // mode: 'smtp' (dipakai) | 'mail' (lewat server email cPanel tanpa login SMTP) | 'log' (uji coba, tidak mengirim)
     'mail' => [
         'mode'      => 'smtp',
-        'host'      => 'ISI_HOST_SMTP_SEBARIN',     // mis. smtp-relay.brevo.com
-        'port'      => 587,
-        'secure'    => 'tls',            // 'tls' untuk port 587, 'ssl' untuk port 465 (samakan dengan Sebarin)
-        'user'      => 'ISI_USERNAME_SMTP_SEBARIN',
-        'pass'      => 'ISI_PASSWORD_SMTP_SEBARIN',
-        'from'      => 'noreply@sebarin.my.id',  // samakan dengan alamat pengirim di Sebarin
+        'host'      => 'mail.temanummi.my.id',
+        'port'      => 465,
+        'secure'    => 'ssl',            // 'ssl' untuk port 465, 'tls' untuk port 587
+        'user'      => 'noreply@temanummi.my.id',
+        'pass'      => 'ISI_SANDI_EMAIL_NOREPLY',
+        'from'      => 'noreply@temanummi.my.id',
         'from_name' => 'Teman Ummi',
     ],
 ];
