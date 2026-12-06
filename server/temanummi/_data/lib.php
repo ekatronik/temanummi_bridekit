@@ -284,6 +284,29 @@ function tu_key_check(string $slug, string $input, ?int $now = null): bool
     foreach (tu_key_dates($now) as $d) if (hash_equals(tu_key_for($slug, $d), $in)) return true;
     return false;
 }
+/** Token Halaman Kunci: ikut di HTML Halaman Kunci (diambil dari admin.php). Ganti = Halaman Kunci di Sebarin harus ditempel ulang. */
+function tu_page_token(bool $renew = false): string
+{
+    $f = TU_DATA . '/rahasia-halaman.php';
+    if ($renew || !is_file($f)) {
+        if (@file_put_contents($f, "<?php return '" . tu_b64u(random_bytes(18)) . "';\n", LOCK_EX) === false) {
+            tu_fail(500, 'Folder _data tidak bisa ditulis. Atur izin folder _data menjadi 755 (atau 775).');
+        }
+        @chmod($f, 0600);
+        if (function_exists('opcache_invalidate')) @opcache_invalidate($f, true);
+    }
+    return (string)(require $f);
+}
+/** HTML Halaman Kunci siap tempel ke materi HTML Sebarin */
+function tu_key_page_html(string $kit): string
+{
+    $titles = ['all' => 'Semua Seri'] + array_map(fn($k) => $k['title'], tu_cfg('kits'));
+    $server = rtrim((string)tu_cfg('site_url'), '/');
+    return strtr((string)file_get_contents(TU_DATA . '/halaman-kunci.html'), [
+        '{{SERVER}}' => $server, '{{KIT}}' => $kit, '{{JUDUL}}' => $titles[$kit] ?? $kit,
+        '{{BUKA}}' => $kit === 'all' ? tu_abs('') : tu_abs($kit . '/'), '{{TOKEN}}' => tu_page_token(),
+    ]);
+}
 /** Data kunci hari ini untuk Halaman Kunci. $want = slug kit atau 'all'. null bila kit tidak dikenal. */
 function tu_key_payload(string $want): ?array
 {

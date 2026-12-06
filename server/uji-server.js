@@ -8,6 +8,9 @@ const fs = require("fs"), path = require("path"), { execFileSync } = require("ch
 const { chromium, devices } = require("playwright");
 const [BASE, SEB, DATA, ADMIN, SHOT = "uji-server"] = process.argv.slice(2);
 const SEB_ALL = SEB.replace("kunci-bridekit", "kunci-all");
+// Halaman Kunci dibuat oleh server uji sendiri (berisi token Halaman Kunci), sama seperti yang disalin dari admin.php
+const SEBDIR = process.env.SEBDIR;
+const makePages = () => { for (const k of ["bridekit", "all"]) fs.writeFileSync(path.join(SEBDIR, `kunci-${k}.html`), php(`echo tu_key_page_html('${k}');`)); };
 const SEB_BLOK = SEB + "&blokir=bingkai";
 const keyIn = async (pg) => { // kunci di dalam: halaman Sebarin → iframe materi (srcdoc) → bingkai temanummi
   const f = pg.frameLocator("#materi").frameLocator("#tk-frame");
@@ -18,6 +21,8 @@ fs.mkdirSync(SHOT, { recursive: true });
 const fails = [];
 const ok = (c, m) => { console.log((c ? "✓ " : "✗ ") + m); if (!c) fails.push(m); };
 const php = (code) => execFileSync("php", ["-r", `require '${DATA}/lib.php'; ${code}`], { encoding: "utf8" });
+if (!SEBDIR) { console.error("Set SEBDIR=<folder simulasi Sebarin>"); process.exit(2); }
+makePages();
 
 (async () => {
   // ---- unit: kunci harian ----
@@ -96,6 +101,16 @@ const php = (code) => execFileSync("php", ["-r", `require '${DATA}/lib.php'; ${c
   ok((await svgOk.text()).includes(key), "gambar berisi kunci yang sama");
   const svgNo = await (await b.newContext()).request.get(BASE + "api/kunci-gambar.php?kit=bridekit", { headers: { Referer: "https://orang-lain.example/", "Sec-Fetch-Dest": "image" } });
   ok(!(await svgNo.text()).includes(key), "gambar dari situs lain → tanpa kunci");
+  // Sebarin asli: tidak ada Referer sama sekali → kunci dikenali dari token Halaman Kunci
+  const sp = await c1.newPage(); await sp.goto(SEB_BLOK + "&polos"); await sp.waitForTimeout(7500);
+  const imgP = sp.frameLocator("#materi").locator("img.tk-img");
+  ok((await imgP.count()) === 1 && (await imgP.evaluate((i) => i.naturalHeight)) > 80, "tanpa Referer sama sekali (seperti Sebarin asli) → kunci tetap tampil berkat token");
+  const tok = php("echo tu_page_token();").trim();
+  const svg = async (q, dest = "image") => (await (await b.newContext()).request.get(BASE + "api/kunci-gambar.php?kit=bridekit" + q, { headers: dest ? { "Sec-Fetch-Dest": dest } : {} })).text();
+  ok((await svg("&tk=" + tok)).includes(key), "gambar tanpa Referer + token benar → kunci");
+  ok(!(await svg("&tk=salah" + tok.slice(5))).includes(key), "gambar tanpa Referer + token salah → ditolak");
+  ok(!(await svg("")).includes(key), "gambar tanpa Referer & tanpa token → ditolak");
+  ok(!(await svg("&tk=" + tok, "document")).includes(key), "alamat gambar dibuka langsung di browser (walau token benar) → ditolak");
   // dibuka langsung / dipasang di situs lain
   const d = await c1.newPage(); await d.goto(BASE + "api/kunci-bingkai.php?kit=bridekit");
   ok(!(await d.$(".key")) && /member area Sebarin/.test(await d.textContent("body")), "bingkai dibuka langsung → ditolak");
@@ -141,8 +156,17 @@ const php = (code) => execFileSync("php", ["-r", `require '${DATA}/lib.php'; ${c
   ok(/kunci-api/.test(logTxt) && /ditolak/.test(logTxt), "admin mencatat permintaan kunci yang ditolak");
   await ad.screenshot({ path: path.join(SHOT, "4-admin.png"), fullPage: true });
   ad.on("dialog", (d) => d.accept());
-  await ad.fill('input[name="yakin"]', "GANTI"); await ad.click('button[value="rotate"]');
+  await ad.fill('form:has(button[value="rotate"]) input[name="yakin"]', "GANTI"); await ad.click('button[value="rotate"]');
   ok(/sudah diganti/.test(await ad.textContent(".msg")), "admin: Ganti semua kunci");
+  // Halaman Kunci siap tempel di admin + ganti token
+  ok((await ad.locator("#hk-bridekit").inputValue()).includes('data-tk="' + tok + '"') && (await ad.locator("#hk-all").count()) === 1, "admin: HTML Halaman Kunci (Bride Kit & bundling) berisi token server");
+  await ad.fill('form:has(button[value="token"]) input[name="yakin"]', "GANTI"); await ad.click('button[value="token"]');
+  ok(/Token Halaman Kunci sudah diganti/.test(await ad.textContent(".msg")), "admin: Ganti token Halaman Kunci");
+  const tok2 = php("echo tu_page_token();").trim();
+  ok(tok2 !== tok && (await ad.locator("#hk-bridekit").inputValue()).includes(tok2), "token baru tampil di HTML admin");
+  const kNow = php("echo tu_key_for('bridekit', date('Y-m-d'));").trim();
+  ok(!(await svg("&tk=" + tok)).includes(kNow) && (await svg("&tk=" + tok2)).includes(kNow), "token lama → gambar ditolak; token baru → kunci");
+  makePages();
   await s.reload();
   const key2 = (await keyIn(s)).key;
   ok(key2 !== key, `Halaman Kunci langsung menampilkan kunci baru: ${key2}`);

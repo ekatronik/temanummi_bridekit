@@ -5,6 +5,7 @@ Pakai:  python3 server/paket.py
 Isi zip diekstrak LANGSUNG di folder dokumen domain temanummi.my.id (tanpa subfolder):
   kode PHP dari server/temanummi/  +  _data/bridekit/{app.html, minibook-suami.html, manifest.json, bonus/*.pdf}
 config.php, database, dan rahasia TIDAK pernah ikut di zip.
+HTML Halaman Kunci untuk Sebarin diambil dari admin.php (berisi token server).
 """
 import json
 import shutil
@@ -17,24 +18,12 @@ SRV = ROOT / "server" / "temanummi"
 OUT = ROOT / "dist" / "server" / "temanummi"
 ZIP = ROOT / "dist" / "temanummi-server.zip"
 KIT = "bridekit"
-SKIP = {"config.php", "rahasia-tiket.php", "rahasia-kunci.php", "temanummi.sqlite", "surat-uji.log"}
-SITE = "https://temanummi.my.id"
-KITS = {"bridekit": "Bride Kit", "momtobekit": "Mom To Be Kit", "mombabykit": "Mom & Baby Kit", "smartkidskit": "Smart Kids Kit"}
+SKIP = {"config.php", "rahasia-tiket.php", "rahasia-kunci.php", "rahasia-halaman.php", "temanummi.sqlite", "surat-uji.log"}
 
 
 def bonus_items() -> list:
     js = "global.window={};require(process.argv[1]);process.stdout.write(JSON.stringify(window.BOOK_BONUS.items))"
     return json.loads(subprocess.check_output(["node", "-e", js, str(ROOT / "content" / "bonus.js")]))
-
-
-def halaman_kunci(server: str = SITE, out: Path = ROOT / "dist" / "halaman-kunci") -> None:
-    """Materi HTML untuk member area Sebarin: satu per seri + satu untuk paket bundling."""
-    tpl = (ROOT / "server" / "sebarin" / "halaman-kunci.html").read_text(encoding="utf-8")
-    out.mkdir(parents=True, exist_ok=True)
-    for kit, judul in list(KITS.items()) + [("all", "Semua Seri")]:
-        buka = f"{server}/{kit}/" if kit != "all" else f"{server}/"
-        html = tpl.replace("{{SERVER}}", server).replace("{{KIT}}", kit).replace("{{JUDUL}}", judul).replace("{{BUKA}}", buka)
-        (out / f"halaman-kunci-{kit}.html").write_text(html, encoding="utf-8")
 
 
 def main() -> None:
@@ -43,6 +32,7 @@ def main() -> None:
         shutil.rmtree(OUT)
     shutil.copytree(SRV, OUT, ignore=lambda d, names: [n for n in names if n in SKIP or n.endswith(".sqlite")])
 
+    shutil.copy(ROOT / "server" / "sebarin" / "halaman-kunci.html", OUT / "_data" / "halaman-kunci.html")
     kit = OUT / "_data" / KIT
     (kit / "bonus").mkdir(parents=True)
     shutil.copy(ROOT / "dist" / "index.html", kit / "app.html")
@@ -73,8 +63,6 @@ def main() -> None:
     with zipfile.ZipFile(ZIP, "w", zipfile.ZIP_DEFLATED) as z:
         for p in sorted(OUT.rglob("*")):
             z.write(p, p.relative_to(OUT))
-    halaman_kunci()
-    print("OK → dist/halaman-kunci/ (tempel ke materi HTML produk di Sebarin)")
     print(f"OK → {ZIP} ({ZIP.stat().st_size // 1024} KB): {len(bonus)} PDF, minibook: {', '.join(books) or '-'}")
 
 

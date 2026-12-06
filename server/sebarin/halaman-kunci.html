@@ -1,10 +1,11 @@
 <!--
   HALAMAN KUNCI {{JUDUL}} · Teman Ummi
-  Tempel SELURUH isi file ini ke materi HTML produk di member area Sebarin.
+  Ambil versi siap tempel dari admin.php (berisi token Halaman Kunci server Anda),
+  lalu tempel SELURUH isinya ke materi HTML produk di member area Sebarin.
   Kunci hari ini ditampilkan dari server temanummi.my.id lewat bingkai (iframe); cadangannya gambar.
   Tidak ada daftar kunci di halaman ini.
 -->
-<div id="tu-kunci" data-server="{{SERVER}}" data-kit="{{KIT}}">
+<div id="tu-kunci" data-server="{{SERVER}}" data-kit="{{KIT}}" data-tk="{{TOKEN}}">
 <style>
 #tu-kunci{--rose:#c46f7e;--rosed:#a4505f;--ink:#3b2f33;--soft:#6f5f64;--line:#efe3df;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);max-width:620px;margin:0 auto}
 #tu-kunci *{box-sizing:border-box}
@@ -59,7 +60,7 @@
   // Bila bingkai diblokir oleh halaman ini (Sebarin hanya mengizinkan bingkai video), tampilkan kunci sebagai gambar
   function useImage() {
     if (ok || !frame.parentNode) return;
-    body.innerHTML = '<img class="tk-img" alt="Kunci hari ini" referrerpolicy="unsafe-url" src="' + server + '/api/kunci-gambar.php?kit=' + encodeURIComponent(kit) + '&t=' + Date.now() + '">' +
+    body.innerHTML = '<img class="tk-img" alt="Kunci hari ini" referrerpolicy="unsafe-url" src="' + server + '/api/kunci-gambar.php?kit=' + encodeURIComponent(kit) + '&tk=' + encodeURIComponent(root.getAttribute("data-tk")) + '&v=' + Date.now() + '">' +
       '<p style="color:#6f5f64;font-size:14px;margin:0">Ketik kunci di atas pada kolom "kunci hari ini".</p>';
   }
   document.addEventListener("securitypolicyviolation", function (e) {

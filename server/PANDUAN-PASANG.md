@@ -6,7 +6,7 @@ Toko dan member area tetap di **sebarin.my.id**. E-book ada di **temanummi.my.id
 |---|---|
 | `temanummi.my.id` | Halaman depan: 4 seri, tombol **AKSES** dan **CARI TAU** |
 | `temanummi.my.id/bridekit/` | Bride Kit, terbuka dengan **kunci hari ini** |
-| `temanummi.my.id/admin.php` | Admin: kunci hari ini & besok, ganti semua kunci, catatan |
+| `temanummi.my.id/admin.php` | Admin: kunci hari ini & besok, HTML Halaman Kunci siap tempel, ganti kunci/token, catatan |
 | `temanummi.my.id/api/kunci-bingkai.php` | "Kunci hari ini" yang tampil di dalam Halaman Kunci Sebarin (cadangan: `kunci-gambar.php`) |
 
 ## Cara kerjanya
@@ -33,18 +33,23 @@ Toko dan member area tetap di **sebarin.my.id**. E-book ada di **temanummi.my.id
 
 1. Sebarin → Produk **Bride Kit** → materi / konten member → tambah materi **HTML**.
    Judul materi, misalnya: **Halaman Kunci Bride Kit**.
-2. Buka file `halaman-kunci-bridekit.html`, salin **seluruh** isinya, tempel ke materi HTML itu, lalu simpan.
-   (Paket bundling: pakai `halaman-kunci-all.html`, yang menampilkan kunci semua seri.)
+2. Buka `https://temanummi.my.id/admin.php` → bagian **Halaman Kunci untuk Sebarin** → buka
+   **Halaman Kunci Bride Kit** → **Salin HTML**. Tempel ke materi HTML itu (ganti **seluruh** isi lama), lalu simpan.
+   (Paket bundling: pakai **Halaman Kunci paket bundling**, yang menampilkan kunci semua seri.)
+   HTML ini berisi **token Halaman Kunci** milik server Anda. Jangan memakai file Halaman Kunci versi lama.
 3. Buka materi itu sebagai pembeli. Harus tampil tanggal hari ini dan sebuah kunci.
 4. Klik **Salin kunci** → **Buka Bride Kit** → tempel → Bride Kit terbuka.
 
 **Cara Halaman Kunci menampilkan kunci:** Sebarin melarang skrip di halaman member menghubungi domain lain
 (aturan keamanan `connect-src 'self'`). Karena itu kunci ditampilkan lewat **bingkai** (iframe) dari temanummi.my.id.
 Bingkai ini hanya mau tampil di dalam halaman sebarin.my.id (dijaga browser lewat `frame-ancestors`).
-Bila bingkai pun diblokir, setelah 6 detik kunci tampil sebagai **gambar** (pembeli mengetik kuncinya).
+Bila bingkai pun diblokir (seperti di Sebarin saat ini), kunci tampil sebagai **gambar** (pembeli mengetik kuncinya).
+Sebarin tidak mengirim alamat asal (Referer), jadi gambar kunci hanya diberikan bila: diminta **sebagai gambar** di dalam
+halaman (alamatnya dibuka langsung → ditolak) **dan** membawa token Halaman Kunci yang benar.
 
-**Bila bingkai menulis "Kunci hanya bisa dilihat dari Halaman Kunci…":** lihat keterangan kecil di bawahnya, atau
-admin.php → Catatan (`kunci-api ✗`). Bila tertulis "dipasang di https://…", tambahkan alamat itu ke `key_origins`:
+**Bila tertulis "Kunci hanya tampil di member area Sebarin":** lihat admin.php → Catatan (`kunci-api ✗`).
+- "token Halaman Kunci salah/lama" → salin ulang HTML dari admin.php dan tempel ke materi Sebarin.
+- "dipasang di https://…" → bila itu memang alamat Sebarin, tambahkan ke `key_origins`:
 
 ```php
 'key_origins' => ['https://sebarin.my.id', 'https://www.sebarin.my.id'],
@@ -58,29 +63,31 @@ admin.php → Catatan (`kunci-api ✗`). Bila tertulis "dipasang di https://…"
 
 ## Sehari-hari
 
+- **Halaman Kunci (HTML-nya) tersebar di luar Sebarin?** admin.php → bagian Halaman Kunci → ketik `GANTI` →
+  **Ganti token Halaman Kunci**, lalu salin ulang HTML-nya ke materi Sebarin.
 - **Kunci tersebar?** admin.php → ketik `GANTI` → **Ganti semua kunci**. Kunci hari ini langsung tidak berlaku;
   perangkat yang sudah terbuka tetap terbuka sampai 7 harinya habis.
 - **Pembeli bilang kuncinya ditolak:** pastikan ia memakai kunci **hari ini** (bukan hasil salinan kemarin),
   dan untuk seri yang benar. Kunci bisa diketik huruf besar/kecil, spasi diabaikan.
 - **20 kali kunci salah** dari satu jaringan dalam satu jam → diblokir satu jam (mencegah tebak-tebakan).
 - **Seri baru** (Mom To Be Kit, dst.): setelah isinya diunggah, tombol AKSES di halaman depan aktif sendiri,
-  dan materi HTML-nya memakai `halaman-kunci-momtobekit.html`, dst.
+  dan HTML Halaman Kunci-nya muncul di admin.php.
 
 ## Untuk pengembang
 
 ```bash
 node bonus/build.js          # bila ada PDF bonus yang berubah
-python3 server/paket.py      # → dist/temanummi-server.zip + dist/halaman-kunci/*.html
+python3 server/paket.py      # → dist/temanummi-server.zip
 ```
 
 Uji lokal (rahasia uji, bukan yang asli): ekstrak zip ke folder uji, buat `_data/config.php` dari sampel dengan
-`site_url` `http://127.0.0.1:8090` dan `key_origins` `['http://127.0.0.1:8091']`, buat Halaman Kunci untuk server uji
-(`paket.halaman_kunci('http://127.0.0.1:8090', <folder>)`), salin menjadi `kunci-bridekit.html` & `kunci-all.html`,
-tambahkan `server/sebarin/simulasi-sebarin.php` (meniru CSP & iframe srcdoc Sebarin) ke folder itu, lalu:
+`site_url` `http://127.0.0.1:8090` dan `key_origins` `['http://127.0.0.1:8091']`, salin
+`server/sebarin/simulasi-sebarin.php` (meniru CSP, iframe srcdoc, dan Referer kosong Sebarin) ke folder simulasi.
+Skrip uji membuat sendiri `kunci-bridekit.html` & `kunci-all.html` (dengan token) di folder `SEBDIR`:
 
 ```bash
-php -S 127.0.0.1:8090 -t <folder-uji> &  php -S 127.0.0.1:8091 -t <folder-halaman-kunci> &
-node server/uji-server.js http://127.0.0.1:8090/ "http://127.0.0.1:8091/simulasi-sebarin.php?f=kunci-bridekit.html" <folder-uji>/_data <admin_key-uji>
+php -S 127.0.0.1:8090 -t <folder-uji> &  php -S 127.0.0.1:8091 -t <folder-simulasi> &
+SEBDIR=<folder-simulasi> node server/uji-server.js http://127.0.0.1:8090/ "http://127.0.0.1:8091/simulasi-sebarin.php?f=kunci-bridekit.html" <folder-uji>/_data <admin_key-uji>
 ```
 
 Cara masuk lama (webhook + token Averion + link email) masih ada di kode tetapi tidak dipakai.

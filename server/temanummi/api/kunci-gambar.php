@@ -2,8 +2,8 @@
 /*
  * Cadangan: kunci hari ini sebagai GAMBAR (SVG), bila Sebarin juga melarang bingkai (iframe).
  *   <img src="https://temanummi.my.id/api/kunci-gambar.php?kit=bridekit">
- * Hanya dilayani bila browser memintanya sebagai gambar dari halaman yang alamatnya ada di key_origins
- * (dilihat dari header Referer).
+ * Hanya dilayani bila browser memintanya sebagai gambar, dari halaman yang alamatnya ada di key_origins
+ * (header Referer) atau, bila Referer tidak dikirim, yang membawa token Halaman Kunci (&tk=…).
  */
 declare(strict_types=1);
 require __DIR__ . '/../_data/lib.php';
@@ -13,9 +13,13 @@ header('X-Robots-Tag: noindex');
 header('Content-Type: image/svg+xml; charset=utf-8');
 $dest = (string)($_SERVER['HTTP_SEC_FETCH_DEST'] ?? '');
 $ref = tu_referer_origin();
+$tokOk = hash_equals(tu_page_token(), (string)($_GET['tk'] ?? ''));
 $why = '';
-if ($dest !== '' && $dest !== 'image') $why = 'dibuka langsung';
-elseif (!tu_origin_allowed($ref)) $why = 'asal ' . ($ref ?: '(tanpa Referer)');
+// Harus diminta SEBAGAI GAMBAR (link yang dibuka langsung di browser ditolak), dan dari Halaman Kunci:
+// dikenali dari alamat asal (Referer) atau, bila Sebarin tidak mengirim Referer, dari token Halaman Kunci.
+if ($dest !== '' && $dest !== 'image') $why = 'dibuka langsung, bukan sebagai gambar';
+elseif ($ref !== '' && !tu_origin_allowed($ref)) $why = "dipasang di $ref";
+elseif ($ref === '' && !$tokOk) $why = 'tanpa Referer & token Halaman Kunci salah/lama (tempel ulang HTML dari admin.php)';
 $data = $why ? null : tu_key_payload((string)($_GET['kit'] ?? ''));
 if ($why) tu_key_reject_log('gambar', $why);
 if (!$why && !$data) $why = 'kit tidak dikenal';

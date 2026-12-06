@@ -45,6 +45,12 @@ if ($post) {
         $msg = 'Semua kunci sudah diganti. Halaman Kunci di Sebarin otomatis menampilkan kunci baru. Perangkat yang sudah terbuka tetap terbuka sampai masa 7 harinya habis.';
     } elseif ($act === 'rotate') {
         $msg = 'Ketik GANTI (huruf besar) untuk mengganti semua kunci.';
+    } elseif ($act === 'token' && ($_POST['yakin'] ?? '') === 'GANTI') {
+        tu_page_token(true);
+        tu_log('admin', true, 'token Halaman Kunci diganti');
+        $msg = 'Token Halaman Kunci sudah diganti. SALIN ULANG HTML Halaman Kunci di bawah dan tempel ke materi Sebarin, karena yang lama tidak bisa menampilkan kunci lagi.';
+    } elseif ($act === 'token') {
+        $msg = 'Ketik GANTI (huruf besar) untuk mengganti token Halaman Kunci.';
     } elseif ($act === 'mail' && filter_var($em, FILTER_VALIDATE_EMAIL)) {
         $ok = tu_send_mail($em, 'Uji email Teman Ummi', '<p>Email uji dari server Teman Ummi berhasil terkirim. 🌸</p>', 'Email uji dari server Teman Ummi berhasil terkirim.');
         $msg = $ok ? "Email uji dikirim ke $em. Cek kotak masuk & Spam." : 'Email GAGAL dikirim. Lihat catatan di bawah (jenis: email).';
@@ -75,6 +81,15 @@ $keys = '';
 foreach ($c['kits'] as $slug => $k) {
     if (!is_file(tu_kit_dir($slug) . '/app.html')) continue;
     $keys .= '<tr><td>' . tu_h($k['title']) . '</td><td><code style="font-size:15px">' . tu_h(tu_key_for($slug, date('Y-m-d'))) . '</code></td><td><code>' . tu_h(tu_key_for($slug, date('Y-m-d', time() + 86400))) . '</code></td></tr>';
+}
+$pages = '';
+$pageKits = [];
+foreach ($c['kits'] as $slug => $k) if (is_file(tu_kit_dir($slug) . '/app.html')) $pageKits[$slug] = 'Halaman Kunci ' . $k['title'];
+$pageKits['all'] = 'Halaman Kunci paket bundling (semua seri)';
+foreach ($pageKits as $slug => $label) {
+    $pages .= '<details style="margin:0 0 8px"><summary style="cursor:pointer;font-weight:600">' . tu_h($label) . '</summary>'
+        . '<textarea readonly id="hk-' . tu_h($slug) . '" style="width:100%;height:120px;font:12px ui-monospace,monospace;margin:8px 0">' . tu_h(tu_key_page_html($slug)) . '</textarea>'
+        . '<button type="button" onclick="var t=document.getElementById(\'hk-' . tu_h($slug) . '\');t.select();(navigator.clipboard?navigator.clipboard.writeText(t.value):Promise.reject()).then(()=>this.textContent=\'✓ Tersalin\',()=>document.execCommand(\'copy\'))">Salin HTML</button></details>';
 }
 $rows = '';
 foreach ($checks as [$label, $ok]) $rows .= '<tr><td>' . ($ok ? '✅' : '❌') . '</td><td>' . tu_h($label) . '</td></tr>';
@@ -107,9 +122,15 @@ header('Content-Type: text/html; charset=utf-8');
 <section><h2>Kunci harian · <?= tu_h(tu_tanggal(time())) ?></h2>
 <table><tr><td><b>Seri</b></td><td><b>Hari ini</b></td><td><b>Besok</b></td></tr><?= $keys ?: '<tr><td>Belum ada seri yang terunggah.</td></tr>' ?></table>
 <p style="font-size:13px;color:#7a6a6f">Berganti pukul 00.00 WIB. Kunci kemarin masih diterima sampai pukul <?= (int)$c['key_grace_hour'] ?>.00 WIB.
-Halaman Kunci di Sebarin mengambil kunci dari <code><?= tu_h(tu_abs('api/kunci.php')) ?>?kit=…</code></p>
+Halaman Kunci di Sebarin menampilkan kunci ini secara otomatis.</p>
 <form method="post" onsubmit="return confirm('Ganti SEMUA kunci sekarang? Kunci hari ini langsung tidak berlaku.')"><?= $csrf ?>
 Kunci bocor? Ketik <b>GANTI</b>: <input name="yakin" size="8"> <button name="act" value="rotate" style="background:#8a4a4a">Ganti semua kunci</button></form></section>
+<section><h2>Halaman Kunci untuk Sebarin</h2>
+<p style="font-size:13px;color:#7a6a6f;margin-top:0">Salin HTML di bawah, lalu tempel ke materi HTML produk di member area Sebarin (ganti seluruh isi yang lama).
+HTML ini berisi token rahasia server Anda, jadi kunci hanya tampil dari Halaman Kunci ini. Jangan dibagikan di tempat lain.</p>
+<?= $pages ?>
+<form method="post" onsubmit="return confirm('Ganti token? Halaman Kunci di Sebarin harus ditempel ulang.')"><?= $csrf ?>
+Halaman Kunci tersebar di luar Sebarin? Ketik <b>GANTI</b>: <input name="yakin" size="8"> <button name="act" value="token" style="background:#8a4a4a">Ganti token Halaman Kunci</button></form></section>
 <details><summary style="cursor:pointer;margin:0 0 12px;color:#a4505f;font-weight:600">Opsional: webhook Sebarin, akses per email, uji email</summary>
 <section><h2>Alamat untuk Sebarin</h2>
 <p>Webhook (Konfigurasi → Integrasi Webhook):<br><code><?= tu_h(tu_abs('api/webhook.php')) ?></code></p>
