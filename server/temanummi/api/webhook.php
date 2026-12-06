@@ -2,7 +2,7 @@
 /*
  * Webhook Averion (Sebarin) → catat hak akses pembeli.
  * Daftarkan URL ini di Sebarin: Konfigurasi → Integrasi Webhook → + Tambah Webhook
- *   https://sebarin.my.id/temanummi/api/webhook.php
+ *   https://temanummi.my.id/api/webhook.php
  */
 declare(strict_types=1);
 require __DIR__ . '/../_data/lib.php';

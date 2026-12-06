@@ -2,7 +2,7 @@
 """Buat paket unggah server Teman Ummi → dist/temanummi-server.zip
 
 Pakai:  python3 server/paket.py
-Isi zip = folder `temanummi/` siap diekstrak di public_html (→ sebarin.my.id/temanummi/):
+Isi zip diekstrak LANGSUNG di folder dokumen domain temanummi.my.id (tanpa subfolder):
   kode PHP dari server/temanummi/  +  _data/bridekit/{app.html, minibook-suami.html, manifest.json, bonus/*.pdf}
 config.php, database, dan rahasia TIDAK pernah ikut di zip.
 """
@@ -60,7 +60,7 @@ def main() -> None:
         ZIP.unlink()
     with zipfile.ZipFile(ZIP, "w", zipfile.ZIP_DEFLATED) as z:
         for p in sorted(OUT.rglob("*")):
-            z.write(p, p.relative_to(OUT.parent))
+            z.write(p, p.relative_to(OUT))
     print(f"OK → {ZIP} ({ZIP.stat().st_size // 1024} KB): {len(bonus)} PDF, minibook: {', '.join(books) or '-'}")
 
 

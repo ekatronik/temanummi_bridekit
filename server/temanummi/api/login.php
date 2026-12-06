@@ -1,6 +1,6 @@
 <?php
 /*
- * Auto-login dari Sebarin (Averion): …/temanummi/api/login.php?token={token}
+ * Auto-login dari Sebarin (Averion): https://temanummi.my.id/api/login.php?token={token}
  * Pasang alamat ini di "Redirect Setelah Bayar" tiap produk, dan sebagai link "Member Akses".
  */
 declare(strict_types=1);

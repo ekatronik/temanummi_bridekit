@@ -1,5 +1,5 @@
 <?php
-/* Daftar kit Teman Ummi milik pembeli (juga halaman paket bundling: /temanummi/all/) */
+/* Daftar kit Teman Ummi milik pembeli (juga halaman paket bundling: temanummi.my.id/all/) */
 declare(strict_types=1);
 require __DIR__ . '/_data/lib.php';
 

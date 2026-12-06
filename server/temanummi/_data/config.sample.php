@@ -7,9 +7,10 @@
  * 3. JANGAN kirim isi config.php ke siapa pun (termasuk lewat chat), dan jangan unggah ke GitHub.
  */
 return [
-    // Alamat situs (tanpa garis miring di akhir) dan folder tempat Teman Ummi diletakkan
-    'site_url'  => 'https://sebarin.my.id',
-    'base_path' => '/temanummi/',
+    // Alamat situs (tanpa garis miring di akhir). base_path '/' = file diletakkan langsung di folder domain.
+    // (Bila suatu saat dipasang di subfolder, mis. sebarin.my.id/temanummi/, isi '/temanummi/'.)
+    'site_url'  => 'https://temanummi.my.id',
+    'base_path' => '/',
 
     // Rahasia dari Sebarin (Averion). Dua-duanya BERBEDA:
     //   webhook_secret  → Konfigurasi → Integrasi Webhook (dipakai untuk memeriksa kiriman "order.paid")
@@ -23,7 +24,7 @@ return [
     // Lama tiket masuk berlaku di satu perangkat (hari)
     'ticket_days' => 7,
 
-    // Halaman login / member area Sebarin (tombol "Masuk lewat member area Sebarin")
+    // Halaman login / member area Sebarin, tempat pembeli membeli & login (tombol "Masuk lewat member area Sebarin")
     'member_url' => 'https://sebarin.my.id/login',
 
     // Kode Program Eksternal di Sebarin (Produk → Edit → Lanjutan) untuk tiap kit.
@@ -37,16 +38,16 @@ return [
     // Kode paket bundling: pemiliknya boleh membuka SEMUA kit
     'all_code' => 'TEMANUMMI_ALL',
 
-    // Pengirim link masuk lewat email. Buat akun email di cPanel → Email Accounts (mis. noreply@sebarin.my.id).
+    // Pengirim link masuk lewat email. Buat akun email di cPanel → Email Accounts (mis. noreply@temanummi.my.id).
     // mode: 'smtp' (disarankan) | 'mail' (fungsi mail() bawaan PHP) | 'log' (uji coba, tidak mengirim)
     'mail' => [
         'mode'      => 'smtp',
-        'host'      => 'mail.sebarin.my.id',
+        'host'      => 'mail.temanummi.my.id',
         'port'      => 465,
         'secure'    => 'ssl',            // 'ssl' untuk port 465, 'tls' untuk port 587
-        'user'      => 'noreply@sebarin.my.id',
+        'user'      => 'noreply@temanummi.my.id',
         'pass'      => 'ISI_SANDI_EMAIL_NOREPLY',
-        'from'      => 'noreply@sebarin.my.id',
+        'from'      => 'noreply@temanummi.my.id',
         'from_name' => 'Teman Ummi',
     ],
 ];

@@ -1,6 +1,6 @@
 <?php
 /*
- * Teman Ummi · gerbang member untuk e-course di sebarin.my.id/temanummi/
+ * Teman Ummi · gerbang member untuk e-course di temanummi.my.id (pembelian di sebarin.my.id)
  * ------------------------------------------------------------------------
  * Dua cara masuk:
  *   1. Token dari Sebarin/Averion (setelah bayar, atau dari member area) → api/login.php?token=…
@@ -28,7 +28,8 @@ function tu_cfg(?string $key = null)
             exit("Konfigurasi belum ada.\nSalin _data/config.sample.php menjadi _data/config.php, lalu isi nilainya.");
         }
         $c = require $f;
-        $c['base_path'] = '/' . trim($c['base_path'] ?? '/temanummi/', '/') . '/';
+        $bp = trim((string)($c['base_path'] ?? '/'), '/');
+        $c['base_path'] = $bp === '' ? '/' : '/' . $bp . '/';
         $c['ticket_days'] = max(1, (int)($c['ticket_days'] ?? 7));
         $c['all_code'] = strtoupper($c['all_code'] ?? 'TEMANUMMI_ALL');
     }

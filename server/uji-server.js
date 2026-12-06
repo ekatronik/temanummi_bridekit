@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Uji server Teman Ummi dari ujung ke ujung (lokal, dengan rahasia UJI — bukan rahasia asli).
-// Pakai: node server/uji-server.js <base-url> <webhook-secret> <redirect-secret> <folder-_data> [folder-screenshot]
+// Pakai: node server/uji-server.js <base-url, mis. http://127.0.0.1:8099/> <webhook-secret> <redirect-secret> <folder-_data> [folder-screenshot]
 // Server harus memakai mail.mode = 'log' supaya link email bisa dibaca dari _data/surat-uji.log.
 const crypto = require("crypto"), fs = require("fs"), path = require("path");
 const { chromium, devices } = require("playwright");

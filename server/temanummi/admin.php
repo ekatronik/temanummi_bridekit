@@ -1,7 +1,7 @@
 <?php
 /*
  * Halaman admin Teman Ummi: cek pemasangan, catatan webhook/login, tambah/cabut akses manual, uji email.
- * Buka https://sebarin.my.id/temanummi/admin.php lalu masukkan admin_key dari _data/config.php.
+ * Buka https://temanummi.my.id/admin.php lalu masukkan admin_key dari _data/config.php.
  */
 declare(strict_types=1);
 require __DIR__ . '/_data/lib.php';
