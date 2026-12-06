@@ -7,7 +7,12 @@
 declare(strict_types=1);
 require __DIR__ . '/../_data/lib.php';
 
-if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') tu_json(['ok' => false, 'error' => 'method not allowed'], 405);
+$method = (string)($_SERVER['REQUEST_METHOD'] ?? '');
+if ($method !== 'POST') {
+    // Mis. URL webhook ditulis http:// lalu dialihkan ke https:// sehingga POST berubah menjadi GET
+    tu_log('webhook', false, "permintaan $method (bukan POST) dari " . tu_ip() . '. Pastikan URL webhook diawali https://');
+    tu_json(['ok' => false, 'error' => 'method not allowed'], 405);
+}
 
 $raw = (string)file_get_contents('php://input');
 $secret = (string)tu_cfg('webhook_secret');
@@ -29,7 +34,7 @@ if (abs(time() - $ts) > 300) {
 }
 
 $d = json_decode($raw, true);
-if (!is_array($d)) tu_json(['ok' => false, 'error' => 'invalid json'], 400);
+if (!is_array($d)) { tu_log('webhook', false, 'isi kiriman bukan JSON'); tu_json(['ok' => false, 'error' => 'invalid json'], 400); }
 $email = tu_email($d['email'] ?? '');
 $code = strtoupper(trim((string)($d['program_code'] ?? '')));
 $orderId = trim((string)($d['order_id'] ?? ''));
@@ -49,7 +54,10 @@ $db = tu_db();
 $st = $db->prepare('SELECT status FROM orders WHERE order_id = ?');
 $st->execute([$orderId]);
 $prev = $st->fetchColumn();
-if ($prev === $status) tu_json(['ok' => true, 'duplicate' => true]); // sudah pernah diproses
+if ($prev === $status) { // sudah pernah diproses
+    tu_log('webhook', true, "kiriman ulang order $orderId (sudah tercatat)", $email);
+    tu_json(['ok' => true, 'duplicate' => true]);
+}
 
 $db->prepare('INSERT INTO orders (order_id, email, program_code, status, received_at) VALUES (?,?,?,?,?)
     ON CONFLICT(order_id) DO UPDATE SET status = excluded.status, received_at = excluded.received_at')
