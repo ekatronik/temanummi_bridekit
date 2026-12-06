@@ -55,6 +55,7 @@ def main() -> None:
         (SRC / "illustrations.js").read_text(encoding="utf-8"),
         (SRC / "illus-baby.js").read_text(encoding="utf-8"),
         (SRC / "infographics.js").read_text(encoding="utf-8"),
+        opt(SRC / "infographics-ayah.js"),
         (SRC / "magazine.js").read_text(encoding="utf-8"),
         (SRC / "app.js").read_text(encoding="utf-8"),
     ]

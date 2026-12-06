@@ -1,10 +1,12 @@
-# Bab 2: 40 hari pertama: tugas yang bisa Ayah ambil alih
+# Bagian 2: 40 Hari Pertama, Tugas yang Bisa Ayah Ambil Alih
+
+*Ayah Siaga — Teman Ummi*
 
 *“Istriku menyusui, ibu mertua memasak, tamu datang silih berganti. Aku berdiri di pojok kamar sambil memegang HP, merasa seperti tamu di rumahku sendiri.”*
 
 Kalau Ayah pernah merasa begitu, Ayah tidak sendirian. Di minggu-minggu pertama, perhatian semua orang tertuju pada bayi dan ibunya. Ayah sering bingung harus berdiri di mana.
 
-Padahal, di 40 hari pertama ini peran Ayah sangat besar. **Istri Ayah sedang pulih dari persalinan sambil menyusui 8–12 kali sehari.** Hampir semua hal lain di rumah bisa Ayah ambil alih. Bab ini membantu Ayah tahu persis apa yang bisa dikerjakan, mulai malam ini.
+Padahal, di 40 hari pertama ini peran Ayah sangat besar. **Istri Ayah sedang pulih dari persalinan sambil menyusui 8–12 kali sehari.** Hampir semua hal lain di rumah bisa Ayah ambil alih. Bagian ini membantu Ayah tahu persis apa yang bisa dikerjakan, mulai malam ini: lima keterampilan dasar, cara membagi jaga malam, dan cara menjaga pintu rumah dari tamu dan nasihat yang berlebihan.
 
 ## 2.1 Kenapa Ayah dibutuhkan di 40 hari pertama?
 
@@ -24,7 +26,11 @@ Satu-satunya hal yang tidak bisa Ayah lakukan adalah menyusui. **Selebihnya, Aya
 | Belanja, cucian, dan beres-beres rumah | Ayah (atau dibagi dengan keluarga) |
 | Mengantar kontrol ke bidan atau puskesmas | Ayah |
 
-**Tips Ummi:** Jangan menunggu disuruh. Kalimat “Kalau butuh apa-apa bilang ya” terdengar baik, tapi istri yang sedang lelah sering tidak sempat berpikir apa yang dibutuhkannya. Lebih baik bilang, “Aku yang ganti popoknya, kamu tidur dulu.”
+**Tips Ummi:** Jangan menunggu disuruh. Kalimat “Kalau butuh apa-apa bilang ya” terdengar baik, tapi istri yang sedang lelah sering tidak sempat berpikir apa yang dibutuhkannya. Lebih baik langsung mengambil satu tugas.
+
+### Kalimat yang bisa Ayah ucapkan
+
+> “Aku yang ganti popoknya, kamu tidur dulu. Nanti kalau dia lapar, aku bangunkan.”
 
 ## 2.2 Lima keterampilan dasar yang bisa Ayah kuasai minggu ini
 
@@ -71,6 +77,10 @@ Tidak semua tangisan bisa langsung dihentikan, dan itu bukan kegagalan Ayah. Cob
 
 > *Jangan pernah mengguncang bayi, sekesal apa pun. Guncangan bisa menyebabkan cedera otak yang serius dan permanen.*
 
+### Kalimat yang bisa Ayah ucapkan
+
+> “Ajari aku cara menggendong yang paling dia suka, ya. Besok sore aku yang mandikan.”
+
 ## 2.3 Membagi jaga malam
 
 Malam hari adalah saat paling berat di 40 hari pertama. Kalau Ayah dan istri sama-sama terjaga sepanjang malam, keduanya akan kelelahan dalam seminggu. Yang lebih baik adalah **bergiliran**, sehingga masing-masing mendapat tidur panjang 4–5 jam.
@@ -89,6 +99,10 @@ Sesuaikan dengan jam kerja Ayah dan kebiasaan si kecil. Yang penting, **pembagia
 
 Tidur aman si kecil tetap aturan nomor satu: selalu telentang, di kasurnya sendiri yang datar dan kosong. Kalau Ayah sangat mengantuk saat menggendong, letakkan si kecil di kasurnya lebih dulu. Jangan tertidur bersamanya di sofa atau kursi. Aturan lengkapnya ada di Bab 4 Mom & Baby Kit.
 
+### Kalimat yang bisa Ayah ucapkan
+
+> “Malam ini aku jaga sampai jam satu. Kalau dia lapar, aku bawa ke kamu, habis itu aku yang sendawakan dan tidurkan lagi. Kamu tidur duluan, ya.”
+
 ## 2.4 Ayah sebagai penjaga pintu
 
 Di 40 hari pertama, tamu datang silih berganti dan nasihat mengalir dari segala arah. Istri yang baru melahirkan sering sungkan menolak, terutama kepada keluarga suami. Di sinilah Ayah bisa berperan sebagai **penjaga pintu**.
@@ -99,15 +113,15 @@ Di 40 hari pertama, tamu datang silih berganti dan nasihat mengalir dari segala 
 - **Antar istri ke kamar** saat ia lelah atau perlu menyusui, lalu Ayah yang menemani tamu.
 - **Tampung nasihat dengan sopan**, lalu putuskan berdua dengan istri. Istri tidak perlu membela diri sendirian.
 
-## Kartu kalimat untuk Ayah
+### Kalimat yang bisa Ayah ucapkan
 
-> *Untuk keluarga besar:* “Alhamdulillah ibu dan bayinya sehat. Supaya istri bisa istirahat, kami menerima tamu jam 10 sampai 12 dan jam 4 sampai 6 sore ya. Mohon cuci tangan dulu sebelum menggendong.”
+Untuk grup keluarga besar:
 
-> *Untuk orang tua Ayah yang memberi nasihat:* “Terima kasih, Bu. Nanti kami pertimbangkan, ya. Kami juga sedang mengikuti saran bidan.”
+> “Alhamdulillah ibu dan bayinya sehat. Supaya istri bisa istirahat, kami menerima tamu jam 10 sampai 12 dan jam 4 sampai 6 sore, ya. Mohon cuci tangan dulu sebelum menggendong.”
 
-> *Untuk istri, di malam yang berat:* “Kamu sudah melakukan yang terbaik hari ini. Sekarang tidur dulu, si kecil biar sama aku.”
+Untuk orang tua Ayah yang memberi nasihat:
 
-> *Untuk atasan:* “Pak/Bu, istri saya baru melahirkan. Saya ingin mengambil cuti pendampingan, dan pekerjaan saya sudah saya serahkan ke rekan sampai tanggal sekian.”
+> “Terima kasih, Bu. Nanti kami pertimbangkan, ya. Kami juga sedang mengikuti saran bidan.”
 
 ## 2.5 Saat Ayah merasa kikuk atau tidak berguna
 
@@ -116,6 +130,12 @@ Ada saat-saat si kecil menangis di gendongan Ayah, lalu langsung tenang di peluk
 Ingatlah, si kecil sudah mengenal suara, detak jantung, dan bau ibunya selama sembilan bulan di dalam rahim. Ayah baru berkenalan beberapa hari. **Kedekatan Ayah dibangun dari pengulangan**: menggendong, memandikan, mengajak bicara, setiap hari. Bayi yang sering diurus ayahnya akan mengenali dan merasa aman bersama ayahnya.
 
 Ayah juga boleh mengaku lelah. Bekerja di siang hari, berjaga di malam hari, dan menahan cemas soal biaya bukan hal ringan. Ceritakan pada istri atau sahabat yang bisa dipercaya. Kalau rasa lelah, mudah marah, atau ingin menghindar dari rumah tidak kunjung reda, Bab 4 Ayah Siaga membahasnya lebih lanjut.
+
+### Kalimat yang bisa Ayah ucapkan
+
+Untuk istri, di malam yang berat, dan untuk diri Ayah sendiri:
+
+> “Kamu sudah melakukan yang terbaik hari ini. Sekarang tidur dulu, si kecil biar sama aku.”
 
 ## Mitos vs fakta
 
@@ -135,25 +155,20 @@ Ayah sering menjadi orang yang paling tenang dan yang menyetir ke fasilitas kese
 
 Daftar lengkapnya ada di Bab 1 Mom & Baby Kit (40 hari pertama) dan Bab 7 Mom & Baby Kit (saat si kecil sakit). Simpan nomor bidan, puskesmas, IGD terdekat, dan 119 di HP Ayah.
 
-\[Catatan penulis: tanda bahaya disalin dari Bab 1 Mom & Baby Kit. Pastikan keduanya selalu diperbarui bersamaan.\]
-
 ## Pesan Ummi
 
 Ayah, di minggu-minggu ini tidak ada yang akan memberi Ayah piala. Tidak ada yang melihat saat Ayah mengganti popok jam dua pagi atau menyuapi istri yang sedang menyusui.
 
 Tapi istri Ayah akan ingat siapa yang ada di sampingnya saat ia paling lelah. Dan suatu hari, si kecil akan merasa aman di pelukan Ayah, karena sejak hari-hari pertamanya, tangan itulah yang menggendongnya.
 
-## Alat untuk Ayah
+## Tugas Ayah
 
-- [ ] **Kartu lima keterampilan dasar**: tempel di dekat tempat mengganti popok.
-- [ ] **Jadwal jaga malam**: isi bersama istri dan tempel di kamar.
-- [ ] Siapkan **pos malam** di dekat kasur: popok, kapas, air minum, lampu redup.
+- [ ] Tempel **Kartu Lima Keterampilan Dasar** di dekat tempat mengganti popok.
+- [ ] Isi **Jadwal Jaga Malam** bersama istri di siang hari, lalu tempel di kamar.
+- [ ] Siapkan **pos malam** di dekat kasur: popok, kapas, air minum untuk istri, dan lampu redup.
 - [ ] Kirim pesan **jam berkunjung** ke grup WhatsApp keluarga.
 - [ ] Simpan nomor bidan, puskesmas, IGD terdekat, dan 119 di HP.
-
-## Misi Ayah minggu ini
-
-**Ambil alih satu tugas secara utuh selama 7 hari**, misalnya memandikan si kecil setiap sore atau jaga malam sampai jam 1. Utuh artinya dari menyiapkan sampai membereskan, tanpa perlu diingatkan.
+- [ ] **Misi minggu ini:** ambil alih satu tugas secara utuh selama 7 hari, misalnya memandikan si kecil setiap sore atau jaga malam sampai jam 1. Utuh artinya dari menyiapkan sampai membereskan, tanpa perlu diingatkan.
 
 ## Lembar Review
 
@@ -176,4 +191,4 @@ Bayangkan situasinya, lalu tuliskan apa yang akan Ayah lakukan, rasakan, dan but
 - [Buku Kesehatan Ibu dan Anak (KIA) Edisi 2024](https://kesprimkom.kemkes.go.id/konten/145/143/0/buku-kesehatan-ibu-dan-anak-kia) — Kementerian Kesehatan RI. Jadwal kunjungan nifas dan neonatal, serta tanda bahaya pada ibu dan bayi.
 - [Perawatan Bayi Baru Lahir](https://www.idai.or.id/artikel/klinik/pengasuhan-anak/perawatan-bayi-baru-lahir) — Ikatan Dokter Anak Indonesia (IDAI). Panduan hari-hari pertama bersama bayi di rumah.
 
-\[Catatan penulis: tambahkan rujukan khusus tentang peran ayah, misalnya materi Kemenkes atau UNICEF Indonesia tentang keterlibatan ayah dalam pengasuhan, setelah sumbernya dicek.\]
+\[Catatan editor: Bagian ini perlu ditinjau bidan atau dokter anak sebelum terbit.\]

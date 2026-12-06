@@ -279,19 +279,38 @@ window.BOOK_LAYOUT = {
   },
 
   /* ---------- Minibook: Ayah Siaga ---------- */
-  "ayah-0": {
+  "ayah-pembuka": {
     hero: "dad", tone: "sage",
-    art: { "Cara memakai minibook ini": "phone", "Peta baca Ayah": "footprints" },
+    art: { "Buku kecil ini dari istrimu": "gift", "Surat Ummi untuk Ayah": "letter", "Cara membaca buku kecil ini": "phone", "Jadwal membaca": "footprints" },
+    spots: { "Jadwal membaca": [{ at: "akhir", info: "petaBacaAyah" }] },
     flows: { "Baca sesuai waktunya": ["age", "calendar", "note", "talk"] },
+  },
+  "ayah-1": {
+    hero: "dad", tone: "sage",
+    art: { "1.1": "bag", "1.2": "map", "1.3": "clock", "1.4": "hug", "1.5": "baby", "1.6": "certificate" },
+    quotes: { "1.3": "Jawaban pastinya ada di bidan atau dokter yang memeriksa istri." },
+    spots: {
+      "1.1": [{ at: "Tiga tas, bukan satu", info: "tigaTas" }, { at: "Satu map untuk semua dokumen", info: "mapDokumen" }],
+      "1.2": [{ at: "Rencana A, B, dan C", info: "rencanaABC" }],
+      "1.3": [{ at: "Lampu hijau, kuning, merah", info: "kapanBerangkat", caption: "Jawaban pastinya ada di bidan atau dokter yang memeriksa istri. Tanyakan sejak kontrol terakhir." }],
+      "1.4": [{ at: "Yang membantu, dan yang sebaiknya tidak", info: "peranRuangBersalin" }],
+      "1.6": [{ at: "awal", info: "alurDokumenLahir", caption: "Persyaratan bisa berbeda di setiap daerah. Cek layanan Dukcapil setempat." }],
+    },
+    flows: {
+      "Waktu tempuh": ["clock", "parking", "car", "list"],
+      "Tenangkan diri dulu": ["breathe", "periksa", "dress", "bag", "call", "car"],
+      "Bersyukur dan berdoa": ["pray", "azan", "date", "name", "goat"],
+    },
   },
   "ayah-2": {
     hero: "dad", tone: "sage",
     art: { "2.1": "family", "2.2": "hug", "2.3": "moonbaby", "2.4": "doors", "2.5": "balance", "Kartu kalimat untuk Ayah": "chat" },
     quotes: { "2.1": "Selebihnya, Ayah bisa." },
     spots: {
-      "2.2": [{ at: "2. Menyendawakan", art: "burp", tone: "cream" }, { at: "4. Menyeka dan memandikan", art: "bath", tone: "rose" }],
-      "2.3": [{ at: "awal", art: "clock", tone: "gold" }],
-      "2.4": [{ at: "awal", art: "grandparents", tone: "cream" }],
+      "2.2": [{ at: "awal", info: "limaKeterampilan" }, { at: "2. Menyendawakan", art: "burp", tone: "cream" }, { at: "4. Menyeka dan memandikan", art: "bath", tone: "rose" }],
+      "2.1": [{ at: "Menyiapkan makan dan minum istri", info: "bebanNifas" }],
+      "2.3": [{ at: "Contoh pembagian untuk bayi yang disusui langsung", info: "shiftMalam" }],
+      "2.4": [{ at: "awal", art: "grandparents", tone: "cream" }, { at: "Tampung nasihat dengan sopan", info: "gerbangTamu" }],
     },
     flows: {
       "Letakkan kain bersih": ["towel", "hugheart", "breathe", "sit"],

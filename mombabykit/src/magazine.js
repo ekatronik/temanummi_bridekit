@@ -15,7 +15,7 @@
   const TOC_RE = /(akan (kita )?(membahas|bicara|obrolkan)|hal yang akan kita|Di bab ini)/i;
   const MYTH_RE = /^Mitos vs fakta/i;
   const DOC_RE = /^Kapan (ke dokter|dan ke mana|perlu konsultasi|harus bertindak)/i;
-  const TOOLS_RE = /^(Alat untuk (Bunda|Ayah)|Misi Ayah)/i;
+  const TOOLS_RE = /^(Alat untuk (Bunda|Ayah)|Misi Ayah|Tugas Ayah)/i;
   const SRC_RE = /^Informasi lanjutan/i;
   const REVIEW_RE = /^Lembar (Review|Refleksi)/i;
   const LABEL_RE = /^\*\*(Tips Ummi|Pesan Ummi|Catatan Ummi)\s*:?\*\*\s*:?\s*/i;
@@ -202,7 +202,7 @@
       if (b.type === "p" && /embedded content:\s*peta perjalanan/i.test(b.text) && embed) return embed("journey");
 
       // tanda tangan surat: "Peluk hangat," + **Ummi** + *Teman Ummi*
-      if (b.type === "p" && /^Peluk hangat,?$/i.test(b.text.trim())) {
+      if (b.type === "p" && /^(Peluk hangat|Dengan sayang),?$/i.test(b.text.trim())) {
         let j = i + 1;
         const lines = [];
         while (j < blocks.length && blocks[j].type === "p" && /^\*/.test(blocks[j].text) && lines.length < 2) lines.push(plain(blocks[j++].text));
@@ -306,6 +306,10 @@
       }
 
       // contoh pesan WhatsApp → gelembung chat
+      // "Kalimat yang bisa Ayah ucapkan": kutipan biasa “…” → gelembung chat
+      if (b.type === "quote" && /^[“"]/.test(b.text.trim())) {
+        return `<div class="chat-bubble"><span class="cb-head">💬 Coba ucapkan</span><p>${inline(b.text)}</p></div>`;
+      }
       if (b.type === "quote" && /^\*[“"]/.test(b.text)) {
         return `<div class="chat-bubble"><span class="cb-head">💬 Contoh pesan</span><p>${inline(b.text.replace(/^\*|\*$/g, ""))}</p></div>`;
       }

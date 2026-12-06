@@ -10,7 +10,7 @@ Aturan konversi:
 - Kotak khusus (Mitos vs fakta, Kapan ke dokter, Pesan Ummi, Alat untuk Bunda,
   Informasi lanjutan) → "## Judul" tanpa nomor (punya tampilan sendiri).
 - Paragraf yang seluruhnya tebal (mis. "**Cara memulai:**") → "### Cara memulai"
-- Minibook (MINIBOOKS, mis. Ayah Siaga) → content/ayah-0.md (Pengantar), content/ayah-N.md
+- Minibook Ayah Siaga punya konverter sendiri: tools/convert_ayah_siaga.py
 - Bagian sebelum "# Bagian 1" → pembuka.md, "# Penutup" → penutup.md, "# Lampiran" → lampiran.md
 - Tabel "Peta perjalanan Bunda" diganti komponen peta interaktif (content/peta.js).
 - Pertanyaan isian dari naskah/Lembar Review.md disisipkan sebagai "## Lembar Review"
@@ -30,12 +30,6 @@ SPECIAL = re.compile(
     r"^(Mitos vs fakta|Kapan ke dokter|Kapan harus bertindak|Pesan Ummi|Alat untuk (Bunda|Ayah)|Misi Ayah"
     r"|Kartu kalimat|Lembar Review|Informasi lanjutan)", re.I)
 KEEP_BOLD = re.compile(r"^\*\*(Ummi|Kuncinya:.*|Bayangkan jika.*|Tentang .*|Menoleh ke belakang|Melangkah ke depan)\*\*$")
-
-# Minibook pendamping: naskah di folder saudara, keluar sebagai content/<prefix>N.md
-MINIBOOKS = [
-    {"src": ROOT.parent / "ayahsiaga" / "naskah" / "Ayah Siaga - Naskah.md", "prefix": "ayah-", "name": "Ayah Siaga"},
-]
-
 
 def bold_to_heading(lines):
     """Paragraf satu baris yang seluruhnya tebal → ### judul (kecuali tanda tangan & penekanan)."""
@@ -125,35 +119,6 @@ def add_review(md, body):
 JOURNEY_MARK = "[embedded content: peta perjalanan Bunda · usia si kecil]"
 
 
-def convert_minibook(mb):
-    """"## Pengantar" → <prefix>0.md, "## Bab N. Judul" → <prefix>N.md (### subbab bernomor)."""
-    if not mb["src"].exists():
-        return []
-    lines = mb["src"].read_text(encoding="utf-8").replace("\r", "").split("\n")
-    chs, cur = [], None
-    for line in lines:
-        m = re.match(r"^## (Pengantar|Penutup)\s*$", line) or re.match(r"^## Bab (\d+)\.\s*(.*)$", line)
-        if m:
-            if cur:
-                chs.append(cur)
-            cur = (m.group(1), m.group(2) if m.lastindex and m.lastindex > 1 else None, [])
-        elif cur:
-            cur[2].append(line)
-    if cur:
-        chs.append(cur)
-    out = []
-    for key, title, body in chs:
-        if key.isdigit():
-            f = f"{mb['prefix']}{key}.md"
-            md = chapter_md(int(key), title[0].upper() + title[1:], "", body)
-        else:
-            f = f"{mb['prefix']}{'0' if key == 'Pengantar' else 'penutup'}.md"
-            md = chapter_md(0, f"{key} {mb['name']}", "", body, numbered=False)
-        (OUT / f).write_text(clean(md), encoding="utf-8")
-        out.append(f)
-    return out
-
-
 def main():
     raw = SRC.read_text(encoding="utf-8").replace("\r", "")
     lines = raw.split("\n")
@@ -232,8 +197,6 @@ def main():
             txt = "\n".join(bold_to_heading(body))
             (OUT / "lampiran.md").write_text(clean("# Lampiran: Rangkuman cepat\n\n" + txt), encoding="utf-8")
             written.append("lampiran.md")
-    for mb in MINIBOOKS:
-        written += convert_minibook(mb)
     print("OK →", ", ".join(written))
 
 

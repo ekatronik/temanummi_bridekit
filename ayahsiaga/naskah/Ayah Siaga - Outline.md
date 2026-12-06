@@ -227,7 +227,7 @@ pembagian tugas rumah dan tracker imunisasi.
 1. Sapaan penerima: **Ayah + nama** (“Ayah Fajar”).
 2. Palet **Zaitun & Kayu**.
 3. **Lembar Review** tetap ada di setiap bagian.
-4. Urutan menulis: Bagian 1 (selesai, di `ayah-siaga.md`), lalu format ulang Bagian 2, lalu Bagian 3 dan 4.
+4. Urutan menulis: Pembuka, Bagian 1, dan Bagian 2 selesai di `ayah-siaga.md` dan terpasang di e-course. Berikutnya Bagian 3 dan 4.
 
 ## F. Catatan teknis untuk tahap berikutnya
 

@@ -16,8 +16,23 @@ window.BOOK_CONFIG = {
   showEditorNotes: true,
   // Nomor versi yang tampil di footer, sidebar, dan hasil cetak. Naikkan setiap rilis.
   version: "0.1",
-  // Minibook pendamping: bab ber-id <prefix>N. "Bab N" di dalam minibook menaut ke bab minibook itu.
-  minibooks: [{ name: "Ayah Siaga", prefix: "ayah-" }],
+  // Minibook. Bab dengan `book: "ayah"` tampil di kotak minibook di sidebar, dan bisa dibuka sendiri
+  // oleh suami lewat tautan ...?baca=ayah&untuk=<nama>&kunci=… (tanpa bab Mom & Baby Kit, dengan kata sandi).
+  books: {
+    ayah: {
+      title: "Ayah Siaga",
+      subtitle: "Minibook Teman Ummi",
+      kind: "Minibook",
+      mark: "🌿",
+      greet: "Ayah",            // sapaan penerima: "Ayah" → "Ayah Fajar"
+      sender: "istrimu",        // dipakai di layar kunci: "Tanyakan lagi kepada istrimu"
+      shareTo: "suami",         // tombol "Kirim ke suami"
+      tagline: "Bekal singkat untuk Ayah di tahun pertama si kecil.",
+      bonusIntro: "Alat kecil dari Ummi untuk menemani Ayah. Klik tombolnya untuk membuka, lalu centang “Sudah kuambil”.",
+      bonusFoot: "Alat ini hadiah dari istrimu, Yah. Mohon tidak disebarluaskan, ya. 🤍",
+      shareText: "{Ayah}, ini buku kecil dari Ummi untuk Ayah. Satu bagian cukup sepuluh menit. Baca pelan-pelan, ya. 🤍",
+    },
+  },
   disclaimerLinks: [
     { chapter: "pembuka", after: "Namun, buku ini tidak menggantikan pemeriksaan" },
   ],
@@ -28,8 +43,8 @@ window.BOOK_CONFIG = {
     { title: "Tumbuh cerdas dan berkarakter", chapters: ["bab-13", "bab-14", "bab-15", "bab-16"] },
     { title: "Bunda juga perlu dirawat", chapters: ["bab-17", "bab-18"] },
     { title: "Penutup & Lampiran", chapters: ["penutup", "lampiran"], unnumbered: true },
-    { title: "Ayah Siaga", tag: "Minibook", unnumbered: true,
-      chapters: ["ayah-0", "ayah-1", "ayah-2", "ayah-3", "ayah-4", "ayah-5", "ayah-6", "ayah-7"] },
+    { title: "Ayah Siaga", book: "ayah",
+      chapters: ["ayah-pembuka", "ayah-1", "ayah-2", "ayah-3", "ayah-4", "ayah-5", "ayah-6", "ayah-7", "ayah-penutup"] },
   ],
   chapters: [
     {
@@ -94,15 +109,18 @@ window.BOOK_CONFIG = {
       navTitle: "Ringkasan, jadwal & nomor penting",
       deck: "Ringkasan alat, checklist cepat per tahap, jadwal imunisasi, tabel milestone, nomor penting, dan sumber rujukan.",
     },
-    /* ---------- Minibook: Ayah Siaga (naskah di ../ayahsiaga/naskah/) ---------- */
-    { id: "ayah-0", file: "ayah-0.md", num: 30, label: "Pengantar", navTitle: "Surat Ummi & peta baca Ayah",
-      deck: "Minibook untuk Ayah: ringkas, langsung ke tugas, sepuluh menit per bab." },
-    { id: "ayah-1", num: 31, label: "Bab 1", navTitle: "Menjelang hari H: Ayah siaga", comingSoon: true },
-    { id: "ayah-2", file: "ayah-2.md", label: "Bab 2", navTitle: "40 hari pertama: tugas Ayah" },
-    { id: "ayah-3", num: 33, label: "Bab 3", navTitle: "Ayah dan keberhasilan menyusui", comingSoon: true },
-    { id: "ayah-4", num: 34, label: "Bab 4", navTitle: "Saat istri, atau Ayah, tidak baik-baik saja", comingSoon: true },
-    { id: "ayah-5", num: 35, label: "Bab 5", navTitle: "Keuangan keluarga baru", comingSoon: true },
-    { id: "ayah-6", num: 36, label: "Bab 6", navTitle: "Pemimpin, teladan, teman bermain", comingSoon: true },
-    { id: "ayah-7", num: 37, label: "Bab 7", navTitle: "Tetap menjadi suami", comingSoon: true },
+    /* ---------- Minibook: Ayah Siaga (naskah: ../ayahsiaga/naskah/ayah-siaga.md → tools/convert_ayah_siaga.py) ---------- */
+    { id: "ayah-pembuka", file: "ayah-pembuka.md", book: "ayah", num: 0, label: "Pembuka",
+      navTitle: "Surat dari Ummi & jadwal membaca", deck: "Surat dari Ummi untuk Ayah, dan cara membaca buku kecil ini." },
+    { id: "ayah-1", file: "ayah-1.md", book: "ayah", num: 1, prefix: "Bagian", navTitle: "Menjelang hari H",
+      deck: "Tas, dokumen, rute, tanda persalinan, ruang bersalin, menyambut si kecil, dan urusan administrasi." },
+    { id: "ayah-2", file: "ayah-2.md", book: "ayah", num: 2, prefix: "Bagian", navTitle: "40 hari pertama: tugas Ayah",
+      deck: "Lima keterampilan dasar, jaga malam bergiliran, dan Ayah sebagai penjaga pintu." },
+    { id: "ayah-3", book: "ayah", num: 3, prefix: "Bagian", navTitle: "Ayah dan keberhasilan menyusui", comingSoon: true },
+    { id: "ayah-4", book: "ayah", num: 4, prefix: "Bagian", navTitle: "Saat istri, atau Ayah, tidak baik-baik saja", comingSoon: true },
+    { id: "ayah-5", book: "ayah", num: 5, prefix: "Bagian", navTitle: "Keuangan keluarga baru", comingSoon: true },
+    { id: "ayah-6", book: "ayah", num: 6, prefix: "Bagian", navTitle: "Pemimpin, teladan, teman bermain", comingSoon: true },
+    { id: "ayah-7", book: "ayah", num: 7, prefix: "Bagian", navTitle: "Tetap menjadi suami", comingSoon: true },
+    { id: "ayah-penutup", book: "ayah", num: 8, label: "Penutup", navTitle: "Satu tahun pertama", comingSoon: true },
   ],
 };

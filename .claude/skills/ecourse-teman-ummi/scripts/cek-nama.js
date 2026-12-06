@@ -3,7 +3,8 @@
 const path = require('path');
 const dir = path.resolve(process.argv[2] || '.');
 global.window = {};
-for (const f of ['src/illustrations.js', 'src/illus-baby.js', 'src/infographics.js', 'content/tata-letak.js']) {
+const extra = require('fs').existsSync(path.join(dir, 'src')) ? require('fs').readdirSync(path.join(dir, 'src')).filter(f => /^infographics-.+\.js$/.test(f)).map(f => 'src/' + f) : [];
+for (const f of ['src/illustrations.js', 'src/illus-baby.js', 'src/infographics.js', ...extra, 'content/tata-letak.js']) {
   try { require(path.join(dir, f)); } catch (e) { if (e.code !== 'MODULE_NOT_FOUND') { console.error(f, e.message); process.exit(1); } }
 }
 const motif = new Set(window.ILLUS ? window.ILLUS.names : []);

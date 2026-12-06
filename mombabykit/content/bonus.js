@@ -8,16 +8,68 @@
  *   2. Jalankan `python3 build.py`.
  * Kolom: id (jangan diubah setelah rilis), category, type (canva | video | foto | pdf | link | kupon),
  *        title, desc, url, chapter (alat juga muncul di akhir bab itu), button (opsional).
+ *   book     (opsional) "ayah" = alat milik minibook Ayah Siaga
+ *   alsoFor  (opsional) ["ayah"] = alat Mom & Baby Kit yang juga tampil untuk pembaca minibook
+ *   type "minibook" = kartu untuk membuka minibook & mengirim tautannya ke suami
  */
 window.BOOK_BONUS = {
   "intro": "Planner, tracker, template, dan checklist yang menemani Bunda sehari-hari. Klik tombolnya untuk membuka atau mengunduh, lalu centang “Sudah kuambil” supaya Bunda ingat mana yang sudah tersimpan.",
   "categories": [
+    "Ayah Siaga",
     "Checklist siap cetak",
     "Planner & tracker",
     "Template & jurnal",
     "Kartu & tabel"
   ],
   "items": [
+    {
+      "id": "minibook-ayah-siaga",
+      "category": "Ayah Siaga",
+      "type": "minibook",
+      "book": "ayah",
+      "title": "Minibook Ayah Siaga",
+      "desc": "Buku kecil dari Ummi untuk suami Bunda: menjelang hari H, 40 hari pertama, menyusui, saat ada yang tidak baik-baik saja, keuangan, bermain, dan tetap menjadi suami. Kirim tautannya dengan kata sandi, lalu baca bersama."
+    },
+    {
+      "id": "checklist-tas-hari-h-ayah",
+      "category": "Ayah Siaga",
+      "type": "pdf",
+      "book": "ayah",
+      "title": "Checklist Tas Hari H Ayah",
+      "desc": "Isi tas Ayah, tas istri, dan tas si kecil, plus map dokumen. Centang sejak tiga minggu sebelum HPL.",
+      "url": "",
+      "chapter": "ayah-1"
+    },
+    {
+      "id": "kartu-rencana-hari-h",
+      "category": "Ayah Siaga",
+      "type": "pdf",
+      "book": "ayah",
+      "title": "Kartu Rencana Hari H",
+      "desc": "Rute, rencana A/B/C, nomor penting, penjaga rumah, dan jawaban bidan soal kapan harus berangkat.",
+      "url": "",
+      "chapter": "ayah-1"
+    },
+    {
+      "id": "kartu-lima-keterampilan",
+      "category": "Ayah Siaga",
+      "type": "pdf",
+      "book": "ayah",
+      "title": "Kartu Lima Keterampilan Dasar",
+      "desc": "Menggendong, menyendawakan, mengganti popok, menyeka, dan menenangkan tangis. Tempel di dekat tempat mengganti popok.",
+      "url": "",
+      "chapter": "ayah-2"
+    },
+    {
+      "id": "jadwal-jaga-malam",
+      "category": "Ayah Siaga",
+      "type": "pdf",
+      "book": "ayah",
+      "title": "Jadwal Jaga Malam",
+      "desc": "Isi bersama istri di siang hari: siapa berjaga jam berapa, lalu tempel di kamar.",
+      "url": "",
+      "chapter": "ayah-2"
+    },
     {
       "id": "checklist-perlengkapan-bayi",
       "category": "Checklist siap cetak",
@@ -34,7 +86,10 @@ window.BOOK_BONUS = {
       "title": "Planner 40 hari pertama",
       "desc": "Dipakai: 0–40 hari.",
       "url": "",
-      "chapter": "bab-1"
+      "chapter": "bab-1",
+      "alsoFor": [
+        "ayah"
+      ]
     },
     {
       "id": "checklist-perawatan-harian",
@@ -106,7 +161,10 @@ window.BOOK_BONUS = {
       "title": "Planner jadwal imunisasi",
       "desc": "Dipakai: 0–24 bulan dan seterusnya.",
       "url": "",
-      "chapter": "bab-6"
+      "chapter": "bab-6",
+      "alsoFor": [
+        "ayah"
+      ]
     },
     {
       "id": "checklist-tanda-bahaya",
@@ -115,7 +173,10 @@ window.BOOK_BONUS = {
       "title": "Checklist tanda bahaya",
       "desc": "Dipakai: kapan saja, tempel di pintu kulkas.",
       "url": "",
-      "chapter": "bab-7"
+      "chapter": "bab-7",
+      "alsoFor": [
+        "ayah"
+      ]
     },
     {
       "id": "template-catatan-sakit",
@@ -250,7 +311,10 @@ window.BOOK_BONUS = {
       "title": "Template pembagian tugas rumah tangga",
       "desc": "Dipakai: sejak awal, evaluasi setiap bulan.",
       "url": "",
-      "chapter": "bab-18"
+      "chapter": "bab-18",
+      "alsoFor": [
+        "ayah"
+      ]
     }
   ]
 };

@@ -548,10 +548,14 @@
   };
   function drop1(x, y) { return `<path d="M${x} ${y - 6} q6 8 3 12 a4 4 0 0 1 -6 0 q-3 -4 3 -12z" fill="#bcdbe6" stroke="${INK}" stroke-width="1.4"/>`; }
 
+  const names = Object.keys(F), icons = Object.keys(ICONS);
   window.INFO = {
     render: (name) => (F[name] ? F[name]() : ""),
     icon: (name) => (ICONS[name] ? ICONS[name]() : ""),
-    names: Object.keys(F),
-    icons: Object.keys(ICONS),
+    names,
+    icons,
+    // dipakai file infografis tambahan (mis. infographics-ayah.js untuk minibook)
+    add: (f = {}, i = {}) => { Object.assign(F, f); Object.assign(ICONS, i); names.push(...Object.keys(f)); icons.push(...Object.keys(i)); },
+    helpers: { T, TL, svg, heart, arrow, check, cross, card, babyHead, esc, SANS, SERIF },
   };
 })();

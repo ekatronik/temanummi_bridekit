@@ -145,11 +145,9 @@ Untuk minibook (mis. *Ayah Siaga*), mulai dari dokumen kerangka + satu bab conto
 Pesan, Alat, Misi minggu ini, Lembar Review reflektif), dan rujuk bab buku utama untuk detail
 medis alih-alih menyalinnya. Tandai fakta yang perlu dicek dengan `&#91;Catatan penulis: …\]`.
 
-Integrasi ke e-course (contoh: Ayah Siaga di `mombabykit/`): pisahkan *Kerangka* (rencana) dan
-*Naskah* (bab jadi); `MINIBOOKS` di `tools/convert.py` menulis `content/<prefix>0.md` (Pengantar) dan
-`<prefix>N.md`; di `config.js` tambah `minibooks: [{ name, prefix }]` dan satu `part` bertag
-"Minibook" (`unnumbered: true`), bab belum ditulis `comingSoon: true`, bab berlabel `label`.
-Di dalam minibook "Bab N" menaut ke bab minibook; rujukan buku utama ditulis "Bab N <judul kit>".
+Integrasi ke e-course: pakai skill `minibook-infografis-kirim` (buku terpisah `?baca=<id>`, tema
+sendiri, tombol Kirim, kata sandi). Contoh jadi: Ayah Siaga di `mombabykit/` (`books.ayah`,
+`tools/convert_ayah_siaga.py`, `src/infographics-ayah.js`).
 
 ## Jebakan yang pernah terjadi
 
