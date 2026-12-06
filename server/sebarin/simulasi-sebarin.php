@@ -4,6 +4,7 @@
 $f = basename($_GET['f'] ?? 'kunci-bridekit.html');
 $csp = "connect-src 'self' https://www.facebook.com https://connect.facebook.net https://analytics.tiktok.com";
 if (isset($_GET['blokir'])) $csp .= "; frame-src 'self'";
+header('Referrer-Policy: no-referrer'); // Sebarin tampaknya tidak mengirim Referer
 header('Content-Security-Policy: ' . $csp);
 ?><!doctype html><html><head><meta charset="utf-8"><title>Simulasi Sebarin</title></head>
 <body style="background:#eef1f6;font-family:sans-serif"><p>Bride Kit (temanummi)</p>

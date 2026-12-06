@@ -56,12 +56,16 @@
     if (e.data.tuKunci === "siap") document.getElementById("tk-open").style.display = "none"; // tombol Buka sudah ada di bingkai
     if (e.data.h) frame.style.height = (e.data.h + 4) + "px";
   });
-  // Bila bingkai diblokir oleh halaman ini, tampilkan kunci sebagai gambar
-  setTimeout(function () {
-    if (ok) return;
-    body.innerHTML = '<img class="tk-img" alt="Kunci hari ini" src="' + server + '/api/kunci-gambar.php?kit=' + encodeURIComponent(kit) + '&t=' + Date.now() + '">' +
+  // Bila bingkai diblokir oleh halaman ini (Sebarin hanya mengizinkan bingkai video), tampilkan kunci sebagai gambar
+  function useImage() {
+    if (ok || !frame.parentNode) return;
+    body.innerHTML = '<img class="tk-img" alt="Kunci hari ini" referrerpolicy="unsafe-url" src="' + server + '/api/kunci-gambar.php?kit=' + encodeURIComponent(kit) + '&t=' + Date.now() + '">' +
       '<p style="color:#6f5f64;font-size:14px;margin:0">Ketik kunci di atas pada kolom "kunci hari ini".</p>';
-  }, 6000);
+  }
+  document.addEventListener("securitypolicyviolation", function (e) {
+    if (String(e.blockedURI || "").indexOf(server) === 0) useImage(); // diblokir aturan keamanan → langsung pakai gambar
+  });
+  setTimeout(useImage, 6000);
 })();
 </script>
 </div>

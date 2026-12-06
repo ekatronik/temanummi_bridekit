@@ -90,6 +90,7 @@ const php = (code) => execFileSync("php", ["-r", `require '${DATA}/lib.php'; ${c
   const sb = await c1.newPage(); await sb.goto(SEB_BLOK); await sb.waitForTimeout(7500);
   const img = sb.frameLocator("#materi").locator("img.tk-img");
   ok((await img.count()) === 1 && (await img.evaluate((i) => i.naturalWidth)) > 100, "bingkai diblokir → kunci tampil sebagai gambar");
+  ok((await img.evaluate((i) => i.naturalHeight)) > 80, "gambar berisi kunci (bukan penolakan), walau halaman memakai Referrer-Policy no-referrer");
   await sb.screenshot({ path: path.join(SHOT, "3c-cadangan-gambar.png") });
   const svgOk = await (await b.newContext()).request.get(BASE + "api/kunci-gambar.php?kit=bridekit", { headers: { Referer: new URL(SEB).origin + "/member/63", "Sec-Fetch-Dest": "image" } });
   ok((await svgOk.text()).includes(key), "gambar berisi kunci yang sama");
