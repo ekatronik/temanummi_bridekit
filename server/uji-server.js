@@ -2,11 +2,18 @@
 // Uji server Teman Ummi (model KUNCI HARIAN) dari ujung ke ujung, lokal.
 // Pakai: node server/uji-server.js <temanummi-base> <sebarin-page-url> <folder-_data> <admin-key> [folder-screenshot]
 //   temanummi-base   mis. http://127.0.0.1:8090/        (server PHP berisi zip yang diekstrak)
-//   sebarin-page-url mis. http://127.0.0.1:8091/kunci-bridekit.html  (Halaman Kunci, asalnya terdaftar di key_origins)
+//   sebarin-page-url mis. http://127.0.0.1:8091/simulasi-sebarin.php?f=kunci-bridekit.html
+//                    (meniru member area Sebarin: CSP connect-src 'self' + materi di iframe srcdoc; asal terdaftar di key_origins)
 const fs = require("fs"), path = require("path"), { execFileSync } = require("child_process");
 const { chromium, devices } = require("playwright");
 const [BASE, SEB, DATA, ADMIN, SHOT = "uji-server"] = process.argv.slice(2);
-const SEB_ALL = SEB.replace(/[^/]*$/, "kunci-all.html");
+const SEB_ALL = SEB.replace("kunci-bridekit", "kunci-all");
+const SEB_BLOK = SEB + "&blokir=bingkai";
+const keyIn = async (pg) => { // kunci di dalam: halaman Sebarin → iframe materi (srcdoc) → bingkai temanummi
+  const f = pg.frameLocator("#materi").frameLocator("#tk-frame");
+  await f.locator(".key, .err").first().waitFor({ timeout: 8000 }).catch(() => {});
+  return { f, key: ((await f.locator(".key").first().textContent().catch(() => "")) || "").trim() };
+};
 fs.mkdirSync(SHOT, { recursive: true });
 const fails = [];
 const ok = (c, m) => { console.log((c ? "✓ " : "✗ ") + m); if (!c) fails.push(m); };
@@ -59,21 +66,43 @@ const php = (code) => execFileSync("php", ["-r", `require '${DATA}/lib.php'; ${c
   ok((await fetch(BASE + "api/kunci.php?kit=bridekit")).status === 403, "API kunci dibuka langsung (tanpa Origin) → 403");
   ok((await fetch(BASE + "api/kunci.php?kit=bridekit", { headers: { Origin: "https://orang-lain.example" } })).status === 403, "API kunci dari situs lain → 403");
 
-  // ---- Halaman Kunci (di 'Sebarin') ----
+  // ---- Halaman Kunci (di 'Sebarin', dengan CSP connect-src 'self') ----
   const s = await c1.newPage(); s.on("pageerror", (e) => errs.push(e.message));
-  await s.goto(SEB); await s.waitForSelector(".tk-key", { timeout: 5000 }).catch(() => {});
-  const key = ((await s.textContent(".tk-key").catch(() => "")) || "").trim();
-  ok(/^[a-z]+[1-9]\d$/.test(key), `Halaman Kunci menampilkan kunci hari ini: ${key}`);
-  ok(/Kunci untuk (Senin|Selasa|Rabu|Kamis|Jumat|Sabtu|Minggu), \d+ \w+ \d{4}/.test(await s.textContent("#tk-date")), "Halaman Kunci menampilkan hari & tanggal");
-  ok(!(await s.content()).match(/[a-z]+[1-9]\d/g).some((w) => w !== key && /^[a-z]{6,}\d\d$/.test(w)), "tidak ada daftar kunci lain di Halaman Kunci");
-  await s.click("button[data-i]"); await s.waitForTimeout(200);
-  ok((await s.evaluate(() => navigator.clipboard.readText())) === key, "tombol Salin kunci menyalin kunci");
+  await s.goto(SEB);
+  let { f: fr, key } = await keyIn(s);
+  ok(/^[a-z]+[1-9]\d$/.test(key), `Halaman Kunci (bingkai) menampilkan kunci hari ini walau CSP Sebarin aktif: ${key}`);
+  ok(/Kunci untuk (Senin|Selasa|Rabu|Kamis|Jumat|Sabtu|Minggu), \d+ \w+ \d{4}/.test(await fr.locator(".date").textContent()), "menampilkan hari & tanggal");
+  const outer = await s.frameLocator("#materi").locator("body").innerHTML();
+  ok(!/[a-z]{5,}[1-9]\d\b/.test(outer.replace(/tk-[\w-]+|kunci-[\w-]+/g, "")), "halaman Sebarin sendiri tidak berisi kunci (kunci hanya di bingkai)");
+  await s.waitForTimeout(300);
+  const fh = await s.frameLocator("#materi").locator("#tk-frame").evaluate((e) => e.getBoundingClientRect().height);
+  ok(fh > 100 && fh < 400, `tinggi bingkai menyesuaikan isi (${Math.round(fh)}px)`);
+  await fr.locator("button[data-k]").click(); await s.waitForTimeout(300);
+  const clip = await s.evaluate(() => navigator.clipboard.readText()).catch(() => "");
+  ok(clip === key, "tombol Salin kunci menyalin kunci" + (clip === key ? "" : ` (didapat: "${clip}")`));
   await s.screenshot({ path: path.join(SHOT, "3-halaman-kunci.png"), fullPage: true });
   const sm = await (await b.newContext(devices["iPhone 13"])).newPage();
-  await sm.goto(SEB); await sm.waitForSelector(".tk-key"); await sm.screenshot({ path: path.join(SHOT, "3b-halaman-kunci-hp.png"), fullPage: true });
-  const sa = await c1.newPage(); await sa.goto(SEB_ALL); await sa.waitForSelector(".tk-kit");
-  ok((await sa.$$(".tk-kit")).length === 4 && (await sa.$$(".tk-key")).length === 1 && (await sa.$$(".tk-soon")).length === 3, "Halaman Kunci bundling: 4 seri (Bride Kit + 3 segera hadir)");
-  await sa.screenshot({ path: path.join(SHOT, "3c-halaman-kunci-semua.png"), fullPage: true });
+  await sm.goto(SEB); await keyIn(sm); await sm.waitForTimeout(300); await sm.screenshot({ path: path.join(SHOT, "3b-halaman-kunci-hp.png") });
+  const sa = await c1.newPage(); await sa.goto(SEB_ALL);
+  const fa = (await keyIn(sa)).f;
+  ok((await fa.locator(".kit").count()) === 4 && (await fa.locator(".key").count()) === 1 && (await fa.locator(".soon").count()) === 3, "Halaman Kunci bundling: 4 seri (Bride Kit + 3 segera hadir)");
+  // cadangan gambar bila bingkai diblokir
+  const sb = await c1.newPage(); await sb.goto(SEB_BLOK); await sb.waitForTimeout(7500);
+  const img = sb.frameLocator("#materi").locator("img.tk-img");
+  ok((await img.count()) === 1 && (await img.evaluate((i) => i.naturalWidth)) > 100, "bingkai diblokir → kunci tampil sebagai gambar");
+  await sb.screenshot({ path: path.join(SHOT, "3c-cadangan-gambar.png") });
+  const svgOk = await (await b.newContext()).request.get(BASE + "api/kunci-gambar.php?kit=bridekit", { headers: { Referer: new URL(SEB).origin + "/member/63", "Sec-Fetch-Dest": "image" } });
+  ok((await svgOk.text()).includes(key), "gambar berisi kunci yang sama");
+  const svgNo = await (await b.newContext()).request.get(BASE + "api/kunci-gambar.php?kit=bridekit", { headers: { Referer: "https://orang-lain.example/", "Sec-Fetch-Dest": "image" } });
+  ok(!(await svgNo.text()).includes(key), "gambar dari situs lain → tanpa kunci");
+  // dibuka langsung / dipasang di situs lain
+  const d = await c1.newPage(); await d.goto(BASE + "api/kunci-bingkai.php?kit=bridekit");
+  ok(!(await d.$(".key")) && /member area Sebarin/.test(await d.textContent("body")), "bingkai dibuka langsung → ditolak");
+  const ev = await c1.newPage();
+  await ev.setContent(`<iframe id="x" src="${BASE}api/kunci-bingkai.php?kit=bridekit"></iframe>`); await ev.waitForTimeout(1500);
+  const leaked = await ev.frames().some((fx) => fx !== ev.mainFrame() && /[a-z]+[1-9]\d/.test(fx.url()) === false && false);
+  const evKey = await Promise.all(ev.frames().filter((fx) => fx !== ev.mainFrame()).map((fx) => fx.$eval(".key", (e) => e.textContent).catch(() => "")));
+  ok(!evKey.some(Boolean) && !leaked, "bingkai dipasang di situs lain → browser menolak menampilkannya");
 
   // ---- masukkan kunci ----
   await p.goto(BASE + "bridekit/");
@@ -108,13 +137,13 @@ const php = (code) => execFileSync("php", ["-r", `require '${DATA}/lib.php'; ${c
   await ad.fill('input[name="key"]', ADMIN); await ad.click("button");
   ok((await ad.textContent("body")).includes(key), "admin menampilkan kunci hari ini (sama dengan Halaman Kunci)");
   const logTxt = await ad.textContent("body");
-  ok(/kunci-api/.test(logTxt) && /dibuka langsung/.test(logTxt), "admin mencatat permintaan kunci yang ditolak");
+  ok(/kunci-api/.test(logTxt) && /ditolak/.test(logTxt), "admin mencatat permintaan kunci yang ditolak");
   await ad.screenshot({ path: path.join(SHOT, "4-admin.png"), fullPage: true });
   ad.on("dialog", (d) => d.accept());
   await ad.fill('input[name="yakin"]', "GANTI"); await ad.click('button[value="rotate"]');
   ok(/sudah diganti/.test(await ad.textContent(".msg")), "admin: Ganti semua kunci");
-  await s.reload(); await s.waitForSelector(".tk-key");
-  const key2 = (await s.textContent(".tk-key")).trim();
+  await s.reload();
+  const key2 = (await keyIn(s)).key;
   ok(key2 !== key, `Halaman Kunci langsung menampilkan kunci baru: ${key2}`);
   const c3 = await b.newContext(); const q = await c3.newPage();
   await q.goto(BASE + "bridekit/"); await q.fill('input[name="kunci"]', key); await q.click('button[type="submit"]');

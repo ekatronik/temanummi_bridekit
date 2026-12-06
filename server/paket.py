@@ -32,7 +32,8 @@ def halaman_kunci(server: str = SITE, out: Path = ROOT / "dist" / "halaman-kunci
     tpl = (ROOT / "server" / "sebarin" / "halaman-kunci.html").read_text(encoding="utf-8")
     out.mkdir(parents=True, exist_ok=True)
     for kit, judul in list(KITS.items()) + [("all", "Semua Seri")]:
-        html = tpl.replace("{{SERVER}}", server).replace("{{KIT}}", kit).replace("{{JUDUL}}", judul)
+        buka = f"{server}/{kit}/" if kit != "all" else f"{server}/"
+        html = tpl.replace("{{SERVER}}", server).replace("{{KIT}}", kit).replace("{{JUDUL}}", judul).replace("{{BUKA}}", buka)
         (out / f"halaman-kunci-{kit}.html").write_text(html, encoding="utf-8")
 
 

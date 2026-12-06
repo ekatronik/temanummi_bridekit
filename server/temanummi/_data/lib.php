@@ -284,6 +284,37 @@ function tu_key_check(string $slug, string $input, ?int $now = null): bool
     foreach (tu_key_dates($now) as $d) if (hash_equals(tu_key_for($slug, $d), $in)) return true;
     return false;
 }
+/** Data kunci hari ini untuk Halaman Kunci. $want = slug kit atau 'all'. null bila kit tidak dikenal. */
+function tu_key_payload(string $want): ?array
+{
+    $kits = tu_cfg('kits');
+    $slugs = $want === 'all' ? array_keys($kits) : (isset($kits[$want]) ? [$want] : []);
+    if (!$slugs) return null;
+    $now = time();
+    $out = [];
+    foreach ($slugs as $slug) {
+        $ready = is_file(tu_kit_dir($slug) . '/app.html');
+        $out[] = ['kit' => $slug, 'title' => $kits[$slug]['title'], 'url' => tu_abs($slug . '/'),
+            'kunci' => $ready ? tu_key_for($slug, date('Y-m-d', $now)) : null, 'siap' => $ready];
+    }
+    return ['tanggal' => tu_tanggal($now), 'berganti' => 'pukul 00.00 WIB', 'hari_berlaku' => (int)tu_cfg('ticket_days'), 'kits' => $out];
+}
+/** Asal (https://host) dari header Referer, atau '' */
+function tu_referer_origin(): string
+{
+    $u = parse_url((string)($_SERVER['HTTP_REFERER'] ?? ''));
+    return isset($u['scheme'], $u['host']) ? strtolower($u['scheme'] . '://' . $u['host'] . (isset($u['port']) ? ':' . $u['port'] : '')) : '';
+}
+function tu_origin_allowed(string $o): bool
+{
+    $allowed = array_map(fn($x) => rtrim(strtolower((string)$x), '/'), (array)tu_cfg('key_origins'));
+    return $o !== '' && in_array(rtrim(strtolower($o), '/'), $allowed, true);
+}
+function tu_key_reject_log(string $via, string $why): void
+{
+    if (tu_rate_ok('kunci-api-log:' . $via . $why, 3, 3600)) tu_log('kunci-api', false, "$via ditolak: $why");
+}
+
 function tu_tanggal(int $t): string
 {
     $hari = ['Minggu', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu'];

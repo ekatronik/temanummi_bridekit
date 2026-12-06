@@ -7,7 +7,7 @@ Toko dan member area tetap di **sebarin.my.id**. E-book ada di **temanummi.my.id
 | `temanummi.my.id` | Halaman depan: 4 seri, tombol **AKSES** dan **CARI TAU** |
 | `temanummi.my.id/bridekit/` | Bride Kit, terbuka dengan **kunci hari ini** |
 | `temanummi.my.id/admin.php` | Admin: kunci hari ini & besok, ganti semua kunci, catatan |
-| `temanummi.my.id/api/kunci.php` | Sumber "kunci hari ini" untuk Halaman Kunci di Sebarin |
+| `temanummi.my.id/api/kunci-bingkai.php` | "Kunci hari ini" yang tampil di dalam Halaman Kunci Sebarin (cadangan: `kunci-gambar.php`) |
 
 ## Cara kerjanya
 
@@ -38,16 +38,17 @@ Toko dan member area tetap di **sebarin.my.id**. E-book ada di **temanummi.my.id
 3. Buka materi itu sebagai pembeli. Harus tampil tanggal hari ini dan sebuah kunci.
 4. Klik **Salin kunci** → **Buka Bride Kit** → tempel → Bride Kit terbuka.
 
-**Bila tertulis "Kunci belum bisa dimuat (…)":**
-buka admin.php → Catatan, cari baris `kunci-api ✗ ditolak: asal …`. Alamat yang tertulis di situ adalah
-alamat halaman member Sebarin. Tambahkan alamat itu ke `key_origins` di `_data/config.php`, contoh:
+**Cara Halaman Kunci menampilkan kunci:** Sebarin melarang skrip di halaman member menghubungi domain lain
+(aturan keamanan `connect-src 'self'`). Karena itu kunci ditampilkan lewat **bingkai** (iframe) dari temanummi.my.id.
+Bingkai ini hanya mau tampil di dalam halaman sebarin.my.id (dijaga browser lewat `frame-ancestors`).
+Bila bingkai pun diblokir, setelah 6 detik kunci tampil sebagai **gambar** (pembeli mengetik kuncinya).
+
+**Bila bingkai menulis "Kunci hanya bisa dilihat dari Halaman Kunci…":** lihat keterangan kecil di bawahnya, atau
+admin.php → Catatan (`kunci-api ✗`). Bila tertulis "dipasang di https://…", tambahkan alamat itu ke `key_origins`:
 
 ```php
-'key_origins' => ['https://sebarin.my.id', 'https://member.sebarin.my.id'],
+'key_origins' => ['https://sebarin.my.id', 'https://www.sebarin.my.id'],
 ```
-
-Bila yang tertulis `asal null`, Sebarin menampilkan materi HTML di dalam bingkai tertutup (iframe sandbox).
-Kabari pengembang; menambahkan `'null'` bisa membuatnya berjalan, tetapi lebih longgar.
 
 ## Pengaturan produk di Sebarin
 
@@ -74,11 +75,12 @@ python3 server/paket.py      # → dist/temanummi-server.zip + dist/halaman-kunc
 
 Uji lokal (rahasia uji, bukan yang asli): ekstrak zip ke folder uji, buat `_data/config.php` dari sampel dengan
 `site_url` `http://127.0.0.1:8090` dan `key_origins` `['http://127.0.0.1:8091']`, buat Halaman Kunci untuk server uji
-(`paket.halaman_kunci('http://127.0.0.1:8090', <folder>)`), salin menjadi `kunci-bridekit.html` & `kunci-all.html`, lalu:
+(`paket.halaman_kunci('http://127.0.0.1:8090', <folder>)`), salin menjadi `kunci-bridekit.html` & `kunci-all.html`,
+tambahkan `server/sebarin/simulasi-sebarin.php` (meniru CSP & iframe srcdoc Sebarin) ke folder itu, lalu:
 
 ```bash
 php -S 127.0.0.1:8090 -t <folder-uji> &  php -S 127.0.0.1:8091 -t <folder-halaman-kunci> &
-node server/uji-server.js http://127.0.0.1:8090/ http://127.0.0.1:8091/kunci-bridekit.html <folder-uji>/_data <admin_key-uji>
+node server/uji-server.js http://127.0.0.1:8090/ "http://127.0.0.1:8091/simulasi-sebarin.php?f=kunci-bridekit.html" <folder-uji>/_data <admin_key-uji>
 ```
 
 Cara masuk lama (webhook + token Averion + link email) masih ada di kode tetapi tidak dipakai.

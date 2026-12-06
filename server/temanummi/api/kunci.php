@@ -28,27 +28,6 @@ header('Access-Control-Allow-Methods: GET');
 if (($_SERVER['REQUEST_METHOD'] ?? '') === 'OPTIONS') { http_response_code(204); exit; }
 if (!tu_rate_ok('kunci-api:' . tu_ip(), 120, 3600)) tu_json(['error' => 'Terlalu sering. Muat ulang beberapa menit lagi.'], 429);
 
-$kits = tu_cfg('kits');
-$want = (string)($_GET['kit'] ?? '');
-$slugs = $want === 'all' ? array_keys($kits) : (isset($kits[$want]) ? [$want] : []);
-if (!$slugs) tu_json(['error' => 'Kit tidak dikenal.'], 404);
-
-$now = time();
-$today = date('Y-m-d', $now);
-$out = [];
-foreach ($slugs as $slug) {
-    $ready = is_file(tu_kit_dir($slug) . '/app.html');
-    $out[] = [
-        'kit' => $slug,
-        'title' => $kits[$slug]['title'],
-        'url' => tu_abs($slug . '/'),
-        'kunci' => $ready ? tu_key_for($slug, $today) : null,
-        'siap' => $ready,
-    ];
-}
-tu_json([
-    'tanggal' => tu_tanggal($now),
-    'berganti' => 'pukul 00.00 WIB',
-    'hari_berlaku' => (int)tu_cfg('ticket_days'),
-    'kits' => $out,
-]);
+$data = tu_key_payload((string)($_GET['kit'] ?? ''));
+if (!$data) tu_json(['error' => 'Kit tidak dikenal.'], 404);
+tu_json($data);
