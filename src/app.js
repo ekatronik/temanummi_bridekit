@@ -1434,6 +1434,11 @@
   /* =====================================================================
      VERSI & DISCLAIMER
      ===================================================================== */
+  // versi server (temanummi.my.id): tombol kembali ke halaman utama untuk memilih seri lain
+  if (SRV && SRV.home) {
+    document.querySelectorAll("[data-home]").forEach((x) => { x.href = SRV.home; x.hidden = false; });
+    document.body.classList.add("has-home");
+  }
   document.querySelectorAll("[data-version]").forEach((x) => (x.textContent = CFG.version ? `Versi ${CFG.version}` : ""));
   document.querySelectorAll("[data-brand]").forEach((x) => (x.textContent = brandTitle()));
   const dDlg = $("#disclaimer-dialog");

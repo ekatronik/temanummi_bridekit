@@ -53,6 +53,10 @@ main { flex: 1; margin-left: var(--side); min-width: 0; }
 #scrim { display: none; }
 
 /* ---------- brand ---------- */
+.home-link { display: block; position: sticky; top: -26px; z-index: 3; margin: -26px -20px 16px; padding: 12px 20px; background: #fff; border-bottom: 1px solid var(--line); font: 600 13px var(--sans); color: var(--rose-deep); text-decoration: none; }
+.home-link:hover { background: var(--rose-soft); }
+.home-link[hidden], .icon-btn[hidden] { display: none; }
+a.icon-btn { text-decoration: none; }
 .brand { display: flex; gap: 12px; align-items: center; }
 .brand-mark {
   width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
@@ -803,6 +807,8 @@ body.nav-open #mark-fab { display: none; }
   #mark-fab { padding: 0 14px; min-height: 46px; }
   #toast { bottom: calc(80px + env(safe-area-inset-bottom)); }
 }
+#menu-btn { white-space: nowrap; }
+@media (max-width: 520px) { body.has-home #bonus-top span { display: none; } }
 @media (max-width: 380px) {
   #menu-btn span { display: none; }
   #mark-fab .mf-text { display: none; }
@@ -1039,6 +1045,7 @@ body.locked #app, body.locked #mark-fab { display: none !important; }
 .lk-err { min-height: 20px; margin: -4px 0 10px; font-size: 13.5px; color: #b5533c; font-weight: 600; }
 .pass-min { font-weight: 500; font-size: 12.5px; color: var(--muted); margin-left: 4px; }
 #share-book-dialog .share-grid { margin-bottom: 4px; }
+@media (max-width: 900px) { .home-link { padding-right: 60px; } #nav-close { z-index: 4; } }
 </style>
 </head>
 <body>
@@ -1063,6 +1070,7 @@ body.locked #app, body.locked #mark-fab { display: none !important; }
 <div id="app">
   <aside id="sidebar" aria-label="Daftar bab">
     <button id="nav-close" aria-label="Tutup daftar bab">✕</button>
+    <a class="home-link" data-home hidden>‹ Semua seri Teman Ummi</a>
     <div class="brand">
       <div class="brand-mark" aria-hidden="true">❀</div>
       <div>
@@ -1120,9 +1128,10 @@ body.locked #app, body.locked #mark-fab { display: none !important; }
     <div class="topbar">
       <button id="menu-btn" aria-label="Buka daftar bab">☰ <span>Daftar Bab</span></button>
       <span class="top-tools">
+        <a class="icon-btn" data-home hidden aria-label="Halaman utama Teman Ummi" title="Semua seri Teman Ummi">🏠</a>
         <button class="icon-btn" data-open-search aria-label="Cari di ebook">🔍</button>
         <button class="icon-btn" data-open-marks aria-label="Penanda saya">🔖<b class="marks-dot" data-marks-count hidden></b></button>
-        <a id="bonus-top" href="#bonus">🎁 Bonus</a>
+        <a id="bonus-top" href="#bonus">🎁 <span>Bonus</span></a>
       </span>
       <span id="read-progress" aria-hidden="true"></span>
     </div>
@@ -4826,6 +4835,11 @@ window.BOOK_CONFIG = {
   /* =====================================================================
      VERSI & DISCLAIMER
      ===================================================================== */
+  // versi server (temanummi.my.id): tombol kembali ke halaman utama untuk memilih seri lain
+  if (SRV && SRV.home) {
+    document.querySelectorAll("[data-home]").forEach((x) => { x.href = SRV.home; x.hidden = false; });
+    document.body.classList.add("has-home");
+  }
   document.querySelectorAll("[data-version]").forEach((x) => (x.textContent = CFG.version ? `Versi ${CFG.version}` : ""));
   document.querySelectorAll("[data-brand]").forEach((x) => (x.textContent = brandTitle()));
   const dDlg = $("#disclaimer-dialog");

@@ -534,6 +534,7 @@ function tu_serve_kit(string $slug): void
         'share' => $base . 'share.php',
         'minibook' => $base . 'suami.php',
         'keluar' => tu_url('masuk.php?keluar=1'),
+        'home' => tu_url(''),
     ]]);
     exit;
 }
