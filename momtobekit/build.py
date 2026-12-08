@@ -38,8 +38,25 @@ def load_images() -> dict:
     return out
 
 
+# minibook → awalan file naskahnya. Versi "hanya minibook" dipakai server untuk penerima tautan Kirim
+MINIBOOKS = {"ayah": "ay-"}
+
+
 def main() -> None:
     sources = {p.name: p.read_text(encoding="utf-8") for p in sorted(CONTENT.glob("*.md"))}
+    DIST.mkdir(exist_ok=True)
+    out = DIST / "index.html"
+    out.write_text(render(sources), encoding="utf-8")
+    print(f"OK → {out} ({out.stat().st_size // 1024} KB, {len(sources)} bab)")
+    # bab buku utama tidak ikut, jadi tautan untuk Ayah tidak membuka isi Mom To Be Kit
+    for book, prefix in MINIBOOKS.items():
+        part = {k: v for k, v in sources.items() if k.startswith(prefix) or k == "disclaimer.md"}
+        mb = DIST / f"minibook-{book}.html"
+        mb.write_text(render(part), encoding="utf-8")
+        print(f"OK → {mb} ({mb.stat().st_size // 1024} KB, {len(part)} file naskah)")
+
+
+def render(sources: dict) -> str:
     html = (SRC / "index.html").read_text(encoding="utf-8")
     css = (SRC / "style.css").read_text(encoding="utf-8")
     def opt(path: Path) -> str:
@@ -61,10 +78,7 @@ def main() -> None:
     html = html.replace(
         "<!--SCRIPTS-->", "\n".join(f"<script>\n{safe_script(s)}\n</script>" for s in scripts)
     )
-    DIST.mkdir(exist_ok=True)
-    out = DIST / "index.html"
-    out.write_text(html, encoding="utf-8")
-    print(f"OK → {out} ({out.stat().st_size // 1024} KB, {len(sources)} bab)")
+    return html
 
 
 if __name__ == "__main__":

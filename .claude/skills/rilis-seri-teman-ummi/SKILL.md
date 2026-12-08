@@ -58,8 +58,8 @@ Mesin seri lain bisa lebih tua dari Bride Kit. Pastikan potongan **mode server**
 ### 4. Paket server
 Dari repo acuan (kode server hanya ada di sana):
 ```bash
-python3 server/paket.py                                   # Bride Kit saja
-python3 server/paket.py mombabykit=../mombabykit          # + seri lain (slug=folder repo seri)
+python3 server/paket.py                                   # Bride Kit + seri yang foldernya ada di repo ini (momtobekit/, …)
+python3 server/paket.py mombabykit=../mombabykit          # + seri dari repo lain (slug=folder repo seri)
 ```
 `paket.py` menjalankan `build.py` tiap seri, menyalin `app.html`, minibook, PDF bonus, `manifest.json`, dan **membuat sendiri**
 `<slug>/index.php`, `bonus.php`, `share.php`, `<book>.php`. Slug yang dikenal: `bridekit momtobekit mombabykit smartkidskit`
@@ -69,7 +69,9 @@ python3 server/paket.py mombabykit=../mombabykit          # + seri lain (slug=fo
 ### 5. Uji lokal (wajib sebelum menyerahkan zip)
 Lihat "Uji lokal" di `references/server.md`. Minimal:
 `node server/uji-server.js …` → **LULUS**, lalu `scripts/uji-seri-baru.js` untuk seri baru → semua ✓.
-(Ketika seri kedua sudah ada, dua cek "3 seri lain: SEGERA HADIR" di uji-server.js wajar gagal; sesuaikan angkanya.)
+(uji-server.js menghitung sendiri berapa seri aktif dari `_data/<slug>/app.html`.)
+Seri yang dipasang di folder repo ini juga perlu `MINIBOOKS = {"<book>": "<awalan file>"}` di build.py-nya
+supaya `dist/minibook-<book>.html` ikut dibuat (contoh: `momtobekit/build.py`).
 
 ### 6. Serahkan ke pengguna (langkah yang ia jalankan)
 1. cPanel → File Manager → folder temanummi.my.id → upload `temanummi-server.zip` → **Extract**, timpa semua.

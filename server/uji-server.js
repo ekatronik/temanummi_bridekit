@@ -22,6 +22,9 @@ const fails = [];
 const ok = (c, m) => { console.log((c ? "✓ " : "✗ ") + m); if (!c) fails.push(m); };
 const php = (code) => execFileSync("php", ["-r", `require '${DATA}/lib.php'; ${code}`], { encoding: "utf8" });
 if (!SEBDIR) { console.error("Set SEBDIR=<folder simulasi Sebarin>"); process.exit(2); }
+// seri yang sudah aktif di server uji (punya app.html); sisanya dari 4 seri tampil "segera hadir"
+const LIVE = ["bridekit", "momtobekit", "mombabykit", "smartkidskit"].filter((k) => fs.existsSync(path.join(DATA, k, "app.html"))).length;
+const SOON = 4 - LIVE;
 makePages();
 
 (async () => {
@@ -54,7 +57,7 @@ makePages();
   await p.goto(BASE);
   ok((await p.$$("article.kit")).length === 4, "halaman depan: 4 kotak seri");
   ok((await p.getAttribute('article.kit a.b.solid', "href")) === "/bridekit/", "Bride Kit: tombol AKSES ke /bridekit/");
-  ok((await p.$$("span.b.solid.off")).length === 3, "3 seri lain: SEGERA HADIR");
+  ok((await p.$$("span.b.solid.off")).length === SOON, `${SOON} seri lain: SEGERA HADIR`);
   ok((await p.$$("a.b.line")).length >= 1 && /CARI TAU/.test(await p.textContent("article.kit")), "tombol CARI TAU tampil (sales_url Bride Kit diisi)");
   await p.screenshot({ path: path.join(SHOT, "1-depan.png"), fullPage: true });
   const m0 = await (await b.newContext(devices["iPhone 13"])).newPage();
@@ -90,7 +93,7 @@ makePages();
   await sm.goto(SEB); await keyIn(sm); await sm.waitForTimeout(300); await sm.screenshot({ path: path.join(SHOT, "3b-halaman-kunci-hp.png") });
   const sa = await c1.newPage(); await sa.goto(SEB_ALL);
   const fa = (await keyIn(sa)).f;
-  ok((await fa.locator(".kit").count()) === 4 && (await fa.locator(".key").count()) === 1 && (await fa.locator(".soon").count()) === 3, "Halaman Kunci bundling: 4 seri (Bride Kit + 3 segera hadir)");
+  ok((await fa.locator(".kit").count()) === 4 && (await fa.locator(".key").count()) === LIVE && (await fa.locator(".soon").count()) === SOON, `Halaman Kunci bundling: 4 seri (${LIVE} aktif + ${SOON} segera hadir)`);
   // cadangan gambar bila bingkai diblokir
   const sb = await c1.newPage(); await sb.goto(SEB_BLOK); await sb.waitForTimeout(7500);
   const img = sb.frameLocator("#materi").locator("img.tk-img");

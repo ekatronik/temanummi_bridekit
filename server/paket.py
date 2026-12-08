@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Buat paket unggah server Teman Ummi → dist/temanummi-server.zip
 
-Pakai:  python3 server/paket.py                                   (Bride Kit saja, dari repo ini)
+Pakai:  python3 server/paket.py                                   (Bride Kit + seri yang foldernya ada di repo ini, mis. momtobekit/)
         python3 server/paket.py mombabykit=../mombabykit ...      (tambah seri lain: slug=folder-repo-kit)
 Slug harus ada di 'kits' pada _data/config.php (bridekit, momtobekit, mombabykit, smartkidskit).
 Folder repo kit harus berisi build.py, content/bonus.js, bonus/pdf/ (bila ada PDF), dan menghasilkan
@@ -83,6 +83,10 @@ def add_kit(slug: str, repo: Path) -> str:
 
 def main() -> None:
     kits = {"bridekit": ROOT}
+    # seri yang tinggal di folder repo ini (momtobekit/, mombabykit/, …) ikut otomatis
+    for slug in sorted(SLUGS - {"bridekit"}):
+        if (ROOT / slug / "build.py").is_file():
+            kits[slug] = ROOT / slug
     for arg in sys.argv[1:]:
         slug, _, path = arg.partition("=")
         if not path:
