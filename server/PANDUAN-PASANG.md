@@ -77,7 +77,8 @@ halaman (alamatnya dibuka langsung → ditolak) **dan** membawa token Halaman Ku
 
 ```bash
 node bonus/build.js          # bila ada PDF bonus yang berubah
-python3 server/paket.py      # → dist/temanummi-server.zip
+python3 server/paket.py      # → dist/temanummi-server.zip (Bride Kit)
+python3 server/paket.py mombabykit=../mombabykit   # + seri lain: slug=folder repo seri
 ```
 
 Uji lokal (rahasia uji, bukan yang asli): ekstrak zip ke folder uji, buat `_data/config.php` dari sampel dengan

@@ -663,7 +663,7 @@
     const n = cleanName(name);
     const tail = `${n ? "&untuk=" + encodeURIComponent(n) : ""}${kunci ? "&kunci=" + kunci : ""}${first ? "#" + first.id : ""}`;
     // di server: minibook dibuka dari halaman tersendiri yang hanya berisi minibook, dengan izin dari server
-    if (SRV && SRV.minibook) return `${new URL(SRV.minibook, location.href).href}?s=${encodeURIComponent(sig || "")}${tail}`;
+    if (SRV && SRV.minibook) return `${new URL(SRV.minibook.replace("{book}", book), location.href).href}?s=${encodeURIComponent(sig || "")}${tail}`;
     return `${location.href.split(/[?#]/)[0]}?baca=${encodeURIComponent(book)}${tail}`;
   }
   // minta izin tautan minibook ke server (dicatat atas nama pembeli). Tanpa server: langsung berhasil.

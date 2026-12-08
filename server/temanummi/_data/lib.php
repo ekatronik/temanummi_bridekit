@@ -532,7 +532,7 @@ function tu_serve_kit(string $slug): void
     echo tu_inject((string)file_get_contents($f), ['TU_SERVER' => [
         'bonus' => $base . 'bonus.php?f=',
         'share' => $base . 'share.php',
-        'minibook' => $base . 'suami.php',
+        'minibook' => $base . '{book}.php', // halaman minibook: <slug>/<book>.php
         'keluar' => tu_url('masuk.php?keluar=1'),
         'home' => tu_url(''),
     ]]);
@@ -563,7 +563,7 @@ function tu_serve_bonus(string $slug): void
     tu_stream_pdf($slug, $file);
 }
 
-/** Pembeli membuat link minibook untuk calon suami (dipanggil dari tombol Kirim) */
+/** Pembeli membuat link minibook untuk pasangan/keluarga (dipanggil dari tombol Kirim) */
 function tu_share(string $slug): void
 {
     if (!tu_access($slug)) tu_json(['error' => 'Sesi masuk sudah habis. Muat ulang halaman, lalu masukkan kunci lagi.'], 401);
@@ -583,7 +583,7 @@ function tu_share(string $slug): void
     tu_json(['s' => $id]);
 }
 
-/** Calon suami membuka minibook lewat link dari calon istri. Bonus minibook juga lewat sini (&f=). */
+/** Penerima membuka minibook lewat link dari pembeli. Bonus minibook juga lewat sini (&f=). */
 function tu_minibook(string $slug, string $book): void
 {
     $kit = tu_kit($slug);
@@ -592,7 +592,7 @@ function tu_minibook(string $slug, string $book): void
     $st->execute([$id, $slug, $book]);
     $sh = $st->fetch();
     $bad = '<div class="mark">📘</div><p class="kick">Teman Ummi</p><h1>Tautan tidak berlaku</h1>'
-        . '<p>Tautan minibook ini tidak lengkap atau sudah tidak berlaku. Minta calon istrimu mengirim ulang tautannya dari halaman ' . tu_h($kit['title']) . ', ya.</p>';
+        . '<p>Tautan minibook ini tidak lengkap atau sudah tidak berlaku. Minta orang yang mengirimnya mengirim ulang tautannya dari halaman ' . tu_h($kit['title']) . ', ya.</p>';
     // Tautan berlaku setahun sejak dibuat (bisa dicabut dari database: shares.revoked = 1)
     if (!$sh || $sh['revoked'] || $sh['created_at'] < time() - 366 * 86400) tu_page('Minibook', $bad, 404);
 
@@ -610,7 +610,7 @@ function tu_minibook(string $slug, string $book): void
     header('Content-Type: text/html; charset=utf-8');
     echo tu_inject((string)file_get_contents($f), [
         'BOOK_FORCE_MODE' => $book,
-        'TU_SERVER' => ['bonus' => tu_url($slug . '/suami.php') . '?s=' . rawurlencode($id) . '&f='],
+        'TU_SERVER' => ['bonus' => tu_url($slug . '/' . basename($book) . '.php') . '?s=' . rawurlencode($id) . '&f='],
     ]);
     exit;
 }
