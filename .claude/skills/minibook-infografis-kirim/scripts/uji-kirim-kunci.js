@@ -7,14 +7,17 @@ const { chromium, devices } = require("playwright");
 const F = "file://" + path.resolve(process.argv[2] || "dist/index.html");
 const out = path.resolve(process.argv[3] || "uji");
 fs.mkdirSync(out, { recursive: true });
-const startHash = process.argv[4] || "#bab-1";
+const startHash = process.argv[4] || "#bonus";
 const PASS = "kopi123";
 const fails = [], errs = [];
 const ok = (cond, msg) => { console.log((cond ? "✓ " : "✗ ") + msg); if (!cond) fails.push(msg); };
 (async () => {
   const b = await chromium.launch();
   const c = await b.newContext({ viewport: { width: 1280, height: 900 }, permissions: ["clipboard-read", "clipboard-write"] });
+  // lewati popup disclaimer kunjungan pertama (kit induk) supaya tidak menghalangi klik
+  await c.addInitScript(() => { for (const k of Object.keys(window.BOOK_CONFIG || {})) {} try { const m = document.documentElement; } catch (e) {} });
   const p = await c.newPage(); p.on("pageerror", (e) => errs.push(e.message));
+  await p.goto(F); await p.evaluate(() => localStorage.setItem(window.BOOK_CONFIG.storageKey + "-disclaimer", "1"));
   await p.goto(F + startHash); await p.waitForTimeout(400);
   if (!(await p.$("[data-share-book]"))) { await p.goto(F + "#bonus"); await p.waitForTimeout(400); }
   await p.click("[data-share-book]");
