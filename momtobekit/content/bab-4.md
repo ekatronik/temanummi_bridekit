@@ -94,7 +94,7 @@ Contoh:
 | 20 Agustus 2026 | 20 + 7 = 27; Agustus − 3 = Mei; 2026 + 1 | 27 Mei 2027 |
 | 10 Maret 2026 | 10 + 7 = 17; Maret + 9 = Desember; tahun tetap | 17 Desember 2026 |
 
-Kamu juga bisa memakai kalkulator HPL (Google Sheets) yang ada di bonus kit ini. Cukup masukkan HPHT, dan kalkulator akan menghitung HPL serta usia kehamilan hari ini.
+Kamu juga bisa memakai kalkulator HPL di halaman Bonus ebook ini, atau versi Google Sheets-nya. Cukup masukkan HPHT, dan kalkulator akan menghitung HPL serta usia kehamilan hari ini.
 
 ### HPL bukan tanggal janji
 

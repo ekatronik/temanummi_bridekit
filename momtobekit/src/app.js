@@ -11,7 +11,7 @@
   // window.TU_SERVER disisipkan oleh server Teman Ummi bila halaman dibuka lewat temanummi.my.id
   const SRV = window.TU_SERVER || null;
   const bonusUrl = (b) => safeUrl(b.url) || (SRV && SRV.bonus && b.file ? SRV.bonus + encodeURIComponent(b.file) : "");
-  const isReady = (b) => !!(bonusUrl(b) || (b.code && b.code.trim()) || b.read);
+  const isReady = (b) => !!(bonusUrl(b) || (b.code && b.code.trim()) || b.read || b.tool);
   const BONUS_BTN = { canva: "Buka di Canva", video: "Lihat video", foto: "Lihat koleksi", pdf: "Unduh", link: "Buka" };
   const safeUrl = (u) => (u && !/^\s*(javascript|data|vbscript):/i.test(u) ? u.trim() : "");
   const bonusByPlaceholder = new Map(
@@ -506,6 +506,40 @@
       if (hpl) { d.hpl = hpl; d.hplAuto = false; } else { delete d.hpl; delete d.hplAuto; }
     }
   }
+  /* kalkulator HPL (kartu bonus `tool: "hpl"`): rumus yang sama dengan peta perjalanan */
+  const HPL_MILES = [[13 * 7 + 6, "Akhir trimester pertama"], [14 * 7, "Mulai trimester kedua"], [28 * 7, "Trimester ketiga · mulai hitung gerakan janin"], [36 * 7, "Tas rumah sakit sudah siap"], [37 * 7, "Cukup bulan"]];
+  function hplCalc() {
+    const hpht = $("#hpl-hpht").value, out = $("#hpl-out");
+    const d = toDate(hpht);
+    $("#hpl-save").disabled = !d;
+    if (!d) { out.innerHTML = ""; return; }
+    const st = pregStatus(hpht, "");
+    if (st.future) { out.innerHTML = `<p class="pf-err">HPHT tidak boleh setelah hari ini.</p>`; $("#hpl-save").disabled = true; return; }
+    const add = (n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
+    const t = today0();
+    out.innerHTML = `<p>HPL (hari perkiraan lahir)</p><p class="hpl-big">${longDate(st.hpl)}</p>
+      <p>${st.born ? "Kehamilan sudah lewat masanya." : `Usia kehamilan hari ini <b>${ukText(st.days)}</b>${st.toHpl > 0 ? ` · <b>H-${st.toHpl}</b>` : st.toHpl === 0 ? " · <b>HPL hari ini</b>" : ` · lewat ${-st.toHpl} hari`}`}</p>
+      <ul>${HPL_MILES.map(([n, l]) => `<li${add(n) < t ? ' class="past"' : ""}><span>${l}</span><span>${longDate(add(n))}</span></li>`).join("")}</ul>`;
+  }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest('[data-tool="hpl"]');
+    if (!b) return;
+    $("#hpl-hpht").value = store.data.hpht || "";
+    $("#hpl-hpht").max = isoDate(today0());
+    hplCalc();
+    openDialog($("#hpl-dialog"));
+  });
+  $("#hpl-hpht").addEventListener("input", hplCalc);
+  $("#hpl-save").addEventListener("click", () => {
+    setPregDates($("#hpl-hpht").value, "", "hpht");
+    store.save();
+    updateProfileChip();
+    const el = $("#journey");
+    if (el) el.outerHTML = renderJourney();
+    closeDialog($("#hpl-dialog"));
+    toast("HPHT & HPL tersimpan. Peta perjalanan di Pembuka ikut menyesuaikan. 🤍");
+  });
+
   document.addEventListener("change", (e) => {
     if (e.target.id !== "jr-hpht" && e.target.id !== "jr-hpl") return;
     const id = e.target.id;
@@ -888,12 +922,14 @@
           : ""}
         ${b.note ? `<p class="bc-note">${esc(b.note)}</p>` : ""}
         <div class="bc-actions">
-          ${b.read
+          ${b.tool
+            ? `<button class="btn small" type="button" data-tool="${esc(b.tool)}">${esc(b.button || "Buka")}</button>`
+            : b.read
             ? `<a class="btn small" href="#${esc(b.read)}">${esc(b.button || "Baca di sini")} →</a>`
             : url
             ? `<a class="btn small" href="${esc(url)}" target="_blank" rel="noopener">${esc(b.button || BONUS_BTN[b.type] || "Buka")} ↗</a>`
             : ready ? "" : `<span class="btn small disabled" aria-disabled="true">Segera tersedia</span>`}
-          ${ready && !b.read ? `<label class="got-toggle"><input type="checkbox" data-bonus="${esc(b.id)}" ${got ? "checked" : ""}> Sudah kuambil</label>` : ""}
+          ${ready && !b.read && !b.tool ? `<label class="got-toggle"><input type="checkbox" data-bonus="${esc(b.id)}" ${got ? "checked" : ""}> Sudah kuambil</label>` : ""}
         </div>
       </div></div>`;
   }

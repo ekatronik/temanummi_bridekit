@@ -266,6 +266,20 @@
   <div class="dlg-actions"><button class="btn ghost" data-close>Tutup</button></div>
 </dialog>
 
+<dialog id="hpl-dialog" aria-labelledby="hpl-title">
+  <h3 id="hpl-title">Kalkulator HPL</h3>
+  <p class="muted">Masukkan hari pertama haid terakhir (HPHT). Hitungannya memakai rumus Naegele seperti di subbab 4.2.</p>
+  <label class="field">HPHT <small>hari pertama haid terakhir</small>
+    <input type="date" id="hpl-hpht">
+  </label>
+  <div id="hpl-out" class="hpl-out" aria-live="polite"></div>
+  <p class="muted hpl-note">Usia kehamilan dan HPL dari bidan atau dokter (hasil USG) tetap menjadi patokan.</p>
+  <div class="dlg-actions">
+    <button class="btn ghost" data-close type="button">Tutup</button>
+    <button class="btn" id="hpl-save" type="button" disabled>Simpan ke ebook</button>
+  </div>
+</dialog>
+
 <dialog id="zoom-dialog" aria-label="Infografis diperbesar">
   <button class="zoom-close" data-close aria-label="Tutup">✕</button>
   <div class="zoom-body" id="zoom-body"></div>

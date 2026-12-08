@@ -263,6 +263,17 @@ dialog h3 { font: 600 22px var(--serif); margin: 0 0 14px; }
 .opt input { width: 18px; height: 18px; accent-color: var(--rose); }
 .muted { color: var(--ink-soft); font-size: 13.5px; line-height: 1.55; }
 .dlg-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 18px; }
+/* kalkulator HPL (bonus) */
+#hpl-dialog input[type="date"] { font: inherit; font-weight: 400; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; }
+.hpl-out:empty { display: none; }
+.hpl-out { background: var(--blush); border-radius: 14px; padding: 14px 16px; }
+.hpl-big { font: 600 22px/1.25 var(--serif); color: var(--rose-deep); margin: 2px 0 4px; }
+.hpl-out p { margin: 0 0 6px; font-size: 14.5px; }
+.hpl-out ul { margin: 10px 0 0; padding: 0; list-style: none; font-size: 13.5px; border-top: 1px solid var(--line); }
+.hpl-out li { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.hpl-out li span:last-child { font-weight: 600; white-space: nowrap; }
+.hpl-out li.past { color: var(--muted); }
+.hpl-note { margin-top: 12px; }
 .data-actions { display: grid; gap: 10px; margin-top: 14px; }
 #toast {
   position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 30px); opacity: 0; pointer-events: none;

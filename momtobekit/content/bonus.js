@@ -17,6 +17,8 @@
  *   title       judul bonus
  *   desc        penjelasan singkat (1–2 kalimat)
  *   url         link bonus
+ *   file        PDF khusus pembeli di bonus/pdf/ (dibuat `node bonus/build.js`), diunduh lewat server temanummi.my.id
+ *   tool        "hpl" = alat di dalam ebook (kalkulator HPL), tidak butuh link
  *   chapter     (opsional) bab terkait, mis. "bab-4" → bonus juga muncul di akhir bab itu
  *   placeholder (opsional) teks di naskah yang diganti tombol link, mis. "tautan kalkulator HPL"
  *               untuk menggantikan **\[tautan kalkulator HPL\]** di naskah
@@ -39,6 +41,28 @@ window.BOOK_BONUS = {
       title: "Minibook untuk Ayah",
       desc: "Buku kecil dari Ummi untuk suamimu: persiapan calon ayah, mendampingi kehamilan, tanda bahaya, tugas pendamping persalinan, sampai empat puluh hari pertama. Kirim tautannya (dengan kata sandi), lalu baca bersama.",
     },
+    {
+      id: "kartu-tugas-ayah",
+      category: "Untuk Ayah",
+      type: "pdf",
+      book: "ayah",
+      title: "Kartu Tugas Ayah",
+      desc: "Semua kotak “Tugas Ayah” dari minibook dalam satu lembar untuk dicentang, plus kartu dompet berisi tujuh tanda bahaya dan nomor darurat.",
+      url: "",
+      file: "Ayah-Kartu-Tugas-Ayah.pdf",
+      chapter: "ay-1",
+    },
+    {
+      id: "rencana-darurat-ayah",
+      category: "Untuk Ayah",
+      type: "pdf",
+      book: "ayah",
+      title: "Rencana Darurat & Nomor Penting",
+      desc: "Lembar isian P4K, kapan berangkat, apa yang dikatakan saat menelepon bidan atau IGD, dan nomor-nomor penting. Tempel di pintu depan.",
+      url: "",
+      file: "Ayah-Rencana-Darurat-dan-Nomor-Penting.pdf",
+      chapter: "ay-3",
+    },
     /* ---------- Planner & Journal ---------- */
     {
       id: "planner-pdf",
@@ -47,6 +71,7 @@ window.BOOK_BONUS = {
       title: "Pregnancy Planner (PDF)",
       desc: "Catat jadwal kontrol, hasil USG, berat badan, vitamin, gerakan janin, dan jawaban Lembar Refleksi.",
       url: "",
+      file: "MomToBeKit-Pregnancy-Planner.pdf",
       button: "Unduh PDF",
     },
     {
@@ -56,6 +81,7 @@ window.BOOK_BONUS = {
       title: "Pregnancy Planner versi GoodNotes",
       desc: "Planner yang sama, siap diisi di tablet dengan GoodNotes atau aplikasi catatan sejenis.",
       url: "",
+      file: "MomToBeKit-Pregnancy-Planner-GoodNotes.pdf",
     },
     {
       id: "bump-journal",
@@ -64,6 +90,7 @@ window.BOOK_BONUS = {
       title: "Bump Journal per Bulan",
       desc: "Halaman untuk setiap bulan kehamilan: tempel foto perutmu dan tulis perasaanmu di samping perbandingan ukuran si kecil.",
       url: "",
+      file: "MomToBeKit-Bump-Journal.pdf",
       chapter: "bab-5",
     },
 
@@ -76,6 +103,7 @@ window.BOOK_BONUS = {
       title: "Checklist Tanda Bahaya (Tempel di Kulkas)",
       desc: "Versi ringkas tanda bahaya kehamilan, supaya kamu dan keluarga tahu kapan harus segera ke fasilitas kesehatan.",
       url: "",
+      file: "MomToBeKit-Checklist-Tanda-Bahaya.pdf",
       chapter: "bab-9",
     },
     {
@@ -85,6 +113,7 @@ window.BOOK_BONUS = {
       title: "Kartu Doa",
       desc: "Doa sebelum berhubungan, doa memohon keturunan, dan doa-doa lain di ebook ini dalam kartu kecil siap cetak.",
       url: "",
+      file: "MomToBeKit-Kartu-Doa.pdf",
       chapter: "bab-3",
     },
     {
@@ -94,6 +123,7 @@ window.BOOK_BONUS = {
       title: "Checklist Perlengkapan Bayi",
       desc: "Daftar belanja perlengkapan bayi yang bisa dicentang satu per satu.",
       url: "",
+      file: "MomToBeKit-Checklist-Perlengkapan-Bayi.pdf",
       chapter: "bab-11",
     },
     {
@@ -104,6 +134,7 @@ window.BOOK_BONUS = {
       title: "Checklist Tas Rumah Sakit",
       desc: "Isi tas siaga persalinan untuk ibu, bayi, dan pendamping.",
       url: "",
+      file: "MomToBeKit-Checklist-Tas-Rumah-Sakit.pdf",
       chapter: "bab-10",
     },
     {
@@ -114,6 +145,7 @@ window.BOOK_BONUS = {
       title: "Checklist Dokumen Persalinan",
       desc: "Buku KIA, kartu BPJS, KTP, KK, dan dokumen lain yang perlu dibawa saat bersalin.",
       url: "",
+      file: "MomToBeKit-Checklist-Dokumen-Persalinan.pdf",
       chapter: "bab-10",
     },
 
@@ -158,11 +190,22 @@ window.BOOK_BONUS = {
       id: "kalkulator-hpl",
       category: "Alat Bantu",
       type: "link",
-      title: "Kalkulator HPL (Google Sheets)",
-      desc: "Masukkan HPHT, lalu kalkulator menghitung HPL dan usia kehamilan hari ini.",
-      url: "",
+      icon: "🧮",
+      tool: "hpl",
+      title: "Kalkulator HPL",
+      desc: "Masukkan HPHT, lalu kalkulator menghitung HPL, usia kehamilan hari ini, dan tanggal-tanggal penting. Bisa langsung disimpan ke ebook.",
       chapter: "bab-4",
       button: "Buka kalkulator",
+    },
+    {
+      id: "kalkulator-hpl-sheets",
+      category: "Alat Bantu",
+      type: "link",
+      title: "Kalkulator HPL (Google Sheets)",
+      desc: "Versi spreadsheet untuk disimpan di Google Drive-mu sendiri: HPL, usia kehamilan, trimester, dan tonggak penting.",
+      url: "", // tautan Google Sheets dengan akhiran /copy (lihat PANDUAN-BONUS.md)
+      chapter: "bab-4",
+      button: "Buat salinan",
     },
     {
       id: "nama-bayi",
@@ -172,6 +215,7 @@ window.BOOK_BONUS = {
       title: "Daftar Nama Bayi Islami & Maknanya",
       desc: "Titik awal mencari nama si kecil, lengkap dengan makna. Cek ulang maknanya ke ustadz atau ustadzah sebelum memutuskan.",
       url: "",
+      file: "MomToBeKit-Daftar-Nama-Bayi-Islami.pdf",
       chapter: "bab-11",
     },
 
