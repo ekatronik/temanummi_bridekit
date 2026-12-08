@@ -8,6 +8,8 @@ const fs = require("fs"), path = require("path"), { execFileSync } = require("ch
 const { chromium, devices } = require("playwright");
 const [BASE, SEB, DATA, ADMIN, SHOT = "uji-server"] = process.argv.slice(2);
 const SEB_ALL = SEB.replace("kunci-bridekit", "kunci-all");
+// seri yang sudah dipasang (punya _data/<slug>/app.html); sisanya tampil "segera hadir"
+const AKTIF = ["bridekit", "momtobekit", "mombabykit", "smartkidskit"].filter((k) => fs.existsSync(path.join(DATA, k, "app.html"))).length;
 // Halaman Kunci dibuat oleh server uji sendiri (berisi token Halaman Kunci), sama seperti yang disalin dari admin.php
 const SEBDIR = process.env.SEBDIR;
 const makePages = () => { for (const k of ["bridekit", "all"]) fs.writeFileSync(path.join(SEBDIR, `kunci-${k}.html`), php(`echo tu_key_page_html('${k}');`)); };
@@ -54,7 +56,7 @@ makePages();
   await p.goto(BASE);
   ok((await p.$$("article.kit")).length === 4, "halaman depan: 4 kotak seri");
   ok((await p.getAttribute('article.kit a.b.solid', "href")) === "/bridekit/", "Bride Kit: tombol AKSES ke /bridekit/");
-  ok((await p.$$("span.b.solid.off")).length === 3, "3 seri lain: SEGERA HADIR");
+  ok((await p.$$("span.b.solid.off")).length === 4 - AKTIF, `${4 - AKTIF} seri lain: SEGERA HADIR`);
   ok((await p.$$("a.b.line")).length >= 1 && /CARI TAU/.test(await p.textContent("article.kit")), "tombol CARI TAU tampil (sales_url Bride Kit diisi)");
   await p.screenshot({ path: path.join(SHOT, "1-depan.png"), fullPage: true });
   const m0 = await (await b.newContext(devices["iPhone 13"])).newPage();
@@ -90,7 +92,7 @@ makePages();
   await sm.goto(SEB); await keyIn(sm); await sm.waitForTimeout(300); await sm.screenshot({ path: path.join(SHOT, "3b-halaman-kunci-hp.png") });
   const sa = await c1.newPage(); await sa.goto(SEB_ALL);
   const fa = (await keyIn(sa)).f;
-  ok((await fa.locator(".kit").count()) === 4 && (await fa.locator(".key").count()) === 1 && (await fa.locator(".soon").count()) === 3, "Halaman Kunci bundling: 4 seri (Bride Kit + 3 segera hadir)");
+  ok((await fa.locator(".kit").count()) === 4 && (await fa.locator(".key").count()) === AKTIF && (await fa.locator(".soon").count()) === 4 - AKTIF, `Halaman Kunci bundling: 4 seri (${AKTIF} berkunci + ${4 - AKTIF} segera hadir)`);
   // cadangan gambar bila bingkai diblokir
   const sb = await c1.newPage(); await sb.goto(SEB_BLOK); await sb.waitForTimeout(7500);
   const img = sb.frameLocator("#materi").locator("img.tk-img");

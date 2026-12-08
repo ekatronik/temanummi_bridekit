@@ -1,5 +1,7 @@
 # Bride Kit — Teman Ummi (e-course)
 
+> Ebook kedua, **Mom & Baby Kit**, ada di folder [`mombabykit/`](mombabykit/README.md) (mesin sama, palet & ilustrasi sendiri).
+
 Web e-course satu halaman: daftar bab di sidebar kiri, checklist interaktif, Lembar Refleksi yang bisa diisi, progres belajar, dan cetak checklist. Semua isian tersimpan di browser pengguna (localStorage), tanpa server dan tanpa login.
 
 ## Pakai

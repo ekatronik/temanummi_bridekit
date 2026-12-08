@@ -12,3 +12,4 @@ server/temanummi/_data/*.sqlite
 server/temanummi/_data/rahasia-kunci.php
 __pycache__/
 server/temanummi/_data/rahasia-halaman.php
+mombabykit/dist/minibook-*.html
