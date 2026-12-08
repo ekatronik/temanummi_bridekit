@@ -162,3 +162,12 @@ jadi naskah tetap diolah di browser. Yang dioptimalkan adalah perhitungan tata l
   Pembuka "Siapa Ummi?" dan catatan awal Bab 4). Nama panggilan pembaca ikut tampil ("Dik Aisyah").
 - Catatan editor (`*(... perlu ditinjau / perlu dicek / sebelum terbit ...)*`) disembunyikan dari pembaca dan
   dari hasil pencarian bila `showEditorNotes: false`.
+
+## Seri lain di repo ini
+
+| Folder | Seri | Keterangan |
+| --- | --- | --- |
+| (root) | Bride Kit | e-course + minibook "Untuk Calon Suami", server `server/` |
+| `momtobekit/` | Mom To Be Kit | e-course 11 bab + Lampiran + "Minibook untuk Ayah". Build: `cd momtobekit && python3 build.py` (lihat `momtobekit/README.md`) |
+
+Skill untuk seri berikutnya ada di `.claude/skills/` (`ebook-ecourse`, `minibook-infografis-kirim`, `rilis-seri-teman-ummi`).
