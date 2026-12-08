@@ -3,3 +3,12 @@ node_modules/
 .env.*
 .DS_Store
 *.log
+dist/minibook-*.html
+dist/server/
+dist/*.zip
+server/temanummi/_data/config.php
+server/temanummi/_data/rahasia-tiket.php
+server/temanummi/_data/*.sqlite
+server/temanummi/_data/rahasia-kunci.php
+__pycache__/
+server/temanummi/_data/rahasia-halaman.php

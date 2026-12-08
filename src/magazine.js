@@ -1,5 +1,7 @@
 /* Tata letak gaya majalah: kepala subbab berilustrasi, drop cap, pull quote,
  * kotak tips/penting/doa, kartu istilah, dan daftar fitur.
+ * Juga sisipan di tengah teks (`spots`: ilustrasi kecil / infografis dari src/infographics.js)
+ * dan alur langkah bergambar (`flows`) — diatur di content/tata-letak.js.
  * Dipakai oleh app.js lewat window.MAG.
  */
 (function () {
@@ -59,14 +61,61 @@
 
     const isBoldLead = (b) => b && b.type === "p" && /^\*\*[^*]+\*\*\s*\S/.test(b.text);
     const splitTerm = (t) => {
-      const m = t.match(/^\*\*(.+?)\*\*\s*[:.]?\s*(.*)$/);
+      const m = t.match(/^\*\*(.+?)\*\*\s*[:.,]?\s*(.*)$/);
       return m ? { term: m[1].replace(/[.:]$/, ""), body: m[2] } : { term: "", body: t };
     };
 
+    /* ---------- sisipan & alur langkah (dari mesin Smart Kids Kit) ---------- */
+    const INFO = () => window.INFO;
+    const blockText = (b) =>
+      b.type === "p" || b.type === "h" || b.type === "quote" ? plain(b.text)
+        : b.items ? plain(b.items.join(" "))
+        : b.rows ? plain(b.rows.map((r) => r.join(" ")).join(" "))
+        : "";
+
+    function spotFigure(sp, k) {
+      let body = "";
+      if (sp.info && INFO()) body = INFO().render(sp.info);
+      else if (sp.art) body = art(sp.key || "", sp.art, sp.tone || ["sage", "gold", "rose", "cream"][k % 4], k);
+      if (!body) return "";
+      const kind = sp.info ? "info" : "spot";
+      const side = sp.info ? "" : sp.side || (k % 2 ? "left" : "right");
+      return `<figure class="${kind}${side ? " " + side : ""}">${body}${sp.caption ? `<figcaption>${inline(sp.caption)}</figcaption>` : ""}</figure>`;
+    }
+
+    function flow(b, icons) {
+      const titled = b.items.every((x) => /^\*\*[^*]+\*\*/.test(x));
+      return `<ol class="flow${icons ? " has-icons" : ""}" start="${b.start}">${b.items
+        .map((raw, k) => {
+          const it = splitTerm(raw);
+          const ic = icons && icons[k] && INFO() ? INFO().icon(icons[k]) : "";
+          const body = titled ? `<h4>${inline(it.term)}</h4>${it.body ? `<p>${inline(it.body)}</p>` : ""}` : `<p>${inline(raw)}</p>`;
+          return `<li class="fl-step"><span class="fl-node" aria-hidden="true">${b.start + k}</span>${ic ? `<span class="fl-icon" aria-hidden="true">${ic}</span>` : ""}<div class="fl-body">${body}</div></li>`;
+        })
+        .join("")}</ol>`;
+    }
+
     function renderBlocks(blocks, ctx) {
       let out = "";
+      const spots = ctx.spots || [];
+      // sisipan dengan jangkar teks: diletakkan setelah blok yang memuat teks itu
+      const afterBlock = (b) => {
+        let extra = "";
+        const t = b && spots.length ? blockText(b) : "";
+        if (!t) return extra;
+        spots.forEach((sp, k) => {
+          if (sp.done || !sp.at || sp.at === "awal" || sp.at === "akhir") return;
+          if (b.type === "h" ? t === sp.at || t.startsWith(sp.at) : t.includes(sp.at)) {
+            sp.done = true;
+            extra += spotFigure(sp, k);
+          }
+        });
+        return extra;
+      };
       for (let i = 0; i < blocks.length; i++) {
         const b = blocks[i];
+        const i0 = i;
+        do { // `continue` di dalam blok ini keluar ke pemeriksaan sisipan di bawah
 
         if (b.type === "h") ctx.lastH = b.text;
 
@@ -77,7 +126,7 @@
         }
 
         // tanda tangan surat: "Peluk hangat," + **Ummi** + *Teman Ummi*
-        if (b.type === "p" && /^Peluk hangat,?$/i.test(b.text.trim())) {
+        if (b.type === "p" && /^(Peluk hangat|Dengan sayang),?$/i.test(b.text.trim())) {
           let j = i + 1;
           const lines = [];
           while (j < blocks.length && blocks[j].type === "p" && /^\*/.test(blocks[j].text) && lines.length < 2) lines.push(plain(blocks[j++].text));
@@ -140,6 +189,14 @@
           continue;
         }
 
+        // daftar bernomor yang diberi ikon di tata-letak.js (flows) → alur langkah bergambar
+        if (b.type === "ol" && !b.checklist && !b.questions && b.items.length >= 2) {
+          const flows = (LAYOUT[ctx.chapter.id] || {}).flows || {};
+          const first = plain(b.items[0] || "");
+          const key = Object.keys(flows).find((k) => first.startsWith(k));
+          if (key) { out += flow(b, flows[key]); continue; }
+        }
+
         // daftar biasa yang semua butirnya diawali istilah tebal → kartu fitur
         if ((b.type === "ul" || b.type === "ol") && !b.checklist && !b.questions &&
             b.items.length >= 3 && b.items.length <= 6 && b.items.every((x) => /^\*\*[^*]+\*\*/.test(x))) {
@@ -173,6 +230,8 @@
         }
 
         out += renderBlock(b);
+        } while (false);
+        for (let j = i0; j <= i; j++) out += afterBlock(blocks[j]);
       }
       return out;
     }
@@ -211,8 +270,10 @@
       const qKey = s.intro ? "0" : n ? n.num : s.title;
       const qText = qKey && (L.quotes || {})[qKey];
       const special = s.isReflection || /pesan ummi/i.test(s.title); // surat pembuka tetap memakai drop cap
+      const spots = ((L.spots || {})[qKey] || []).map((x) => ({ ...x }));
       const ctx = {
         chapter: ch,
+        spots,
         intro: !!s.intro,
         lead: !special,
         leadDone: false,
@@ -229,7 +290,13 @@
         }
       }
       const head = s.intro ? "" : sectionHead(ch, s, idx);
-      const body = renderBlocks(s.blocks, ctx);
+      let body = "";
+      spots.forEach((sp, k) => { if (sp.at === "awal") { sp.done = true; body += spotFigure(sp, k); } });
+      body += renderBlocks(s.blocks, ctx);
+      spots.filter((sp) => !sp.done).forEach((sp, k) => {
+        if (sp.at && sp.at !== "akhir") console.warn(`[tata letak] sisipan ${ch.id} ${qKey} tidak ditemukan:`, sp.at);
+        body += spotFigure(sp, k);
+      });
       if (ctx.quote && !ctx.quote.done) console.warn(`[tata letak] kutipan ${ch.id} ${qKey} tidak ditemukan:`, qText);
       return { head, body, missingQuote: ctx.quote && !ctx.quote.done ? qText : null };
     }

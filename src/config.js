@@ -31,7 +31,22 @@ window.BOOK_CONFIG = {
     { title: "Urusan Teknis Pernikahan", chapters: ["bab-6", "bab-7", "bab-8", "bab-9"] },
     { title: "Hari H", chapters: ["bab-10"] },
     { title: "Setelah Akad", chapters: ["bab-11"] },
+    { title: "Untuk Calon Suami", book: "suami", chapters: ["cs-pembuka", "cs-1", "cs-2", "cs-3", "cs-4", "cs-5", "cs-6", "cs-penutup"] },
   ],
+  // Minibook bonus. Bab dengan `book: "suami"` tampil di kotak minibook di sidebar,
+  // dan bisa dibuka sendiri oleh calon suami lewat tautan ...?baca=suami (tanpa bab Bride Kit).
+  books: {
+    suami: {
+      title: "Untuk Calon Suami",
+      subtitle: "Minibook Teman Ummi",
+      kind: "Minibook",
+      mark: "✦",
+      tagline: "Bekal singkat untuk laki-laki yang sebentar lagi menjadi imam.",
+      bonusIntro: "Alat kecil dari Ummi untuk menemani persiapanmu, Bang. Klik tombolnya untuk membuka, lalu centang “Sudah kuambil”.",
+      bonusFoot: "Bonus ini hadiah dari calon istrimu, Bang. Mohon tidak disebarluaskan, ya. 🤍",
+      shareText: "{Bang}, ini buku kecil dari Ummi untukmu. Baca pelan-pelan, ya. 🤍",
+    },
+  },
   chapters: [
     {
       id: "pembuka",
@@ -180,6 +195,60 @@ window.BOOK_CONFIG = {
         { heading: "Kunjungan pertama setelah menikah" },
         { heading: "Adab di grup keluarga" },
       ],
+    },
+    /* ---------- Minibook: Untuk Calon Suami ---------- */
+    {
+      id: "cs-pembuka", file: "cs-pembuka.md", book: "suami", num: 0, 
+      label: "Pembuka", navTitle: "Surat dari Ummi & cara membaca", deck: "Surat dari Ummi untuk calon suami, dan cara membaca buku kecil ini.", checklists: [],
+    },
+    {
+      id: "cs-1", file: "cs-1.md", book: "suami", num: 1, prefix: "Bagian", 
+      navTitle: "Niat dan kesiapan", checklists: [
+        { heading: "Cemas yang wajar menjelang akad", kind: "self", hint: "Cek diri: centang yang sedang Abang rasakan." },
+        { heading: "Tugas Abang", hint: "Centang yang sudah Abang kerjakan." },
+      ],
+    },
+    {
+      id: "cs-2", file: "cs-2.md", book: "suami", num: 2, prefix: "Bagian", 
+      navTitle: "Bicara sebelum akad", checklists: [
+        { heading: "Lampu kuning: bicarakan dan benahi", kind: "self", hint: "Cek diri dengan jujur. Isian ini hanya tersimpan di perangkat ini." },
+        { heading: "Lampu merah: berhenti dan cari bantuan sekarang", kind: "self", tone: "danger", hint: "Cek diri dengan jujur. Isian ini hanya tersimpan di perangkat ini.", alert: "Berhenti sejenak, Bang. Hal seperti ini perlu ditangani sebelum akad. Temui psikolog, ustadz yang kamu percaya, atau layanan konseling di puskesmas. Meminta bantuan adalah tanda kamu bertanggung jawab." },
+        { heading: "Tugas Abang", hint: "Centang yang sudah Abang kerjakan." },
+      ],
+    },
+    {
+      id: "cs-3", file: "cs-3.md", book: "suami", num: 3, prefix: "Bagian", 
+      navTitle: "Siap sehat berdua", checklists: [
+        { heading: "Kapan perlu menemui profesional", kind: "self", hint: "Cek diri: centang yang Abang alami." },
+        { heading: "Tugas Abang", hint: "Centang yang sudah Abang kerjakan." },
+      ],
+    },
+    {
+      id: "cs-4", file: "cs-4.md", book: "suami", num: 4, prefix: "Bagian", 
+      navTitle: "Jembatan dua keluarga", checklists: [
+        { heading: "Tugas Abang", hint: "Centang yang sudah Abang kerjakan." },
+      ],
+    },
+    {
+      id: "cs-5", file: "cs-5.md", book: "suami", num: 5, prefix: "Bagian", 
+      navTitle: "Menuju hari akad", checklists: [
+        { heading: "Yang perlu kamu siapkan sendiri", hint: "Centang yang sudah beres." },
+        { heading: "Yang harus kamu hafal persis", hint: "Centang yang sudah hafal di luar kepala." },
+        { heading: "Yang menjadi tanggung jawabmu", hint: "Centang yang sudah ada orangnya." },
+        { heading: "Tugas Abang", hint: "Centang yang sudah Abang kerjakan." },
+      ],
+    },
+    {
+      id: "cs-6", file: "cs-6.md", book: "suami", num: 6, prefix: "Bagian", 
+      navTitle: "30 hari pertama sebagai suami", checklists: [
+        { heading: "Kebiasaan kecil yang perlu kamu perhatikan", hint: "Centang yang sudah jadi kebiasaanmu." },
+        { heading: "Yang bisa kamu lakukan di bulan pertama" },
+        { heading: "Tugas Abang", hint: "Centang yang sudah Abang kerjakan." },
+      ],
+    },
+    {
+      id: "cs-penutup", file: "cs-penutup.md", book: "suami", num: 7, 
+      label: "Penutup", navTitle: "Surat penutup & Lembar Refleksi", deck: "Surat terakhir dari Ummi dan Lembar Refleksi untuk Abang.", checklists: [],
     },
   ],
 };

@@ -21,12 +21,71 @@
  *   button      (opsional) teks tombol, mis. "Unduh PDF"
  *   code        (opsional, untuk type "kupon") kode kupon; tampil dengan tombol "Salin kode"
  *   note        (opsional) keterangan kecil, mis. masa berlaku kupon
+ *   book        (opsional) "suami" = bonus milik minibook Untuk Calon Suami
+ *   file        (opsional) nama PDF di bonus/pdf/. Di server Teman Ummi, tombol bonus otomatis
+ *               mengunduh file ini (hanya untuk pembeli). `url` tetap menang bila diisi.
+ *   alsoFor     (opsional) ["suami"] = bonus Bride Kit yang juga tampil untuk pembaca minibook
+ *   type "minibook" = kartu untuk membuka minibook & mengirim tautannya ke calon suami
  */
 window.BOOK_BONUS = {
   intro:
     "Hadiah kecil dari Ummi untuk menemani persiapanmu. Klik tombolnya untuk membuka atau mengunduh, lalu centang “Sudah kuambil” supaya kamu ingat mana yang sudah tersimpan.",
-  categories: ["Template Canva", "Foto & Video", "Lembar Siap Cetak", "Bonus Lainnya"],
+  categories: ["Untuk Calon Suami", "Template Canva", "Foto & Video", "Lembar Siap Cetak", "Bonus Lainnya"],
   items: [
+    /* ---------- Untuk Calon Suami (minibook) ---------- */
+    {
+      id: "minibook-calon-suami",
+      category: "Untuk Calon Suami",
+      type: "minibook",
+      book: "suami",
+      title: "Minibook Untuk Calon Suami",
+      desc: "Buku kecil dari Ummi untuk calon suamimu: niat dan kesiapan, bicara sebelum akad, sehat berdua, jembatan dua keluarga, latihan qabul, sampai 30 hari pertama. Kirim tautannya, lalu baca bersama.",
+    },
+    {
+      id: "hitung-kesiapan",
+      category: "Untuk Calon Suami",
+      type: "pdf",
+      book: "suami",
+      title: "Lembar Hitung Kesiapan",
+      desc: "Hitung mahar, seserahan, biaya adat, biaya KUA, nafkah bulan pertama, dan dana darurat. Lembar ini menunjukkan sisa atau kekuranganmu.",
+      url: "",
+      file: "UntukCalonSuami-Lembar-Hitung-Kesiapan.pdf",
+      chapter: "cs-1",
+    },
+    {
+      id: "tracker-imam",
+      category: "Untuk Calon Suami",
+      type: "pdf",
+      book: "suami",
+      title: "Tracker 30 Hari Latihan Imam",
+      desc: "Pilih satu kebiasaan ibadah, lalu centang setiap hari selama 30 hari sebelum akad.",
+      url: "",
+      file: "UntukCalonSuami-Tracker-30-Hari-Latihan-Imam.pdf",
+      chapter: "cs-1",
+    },
+    {
+      id: "naskah-bicara",
+      category: "Untuk Calon Suami",
+      type: "pdf",
+      book: "suami",
+      title: "Naskah Bicara",
+      desc: "Contoh kalimat lamaran dan kata sambutan keluarga yang bisa disesuaikan.",
+      url: "",
+      // file: "UntukCalonSuami-Naskah-Bicara.pdf",  // DRAF: buka komentar setelah ditinjau
+      chapter: "cs-4",
+    },
+    {
+      id: "kartu-qabul",
+      category: "Untuk Calon Suami",
+      type: "pdf",
+      book: "suami",
+      title: "Kartu Latihan Qabul",
+      desc: "Kartu saku berisi kalimat qabul dengan kolom nama calon istri, nama ayahnya, dan mahar. Bawa untuk latihan setiap hari.",
+      url: "",
+      file: "UntukCalonSuami-Kartu-Latihan-Qabul.pdf",
+      chapter: "cs-5",
+    },
+
     /* ---------- Template Canva ---------- */
     {
       id: "undangan",
@@ -40,13 +99,14 @@ window.BOOK_BONUS = {
     },
     {
       id: "daftar-tamu",
-      category: "Template Canva",
-      type: "canva",
-      title: "Template Daftar Tamu",
-      desc: "Daftar tamu induk lengkap dengan kolom pihak pengundang, bentuk undangan, dan konfirmasi kehadiran.",
+      category: "Lembar Siap Cetak",
+      type: "pdf",
+      title: "Daftar Tamu",
+      desc: "Daftar tamu induk siap cetak: kuota tiap pihak, tiga lingkaran tamu, kolom pihak pengundang, bentuk undangan, konfirmasi kehadiran, dan rekap untuk katering.",
       url: "",
+      file: "BrideKit-Daftar-Tamu.pdf",
       chapter: "bab-9",
-      placeholder: "tautan template daftar tamu",
+      placeholder: "tautan daftar tamu siap cetak",
     },
     {
       id: "terima-kasih",
@@ -86,6 +146,7 @@ window.BOOK_BONUS = {
       title: "Checklist 12 Bulan Menuju Akad",
       desc: "Peta persiapan dari setahun sebelum akad sampai H-1.",
       url: "",
+      file: "BrideKit-Checklist-12-Bulan-Menuju-Akad.pdf",
       chapter: "bab-10",
     },
     {
@@ -95,6 +156,7 @@ window.BOOK_BONUS = {
       title: "Lembar Anggaran Pernikahan",
       desc: "Disusun mengikuti amplop-amplop di Bab 6, dengan kolom perkiraan, realisasi, dan catatan.",
       url: "",
+      file: "BrideKit-Lembar-Anggaran-Pernikahan.pdf",
       chapter: "bab-6",
     },
     {
@@ -104,15 +166,18 @@ window.BOOK_BONUS = {
       title: "Daftar Seserahan",
       desc: "Daftar isi seserahan yang bisa diisi bersama calon suami.",
       url: "",
+      file: "BrideKit-Daftar-Seserahan.pdf",
       chapter: "bab-6",
     },
     {
       id: "checklist-kua",
+      alsoFor: ["suami"], // ikut tampil di halaman bonus minibook Untuk Calon Suami
       category: "Lembar Siap Cetak",
       type: "pdf",
       title: "Checklist Dokumen KUA",
       desc: "Daftar dokumen dan tahapan pendaftaran nikah sesuai PMA 30/2024.",
       url: "",
+      file: "BrideKit-Checklist-Dokumen-KUA.pdf",
       chapter: "bab-7",
     },
     {
@@ -122,6 +187,7 @@ window.BOOK_BONUS = {
       title: "Lembar Pertanyaan untuk Vendor",
       desc: "Pertanyaan sebelum membayar DP dan poin yang wajib ada di kontrak.",
       url: "",
+      file: "BrideKit-Lembar-Pertanyaan-untuk-Vendor.pdf",
       chapter: "bab-8",
     },
     {
@@ -131,24 +197,29 @@ window.BOOK_BONUS = {
       title: "Template Rundown Hari H",
       desc: "Rundown akad dan resepsi, lengkap dengan kolom waktu, penanggung jawab, dan catatan.",
       url: "",
+      file: "BrideKit-Template-Rundown-Hari-H.pdf",
       chapter: "bab-10",
     },
     {
       id: "pertanyaan-sebelum-akad",
+      alsoFor: ["suami"], // ikut tampil di halaman bonus minibook Untuk Calon Suami
       category: "Lembar Siap Cetak",
       type: "pdf",
       title: "Daftar Pertanyaan Sebelum Akad",
       desc: "Versi siap cetak dari lima persimpangan di Bab 3, untuk diisi berdua.",
       url: "",
+      file: "BrideKit-Daftar-Pertanyaan-Sebelum-Akad.pdf",
       chapter: "bab-3",
     },
     {
       id: "riwayat-kesehatan",
+      alsoFor: ["suami"], // ikut tampil di halaman bonus minibook Untuk Calon Suami
       category: "Lembar Siap Cetak",
       type: "pdf",
       title: "Riwayat Kesehatan & Pertanyaan untuk Dokter",
       desc: "Catat riwayat penyakit, obat rutin, dan pertanyaan yang ingin kamu ajukan saat konsultasi pranikah.",
       url: "",
+      file: "BrideKit-Riwayat-Kesehatan-dan-Pertanyaan-untuk-Dokter.pdf",
       chapter: "bab-4",
     },
     {
@@ -158,6 +229,7 @@ window.BOOK_BONUS = {
       title: "Pohon Kesehatan Keluarga",
       desc: "Lembar untuk mencatat penyakit yang pernah ada di keluarga besarmu dan keluarga calon suami.",
       url: "",
+      file: "BrideKit-Pohon-Kesehatan-Keluarga.pdf",
       chapter: "bab-4",
     },
     {
@@ -167,7 +239,9 @@ window.BOOK_BONUS = {
       title: "Doa-Doa Pilihan (Teks Arab Lengkap)",
       desc: "Doa istikharah, doa untuk pengantin, dan doa-doa lain yang disebut di dalam buku.",
       url: "",
+      // file: "BrideKit-Doa-Doa-Pilihan.pdf",  // DRAF: buka komentar setelah ditinjau
       chapter: "bab-2",
+      alsoFor: ["suami"], // doa malam pertama juga untuk pembaca minibook
     },
 
     /* ---------- Bonus Lainnya ---------- */

@@ -168,3 +168,26 @@ keputusan hosting/membership.
 - Regex tanda tangan penutup surat perlu `Dengan sayang` di magazine.js agar tampil sebagai tanda
   tangan.
 - `splitTerm` memisah judul tebal langkah pada `:` `.` `,`.
+
+## Contoh kedua: "Minibook untuk Ayah" (Mom To Be Kit)
+
+Diterapkan ulang di proyek Mom To Be Kit (`temanummi_momtobekit`, mesin turunan Bride Kit). Kode di sana
+sudah **generik**: semua teks khusus penerima ada di `CFG.books.<id>`, bukan di app.js/index.html.
+
+- Field buku tambahan: `hon` (sapaan di layar kunci & pesan: "Ayah" → "Ayah Fajar"), `textHon` (kata sapaan
+  di naskah yang ikut diberi nama; kosongkan bila naskah tidak memakai sapaan vokatif yang aman),
+  `recipient`, `shareLabel`, `nameLabel`, `shareIntro`, `lockText`, `lockBad`, `dcTitle`, `dcSource`
+  (judul & kalimat sumber disclaimer versi minibook). `shareText` memakai placeholder `{hon}`.
+- Kotak minibook di sidebar (`#bk-title`, `#bk-share`) diisi dari buku pertama di `CFG.books`.
+- Penggabungan mesin dilakukan dengan `git merge-file` tiga arah per file (base = Bride Kit sebelum fitur
+  minibook, theirs = Bride Kit terbaru, ours = kit tujuan), lalu konflik diselesaikan dengan skrip.
+- Naskah satu file → `tools/convert_ayah.py` (Pembuka / Bagian 1–6 / Penutup + Lembar Refleksi).
+- 20 infografis palet C di `src/infographics.js`: garis waktu (`scale()`), ✓/✕ (`row()`), kartu ikon (`tile()`).
+- `uji-kirim-kunci.js` sekarang mulai dari `#bonus` dan menandai disclaimer sudah dibaca.
+
+Jebakan baru:
+- **Popup disclaimer kunjungan pertama muncul DI ATAS layar kunci** → penerima tidak bisa mengetik sandi.
+  Panggil popup setelah `unlockBook()` selesai dan jangan buka saat `body.locked`.
+- Disclaimer kit induk memakai sapaan & tautan kit induk (mis. "Bun", Lampiran F) → beri versi minibook.
+- Eyebrow ganda "Minibook · Minibook untuk Ayah": `partName` melewati `kind` bila judul part sudah diawali kata itu.
+- Pull quote yang sama dengan kalimat tepat di atasnya terasa mengulang → pilih kalimat lain.
