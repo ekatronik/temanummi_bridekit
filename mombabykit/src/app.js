@@ -8,14 +8,17 @@
   const SOURCES = window.BOOK_SOURCES || {};
   const BONUS = window.BOOK_BONUS || { items: [], categories: [] };
   const BONUS_ICONS = { canva: "🎨", video: "🎬", foto: "📸", pdf: "📄", link: "🔗", kupon: "🎟️" };
-  const isReady = (b) => !!(safeUrl(b.url) || (b.code && b.code.trim()));
+  // window.TU_SERVER disisipkan oleh server Teman Ummi bila halaman dibuka lewat temanummi.my.id
+  const SRV = window.TU_SERVER || null;
+  const bonusUrl = (b) => safeUrl(b.url) || (SRV && SRV.bonus && b.file ? SRV.bonus + encodeURIComponent(b.file) : "");
+  const isReady = (b) => !!(bonusUrl(b) || (b.code && b.code.trim()));
   const BONUS_BTN = { canva: "Buka di Canva", video: "Lihat video", foto: "Lihat koleksi", pdf: "Unduh", link: "Buka" };
   const safeUrl = (u) => (u && !/^\s*(javascript|data|vbscript):/i.test(u) ? u.trim() : "");
   const bonusByPlaceholder = new Map(
     BONUS.items.filter((b) => b.placeholder).map((b) => [b.placeholder.toLowerCase(), b])
   );
   function bonusLink(b) {
-    const url = safeUrl(b.url);
+    const url = bonusUrl(b);
     return url
       ? `<a class="bonus-link" href="${esc(url)}" target="_blank" rel="noopener">🎁 ${esc(b.title)} ↗</a>`
       : `<a class="bonus-link pending" href="#bonus">🎁 ${esc(b.title)} · segera tersedia</a>`;
@@ -723,11 +726,21 @@
   }
   const PASS_MIN = 6;
 
-  function bookLink(book, name, kunci) {
-    const base = location.href.split(/[?#]/)[0];
+  function bookLink(book, name, kunci, sig) {
     const first = chapters.find((c) => c.book === book);
     const n = cleanName(name);
-    return `${base}?baca=${encodeURIComponent(book)}${n ? "&untuk=" + encodeURIComponent(n) : ""}${kunci ? "&kunci=" + kunci : ""}${first ? "#" + first.id : ""}`;
+    const tail = `${n ? "&untuk=" + encodeURIComponent(n) : ""}${kunci ? "&kunci=" + kunci : ""}${first ? "#" + first.id : ""}`;
+    // di server: minibook dibuka dari halaman tersendiri yang hanya berisi minibook, dengan izin dari server
+    if (SRV && SRV.minibook) return `${new URL(SRV.minibook.replace("{book}", book), location.href).href}?s=${encodeURIComponent(sig || "")}${tail}`;
+    return `${location.href.split(/[?#]/)[0]}?baca=${encodeURIComponent(book)}${tail}`;
+  }
+  // minta izin tautan minibook ke server (dicatat atas nama pembeli). Tanpa server: langsung berhasil.
+  async function serverShare(book, kunci) {
+    if (!(SRV && SRV.share)) return "";
+    const r = await fetch(SRV.share, { method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ book, kunci }) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || !j.s) throw new Error(j.error || "Gagal membuat tautan. Periksa koneksi, lalu coba lagi.");
+    return j.s;
   }
   const shareMsg = (book, name) => {
     const n = cleanName(name);
@@ -743,7 +756,7 @@
       b.classList.toggle("off", !ready);
       b.setAttribute("aria-disabled", ready ? "false" : "true");
     });
-    const url = bookLink(book, name, shareState.kunci);
+    const url = bookLink(book, name, shareState.kunci, shareState.sig);
     const msg = $("#sb-msg").value.trim();
     const full = `${msg}\n${url}`.trim();
     $("#sb-link").textContent = url;
@@ -786,6 +799,11 @@
     passTimer = setTimeout(async () => {
       const k = await makeKunci(pass);
       if (seq !== passSeq) return;
+      let sig = "";
+      try { sig = await serverShare(shareState.book, k); }
+      catch (err) { if (seq === passSeq) { hint.textContent = err.message; } return; }
+      if (seq !== passSeq) return;
+      shareState.sig = sig;
       shareState.kunci = k;
       hint.textContent = "✓ Tautan terkunci. Beri tahu kata sandinya langsung, jangan di pesan yang sama.";
       hint.classList.add("ok");
@@ -823,7 +841,7 @@
   const bonusData = () => (store.data.bonus = store.data.bonus || {});
   function bonusCard(b, compact) {
     if (b.type === "minibook") return minibookCard(b);
-    const url = safeUrl(b.url);
+    const url = bonusUrl(b);
     const ready = isReady(b);
     const code = (b.code || "").trim();
     const got = !!bonusData()[b.id];
@@ -1474,6 +1492,11 @@
   /* =====================================================================
      VERSI & DISCLAIMER
      ===================================================================== */
+  // versi server (temanummi.my.id): tombol kembali ke halaman utama untuk memilih seri lain
+  if (SRV && SRV.home) {
+    document.querySelectorAll("[data-home]").forEach((x) => { x.href = SRV.home; x.hidden = false; });
+    document.body.classList.add("has-home");
+  }
   document.querySelectorAll("[data-version]").forEach((x) => (x.textContent = CFG.version ? `Versi ${CFG.version}` : ""));
   document.querySelectorAll("[data-brand]").forEach((x) => (x.textContent = brandTitle()));
   const dDlg = $("#disclaimer-dialog");

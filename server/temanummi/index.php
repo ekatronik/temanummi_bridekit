@@ -6,7 +6,7 @@ require __DIR__ . '/_data/lib.php';
 $defaults = [
     'bridekit'     => ['emoji' => '💍', 'tone' => '#c46f7e', 'desc' => 'Panduan menuju akad: menata niat, bicara sebelum menikah, sehat berdua, biaya, KUA, sampai hari H.'],
     'momtobekit'   => ['emoji' => '🤰', 'tone' => '#8e6c9f', 'desc' => 'Teman perjalanan kehamilan, dari garis dua sampai hari persalinan.'],
-    'mombabykit'   => ['emoji' => '👶', 'tone' => '#6f93a8', 'desc' => 'Pendamping tahun pertama Bunda dan si kecil: menyusui, tidur, tumbuh kembang.'],
+    'mombabykit'   => ['emoji' => '👶', 'tone' => '#8e6c9f', 'desc' => 'Menemani Bunda dari 40 hari pertama sampai si kecil 3 tahun: menyusui, tidur, MPASI, tumbuh kembang.'],
     'smartkidskit' => ['emoji' => '🧒', 'tone' => '#c4a170', 'desc' => 'Menemani anak tumbuh cerdas, ceria, dan berakhlak baik.'],
 ];
 $cards = '';
