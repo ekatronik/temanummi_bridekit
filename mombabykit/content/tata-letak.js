@@ -278,6 +278,131 @@ window.BOOK_LAYOUT = {
     },
   },
 
+  /* ---------- Minibook: Ayah Siaga ---------- */
+  "ayah-pembuka": {
+    hero: "dad", tone: "sage",
+    art: { "Buku kecil ini dari istrimu": "gift", "Surat Ummi untuk Ayah": "letter", "Cara membaca buku kecil ini": "phone", "Jadwal membaca": "footprints" },
+    spots: { "Jadwal membaca": [{ at: "akhir", info: "petaBacaAyah" }] },
+    flows: { "Baca sesuai waktunya": ["age", "calendar", "note", "talk"] },
+  },
+  "ayah-1": {
+    hero: "dad", tone: "sage",
+    art: { "1.1": "bag", "1.2": "map", "1.3": "clock", "1.4": "hug", "1.5": "baby", "1.6": "certificate" },
+    quotes: { "1.3": "Jawaban pastinya ada di bidan atau dokter yang memeriksa istri." },
+    spots: {
+      "1.1": [{ at: "Tiga tas, bukan satu", info: "tigaTas" }, { at: "Satu map untuk semua dokumen", info: "mapDokumen" }],
+      "1.2": [{ at: "Rencana A, B, dan C", info: "rencanaABC" }],
+      "1.3": [{ at: "Lampu hijau, kuning, merah", info: "kapanBerangkat", caption: "Jawaban pastinya ada di bidan atau dokter yang memeriksa istri. Tanyakan sejak kontrol terakhir." }],
+      "1.4": [{ at: "Yang membantu, dan yang sebaiknya tidak", info: "peranRuangBersalin" }],
+      "1.6": [{ at: "awal", info: "alurDokumenLahir", caption: "Persyaratan bisa berbeda di setiap daerah. Cek layanan Dukcapil setempat." }],
+    },
+    flows: {
+      "Waktu tempuh": ["clock", "parking", "car", "list"],
+      "Tenangkan diri dulu": ["breathe", "periksa", "dress", "bag", "call", "car"],
+      "Bersyukur dan berdoa": ["pray", "azan", "date", "name", "goat"],
+    },
+  },
+  "ayah-2": {
+    hero: "dad", tone: "sage",
+    art: { "2.1": "family", "2.2": "hug", "2.3": "moonbaby", "2.4": "doors", "2.5": "balance", "Kartu kalimat untuk Ayah": "chat" },
+    quotes: { "2.1": "Selebihnya, Ayah bisa." },
+    spots: {
+      "2.2": [{ at: "awal", info: "limaKeterampilan" }, { at: "2. Menyendawakan", art: "burp", tone: "cream" }, { at: "4. Menyeka dan memandikan", art: "bath", tone: "rose" }],
+      "2.1": [{ at: "Menyiapkan makan dan minum istri", info: "bebanNifas" }],
+      "2.3": [{ at: "Contoh pembagian untuk bayi yang disusui langsung", info: "shiftMalam" }],
+      "2.4": [{ at: "awal", art: "grandparents", tone: "cream" }, { at: "Tampung nasihat dengan sopan", info: "gerbangTamu" }],
+    },
+    flows: {
+      "Letakkan kain bersih": ["towel", "hugheart", "breathe", "sit"],
+      "Siapkan semua perlengkapan": ["list", "clean", "towel", "pants", "wash"],
+      "Cek kebutuhan dasarnya": ["list", "hugheart", "talk", "calm", "door"],
+    },
+  },
+
+  "ayah-3": {
+    hero: "nursing", tone: "sage",
+    art: { "3.1": "circle", "3.2": "pillows", "3.3": "shield", "3.4": "milkbag", "3.5": "stethoscope" },
+    quotes: { "3.3": "Ayah tidak perlu menang debat.", "3.5": "itu bukan kegagalan." },
+    spots: {
+      "3.1": [{ at: "Satu komentar seperti", info: "lingkaranTenang", caption: "Ayah menjaga keran tetap terbuka: mengurangi rasa tegang, sakit, dan ragu." }],
+      "3.3": [{ at: "Di sinilah Ayah menjadi", info: "tamengKomentar" }],
+      "3.4": [{ at: "Batas waktu penyimpanan yang perlu Ayah hafal", info: "batasASIP" }],
+      "3.5": [{ at: "awal", info: "lampuLaktasi" }],
+    },
+    flows: {
+      "Antar si kecil ke istri": ["bayi", "water", "bantal", "sendawa", "popok"],
+      "Perah.": ["pompa", "label", "kulkas", "hangat", "sendok"],
+    },
+  },
+
+  "ayah-4": {
+    hero: "calmhug", tone: "sage",
+    art: { "4.1": "cloud", "4.2": "talk", "4.3": "traffic", "4.4": "mountain", "4.5": "phonecall" },
+    quotes: { "4.2": "Berobat juga bagian dari ikhtiar.", "4.4": "Ayah juga bisa mengalami depresi setelah anaknya lahir." },
+    spots: {
+      "4.1": [{ at: "Bayangkan cuaca.", info: "bluesVsDepresi" }],
+      "4.3": [{ at: "awal", info: "lampuJiwa" }],
+      "4.4": [{ at: "Pada laki-laki, depresi jarang", info: "gunungEsAyah" }],
+      "4.5": [{ at: "awal", info: "petaBantuan" }],
+    },
+    flows: {
+      "Berhenti dan hadir.": ["hpmati", "dengar", "akui", "bantu"],
+    },
+  },
+
+  "ayah-5": {
+    hero: "coins", tone: "sage",
+    art: { "5.1": "basket", "5.2": "wallet", "5.3": "safehome", "5.4": "calendar", "5.5": "balance" },
+    quotes: { "5.4": "tidak ada rahasia dan tidak ada yang disalahkan.", "5.5": "putuskan berdua dan hitung ulang bersama" },
+    spots: {
+      "5.1": [{ at: "Bayangkan ember yang bocor", info: "biayaTersembunyi" }],
+      "5.2": [{ at: "Contoh pembagian yang sering dipakai", info: "posDompet" }],
+      "5.3": [{ at: "Si kecil bisa demam tengah malam", info: "tigaLapis" }],
+      "5.4": [{ at: "Agendanya:", info: "rapat30Menit" }],
+    },
+    flows: {
+      "Syukuri dulu.": ["syukur", "koin", "struk", "rencana", "sepakat"],
+    },
+  },
+
+  "ayah-6": {
+    hero: "family", tone: "sage",
+    art: { "6.1": "house", "6.2": "prayer", "6.3": "blocks", "6.4": "clock" },
+    quotes: { "6.2": "Si kecil belum mengerti kata-kata, tapi ia merekam semua yang ia lihat dan dengar.", "6.4": "perhatian penuh di waktu yang singkat" },
+    spots: {
+      "6.1": [{ at: "Bayangkan atap rumah yang ditopang tiga tiang", info: "tigaPeranQawwam" }],
+      "6.3": [{ at: "Bermain bukan sekadar hiburan", info: "mainSesuaiUsia" }, { at: "Bayi suka gerakan, tapi leher", info: "mainAman" }],
+      "6.4": [{ at: "setiap hari kerja, tanpa HP", info: "ritual15Menit" }],
+    },
+    flows: {
+      "Salam dan peluk": ["peluk", "mainbola", "bukudoa"],
+    },
+  },
+
+  "ayah-7": {
+    hero: "hug", tone: "sage",
+    art: { "7.1": "battery", "7.2": "chat", "7.3": "flower", "7.4": "bridge", "7.5": "map" },
+    quotes: { "7.3": "Setelah itu pun, kesiapan setiap istri berbeda-beda." },
+    spots: {
+      "7.1": [{ at: "Ini disebut", info: "bebanTakTerlihat" }],
+      "7.2": [{ at: "Kurang tidur membuat siapa pun", info: "empatAturanBicara" }],
+      "7.4": [{ at: "Di sini Ayah berperan sebagai", info: "jembatanKeluarga" }],
+      "7.5": [{ at: "Sebagian Ayah bekerja di luar kota", info: "hadirDariJauh" }],
+    },
+    flows: {
+      "Sadari tandanya.": ["sadari", "sampaikan", "tenang", "kembali"],
+    },
+  },
+
+  "ayah-penutup": {
+    hero: "footprints", tone: "sage",
+    art: { "Menoleh ke belakang": "cake3", "Menulis surat bagi si kecil": "pen", "Doa untuk keluarga": "duaHands" },
+    quotes: { "Menulis surat bagi si kecil": "Tapi Ayah bisa menyimpan kenangan itu untuknya, dalam sebuah surat." },
+    spots: {
+      "Menoleh ke belakang": [{ at: "Satu tahun pertama terasa panjang", info: "tahunPertamaAyah" }],
+    },
+  },
+
   "lampiran": {
     hero: "clipboard", tone: "sage",
     art: { "Lampiran A. Ringkasan alat dan checklist": "toolkit", "Lampiran B. Jadwal imunisasi": "vaccine", "Lampiran C. Tabel milestone 0–36 bulan": "footprints", "Lampiran D. Nomor penting": "phonecall", "Lampiran E. Sumber rujukan": "bookshelf" },

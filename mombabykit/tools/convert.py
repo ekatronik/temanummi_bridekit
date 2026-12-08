@@ -10,6 +10,7 @@ Aturan konversi:
 - Kotak khusus (Mitos vs fakta, Kapan ke dokter, Pesan Ummi, Alat untuk Bunda,
   Informasi lanjutan) → "## Judul" tanpa nomor (punya tampilan sendiri).
 - Paragraf yang seluruhnya tebal (mis. "**Cara memulai:**") → "### Cara memulai"
+- Minibook Ayah Siaga punya konverter sendiri: tools/convert_ayah_siaga.py
 - Bagian sebelum "# Bagian 1" → pembuka.md, "# Penutup" → penutup.md, "# Lampiran" → lampiran.md
 - Tabel "Peta perjalanan Bunda" diganti komponen peta interaktif (content/peta.js).
 - Pertanyaan isian dari naskah/Lembar Review.md disisipkan sebagai "## Lembar Review"
@@ -25,9 +26,10 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "naskah" / "Mom & Baby Kit - Naskah Ebook.md"
 OUT = ROOT / "content"
 
-SPECIAL = re.compile(r"^(Mitos vs fakta|Kapan ke dokter|Pesan Ummi|Alat untuk Bunda|Informasi lanjutan)", re.I)
-KEEP_BOLD = re.compile(r"^\*\*(Ummi|Kuncinya:.*)\*\*$")
-
+SPECIAL = re.compile(
+    r"^(Mitos vs fakta|Kapan ke dokter|Kapan harus bertindak|Pesan Ummi|Alat untuk (Bunda|Ayah)|Misi Ayah"
+    r"|Kartu kalimat|Lembar Review|Informasi lanjutan)", re.I)
+KEEP_BOLD = re.compile(r"^\*\*(Ummi|Kuncinya:.*|Bayangkan jika.*|Tentang .*|Menoleh ke belakang|Melangkah ke depan)\*\*$")
 
 def bold_to_heading(lines):
     """Paragraf satu baris yang seluruhnya tebal → ### judul (kecuali tanda tangan & penekanan)."""

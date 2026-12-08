@@ -69,6 +69,24 @@ Pertanyaan ditulis di `naskah/Lembar Review.md` (bagian `## Bab N` / `## Penutup
 checklist "Alat untuk Bunda". Jawaban pembaca tersimpan di browser, ikut dihitung di progres,
 dan bisa dicetak (Cetak Checklist → "Sertakan jawaban Lembar Review").
 
+## Minibook Ayah Siaga (Kirim + kata sandi)
+
+Dibuat dengan skill `minibook-infografis-kirim` (pola minibook *Untuk Calon Suami* di Bride Kit).
+
+- Naskah: `../ayahsiaga/naskah/ayah-siaga.md` (rencana: `Ayah Siaga - Outline.md`, `Ayah Siaga - Kerangka.md`).
+- `python3 tools/convert_ayah_siaga.py` → `content/ayah-pembuka.md`, `ayah-N.md`, `ayah-penutup.md` (DITIMPA).
+- `src/config.js` → `books.ayah` (judul, sapaan `greet: "Ayah"`, teks Kirim) dan bab `book: "ayah"`.
+  Bagian yang belum ditulis diberi `comingSoon: true`.
+- Di Mom & Baby Kit, minibook tampil di kotak hijau di sidebar dan sebagai kartu di halaman Bonus,
+  lengkap dengan tombol **Kirim** (WhatsApp, Telegram, Email, Salin). Bunda wajib mengisi kata sandi
+  (minimal 6 karakter); tautan hanya membawa kunci tersandi, bukan kata sandinya.
+- Suami membuka `index.html?baca=ayah&untuk=<nama>&kunci=…`: layar kunci, lalu hanya bab Ayah Siaga
+  dengan palet **Zaitun & Kayu** (`body[data-book="ayah"]` di `style.css`) dan sapaan “Ayah <nama>”.
+- Infografis minibook ada di `src/infographics-ayah.js` (ditambahkan ke `INFO` lewat `INFO.add`).
+- Uji: `node ../.claude/skills/minibook-infografis-kirim/scripts/uji-kirim-kunci.js dist/index.html <folder>`.
+- **Batas keamanan:** kunci ini hanya di browser. File HTML tetap berisi semua teks, dan siapa pun yang
+  menghapus `?baca=` membuka kit utuh. Perlindungan sungguhan butuh hosting dengan login.
+
 ## Sebelum rilis
 
 - `showEditorNotes: false` di `src/config.js` (menyembunyikan kotak "Catatan penulis").

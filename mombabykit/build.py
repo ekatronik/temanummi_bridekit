@@ -38,8 +38,25 @@ def load_images() -> dict:
     return out
 
 
+# Minibook yang juga dibuat sebagai halaman tersendiri (untuk server Teman Ummi): id buku → awalan file naskah
+MINIBOOKS = {"ayah": "ayah-"}
+
+
 def main() -> None:
     sources = {p.name: p.read_text(encoding="utf-8") for p in sorted(CONTENT.glob("*.md"))}
+    DIST.mkdir(exist_ok=True)
+    out = DIST / "index.html"
+    out.write_text(render(sources), encoding="utf-8")
+    print(f"OK → {out} ({out.stat().st_size // 1024} KB, {len(sources)} file naskah)")
+    # Versi "hanya minibook": bab Mom & Baby Kit tidak ikut, jadi tautan untuk suami tidak membuka isi kit induk
+    for book, prefix in MINIBOOKS.items():
+        part = {k: v for k, v in sources.items() if k.startswith(prefix) or k == "disclaimer.md"}
+        mb = DIST / f"minibook-{book}.html"
+        mb.write_text(render(part), encoding="utf-8")
+        print(f"OK → {mb} ({mb.stat().st_size // 1024} KB, {len(part)} file naskah)")
+
+
+def render(sources: dict) -> str:
     html = (SRC / "index.html").read_text(encoding="utf-8")
     css = (SRC / "style.css").read_text(encoding="utf-8")
     def opt(path: Path) -> str:
@@ -55,6 +72,7 @@ def main() -> None:
         (SRC / "illustrations.js").read_text(encoding="utf-8"),
         (SRC / "illus-baby.js").read_text(encoding="utf-8"),
         (SRC / "infographics.js").read_text(encoding="utf-8"),
+        opt(SRC / "infographics-ayah.js"),
         (SRC / "magazine.js").read_text(encoding="utf-8"),
         (SRC / "app.js").read_text(encoding="utf-8"),
     ]
@@ -62,10 +80,7 @@ def main() -> None:
     html = html.replace(
         "<!--SCRIPTS-->", "\n".join(f"<script>\n{safe_script(s)}\n</script>" for s in scripts)
     )
-    DIST.mkdir(exist_ok=True)
-    out = DIST / "index.html"
-    out.write_text(html, encoding="utf-8")
-    print(f"OK → {out} ({out.stat().st_size // 1024} KB, {len(sources)} file naskah)")
+    return html
 
 
 if __name__ == "__main__":

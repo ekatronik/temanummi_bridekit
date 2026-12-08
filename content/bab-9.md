@@ -17,7 +17,7 @@ Di bab ini kita akan membahas:
 3. Undangan cetak dan digital: isi, adab, dan keamanannya.
 4. Menyusun daftar tamu dan mengelola konfirmasi kehadiran.
 
-Di bagian akhir bab, kamu akan menemukan tautan ke template undangan dan daftar tamu di Canva yang menjadi bagian dari kit ini.
+Di bagian akhir bab, kamu akan menemukan tautan ke template undangan di Canva dan daftar tamu siap cetak yang menjadi bagian dari kit ini.
 
 ## 9.1 Membuka Kado Sebelum Waktunya: Prewedding
 
@@ -168,7 +168,7 @@ Hasil konfirmasi ini penting untuk katering. Tidak semua orang yang diundang aka
 
 Kalau acaramu hanya untuk tamu yang namanya tertulis, misalnya tanpa anak-anak karena keterbatasan tempat, tuliskan dengan sopan di undangan. Lebih baik jelas sejak awal daripada tamu merasa canggung di pintu masuk.
 
-Template daftar tamu yang sudah dilengkapi kolom-kolom di atas tersedia di Canva sebagai bagian dari kit ini: **\[tautan template daftar tamu\]**.
+Daftar tamu siap cetak yang sudah dilengkapi kolom-kolom di atas, lengkap dengan kotak kuota dan rekap untuk katering, tersedia dalam bentuk PDF sebagai bagian dari kit ini: **\[tautan daftar tamu siap cetak\]**.
 
 ## Pesan Ummi di Akhir Bab
 

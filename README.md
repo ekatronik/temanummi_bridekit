@@ -71,6 +71,32 @@ Diatur di `content/tata-letak.js`:
 Gambar sendiri: taruh di `content/images/` dengan nama `bab-4.jpg` (pembuka Bab 4) atau `bab-4-2.jpg` (subbab 4.2),
 lalu `python3 build.py`. Gambar ikut tertanam di `dist/index.html`, jadi kompres dulu (idealnya < 300 KB).
 
+## Minibook "Untuk Calon Suami"
+
+Minibook bonus untuk calon suami ikut di file yang sama (`content/cs-*.md`), dengan tema warna sendiri (biru dongker & pasir).
+
+- **Naskah induk**: `naskah/untuk-calon-suami.md` (ekspor dari Claude Docs). Ubah naskah di sana, lalu jalankan
+  `python3 tools/convert_calon_suami.py` untuk menulis ulang `content/cs-*.md` (file itu jangan disunting langsung), lalu `python3 build.py`.
+- **Di Bride Kit**: kotak "Minibook · Untuk Calon Suami" di sidebar (setelah Bonus) dan kartu di halaman Bonus.
+  Tombol **Kirim** membuka pop-up: kolom nama panggilan calon suami, pesan yang bisa diubah, dan pilihan
+  WhatsApp, Telegram, Email, Salin (plus "Aplikasi lain…" di ponsel). Tautannya `…/index.html?baca=suami&untuk=Fajar#cs-pembuka`;
+  nama di `untuk` membuat sapaan "Bang" di minibook menjadi "Bang Fajar" ("Abang" tidak diubah). Teks pesan awal: `books.suami.shareText`.
+- **Kata sandi**: calon istri wajib mengisi kata sandi (min. 6 karakter) sebelum tombol kirim aktif. Tautan membawa `&kunci=garam.hash`
+  (PBKDF2-SHA256, 120.000 putaran), bukan kata sandinya. Calon suami harus mengetik kata sandi yang sama; setelah cocok,
+  perangkatnya mengingat dan tidak bertanya lagi. Tautan tanpa `kunci` ditolak.
+  Batasannya: ini kunci di sisi browser untuk mencegah orang lain yang menerima tautan terusan. Karena seluruh e-course ada di
+  satu file, orang yang paham teknis tetap bisa membuka isinya (mis. menghapus `?baca=…` dari alamat membuka Bride Kit utuh).
+  Perlindungan sungguhan butuh login/membership di server.
+- **Mode baca calon suami** (`?baca=suami`): hanya bab minibook dan bonusnya yang tampil, tanpa profil/sapaan "Dik {nama}".
+  Progres dan "bab terakhir dibuka" disimpan terpisah dari Bride Kit.
+- **Pengaturan**: `books.suami` dan bab ber-`book: "suami"` di `src/config.js`; bonus ber-`book: "suami"`
+  (atau `alsoFor: ["suami"]` untuk bonus Bride Kit yang juga relevan) di `content/bonus.js`; ilustrasi di `content/tata-letak.js`.
+- **Diagram & infografis** (20 buah) dan **alur langkah bergambar** (5) untuk bagian yang paling padat:
+  gambarnya di `src/infographics.js` (palet biru dongker & pasir, semua angka/label dari naskah),
+  penempatannya lewat `spots` (jangkar teks) dan `flows` (ikon per langkah) di `content/tata-letak.js`.
+  Di HP, infografis bisa diketuk untuk dibuka layar penuh. Bila naskah berubah, cocokkan ulang teks di infografis.
+- Kalau nanti memakai sistem membership, pastikan tautan `?baca=suami` juga bisa dibuka calon suami.
+
 ## Pindah perangkat (tanpa server)
 
 Data pengguna tersimpan di browser (localStorage). Untuk melanjutkan di perangkat lain:
@@ -138,3 +164,12 @@ jadi naskah tetap diolah di browser. Yang dioptimalkan adalah perhitungan tata l
   Pembuka "Siapa Ummi?" dan catatan awal Bab 4). Nama panggilan pembaca ikut tampil ("Dik Aisyah").
 - Catatan editor (`*(... perlu ditinjau / perlu dicek / sebelum terbit ...)*`) disembunyikan dari pembaca dan
   dari hasil pencarian bila `showEditorNotes: false`.
+
+## Seri lain di repo ini
+
+| Folder | Seri | Keterangan |
+| --- | --- | --- |
+| (root) | Bride Kit | e-course + minibook "Untuk Calon Suami", server `server/` |
+| `momtobekit/` | Mom To Be Kit | e-course 11 bab + Lampiran + "Minibook untuk Ayah". Build: `cd momtobekit && python3 build.py` (lihat `momtobekit/README.md`) |
+
+Skill untuk seri berikutnya ada di `.claude/skills/` (`ebook-ecourse`, `minibook-infografis-kirim`, `rilis-seri-teman-ummi`).

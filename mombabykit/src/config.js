@@ -16,6 +16,23 @@ window.BOOK_CONFIG = {
   showEditorNotes: true,
   // Nomor versi yang tampil di footer, sidebar, dan hasil cetak. Naikkan setiap rilis.
   version: "0.1",
+  // Minibook. Bab dengan `book: "ayah"` tampil di kotak minibook di sidebar, dan bisa dibuka sendiri
+  // oleh suami lewat tautan ...?baca=ayah&untuk=<nama>&kunci=… (tanpa bab Mom & Baby Kit, dengan kata sandi).
+  books: {
+    ayah: {
+      title: "Ayah Siaga",
+      subtitle: "Minibook Teman Ummi",
+      kind: "Minibook",
+      mark: "🌿",
+      greet: "Ayah",            // sapaan penerima: "Ayah" → "Ayah Fajar"
+      sender: "istrimu",        // dipakai di layar kunci: "Tanyakan lagi kepada istrimu"
+      shareTo: "suami",         // tombol "Kirim ke suami"
+      tagline: "Bekal singkat untuk Ayah di tahun pertama si kecil.",
+      bonusIntro: "Alat kecil dari Ummi untuk menemani Ayah. Klik tombolnya untuk membuka, lalu centang “Sudah kuambil”.",
+      bonusFoot: "Alat ini hadiah dari istrimu, Yah. Mohon tidak disebarluaskan, ya. 🤍",
+      shareText: "{Ayah}, ini buku kecil dari Ummi untuk Ayah. Satu bagian cukup sepuluh menit. Baca pelan-pelan, ya. 🤍",
+    },
+  },
   disclaimerLinks: [
     { chapter: "pembuka", after: "Namun, buku ini tidak menggantikan pemeriksaan" },
   ],
@@ -26,6 +43,8 @@ window.BOOK_CONFIG = {
     { title: "Tumbuh cerdas dan berkarakter", chapters: ["bab-13", "bab-14", "bab-15", "bab-16"] },
     { title: "Bunda juga perlu dirawat", chapters: ["bab-17", "bab-18"] },
     { title: "Penutup & Lampiran", chapters: ["penutup", "lampiran"], unnumbered: true },
+    { title: "Ayah Siaga", book: "ayah",
+      chapters: ["ayah-pembuka", "ayah-1", "ayah-2", "ayah-3", "ayah-4", "ayah-5", "ayah-6", "ayah-7", "ayah-penutup"] },
   ],
   chapters: [
     {
@@ -90,5 +109,18 @@ window.BOOK_CONFIG = {
       navTitle: "Ringkasan, jadwal & nomor penting",
       deck: "Ringkasan alat, checklist cepat per tahap, jadwal imunisasi, tabel milestone, nomor penting, dan sumber rujukan.",
     },
+    /* ---------- Minibook: Ayah Siaga (naskah: ../ayahsiaga/naskah/ayah-siaga.md → tools/convert_ayah_siaga.py) ---------- */
+    { id: "ayah-pembuka", file: "ayah-pembuka.md", book: "ayah", num: 0, label: "Pembuka",
+      navTitle: "Surat dari Ummi & jadwal membaca", deck: "Surat dari Ummi untuk Ayah, dan cara membaca buku kecil ini." },
+    { id: "ayah-1", file: "ayah-1.md", book: "ayah", num: 1, prefix: "Bagian", navTitle: "Menjelang hari H",
+      deck: "Tas, dokumen, rute, tanda persalinan, ruang bersalin, menyambut si kecil, dan urusan administrasi." },
+    { id: "ayah-2", file: "ayah-2.md", book: "ayah", num: 2, prefix: "Bagian", navTitle: "40 hari pertama: tugas Ayah",
+      deck: "Lima keterampilan dasar, jaga malam bergiliran, dan Ayah sebagai penjaga pintu." },
+    { id: "ayah-3", file: "ayah-3.md", book: "ayah", num: 3, prefix: "Bagian", navTitle: "Ayah dan keberhasilan menyusui", deck: "Di setiap sesi menyusu, menjadi tameng dari komentar, rantai dingin ASIP, dan kapan mencari bantuan." },
+    { id: "ayah-4", file: "ayah-4.md", book: "ayah", num: 4, prefix: "Bagian", navTitle: "Saat istri, atau Ayah, tidak baik-baik saja", deck: "Baby blues atau depresi, mendengar tanpa menghakimi, tanda bahaya, dan pintu-pintu bantuan, juga untuk Ayah." },
+    { id: "ayah-5", file: "ayah-5.md", book: "ayah", num: 5, prefix: "Bagian", navTitle: "Keuangan keluarga baru", deck: "Biaya yang sering terlupa, anggaran berpos, payung perlindungan berlapis, dan rapat keuangan 30 menit." },
+    { id: "ayah-6", file: "ayah-6.md", book: "ayah", num: 6, prefix: "Bagian", navTitle: "Pemimpin, teladan, teman bermain", deck: "Makna qawwam, teladan ibadah di rumah, bermain sesuai usia dengan aman, dan ritual 15 menit tanpa HP." },
+    { id: "ayah-7", file: "ayah-7.md", book: "ayah", num: 7, prefix: "Bagian", navTitle: "Tetap menjadi suami", deck: "Beban yang tidak terlihat, bicara saat sama-sama lelah, keintiman setelah nifas, menjadi jembatan, dan hadir dari jauh." },
+    { id: "ayah-penutup", file: "ayah-penutup.md", book: "ayah", num: 8, label: "Penutup", navTitle: "Satu tahun pertama", deck: "Menoleh ke belakang, menulis surat bagi si kecil, dan doa untuk keluarga." },
   ],
 };

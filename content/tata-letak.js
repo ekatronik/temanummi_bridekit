@@ -7,6 +7,11 @@
  * quotes    : kutipan pilihan (pull quote) per subbab. Teks harus PERSIS ada di naskah.
  *             Pakai "0" untuk bagian pembuka bab, atau judul bagian untuk bagian tanpa nomor.
  *
+ * spots     : sisipan di tengah teks per subbab, mis. { "2.2": [{ at: "teks jangkar", info: "ujiJujur" }] }
+ *             `at` = judul ### persis, atau potongan teks paragraf/daftar/tabel; sisipan diletakkan SETELAH blok itu.
+ *             `info` = nama infografis di src/infographics.js; `art` = ilustrasi kecil mengapung.
+ * flows     : ikon untuk daftar bernomor → alur langkah. Kunci = awal teks langkah pertama, isi = nama ikon per langkah.
+ *
  * Mengganti dengan gambar sendiri: taruh file di content/images/ dengan nama
  *   bab-4.jpg     → gambar pembuka Bab 4
  *   bab-4-1.jpg   → gambar subbab 4.1
@@ -154,5 +159,99 @@ window.BOOK_LAYOUT = {
       "11.5": "Kamu sudah menjadi bagian dari mereka.",
       "11.6": "Untuk tahap ini, bekalmu sudah lengkap.",
     },
+  },
+  /* ---------- Minibook: Untuk Calon Suami ---------- */
+  "cs-pembuka": {
+    hero: "envelope", tone: "sage",
+    art: { "Cara Membaca Buku Kecil Ini": "book" },
+  },
+  "cs-1": {
+    hero: "mountain", tone: "sage",
+    art: { "1.1": "lantern", "1.2": "scale", "1.3": "star", "1.4": "heartbeat", "Pesan Ummi di Akhir Bagian": "envelope" },
+    quotes: {
+      "1.1": "Akad nikah mirip seperti itu, hanya jauh lebih berat.",
+      "1.3": "Imam shalat yang baik bukan yang bacaannya paling panjang.",
+      "1.4": "Ia menyala bukan karena kamu lemah, melainkan karena ada hal penting yang sedang kamu hadapi.",
+    },
+    spots: {
+      "1.1": [{ at: "Qawwam itu amanah, bukan pangkat", info: "qawwam" }],
+      "1.2": [{ at: "Cek kesiapanmu dari empat sisi", info: "empatSisi" }],
+      "1.4": [{ at: "Semua itu normal.", info: "lampuIndikator" }],
+    },
+  },
+  "cs-2": {
+    hero: "chat", tone: "cream",
+    art: { "2.1": "map", "2.2": "mirror", "2.3": "teacup", "2.4": "traffic", "Pesan Ummi di Akhir Bagian": "envelope" },
+    quotes: {
+      "2.2": "Islam tidak memintamu membuka semua masa lalu.",
+      "2.3": "Padahal yang ia butuhkan saat itu bukan pembelaan, melainkan bukti bahwa kamu mendengarkan.",
+    },
+    spots: {
+      "2.1": [{ at: "Siapkan jawabannya dengan jujur", info: "limaPersimpangan" }],
+      "2.2": [{ at: "Ukurannya sederhana", info: "ujiJujur" }],
+      "2.3": [{ at: "Coba jujur, kamu yang mana?", info: "gayaMarah" }],
+      "2.4": [{ at: "Kalau ada yang kamu centang", info: "lampuJalan" }],
+    },
+    flows: { "Dengarkan sampai selesai": ["ear", "repeat", "ask", "speak"] },
+  },
+  "cs-3": {
+    hero: "stethoscope", tone: "sage",
+    art: { "3.1": "shield", "3.2": "battery", "3.3": "chat", "Pesan Ummi di Akhir Bagian": "envelope" },
+    quotes: {
+      "3.1": "Pernikahan adalah kontrak yang jauh lebih panjang, Bang.",
+      "3.3": "Yang membuat panik adalah guncangan tanpa penjelasan.",
+    },
+    spots: {
+      "3.1": [{ at: "Kemenkes menyebut", info: "thalasemia" }, { at: "Beberapa vaksin butuh beberapa dosis", info: "vaksinWaktu" }],
+      "3.2": [{ at: "Pada perempuan, beban sering", info: "gunungEs" }],
+      "3.3": [{ at: "Sampaikan setelah hubungan serius", info: "saringan" }],
+    },
+  },
+  "cs-4": {
+    hero: "bridge", tone: "gold",
+    art: { "4.1": "bridge", "4.2": "house", "4.3": "gift", "4.4": "doors", "Pesan Ummi di Akhir Bagian": "envelope" },
+    quotes: {
+      "4.1": "Permintaan yang sama bisa diterima sangat berbeda tergantung siapa yang menyampaikan.",
+      "4.2": "Padahal bakti kepada ibumu adalah kewajibanmu.",
+    },
+    spots: {
+      "4.1": [{ at: "Permintaan yang sama bisa diterima", info: "jembatan" }],
+      "4.2": [{ at: "Dua kewajiban ini bisa berjalan bersamaan", info: "dualSim" }],
+      "4.3": [{ at: "Hitung semuanya di", info: "rabNikah" }],
+    },
+    flows: { "Cari tahu kisarannya": ["search", "talk", "elder", "party", "nodebt"] },
+  },
+  "cs-5": {
+    hero: "ring", tone: "cream",
+    art: { "5.1": "certificate", "5.2": "pen", "5.3": "stage", "Pesan Ummi di Akhir Bagian": "envelope" },
+    quotes: {
+      "5.3": "Di hari akad, kamu salah satu tamu kehormatannya, Bang.",
+    },
+    spots: {
+      "5.1": [{ at: "Ajukan cuti kerja dari jauh hari", info: "jadwalKUA" }],
+      "5.2": [{ at: "Tulis ketiganya di", info: "ritmeQabul" }],
+      "5.3": [{ at: "Selebihnya, serahkan kepada koordinator", info: "tamuKehormatan" }, { at: "Setelah kalimat kabul", info: "setelahKabul" }],
+    },
+    flows: { "Ucapkan dengan suara keras": ["voice", "handshake", "wait", "rhythm", "record"] },
+  },
+  "cs-6": {
+    hero: "keys", tone: "gold",
+    art: { "6.1": "pillows", "6.2": "wallet", "6.3": "lantern", "6.4": "calendar", "6.5": "waves", "6.6": "tree", "Pesan Ummi di Akhir Bagian": "envelope" },
+    quotes: {
+      "6.2": "Dan istrimu berhak tahu ke mana uang rumah tangga mengalir.",
+      "6.6": "Setelah akad, kamu warga baru di keluarga istrimu, Bang.",
+    },
+    spots: {
+      "6.2": [{ at: "Apa pun pilihannya, buat anggaran", info: "dompet" }],
+      "6.5": [{ at: "Yang menentukan adalah apakah lukanya", info: "tigaHari" }],
+    },
+    flows: {
+      "Tulis semua tugas rumah": ["list", "scale", "hand", "cal14", "thanks"],
+      "Tepati janji jedamu": ["timer", "talk", "cal3", "sorry"],
+    },
+  },
+  "cs-penutup": {
+    hero: "boat", tone: "sage",
+    art: { "Lembar Refleksi": "notebook" },
   },
 };

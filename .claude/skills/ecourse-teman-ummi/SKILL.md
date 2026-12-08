@@ -141,9 +141,13 @@ cek ulang nomor layanan, angka yang ditandai catatan penulis).
 
 Untuk minibook (mis. *Ayah Siaga*), mulai dari dokumen kerangka + satu bab contoh di
 `<kit>/naskah/`, dengan format naskah yang sama supaya nanti bisa dikonversi. Tetapkan suara
-(mis. tokoh "Abi"), komponen tetap per bab (cerita pembuka, kartu kalimat, mitos vs fakta,
+(tetap tokoh "Ummi", yang kini bicara langsung kepada Ayah; suara ayah hanya di cerita pembuka), komponen tetap per bab (cerita pembuka, kartu kalimat, mitos vs fakta,
 Pesan, Alat, Misi minggu ini, Lembar Review reflektif), dan rujuk bab buku utama untuk detail
 medis alih-alih menyalinnya. Tandai fakta yang perlu dicek dengan `&#91;Catatan penulis: …\]`.
+
+Integrasi ke e-course: pakai skill `minibook-infografis-kirim` (buku terpisah `?baca=<id>`, tema
+sendiri, tombol Kirim, kata sandi). Contoh jadi: Ayah Siaga di `mombabykit/` (`books.ayah`,
+`tools/convert_ayah_siaga.py`, `src/infographics-ayah.js`).
 
 ## Jebakan yang pernah terjadi
 

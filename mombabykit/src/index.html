@@ -11,9 +11,28 @@
 <!--STYLE-->
 </head>
 <body>
+<div id="book-lock" hidden>
+  <div class="lk-card">
+    <div class="lk-mark" aria-hidden="true">🔒</div>
+    <p class="lk-kicker">Minibook Teman Ummi</p>
+    <h1 id="lk-title">Ayah Siaga</h1>
+    <p class="lk-hello" id="lk-hello"></p>
+    <form id="lk-form" autocomplete="off">
+      <p class="lk-text">Buku kecil ini dikirim dan dikunci oleh istrimu. Masukkan kata sandi yang ia berikan.</p>
+      <label class="field">Kata sandi
+        <span class="pass-row"><input type="password" id="lk-pass" maxlength="40" autocomplete="current-password" enterkeyhint="go"><button type="button" class="pass-eye" id="lk-eye">Lihat</button></span>
+      </label>
+      <p class="lk-err" id="lk-err" role="alert"></p>
+      <button class="btn" id="lk-go" type="submit">Buka minibook</button>
+      <p class="muted small-note">Cukup sekali. Setelah terbuka, perangkat ini akan mengingatnya.</p>
+    </form>
+    <p class="lk-text" id="lk-bad" hidden>Tautan ini tidak lengkap. Minta istrimu mengirim ulang tautannya dari halaman Mom &amp; Baby Kit, ya.</p>
+  </div>
+</div>
 <div id="app">
   <aside id="sidebar" aria-label="Daftar bab">
     <button id="nav-close" aria-label="Tutup daftar bab">✕</button>
+    <a class="home-link" data-home hidden>‹ Semua seri Teman Ummi</a>
     <div class="brand">
       <div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" width="26" height="26"><path d="M20 33c-7-5-12-9-12-15a6 6 0 0 1 12-2a6 6 0 0 1 12 2c0 6-5 10-12 15z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><circle cx="20" cy="21" r="4.2" fill="#fff"/></svg></div>
       <div>
@@ -52,6 +71,12 @@
       <span class="bn-arrow" aria-hidden="true">›</span>
     </a>
 
+    <section id="book-nav" hidden>
+      <div class="bk-head"><span class="bk-icon" aria-hidden="true">🌿</span><span><span class="bk-kicker">Minibook</span><span class="bk-title">Ayah Siaga</span></span>
+        <button class="bk-share" data-share-book="ayah" aria-label="Kirim minibook ke suami">Kirim ↗</button></div>
+      <ol id="book-list"></ol>
+    </section>
+
     <div class="side-actions">
       <button class="btn" id="print-btn">🖨 Cetak Checklist</button>
       <button class="btn ghost" id="data-btn">Data Saya</button>
@@ -65,9 +90,10 @@
     <div class="topbar">
       <button id="menu-btn" aria-label="Buka daftar bab">☰ <span>Daftar Bab</span></button>
       <span class="top-tools">
+        <a class="icon-btn" data-home hidden aria-label="Halaman utama Teman Ummi" title="Semua seri Teman Ummi">🏠</a>
         <button class="icon-btn" data-open-search aria-label="Cari di ebook">🔍</button>
         <button class="icon-btn" data-open-marks aria-label="Penanda saya">🔖<b class="marks-dot" data-marks-count hidden></b></button>
-        <a id="bonus-top" href="#bonus">🎁 Bonus</a>
+        <a id="bonus-top" href="#bonus">🎁 <span>Bonus</span></a>
       </span>
       <span id="read-progress" aria-hidden="true"></span>
     </div>
@@ -187,10 +213,40 @@
   <div class="dlg-actions"><button class="btn" data-close>Saya mengerti</button></div>
 </dialog>
 
+<dialog id="share-book-dialog" aria-label="Kirim minibook ke suami">
+  <h3 id="sb-title">Kirim minibook</h3>
+  <p class="muted">Ummi akan menyapanya dengan namanya di dalam buku, mis. “Ayah Fajar”.</p>
+  <label class="field">Nama panggilan suami
+    <input type="text" id="sb-name" maxlength="24" placeholder="mis. Fajar" autocomplete="off" enterkeyhint="done">
+  </label>
+  <label class="field"><span>Kata sandi untuk membuka <small class="pass-min">minimal 6 karakter</small></span>
+    <span class="pass-row"><input type="password" id="sb-pass" maxlength="40" minlength="6" placeholder="minimal 6 karakter" autocomplete="new-password" enterkeyhint="done"><button type="button" class="pass-eye" id="sb-pass-eye">Lihat</button></span>
+  </label>
+  <p class="pf-hint" id="sb-pass-hint"></p>
+  <label class="field">Pesan
+    <textarea id="sb-msg" rows="3"></textarea>
+  </label>
+  <p class="sb-link-row"><span class="sb-link" id="sb-link"></span><button class="linkish-muted" id="sb-reset" type="button">Kembalikan pesan awal</button></p>
+  <div class="share-grid">
+    <a class="share-opt wa" id="sb-wa" target="_blank" rel="noopener"><svg class="so-ic" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#25D366"/><g transform="translate(8 8)"><path fill="#fff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></g></svg>WhatsApp</a>
+    <a class="share-opt tg" id="sb-tg" target="_blank" rel="noopener"><svg class="so-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path fill="#26A5E4" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>Telegram</a>
+    <a class="share-opt mail" id="sb-mail"><svg class="so-ic" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#EA8A3B"/><rect x="10" y="13" width="20" height="14" rx="2.5" fill="none" stroke="#fff" stroke-width="2"/><path d="m11 14.5 9 7 9-7" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>Email</a>
+    <button class="share-opt copy" id="sb-copy" type="button"><svg class="so-ic" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#5B6B78"/><g fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M18.5 21.5a4 4 0 0 0 5.66 0l3.3-3.3a4 4 0 0 0-5.66-5.66l-1.2 1.2"/><path d="M21.5 18.5a4 4 0 0 0-5.66 0l-3.3 3.3a4 4 0 0 0 5.66 5.66l1.2-1.2"/></g></svg>Salin</button>
+  </div>
+  <p class="muted small-note">🔒 Tautan hanya berisi nama panggilan dan kunci yang tersandi, bukan kata sandinya. Centang dan jawabanmu tidak ikut terkirim.</p>
+  <div class="dlg-actions"><button class="btn ghost" data-close type="button">Tutup</button></div>
+</dialog>
+
 <dialog id="marks-dialog" aria-label="Penanda saya">
   <h3>🔖 Penanda Saya</h3>
   <div id="marks-list"></div>
   <div class="dlg-actions"><button class="btn ghost" data-close>Tutup</button></div>
+</dialog>
+
+<dialog id="zoom-dialog" aria-label="Infografis diperbesar">
+  <button class="zoom-close" data-close aria-label="Tutup">✕</button>
+  <div class="zoom-body" id="zoom-body"></div>
+  <p class="zoom-hint">Geser untuk melihat semuanya. Putar HP agar lebih lega.</p>
 </dialog>
 
 <div id="toast" role="status" aria-live="polite"></div>
