@@ -47,6 +47,7 @@ window.BOOK_BONUS = {
       title: "Pregnancy Planner (PDF)",
       desc: "Catat jadwal kontrol, hasil USG, berat badan, vitamin, gerakan janin, dan jawaban Lembar Refleksi.",
       url: "",
+      file: "MomToBeKit-Pregnancy-Planner.pdf",
       button: "Unduh PDF",
     },
     {
@@ -56,6 +57,7 @@ window.BOOK_BONUS = {
       title: "Pregnancy Planner versi GoodNotes",
       desc: "Planner yang sama, siap diisi di tablet dengan GoodNotes atau aplikasi catatan sejenis.",
       url: "",
+      file: "MomToBeKit-Pregnancy-Planner-GoodNotes.pdf",
     },
     {
       id: "bump-journal",
@@ -64,6 +66,7 @@ window.BOOK_BONUS = {
       title: "Bump Journal per Bulan",
       desc: "Halaman untuk setiap bulan kehamilan: tempel foto perutmu dan tulis perasaanmu di samping perbandingan ukuran si kecil.",
       url: "",
+      file: "MomToBeKit-Bump-Journal-per-Bulan.pdf",
       chapter: "bab-5",
     },
 
@@ -76,6 +79,7 @@ window.BOOK_BONUS = {
       title: "Checklist Tanda Bahaya (Tempel di Kulkas)",
       desc: "Versi ringkas tanda bahaya kehamilan, supaya kamu dan keluarga tahu kapan harus segera ke fasilitas kesehatan.",
       url: "",
+      file: "MomToBeKit-Checklist-Tanda-Bahaya.pdf",
       chapter: "bab-9",
     },
     {
@@ -85,6 +89,7 @@ window.BOOK_BONUS = {
       title: "Kartu Doa",
       desc: "Doa sebelum berhubungan, doa memohon keturunan, dan doa-doa lain di ebook ini dalam kartu kecil siap cetak.",
       url: "",
+      file: "MomToBeKit-Kartu-Doa.pdf",
       chapter: "bab-3",
     },
     {
@@ -94,6 +99,7 @@ window.BOOK_BONUS = {
       title: "Checklist Perlengkapan Bayi",
       desc: "Daftar belanja perlengkapan bayi yang bisa dicentang satu per satu.",
       url: "",
+      file: "MomToBeKit-Checklist-Perlengkapan-Bayi.pdf",
       chapter: "bab-11",
     },
     {
@@ -104,6 +110,7 @@ window.BOOK_BONUS = {
       title: "Checklist Tas Rumah Sakit",
       desc: "Isi tas siaga persalinan untuk ibu, bayi, dan pendamping.",
       url: "",
+      file: "MomToBeKit-Checklist-Tas-Rumah-Sakit.pdf",
       chapter: "bab-10",
     },
     {
@@ -114,6 +121,7 @@ window.BOOK_BONUS = {
       title: "Checklist Dokumen Persalinan",
       desc: "Buku KIA, kartu BPJS, KTP, KK, dan dokumen lain yang perlu dibawa saat bersalin.",
       url: "",
+      file: "MomToBeKit-Checklist-Dokumen-Persalinan.pdf",
       chapter: "bab-10",
     },
 
@@ -172,6 +180,7 @@ window.BOOK_BONUS = {
       title: "Daftar Nama Bayi Islami & Maknanya",
       desc: "Titik awal mencari nama si kecil, lengkap dengan makna. Cek ulang maknanya ke ustadz atau ustadzah sebelum memutuskan.",
       url: "",
+      file: "MomToBeKit-Daftar-Nama-Bayi-Islami.pdf",
       chapter: "bab-11",
     },
 
