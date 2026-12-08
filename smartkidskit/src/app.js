@@ -8,14 +8,17 @@
   const SOURCES = window.BOOK_SOURCES || {};
   const BONUS = window.BOOK_BONUS || { items: [], categories: [] };
   const BONUS_ICONS = { canva: "🎨", video: "🎬", foto: "📸", pdf: "📄", link: "🔗", kupon: "🎟️" };
-  const isReady = (b) => !!(safeUrl(b.url) || (b.code && b.code.trim()));
+  // window.TU_SERVER disisipkan oleh server Teman Ummi bila halaman dibuka lewat temanummi.my.id
+  const SRV = window.TU_SERVER || null;
+  const bonusUrl = (b) => safeUrl(b.url) || (SRV && SRV.bonus && b.file ? SRV.bonus + encodeURIComponent(b.file) : "");
+  const isReady = (b) => !!(bonusUrl(b) || (b.code && b.code.trim()));
   const BONUS_BTN = { canva: "Buka di Canva", video: "Lihat video", foto: "Lihat koleksi", pdf: "Unduh", link: "Buka" };
   const safeUrl = (u) => (u && !/^\s*(javascript|data|vbscript):/i.test(u) ? u.trim() : "");
   const bonusByPlaceholder = new Map(
     BONUS.items.filter((b) => b.placeholder).map((b) => [b.placeholder.toLowerCase(), b])
   );
   function bonusLink(b) {
-    const url = safeUrl(b.url);
+    const url = bonusUrl(b);
     return url
       ? `<a class="bonus-link" href="${esc(url)}" target="_blank" rel="noopener">🎁 ${esc(b.title)} ↗</a>`
       : `<a class="bonus-link pending" href="#bonus">🎁 ${esc(b.title)} · segera tersedia</a>`;
@@ -623,7 +626,7 @@
   /* ---------- bonus ---------- */
   const bonusData = () => (store.data.bonus = store.data.bonus || {});
   function bonusCard(b, compact) {
-    const url = safeUrl(b.url);
+    const url = bonusUrl(b);
     const ready = isReady(b);
     const code = (b.code || "").trim();
     const got = !!bonusData()[b.id];
@@ -1248,6 +1251,11 @@
   /* =====================================================================
      VERSI & DISCLAIMER
      ===================================================================== */
+  // versi server (temanummi.my.id): tombol kembali ke halaman utama untuk memilih seri lain
+  if (SRV && SRV.home) {
+    document.querySelectorAll("[data-home]").forEach((x) => { x.href = SRV.home; x.hidden = false; });
+    document.body.classList.add("has-home");
+  }
   document.querySelectorAll("[data-version]").forEach((x) => (x.textContent = CFG.version ? `Versi ${CFG.version}` : ""));
   document.querySelectorAll("[data-brand]").forEach((x) => (x.textContent = `${CFG.title} — ${CFG.subtitle}`));
   const dDlg = $("#disclaimer-dialog");

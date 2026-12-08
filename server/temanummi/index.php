@@ -7,7 +7,7 @@ $defaults = [
     'bridekit'     => ['emoji' => '💍', 'tone' => '#c46f7e', 'desc' => 'Panduan menuju akad: menata niat, bicara sebelum menikah, sehat berdua, biaya, KUA, sampai hari H.'],
     'momtobekit'   => ['emoji' => '🤰', 'tone' => '#8e6c9f', 'desc' => 'Teman perjalanan kehamilan, dari garis dua sampai hari persalinan.'],
     'mombabykit'   => ['emoji' => '👶', 'tone' => '#8e6c9f', 'desc' => 'Menemani Bunda dari 40 hari pertama sampai si kecil 3 tahun: menyusui, tidur, MPASI, tumbuh kembang.'],
-    'smartkidskit' => ['emoji' => '🧒', 'tone' => '#c4a170', 'desc' => 'Menemani anak tumbuh cerdas, ceria, dan berakhlak baik.'],
+    'smartkidskit' => ['emoji' => '🧒', 'tone' => '#3e8a84', 'desc' => 'Menemani Ayah Bunda mendampingi ananda usia 4–10 tahun: karakter, emosi, belajar, gawai, peran Ayah, dan bullying.'],
 ];
 $cards = '';
 foreach (tu_cfg('kits') as $slug => $k) {

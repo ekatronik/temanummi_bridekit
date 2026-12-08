@@ -79,6 +79,7 @@ halaman (alamatnya dibuka langsung → ditolak) **dan** membawa token Halaman Ku
 node bonus/build.js          # bila ada PDF bonus yang berubah
 python3 server/paket.py      # → dist/temanummi-server.zip (Bride Kit)
 python3 server/paket.py mombabykit=mombabykit     # + Mom & Baby Kit (folder mombabykit/ di repo ini)
+python3 server/paket.py mombabykit=mombabykit smartkidskit=smartkidskit   # + Smart Kids Kit (folder smartkidskit/)
 ```
 
 Uji lokal (rahasia uji, bukan yang asli): ekstrak zip ke folder uji, buat `_data/config.php` dari sampel dengan
