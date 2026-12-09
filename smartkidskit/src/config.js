@@ -16,7 +16,7 @@ window.BOOK_CONFIG = {
   tagline: "Menemani Bunda mendampingi ananda usia 4–10 tahun: dunia bermain, sekolah, dan pertemanan.",
   storageKey: "teman-ummi-smartkidskit-v1",
   // Tampilkan "Catatan penulis" (kotak kuning). Ubah ke false sebelum dirilis.
-  showEditorNotes: true,
+  showEditorNotes: false,
   // Nomor versi yang tampil di footer, sidebar, dan hasil cetak. Naikkan setiap rilis.
   version: "0.1",
   disclaimerLinks: [
