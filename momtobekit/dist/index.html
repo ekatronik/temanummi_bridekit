@@ -1096,6 +1096,15 @@ body.locked #app, body.locked #mark-fab { display: none !important; }
 .lk-err { min-height: 20px; margin: -4px 0 10px; font-size: 13.5px; color: #b4554a; font-weight: 600; }
 .pass-min { font-weight: 500; font-size: 12.5px; color: var(--muted); margin-left: 4px; }
 #share-book-dialog .share-grid { margin-bottom: 4px; }
+
+/* mode server: tombol kembali ke halaman depan temanummi.my.id */
+.home-link { display: block; position: sticky; top: -26px; z-index: 3; margin: -26px -20px 16px; padding: 12px 20px; background: #fff; border-bottom: 1px solid var(--line); font: 600 13px var(--sans); color: var(--rose-deep); text-decoration: none; }
+.home-link:hover { background: var(--rose-soft); }
+.home-link[hidden], .icon-btn[hidden] { display: none; }
+a.icon-btn { text-decoration: none; }
+#menu-btn { white-space: nowrap; }
+@media (max-width: 520px) { body.has-home #bonus-top span { display: none; } }
+@media (max-width: 900px) { .home-link { padding-right: 60px; } #nav-close { z-index: 4; } }
 </style>
 </head>
 <body>
@@ -1120,6 +1129,7 @@ body.locked #app, body.locked #mark-fab { display: none !important; }
 <div id="app">
   <aside id="sidebar" aria-label="Daftar bab">
     <button id="nav-close" aria-label="Tutup daftar bab">✕</button>
+    <a class="home-link" data-home hidden>‹ Semua seri Teman Ummi</a>
     <div class="brand">
       <div class="brand-mark" aria-hidden="true">❀</div>
       <div>
@@ -1177,9 +1187,10 @@ body.locked #app, body.locked #mark-fab { display: none !important; }
     <div class="topbar">
       <button id="menu-btn" aria-label="Buka daftar bab">☰ <span>Daftar Bab</span></button>
       <span class="top-tools">
+        <a class="icon-btn" data-home hidden aria-label="Halaman utama Teman Ummi" title="Semua seri Teman Ummi">🏠</a>
         <button class="icon-btn" data-open-search aria-label="Cari di ebook">🔍</button>
         <button class="icon-btn" data-open-marks aria-label="Penanda saya">🔖<b class="marks-dot" data-marks-count hidden></b></button>
-        <a id="bonus-top" href="#bonus">🎁 Bonus</a>
+        <a id="bonus-top" href="#bonus">🎁 <span>Bonus</span></a>
       </span>
       <span id="read-progress" aria-hidden="true"></span>
     </div>
@@ -1417,6 +1428,7 @@ window.BOOK_BONUS = {
       title: "Pregnancy Planner (PDF)",
       desc: "Catat jadwal kontrol, hasil USG, berat badan, vitamin, gerakan janin, dan jawaban Lembar Refleksi.",
       url: "",
+      file: "MomToBeKit-Pregnancy-Planner.pdf",
       button: "Unduh PDF",
     },
     {
@@ -1426,6 +1438,7 @@ window.BOOK_BONUS = {
       title: "Pregnancy Planner versi GoodNotes",
       desc: "Planner yang sama, siap diisi di tablet dengan GoodNotes atau aplikasi catatan sejenis.",
       url: "",
+      file: "MomToBeKit-Pregnancy-Planner-GoodNotes.pdf",
     },
     {
       id: "bump-journal",
@@ -1434,6 +1447,7 @@ window.BOOK_BONUS = {
       title: "Bump Journal per Bulan",
       desc: "Halaman untuk setiap bulan kehamilan: tempel foto perutmu dan tulis perasaanmu di samping perbandingan ukuran si kecil.",
       url: "",
+      file: "MomToBeKit-Bump-Journal-per-Bulan.pdf",
       chapter: "bab-5",
     },
 
@@ -1446,6 +1460,7 @@ window.BOOK_BONUS = {
       title: "Checklist Tanda Bahaya (Tempel di Kulkas)",
       desc: "Versi ringkas tanda bahaya kehamilan, supaya kamu dan keluarga tahu kapan harus segera ke fasilitas kesehatan.",
       url: "",
+      file: "MomToBeKit-Checklist-Tanda-Bahaya.pdf",
       chapter: "bab-9",
     },
     {
@@ -1455,6 +1470,7 @@ window.BOOK_BONUS = {
       title: "Kartu Doa",
       desc: "Doa sebelum berhubungan, doa memohon keturunan, dan doa-doa lain di ebook ini dalam kartu kecil siap cetak.",
       url: "",
+      file: "MomToBeKit-Kartu-Doa.pdf",
       chapter: "bab-3",
     },
     {
@@ -1464,6 +1480,7 @@ window.BOOK_BONUS = {
       title: "Checklist Perlengkapan Bayi",
       desc: "Daftar belanja perlengkapan bayi yang bisa dicentang satu per satu.",
       url: "",
+      file: "MomToBeKit-Checklist-Perlengkapan-Bayi.pdf",
       chapter: "bab-11",
     },
     {
@@ -1474,6 +1491,7 @@ window.BOOK_BONUS = {
       title: "Checklist Tas Rumah Sakit",
       desc: "Isi tas siaga persalinan untuk ibu, bayi, dan pendamping.",
       url: "",
+      file: "MomToBeKit-Checklist-Tas-Rumah-Sakit.pdf",
       chapter: "bab-10",
     },
     {
@@ -1484,6 +1502,7 @@ window.BOOK_BONUS = {
       title: "Checklist Dokumen Persalinan",
       desc: "Buku KIA, kartu BPJS, KTP, KK, dan dokumen lain yang perlu dibawa saat bersalin.",
       url: "",
+      file: "MomToBeKit-Checklist-Dokumen-Persalinan.pdf",
       chapter: "bab-10",
     },
 
@@ -1542,6 +1561,7 @@ window.BOOK_BONUS = {
       title: "Daftar Nama Bayi Islami & Maknanya",
       desc: "Titik awal mencari nama si kecil, lengkap dengan makna. Cek ulang maknanya ke ustadz atau ustadzah sebelum memutuskan.",
       url: "",
+      file: "MomToBeKit-Daftar-Nama-Bayi-Islami.pdf",
       chapter: "bab-11",
     },
 
@@ -3532,14 +3552,17 @@ window.BOOK_CONFIG = {
   const SOURCES = window.BOOK_SOURCES || {};
   const BONUS = window.BOOK_BONUS || { items: [], categories: [] };
   const BONUS_ICONS = { canva: "🎨", video: "🎬", foto: "📸", pdf: "📄", link: "🔗", kupon: "🎟️" };
-  const isReady = (b) => !!(safeUrl(b.url) || (b.code && b.code.trim()) || b.read);
+  // window.TU_SERVER disisipkan oleh server Teman Ummi bila halaman dibuka lewat temanummi.my.id
+  const SRV = window.TU_SERVER || null;
+  const bonusUrl = (b) => safeUrl(b.url) || (SRV && SRV.bonus && b.file ? SRV.bonus + encodeURIComponent(b.file) : "");
+  const isReady = (b) => !!(bonusUrl(b) || (b.code && b.code.trim()) || b.read);
   const BONUS_BTN = { canva: "Buka di Canva", video: "Lihat video", foto: "Lihat koleksi", pdf: "Unduh", link: "Buka" };
   const safeUrl = (u) => (u && !/^\s*(javascript|data|vbscript):/i.test(u) ? u.trim() : "");
   const bonusByPlaceholder = new Map(
     BONUS.items.filter((b) => b.placeholder).map((b) => [b.placeholder.toLowerCase(), b])
   );
   function bonusLink(b) {
-    const url = safeUrl(b.url);
+    const url = bonusUrl(b);
     return url
       ? `<a class="bonus-link" href="${esc(url)}" target="_blank" rel="noopener">🎁 ${esc(b.title)} ↗</a>`
       : `<a class="bonus-link pending" href="#bonus">🎁 ${esc(b.title)} · segera tersedia</a>`;
@@ -4270,11 +4293,21 @@ window.BOOK_CONFIG = {
   }
   const PASS_MIN = 6;
 
-  function bookLink(book, name, kunci) {
-    const base = location.href.split(/[?#]/)[0];
+  function bookLink(book, name, kunci, sig) {
     const first = chapters.find((c) => c.book === book);
     const n = cleanName(name);
-    return `${base}?baca=${encodeURIComponent(book)}${n ? "&untuk=" + encodeURIComponent(n) : ""}${kunci ? "&kunci=" + kunci : ""}${first ? "#" + first.id : ""}`;
+    const tail = `${n ? "&untuk=" + encodeURIComponent(n) : ""}${kunci ? "&kunci=" + kunci : ""}${first ? "#" + first.id : ""}`;
+    // di server: minibook dibuka dari halaman tersendiri yang hanya berisi minibook, dengan izin dari server
+    if (SRV && SRV.minibook) return `${new URL(SRV.minibook.replace("{book}", book), location.href).href}?s=${encodeURIComponent(sig || "")}${tail}`;
+    return `${location.href.split(/[?#]/)[0]}?baca=${encodeURIComponent(book)}${tail}`;
+  }
+  // minta izin tautan minibook ke server (dicatat atas nama pembeli). Tanpa server: langsung berhasil.
+  async function serverShare(book, kunci) {
+    if (!(SRV && SRV.share)) return "";
+    const r = await fetch(SRV.share, { method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ book, kunci }) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || !j.s) throw new Error(j.error || "Gagal membuat tautan. Periksa koneksi, lalu coba lagi.");
+    return j.s;
   }
   const shareMsg = (book, name) => {
     const n = cleanName(name);
@@ -4290,7 +4323,7 @@ window.BOOK_CONFIG = {
       b.classList.toggle("off", !ready);
       b.setAttribute("aria-disabled", ready ? "false" : "true");
     });
-    const url = bookLink(book, name, shareState.kunci);
+    const url = bookLink(book, name, shareState.kunci, shareState.sig);
     const msg = $("#sb-msg").value.trim();
     const full = `${msg}\n${url}`.trim();
     $("#sb-link").textContent = url;
@@ -4301,7 +4334,7 @@ window.BOOK_CONFIG = {
   }
   function openShare(book) {
     if (!BOOKS[book]) return;
-    shareState = { book, edited: false, kunci: "" };
+    shareState = { book, edited: false, kunci: "", sig: "" };
     $("#sb-title").textContent = `Kirim “${BOOKS[book].title}”`;
     $("#sb-name").value = profile().partner || "";
     const bkc = BOOKS[book];
@@ -4320,7 +4353,7 @@ window.BOOK_CONFIG = {
   $("#sb-name").addEventListener("input", updateShare);
   let passTimer = 0, passSeq = 0;
   $("#sb-pass").addEventListener("input", () => {
-    shareState.kunci = "";
+    shareState.kunci = ""; shareState.sig = "";
     updateShare();
     clearTimeout(passTimer);
     const pass = $("#sb-pass").value.trim();
@@ -4336,6 +4369,11 @@ window.BOOK_CONFIG = {
     passTimer = setTimeout(async () => {
       const k = await makeKunci(pass);
       if (seq !== passSeq) return;
+      let sig = "";
+      try { sig = await serverShare(shareState.book, k); }
+      catch (err) { if (seq === passSeq) { hint.textContent = err.message; } return; }
+      if (seq !== passSeq) return;
+      shareState.sig = sig;
       shareState.kunci = k;
       hint.textContent = "✓ Tautan terkunci. Beri tahu kata sandinya langsung, jangan di pesan yang sama.";
       hint.classList.add("ok");
@@ -4373,7 +4411,7 @@ window.BOOK_CONFIG = {
   const bonusData = () => (store.data.bonus = store.data.bonus || {});
   function bonusCard(b, compact) {
     if (b.type === "minibook") return minibookCard(b);
-    const url = safeUrl(b.url);
+    const url = bonusUrl(b);
     const ready = isReady(b);
     const code = (b.code || "").trim();
     const got = !!bonusData()[b.id];
@@ -4907,6 +4945,10 @@ window.BOOK_CONFIG = {
   /* versi & disclaimer: muncul sekali di kunjungan pertama, lalu bisa dibuka lagi dari footer / sidebar */
   const VERSION = CFG.version ? `Versi ${CFG.version}` : "";
   document.querySelectorAll("[data-version]").forEach((el) => (el.textContent = VERSION));
+  if (SRV && SRV.home) {
+    document.querySelectorAll("[data-home]").forEach((x) => { x.href = SRV.home; x.hidden = false; });
+    document.body.classList.add("has-home");
+  }
   document.querySelectorAll("[data-updated]").forEach((el) => (el.textContent = CFG.updated || ""));
   const dcDlg = $("#disclaimer-dialog");
   const DC_KEY = `${CFG.storageKey}-disclaimer`;

@@ -1085,3 +1085,12 @@ body.locked #app, body.locked #mark-fab { display: none !important; }
 .lk-err { min-height: 20px; margin: -4px 0 10px; font-size: 13.5px; color: #b4554a; font-weight: 600; }
 .pass-min { font-weight: 500; font-size: 12.5px; color: var(--muted); margin-left: 4px; }
 #share-book-dialog .share-grid { margin-bottom: 4px; }
+
+/* mode server: tombol kembali ke halaman depan temanummi.my.id */
+.home-link { display: block; position: sticky; top: -26px; z-index: 3; margin: -26px -20px 16px; padding: 12px 20px; background: #fff; border-bottom: 1px solid var(--line); font: 600 13px var(--sans); color: var(--rose-deep); text-decoration: none; }
+.home-link:hover { background: var(--rose-soft); }
+.home-link[hidden], .icon-btn[hidden] { display: none; }
+a.icon-btn { text-decoration: none; }
+#menu-btn { white-space: nowrap; }
+@media (max-width: 520px) { body.has-home #bonus-top span { display: none; } }
+@media (max-width: 900px) { .home-link { padding-right: 60px; } #nav-close { z-index: 4; } }
